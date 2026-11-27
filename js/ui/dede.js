@@ -50,6 +50,19 @@ export const SCENES = {
   askName: { frames: ['present', 'offer'], fps: 1.2, motion: 'sway', fx: ['question'] },
   askAvatar: { frames: ['wink', 'ok'], fps: 1.4, motion: 'bounce', fx: ['hearts'] },
   askGoal: { frames: ['watch', 'lookout'], fps: 1, motion: 'sway', fx: ['sparkles'] },
+  // reação a cada avatar escolhido no onboarding
+  avatar: {
+    variants: {
+      fox: { frames: ['wink', 'idea'], fps: 1.4, motion: 'wiggle', fx: ['sparkles', 'shine'] },
+      panda: { frames: ['meditate', 'smile'], fps: 0.8, motion: 'rock', fx: ['zzz', 'sparkles'] },
+      koala: { frames: ['hug-knees', 'sleepy'], fps: 0.7, motion: 'flutter', fx: ['zzz'] },
+      frog: { frames: ['jump', 'balance'], fps: 1.8, motion: 'hop', fx: ['stars'] },
+      tiger: { frames: ['ready', 'push'], fps: 1.6, motion: 'shake', fx: ['embers'] },
+      octopus: { frames: ['dance', 'balance'], fps: 1.6, motion: 'wavy', fx: ['notes'] },
+      lion: { frames: ['proud', 'confident'], fps: 1, motion: 'bounce', fx: ['rays', 'shine'] },
+      penguin: { frames: ['shy', 'meh'], fps: 1.2, motion: 'wiggle', fx: ['snow'] },
+    },
+  },
 
   // enunciados com balão (mc, wordbank, type)
   prompt: {

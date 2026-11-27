@@ -4,6 +4,7 @@ import { h } from '../ui/dom.js';
 import { dede, SCENES, POSES, MOTIONS, EFFECTS, ENTRANCES, resolveScene } from '../ui/dede.js';
 
 const SCENE_LABEL = {
+  avatar: 'Reação ao avatar',
   welcome: 'Boas-vindas', askName: 'Pergunta o nome', askAvatar: 'Escolha do avatar',
   askGoal: 'Meta diária', prompt: 'Enunciado', correct: 'Acertou', combo: 'Combo (5+ seguidas)',
   almost: 'Quase (acento ou digitação)', wrong: 'Errou', skipped: 'Pulou', loading: 'Carregando',
@@ -19,7 +20,8 @@ const SCENE_LABEL = {
 const VARIANT_LABEL = {
   mc: 'múltipla escolha', wordbank: 'montar frase', type: 'digitar', default: 'padrão', emoji: 'emoji', fill: 'lacuna',
   sequence: 'sequência', match: 'pares', listen: 'escuta', u1: 'unidade 1', u2: 'unidade 2 (to be)', u3: 'unidade 3 (família)',
-  u4: 'unidade 4 (comida)', u5: 'unidade 5 (números e cores)',
+  u4: 'unidade 4 (comida)', u5: 'unidade 5 (números e cores)', fox: '🦊 raposa', panda: '🐼 panda', koala: '🐨 coala',
+  frog: '🐸 sapo', tiger: '🐯 tigre', octopus: '🐙 polvo', lion: '🦁 leão', penguin: '🐧 pinguim',
 };
 
 const MOTION_LABEL = {

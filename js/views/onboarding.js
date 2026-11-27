@@ -8,6 +8,18 @@ import { hasVoice } from '../ui/speech.js';
 import { sfx } from '../ui/sfx.js';
 import { navigate } from '../router.js';
 
+// reação da Dede para cada avatar: [variante da cena 'avatar', fala]
+const AVATAR_REACTIONS = {
+  '🦊': ['fox', 'Uma raposa! Esperta como você. 🦊'],
+  '🐼': ['panda', 'Panda! Calma e constante, um pouquinho por dia. 🐼'],
+  '🐨': ['koala', 'Coala! Bora no seu ritmo, sem pressa. 🐨'],
+  '🐸': ['frog', 'Sapo! Vamos pular de lição em lição! 🐸'],
+  '🐯': ['tiger', 'Tigre! Foco total e garra no inglês! 🐯'],
+  '🐙': ['octopus', 'Polvo! Oito braços para aprender mais! 🐙'],
+  '🦁': ['lion', 'Leão! Majestade do inglês! 🦁'],
+  '🐧': ['penguin', 'Pinguim! Nem o frio vai quebrar seu streak! 🐧'],
+};
+
 export function renderOnboarding(root) {
   const data = { name: '', avatar: CONFIG.AVATARS[0], dailyGoal: CONFIG.DEFAULT_GOAL };
   let step = 0;
@@ -69,11 +81,20 @@ export function renderOnboarding(root) {
 
   function askAvatar() {
     const grid = h('div', { class: 'avatar-grid' });
+    const holder = h('span', { class: 'avatar-dede' }, dede('askAvatar'));
+    const bubble = h('div', { class: 'speech-bubble', 'aria-live': 'polite' }, `Nice to meet you, ${data.name.trim()}! Escolha seu avatar.`);
+    // cada bicho escolhido = uma reação diferente da Dede
+    const react = (a) => {
+      const [key, line] = AVATAR_REACTIONS[a] ?? [];
+      if (!key) return;
+      holder.replaceChildren(dede('avatar', { key, enter: 'twirl' }));
+      bubble.textContent = line;
+    };
     const paint = () => grid.replaceChildren(...CONFIG.AVATARS.map((a) =>
-      h('button', { class: `avatar-choice${a === data.avatar ? ' is-selected' : ''}`, 'aria-label': `Avatar ${a}`, 'aria-pressed': String(a === data.avatar), onClick: () => { data.avatar = a; sfx('tap'); paint(); } }, a)));
+      h('button', { class: `avatar-choice${a === data.avatar ? ' is-selected' : ''}`, 'aria-label': `Avatar ${a}`, 'aria-pressed': String(a === data.avatar), onClick: () => { data.avatar = a; sfx('tap'); paint(); react(a); } }, a)));
     paint();
     frame({
-      body: [h('div', { class: 'speech' }, dede('askAvatar'), h('div', { class: 'speech-bubble' }, `Nice to meet you, ${data.name.trim()}! Escolha seu avatar.`)), grid],
+      body: [h('div', { class: 'speech' }, holder, bubble), grid],
       button: h('button', { class: 'btn btn-block', onClick: () => go(3) }, 'Continuar'),
     });
   }
@@ -115,7 +136,7 @@ export function renderOnboarding(root) {
     input.click();
   }
 
-  preloadPoses(['askName', 'askAvatar', 'askGoal']);
+  preloadPoses(['askName', 'askAvatar', 'avatar', 'askGoal']);
   welcome();
   return () => document.removeEventListener('keydown', onKey);
 }

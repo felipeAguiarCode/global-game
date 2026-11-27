@@ -1,0 +1,127 @@
+{
+  "id": "u3-l2",
+  "title": "Irmãos",
+  "words": [
+    {
+      "en": "brother",
+      "pt": "irmão",
+      "emoji": "🧒"
+    },
+    {
+      "en": "sister",
+      "pt": "irmã",
+      "emoji": "👱‍♀️"
+    },
+    {
+      "en": "twin",
+      "pt": "gêmeo",
+      "emoji": "👯",
+      "acceptPt": [
+        "gêmea"
+      ]
+    },
+    {
+      "en": "older",
+      "pt": "mais velho",
+      "emoji": "⬆️",
+      "acceptPt": [
+        "mais velha"
+      ]
+    },
+    {
+      "en": "younger",
+      "pt": "mais novo",
+      "emoji": "⬇️",
+      "acceptPt": [
+        "mais nova"
+      ]
+    },
+    {
+      "en": "have",
+      "pt": "ter",
+      "emoji": "🤲",
+      "acceptPt": [
+        "tenho",
+        "tem"
+      ]
+    },
+    {
+      "en": "two",
+      "pt": "dois",
+      "emoji": "2️⃣",
+      "acceptPt": [
+        "duas"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I have a brother.",
+      "pt": "Eu tenho um irmão.",
+      "acceptPt": [
+        "Tenho um irmão."
+      ]
+    },
+    {
+      "en": "She has two sisters.",
+      "pt": "Ela tem duas irmãs."
+    },
+    {
+      "en": "My sister is older.",
+      "pt": "Minha irmã é mais velha.",
+      "acceptPt": [
+        "A minha irmã é mais velha."
+      ]
+    },
+    {
+      "en": "My brother is younger.",
+      "pt": "Meu irmão é mais novo.",
+      "acceptPt": [
+        "O meu irmão é mais novo."
+      ]
+    },
+    {
+      "en": "We are twins.",
+      "pt": "Nós somos gêmeos.",
+      "acceptEn": [
+        "We're twins."
+      ],
+      "acceptPt": [
+        "Somos gêmeos.",
+        "Nós somos gêmeas.",
+        "Somos gêmeas."
+      ]
+    },
+    {
+      "en": "Do you have a sister?",
+      "pt": "Você tem uma irmã?",
+      "acceptPt": [
+        "Tem uma irmã?"
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I ___ a brother.",
+      "pt": "Eu tenho um irmão.",
+      "answer": "have",
+      "options": [
+        "have",
+        "has",
+        "am"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "She ___ two sisters.",
+      "pt": "Ela tem duas irmãs.",
+      "answer": "has",
+      "options": [
+        "has",
+        "have",
+        "is"
+      ]
+    }
+  ]
+}

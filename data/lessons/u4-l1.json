@@ -1,0 +1,110 @@
+{
+  "id": "u4-l1",
+  "title": "Frutas",
+  "words": [
+    {
+      "en": "apple",
+      "pt": "maçã",
+      "emoji": "🍎"
+    },
+    {
+      "en": "banana",
+      "pt": "banana",
+      "emoji": "🍌"
+    },
+    {
+      "en": "orange",
+      "pt": "laranja",
+      "emoji": "🍊"
+    },
+    {
+      "en": "grape",
+      "pt": "uva",
+      "emoji": "🍇"
+    },
+    {
+      "en": "strawberry",
+      "pt": "morango",
+      "emoji": "🍓"
+    },
+    {
+      "en": "lemon",
+      "pt": "limão",
+      "emoji": "🍋"
+    },
+    {
+      "en": "fruit",
+      "pt": "fruta",
+      "emoji": "🍉"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I like apples.",
+      "pt": "Eu gosto de maçãs.",
+      "acceptPt": [
+        "Gosto de maçãs.",
+        "Eu gosto de maçã.",
+        "Gosto de maçã."
+      ]
+    },
+    {
+      "en": "The orange is good.",
+      "pt": "A laranja é boa.",
+      "acceptPt": [
+        "A laranja está boa."
+      ]
+    },
+    {
+      "en": "She likes strawberries.",
+      "pt": "Ela gosta de morangos.",
+      "acceptPt": [
+        "Ela gosta de morango."
+      ]
+    },
+    {
+      "en": "I have a lemon.",
+      "pt": "Eu tenho um limão.",
+      "acceptPt": [
+        "Tenho um limão."
+      ]
+    },
+    {
+      "en": "We like fruit.",
+      "pt": "Nós gostamos de fruta.",
+      "acceptPt": [
+        "Gostamos de fruta.",
+        "Nós gostamos de frutas.",
+        "Gostamos de frutas."
+      ]
+    },
+    {
+      "en": "An apple, please.",
+      "pt": "Uma maçã, por favor."
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I ___ apples.",
+      "pt": "Eu gosto de maçãs.",
+      "answer": "like",
+      "options": [
+        "like",
+        "likes",
+        "am"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "She ___ grapes.",
+      "pt": "Ela gosta de uvas.",
+      "answer": "likes",
+      "options": [
+        "likes",
+        "like",
+        "is"
+      ]
+    }
+  ]
+}

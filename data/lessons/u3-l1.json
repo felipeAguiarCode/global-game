@@ -1,0 +1,124 @@
+{
+  "id": "u3-l1",
+  "title": "Minha família",
+  "words": [
+    {
+      "en": "family",
+      "pt": "família",
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "en": "mother",
+      "pt": "mãe",
+      "emoji": "👩‍🍼",
+      "acceptEn": [
+        "mom"
+      ]
+    },
+    {
+      "en": "father",
+      "pt": "pai",
+      "emoji": "👨‍🦱",
+      "acceptEn": [
+        "dad"
+      ]
+    },
+    {
+      "en": "son",
+      "pt": "filho",
+      "emoji": "👦"
+    },
+    {
+      "en": "daughter",
+      "pt": "filha",
+      "emoji": "👧"
+    },
+    {
+      "en": "baby",
+      "pt": "bebê",
+      "emoji": "👶"
+    },
+    {
+      "en": "love",
+      "pt": "amor",
+      "emoji": "❤️",
+      "acceptPt": [
+        "amo",
+        "amar"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "This is my family.",
+      "pt": "Esta é a minha família.",
+      "acceptPt": [
+        "Essa é a minha família.",
+        "Esta é minha família.",
+        "Essa é minha família."
+      ]
+    },
+    {
+      "en": "My mother is a teacher.",
+      "pt": "Minha mãe é professora.",
+      "acceptPt": [
+        "A minha mãe é professora."
+      ]
+    },
+    {
+      "en": "My father is happy.",
+      "pt": "Meu pai está feliz.",
+      "acceptPt": [
+        "O meu pai está feliz.",
+        "Meu pai é feliz."
+      ]
+    },
+    {
+      "en": "I love my family.",
+      "pt": "Eu amo a minha família.",
+      "acceptPt": [
+        "Eu amo minha família.",
+        "Amo minha família.",
+        "Amo a minha família."
+      ]
+    },
+    {
+      "en": "She is my daughter.",
+      "pt": "Ela é minha filha.",
+      "acceptPt": [
+        "Ela é a minha filha."
+      ]
+    },
+    {
+      "en": "The baby is tired.",
+      "pt": "O bebê está cansado.",
+      "acceptPt": [
+        "O bebê está cansada."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "This is my ___.",
+      "pt": "Esta é a minha mãe.",
+      "answer": "mother",
+      "options": [
+        "mother",
+        "school",
+        "country"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ my family.",
+      "pt": "Eu amo a minha família.",
+      "answer": "love",
+      "options": [
+        "love",
+        "am",
+        "is"
+      ]
+    }
+  ]
+}

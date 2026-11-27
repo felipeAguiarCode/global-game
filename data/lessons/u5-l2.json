@@ -1,0 +1,136 @@
+{
+  "id": "u5-l2",
+  "title": "Números 6 a 10",
+  "words": [
+    {
+      "en": "six",
+      "pt": "seis",
+      "emoji": "6️⃣"
+    },
+    {
+      "en": "seven",
+      "pt": "sete",
+      "emoji": "7️⃣"
+    },
+    {
+      "en": "eight",
+      "pt": "oito",
+      "emoji": "8️⃣"
+    },
+    {
+      "en": "nine",
+      "pt": "nove",
+      "emoji": "9️⃣"
+    },
+    {
+      "en": "ten",
+      "pt": "dez",
+      "emoji": "🔟"
+    },
+    {
+      "en": "zero",
+      "pt": "zero",
+      "emoji": "0️⃣"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I am ten years old.",
+      "pt": "Eu tenho dez anos.",
+      "acceptEn": [
+        "I'm ten years old.",
+        "I am ten."
+      ],
+      "acceptPt": [
+        "Tenho dez anos."
+      ]
+    },
+    {
+      "en": "She has six cousins.",
+      "pt": "Ela tem seis primos.",
+      "acceptPt": [
+        "Ela tem seis primas."
+      ]
+    },
+    {
+      "en": "We have eight apples.",
+      "pt": "Nós temos oito maçãs.",
+      "acceptPt": [
+        "Temos oito maçãs."
+      ]
+    },
+    {
+      "en": "My number is nine.",
+      "pt": "Meu número é nove.",
+      "acceptPt": [
+        "O meu número é nove."
+      ]
+    },
+    {
+      "en": "Two plus two is four.",
+      "pt": "Dois mais dois é quatro.",
+      "acceptEn": [
+        "Two plus two equals four.",
+        "Two and two is four.",
+        "Two and two are four."
+      ],
+      "acceptPt": [
+        "Dois mais dois são quatro.",
+        "Dois mais dois dá quatro."
+      ]
+    },
+    {
+      "en": "The table is for seven.",
+      "pt": "A mesa é para sete."
+    }
+  ],
+  "custom": [
+    {
+      "type": "sequence",
+      "items": [
+        "two",
+        "four",
+        "six",
+        "___"
+      ],
+      "answer": "eight",
+      "options": [
+        "eight",
+        "seven",
+        "ten"
+      ],
+      "hint": "de 2 em 2"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "six",
+        "seven",
+        "eight",
+        "___"
+      ],
+      "answer": "nine",
+      "options": [
+        "nine",
+        "ten",
+        "five"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "ten",
+        "nine",
+        "eight",
+        "___"
+      ],
+      "answer": "seven",
+      "options": [
+        "seven",
+        "six",
+        "nine"
+      ],
+      "hint": "contagem regressiva"
+    }
+  ]
+}

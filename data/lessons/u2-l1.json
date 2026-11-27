@@ -1,0 +1,154 @@
+{
+  "id": "u2-l1",
+  "title": "Eu sou, você é",
+  "words": [
+    {
+      "en": "he",
+      "pt": "ele",
+      "emoji": "👨"
+    },
+    {
+      "en": "she",
+      "pt": "ela",
+      "emoji": "👩"
+    },
+    {
+      "en": "am",
+      "pt": "sou",
+      "acceptPt": [
+        "estou"
+      ]
+    },
+    {
+      "en": "student",
+      "pt": "estudante",
+      "emoji": "🎒",
+      "acceptPt": [
+        "aluno",
+        "aluna"
+      ]
+    },
+    {
+      "en": "teacher",
+      "pt": "professor",
+      "emoji": "🧑‍🏫",
+      "acceptPt": [
+        "professora"
+      ]
+    },
+    {
+      "en": "happy",
+      "pt": "feliz",
+      "emoji": "😊"
+    },
+    {
+      "en": "tired",
+      "pt": "cansado",
+      "emoji": "😴",
+      "acceptPt": [
+        "cansada"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I am a student.",
+      "pt": "Eu sou estudante.",
+      "acceptEn": [
+        "I'm a student."
+      ],
+      "acceptPt": [
+        "Sou estudante.",
+        "Eu sou um estudante.",
+        "Eu sou uma estudante.",
+        "Eu sou aluno.",
+        "Eu sou aluna."
+      ]
+    },
+    {
+      "en": "You are a teacher.",
+      "pt": "Você é professor.",
+      "acceptEn": [
+        "You're a teacher."
+      ],
+      "acceptPt": [
+        "Você é professora.",
+        "Você é um professor.",
+        "Você é uma professora."
+      ]
+    },
+    {
+      "en": "He is happy.",
+      "pt": "Ele está feliz.",
+      "acceptEn": [
+        "He's happy."
+      ],
+      "acceptPt": [
+        "Ele é feliz."
+      ]
+    },
+    {
+      "en": "She is tired.",
+      "pt": "Ela está cansada.",
+      "acceptEn": [
+        "She's tired."
+      ]
+    },
+    {
+      "en": "I am happy.",
+      "pt": "Eu estou feliz.",
+      "acceptEn": [
+        "I'm happy."
+      ],
+      "acceptPt": [
+        "Estou feliz.",
+        "Eu sou feliz."
+      ]
+    },
+    {
+      "en": "She is a teacher.",
+      "pt": "Ela é professora.",
+      "acceptEn": [
+        "She's a teacher."
+      ],
+      "acceptPt": [
+        "Ela é uma professora."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "He ___ happy.",
+      "pt": "Ele está feliz.",
+      "answer": "is",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ a student.",
+      "pt": "Eu sou estudante.",
+      "answer": "am",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "You ___ tired.",
+      "pt": "Você está cansado.",
+      "answer": "are",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "u5-l3",
+  "title": "Cores",
+  "words": [
+    {
+      "en": "red",
+      "pt": "vermelho",
+      "emoji": "🔴",
+      "acceptPt": [
+        "vermelha"
+      ]
+    },
+    {
+      "en": "blue",
+      "pt": "azul",
+      "emoji": "🔵"
+    },
+    {
+      "en": "green",
+      "pt": "verde",
+      "emoji": "🟢"
+    },
+    {
+      "en": "yellow",
+      "pt": "amarelo",
+      "emoji": "🟡",
+      "acceptPt": [
+        "amarela"
+      ]
+    },
+    {
+      "en": "black",
+      "pt": "preto",
+      "emoji": "⚫",
+      "acceptPt": [
+        "preta"
+      ]
+    },
+    {
+      "en": "white",
+      "pt": "branco",
+      "emoji": "⚪",
+      "acceptPt": [
+        "branca"
+      ]
+    },
+    {
+      "en": "color",
+      "pt": "cor",
+      "emoji": "🎨",
+      "acceptEn": [
+        "colour"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "The apple is red.",
+      "pt": "A maçã é vermelha.",
+      "acceptPt": [
+        "A maçã está vermelha."
+      ]
+    },
+    {
+      "en": "The banana is yellow.",
+      "pt": "A banana é amarela.",
+      "acceptPt": [
+        "A banana está amarela."
+      ]
+    },
+    {
+      "en": "My favorite color is blue.",
+      "pt": "Minha cor favorita é azul.",
+      "acceptEn": [
+        "My favourite colour is blue."
+      ],
+      "acceptPt": [
+        "A minha cor favorita é azul.",
+        "Minha cor preferida é azul."
+      ]
+    },
+    {
+      "en": "The lemon is green.",
+      "pt": "O limão é verde."
+    },
+    {
+      "en": "Milk is white.",
+      "pt": "O leite é branco.",
+      "acceptPt": [
+        "Leite é branco."
+      ]
+    },
+    {
+      "en": "Coffee is black.",
+      "pt": "O café é preto.",
+      "acceptPt": [
+        "Café é preto."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "The banana is ___.",
+      "pt": "A banana é amarela.",
+      "answer": "yellow",
+      "options": [
+        "yellow",
+        "blue",
+        "red"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "green",
+        "yellow",
+        "___"
+      ],
+      "answer": "red",
+      "options": [
+        "red",
+        "blue",
+        "white"
+      ],
+      "hint": "semáforo 🚦"
+    }
+  ]
+}

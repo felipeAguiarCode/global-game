@@ -1,0 +1,130 @@
+{
+  "id": "u1-l4",
+  "title": "De onde você é?",
+  "words": [
+    {
+      "en": "Brazil",
+      "pt": "Brasil"
+    },
+    {
+      "en": "the United States",
+      "pt": "os Estados Unidos",
+      "acceptEn": [
+        "the USA"
+      ],
+      "acceptPt": [
+        "Estados Unidos",
+        "os EUA",
+        "EUA"
+      ]
+    },
+    {
+      "en": "from",
+      "pt": "de",
+      "acceptPt": [
+        "do",
+        "da"
+      ]
+    },
+    {
+      "en": "where",
+      "pt": "onde",
+      "emoji": "📍"
+    },
+    {
+      "en": "country",
+      "pt": "país",
+      "emoji": "🌎"
+    },
+    {
+      "en": "city",
+      "pt": "cidade",
+      "emoji": "🏙️"
+    },
+    {
+      "en": "Brazilian",
+      "pt": "brasileiro",
+      "acceptPt": [
+        "brasileira"
+      ]
+    },
+    {
+      "en": "American",
+      "pt": "americano",
+      "acceptPt": [
+        "americana"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I am from Brazil.",
+      "pt": "Eu sou do Brasil.",
+      "acceptEn": [
+        "I'm from Brazil."
+      ],
+      "acceptPt": [
+        "Sou do Brasil."
+      ]
+    },
+    {
+      "en": "Where are you from?",
+      "pt": "De onde você é?",
+      "acceptPt": [
+        "Você é de onde?"
+      ]
+    },
+    {
+      "en": "Ana is Brazilian.",
+      "pt": "Ana é brasileira.",
+      "acceptPt": [
+        "A Ana é brasileira."
+      ]
+    },
+    {
+      "en": "Leo is from the United States.",
+      "pt": "Leo é dos Estados Unidos.",
+      "acceptPt": [
+        "O Leo é dos Estados Unidos."
+      ]
+    },
+    {
+      "en": "Rio is a city.",
+      "pt": "Rio é uma cidade.",
+      "acceptPt": [
+        "O Rio é uma cidade."
+      ]
+    },
+    {
+      "en": "Brazil is a big country.",
+      "pt": "O Brasil é um país grande.",
+      "acceptPt": [
+        "Brasil é um país grande."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I am ___ Brazil.",
+      "pt": "Eu sou do Brasil.",
+      "answer": "from",
+      "options": [
+        "from",
+        "to",
+        "is"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "___ are you from?",
+      "pt": "De onde você é?",
+      "answer": "Where",
+      "options": [
+        "Where",
+        "What",
+        "How"
+      ]
+    }
+  ]
+}

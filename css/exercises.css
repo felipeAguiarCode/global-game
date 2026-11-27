@@ -1,0 +1,641 @@
+/* Exercícios. Medidas derivam de --s (definida em .lesson; padrão 1). */
+
+/* ---------- balão com a Teacher Dede ---------- */
+.speech {
+  display: flex;
+  align-items: flex-end;
+  gap: calc(10px * var(--s));
+}
+
+.speech-bubble {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: calc(10px * var(--s));
+  min-width: 0;
+  margin-bottom: calc(26px * var(--s));
+  padding: calc(12px * var(--s)) calc(18px * var(--s));
+  border: 2px solid var(--border);
+  border-radius: calc(16px * var(--s));
+  font-size: calc(19px * var(--s));
+  font-weight: 700;
+}
+
+.speech-bubble::before,
+.speech-bubble::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  border: 9px solid transparent;
+  transform: translateY(-50%);
+}
+
+.speech-bubble::before {
+  right: 100%;
+  border-right-color: var(--border);
+}
+
+.speech-bubble::after {
+  right: calc(100% - 3px);
+  border-right-color: var(--bg);
+}
+
+.speak-btn {
+  display: grid;
+  place-items: center;
+  width: calc(38px * var(--s));
+  height: calc(38px * var(--s));
+  flex: none;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.speak-btn:hover {
+  background: var(--accent-soft);
+}
+
+.speak-btn svg {
+  width: calc(26px * var(--s));
+  height: calc(26px * var(--s));
+}
+
+.speak-text {
+  text-decoration: underline dashed var(--border-strong) 2px;
+  text-underline-offset: 6px;
+}
+
+/* ---------- opções (múltipla escolha) ---------- */
+.options {
+  display: grid;
+  gap: calc(12px * var(--s));
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: calc(14px * var(--s));
+  width: 100%;
+  min-height: calc(58px * var(--s));
+  padding: calc(12px * var(--s)) calc(16px * var(--s));
+  border: 2px solid var(--border);
+  border-bottom-width: 4px;
+  border-radius: calc(16px * var(--s));
+  background: var(--surface);
+  font-weight: 700;
+  font-size: calc(18px * var(--s));
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s;
+}
+
+.option:hover:not(:disabled) {
+  background: var(--surface-2);
+}
+
+.option:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+.option-key {
+  display: grid;
+  place-items: center;
+  width: calc(30px * var(--s));
+  height: calc(30px * var(--s));
+  flex: none;
+  border: 2px solid var(--border);
+  border-radius: calc(9px * var(--s));
+  font-size: calc(14px * var(--s));
+  font-weight: 800;
+  color: var(--text-soft);
+}
+
+.option.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.option.is-selected .option-key {
+  border-color: var(--accent-line);
+  color: var(--accent);
+}
+
+.option.is-correct {
+  border-color: var(--green);
+  background: var(--green-soft);
+  color: var(--green-text);
+}
+
+.option.is-wrong {
+  border-color: var(--red);
+  background: var(--red-soft);
+  color: var(--red-text);
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+/* múltipla escolha: no desktop as opções ficam lado a lado */
+@media (min-width: 1000px) and (min-height: 680px) {
+  .options--list {
+    grid-template-columns: repeat(var(--cols, 1), 1fr);
+  }
+
+  .options--list .option {
+    min-height: calc(96px * var(--s));
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding-top: calc(18px * var(--s));
+  }
+
+  .options--list .option .option-key {
+    position: absolute;
+    top: calc(10px * var(--s));
+    left: calc(10px * var(--s));
+  }
+}
+
+/* emoji: grade de cards */
+.options--grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 560px) {
+  .options--grid.has-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .options--grid.has-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.option--card {
+  flex-direction: column;
+  justify-content: space-between;
+  gap: calc(10px * var(--s));
+  padding: calc(18px * var(--s)) calc(12px * var(--s)) calc(12px * var(--s));
+  text-align: center;
+}
+
+.option-emoji {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  font-size: calc(58px * var(--s));
+  line-height: 1.1;
+}
+
+@media (min-width: 1000px) and (min-height: 680px) {
+  .option--card {
+    min-height: calc(200px * var(--s));
+  }
+
+  .option-emoji {
+    font-size: calc(76px * var(--s));
+  }
+}
+
+.option--card .option-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 6px;
+}
+
+/* ---------- blocos de palavra ---------- */
+.tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tile-h);
+  padding: 0 calc(14px * var(--s));
+  border: 2px solid var(--border);
+  border-bottom-width: 4px;
+  border-radius: calc(13px * var(--s));
+  background: var(--surface);
+  font-weight: 700;
+  font-size: calc(18px * var(--s));
+  line-height: 1.2;
+  cursor: pointer;
+  transition: transform 0.08s;
+}
+
+.tile:hover:not(:disabled) {
+  background: var(--surface-2);
+}
+
+.tile:active:not(:disabled) {
+  transform: translateY(2px);
+}
+
+.tile.is-ghost {
+  background: var(--locked);
+  border-color: var(--locked);
+  color: transparent;
+  cursor: default;
+}
+
+.tile:disabled {
+  cursor: default;
+}
+
+/* linhas de caderno alinhadas com a altura dos blocos */
+.answer-area {
+  --row: calc(var(--tile-h) + var(--tile-gap));
+  --line: calc(var(--tile-h) + var(--tile-gap) / 2 + 3px);
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: var(--tile-gap);
+  min-height: calc(var(--row) * 2 + 8px);
+  padding: 4px 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent var(--line),
+    var(--border) var(--line),
+    var(--border) calc(var(--line) + 2px),
+    transparent calc(var(--line) + 2px),
+    transparent var(--row)
+  );
+}
+
+.answer-area.is-correct .tile {
+  border-color: var(--green);
+  color: var(--green-text);
+}
+
+.answer-area.is-wrong .tile {
+  border-color: var(--red);
+  color: var(--red-text);
+}
+
+.bank {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(10px * var(--s));
+}
+
+/* ---------- lacuna e sequência ---------- */
+.sentence {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(10px * var(--s)) calc(8px * var(--s));
+  font-size: calc(22px * var(--s));
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.blank {
+  display: inline-flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-width: calc(100px * var(--s));
+  min-height: calc(var(--tile-h) + 8px);
+  padding: 0 4px 4px;
+  border-bottom: 3px solid var(--border-strong);
+}
+
+.blank-post {
+  margin-left: calc(-8px * var(--s));
+}
+
+.hint {
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: calc(16px * var(--s));
+}
+
+.hint::before {
+  content: '💡 ';
+}
+
+.sequence {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(10px * var(--s));
+}
+
+.seq-item {
+  padding: calc(10px * var(--s)) calc(16px * var(--s));
+  border-radius: calc(13px * var(--s));
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 800;
+  font-size: calc(19px * var(--s));
+}
+
+.seq-arrow {
+  color: var(--text-soft);
+  font-weight: 900;
+  font-size: calc(18px * var(--s));
+}
+
+.sequence .blank {
+  min-width: calc(120px * var(--s));
+}
+
+/* ---------- pares ---------- */
+.match {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(12px * var(--s)) calc(16px * var(--s));
+}
+
+.match-col {
+  display: grid;
+  gap: calc(12px * var(--s));
+}
+
+.match .option {
+  justify-content: center;
+  min-height: calc(62px * var(--s));
+  text-align: center;
+  font-size: calc(18px * var(--s));
+}
+
+.match .option .option-key {
+  margin-right: auto;
+}
+
+.match .option span:last-child {
+  margin-right: auto;
+}
+
+.match .option.is-matched {
+  border-color: var(--border);
+  background: var(--surface);
+  color: var(--text-soft);
+  opacity: 0.6;
+}
+
+.match .option.is-matched .option-key {
+  color: var(--text-soft);
+}
+
+.match .option.is-wrong {
+  animation: shake 0.35s;
+}
+
+.match .option.is-flash {
+  border-color: var(--green);
+  background: var(--green-soft);
+  color: var(--green-text);
+}
+
+@media (min-width: 1000px) and (min-height: 680px) {
+  .match .option {
+    min-height: calc(74px * var(--s));
+  }
+}
+
+/* ---------- escuta ---------- */
+.listen-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: calc(18px * var(--s));
+  padding: calc(8px * var(--s)) 0;
+}
+
+.listen-btn {
+  display: grid;
+  place-items: center;
+  width: calc(130px * var(--s));
+  height: calc(118px * var(--s));
+  border: 0;
+  border-radius: calc(22px * var(--s));
+  background: var(--accent);
+  box-shadow: 0 6px 0 var(--accent-dark);
+  color: var(--on-accent);
+  cursor: pointer;
+}
+
+.listen-btn svg {
+  width: calc(62px * var(--s));
+  height: calc(62px * var(--s));
+}
+
+.listen-btn:active {
+  transform: translateY(5px);
+  box-shadow: 0 1px 0 var(--accent-dark);
+}
+
+.listen-btn.is-slow {
+  width: calc(86px * var(--s));
+  height: calc(78px * var(--s));
+}
+
+.listen-btn.is-slow svg {
+  width: calc(44px * var(--s));
+  height: calc(44px * var(--s));
+}
+
+/* ---------- digitação ---------- */
+.type-input {
+  width: 100%;
+  min-height: calc(140px * var(--s));
+  padding: calc(14px * var(--s)) calc(16px * var(--s));
+  border: 2px solid var(--border);
+  border-radius: calc(16px * var(--s));
+  background: var(--surface);
+  font-size: max(16px, calc(19px * var(--s)));
+  font-weight: 600;
+  resize: none;
+  outline: none;
+}
+
+.type-input:focus {
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.type-input:disabled {
+  color: var(--text-muted);
+}
+
+.no-voice {
+  padding: 14px;
+  border-radius: var(--radius);
+  background: var(--orange-soft);
+  color: var(--orange);
+  font-weight: 700;
+}
+
+/* ---------- celular em pé ----------
+   O exercício ocupa a altura toda: banco de palavras desce para perto do
+   polegar, cards de emoji e pares crescem com a tela. */
+@media (max-width: 719px) {
+  .lesson-body {
+    min-height: 0;
+  }
+
+  .ex-area {
+    flex: 1;
+  }
+
+  .ex-area > .bank {
+    margin-top: auto;
+    padding-bottom: 4px;
+  }
+
+  .speech-bubble {
+    margin-bottom: 20px;
+    font-size: 18px;
+  }
+
+  .options--grid {
+    gap: 12px;
+  }
+
+  .option {
+    min-height: 60px;
+  }
+
+  .options--grid .option--card {
+    min-height: clamp(130px, 24dvh, 210px);
+    padding: 14px 12px 12px;
+  }
+
+  .option--card .option-emoji {
+    font-size: clamp(48px, 9dvh, 72px);
+  }
+
+  .option--card .option-key {
+    display: none;
+  }
+
+  .option--card .option-foot {
+    justify-content: center;
+  }
+
+  .match {
+    gap: 12px;
+  }
+
+  .match .option {
+    min-height: clamp(56px, 9dvh, 86px);
+    padding: 8px 10px;
+    font-size: 17px;
+  }
+
+  .match .option .option-key {
+    display: none;
+  }
+
+  .match .option span:last-child {
+    margin: 0 auto;
+  }
+
+  .listen-btn {
+    width: 120px;
+    height: 108px;
+  }
+
+  .type-input {
+    min-height: 120px;
+  }
+}
+
+@media (max-width: 380px) {
+  .sentence {
+    font-size: 20px;
+  }
+
+  .tile {
+    font-size: 17px;
+    padding: 0 12px;
+  }
+}
+
+/* ---------- telas baixas (celular deitado) ---------- */
+@media (max-height: 560px) {
+  .ex-area {
+    gap: 12px;
+  }
+
+  .speech-bubble {
+    margin-bottom: 0;
+  }
+
+  .speech-bubble::before,
+  .speech-bubble::after {
+    display: none;
+  }
+
+  .answer-area {
+    min-height: calc(var(--row) + 8px);
+  }
+
+  .option--card {
+    min-height: 0;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 10px 12px;
+  }
+
+  .option--card .option-emoji {
+    flex: none;
+    font-size: 34px;
+  }
+
+  .option--card .option-foot {
+    flex: 1;
+    justify-content: flex-start;
+  }
+
+  .options--list .option,
+  .option {
+    min-height: 48px;
+  }
+
+  .match-col {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .match .option {
+    min-height: 48px;
+  }
+
+  .listen-buttons {
+    padding: 0;
+  }
+
+  .listen-btn {
+    width: 96px;
+    height: 72px;
+  }
+
+  .listen-btn svg {
+    width: 44px;
+    height: 44px;
+  }
+
+  .listen-btn.is-slow {
+    width: 70px;
+    height: 56px;
+  }
+
+  .listen-btn.is-slow svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .type-input {
+    min-height: 72px;
+  }
+}

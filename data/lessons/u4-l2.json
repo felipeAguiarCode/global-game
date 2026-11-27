@@ -1,0 +1,125 @@
+{
+  "id": "u4-l2",
+  "title": "Bebidas",
+  "words": [
+    {
+      "en": "water",
+      "pt": "água",
+      "emoji": "💧"
+    },
+    {
+      "en": "coffee",
+      "pt": "café",
+      "emoji": "☕"
+    },
+    {
+      "en": "milk",
+      "pt": "leite",
+      "emoji": "🥛"
+    },
+    {
+      "en": "juice",
+      "pt": "suco",
+      "emoji": "🧃"
+    },
+    {
+      "en": "tea",
+      "pt": "chá",
+      "emoji": "🍵"
+    },
+    {
+      "en": "drink",
+      "pt": "beber",
+      "emoji": "🥤",
+      "acceptPt": [
+        "bebo",
+        "bebe",
+        "tomar"
+      ]
+    },
+    {
+      "en": "want",
+      "pt": "querer",
+      "emoji": "🙏",
+      "acceptPt": [
+        "quero",
+        "quer"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I drink water.",
+      "pt": "Eu bebo água.",
+      "acceptPt": [
+        "Bebo água.",
+        "Eu tomo água.",
+        "Tomo água."
+      ]
+    },
+    {
+      "en": "I want coffee, please.",
+      "pt": "Eu quero café, por favor.",
+      "acceptPt": [
+        "Quero café, por favor.",
+        "Eu quero um café, por favor.",
+        "Quero um café, por favor."
+      ]
+    },
+    {
+      "en": "She drinks milk.",
+      "pt": "Ela bebe leite.",
+      "acceptPt": [
+        "Ela toma leite."
+      ]
+    },
+    {
+      "en": "Do you want juice?",
+      "pt": "Você quer suco?",
+      "acceptPt": [
+        "Quer suco?",
+        "Você quer um suco?"
+      ]
+    },
+    {
+      "en": "We drink tea.",
+      "pt": "Nós bebemos chá.",
+      "acceptPt": [
+        "Bebemos chá.",
+        "Nós tomamos chá.",
+        "Tomamos chá."
+      ]
+    },
+    {
+      "en": "The water is cold.",
+      "pt": "A água está fria.",
+      "acceptPt": [
+        "A água é fria."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I want ___, please.",
+      "pt": "Eu quero café, por favor.",
+      "answer": "coffee",
+      "options": [
+        "coffee",
+        "milk",
+        "tea"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "She ___ milk.",
+      "pt": "Ela bebe leite.",
+      "answer": "drinks",
+      "options": [
+        "drinks",
+        "drink",
+        "is"
+      ]
+    }
+  ]
+}

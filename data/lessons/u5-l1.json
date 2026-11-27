@@ -1,0 +1,120 @@
+{
+  "id": "u5-l1",
+  "title": "Números 1 a 5",
+  "words": [
+    {
+      "en": "one",
+      "pt": "um",
+      "emoji": "1️⃣",
+      "acceptPt": [
+        "uma"
+      ]
+    },
+    {
+      "en": "two",
+      "pt": "dois",
+      "emoji": "2️⃣",
+      "acceptPt": [
+        "duas"
+      ]
+    },
+    {
+      "en": "three",
+      "pt": "três",
+      "emoji": "3️⃣"
+    },
+    {
+      "en": "four",
+      "pt": "quatro",
+      "emoji": "4️⃣"
+    },
+    {
+      "en": "five",
+      "pt": "cinco",
+      "emoji": "5️⃣"
+    },
+    {
+      "en": "number",
+      "pt": "número",
+      "emoji": "🔢"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I have two brothers.",
+      "pt": "Eu tenho dois irmãos.",
+      "acceptPt": [
+        "Tenho dois irmãos."
+      ]
+    },
+    {
+      "en": "Three coffees, please.",
+      "pt": "Três cafés, por favor."
+    },
+    {
+      "en": "She has four cousins.",
+      "pt": "Ela tem quatro primos.",
+      "acceptPt": [
+        "Ela tem quatro primas."
+      ]
+    },
+    {
+      "en": "One apple and five grapes.",
+      "pt": "Uma maçã e cinco uvas."
+    },
+    {
+      "en": "We are five.",
+      "pt": "Nós somos cinco.",
+      "acceptEn": [
+        "We're five."
+      ],
+      "acceptPt": [
+        "Somos cinco."
+      ]
+    },
+    {
+      "en": "What is your number?",
+      "pt": "Qual é o seu número?",
+      "acceptEn": [
+        "What's your number?"
+      ],
+      "acceptPt": [
+        "Qual o seu número?",
+        "Qual é seu número?"
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "sequence",
+      "items": [
+        "one",
+        "two",
+        "three",
+        "___"
+      ],
+      "answer": "four",
+      "options": [
+        "four",
+        "five",
+        "two"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "five",
+        "four",
+        "three",
+        "___"
+      ],
+      "answer": "two",
+      "options": [
+        "two",
+        "one",
+        "five"
+      ],
+      "hint": "contagem regressiva"
+    }
+  ]
+}

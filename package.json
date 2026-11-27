@@ -1,0 +1,11 @@
+{
+  "name": "global-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Global Adventures — aprenda inglês jogando com a Teacher Dede. HTML/CSS/JS puro, sem backend.",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve -l 3000 .",
+    "test": "node --test"
+  }
+}

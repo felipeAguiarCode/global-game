@@ -1,0 +1,261 @@
+{
+  "title": "Inglês para brasileiros",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Seção 1 · Básico (A1)",
+      "units": [
+        {
+          "id": "u1",
+          "title": "Cumprimentos e apresentações",
+          "subtitle": "Diga olá e se apresente",
+          "color": "#e5e145",
+          "shadow": "#b3b036",
+          "number": 1,
+          "nodes": [
+            {
+              "id": "u1-l1",
+              "type": "lesson",
+              "title": "Olá!",
+              "lesson": "u1-l1"
+            },
+            {
+              "id": "u1-l2",
+              "type": "lesson",
+              "title": "Como vai?",
+              "lesson": "u1-l2"
+            },
+            {
+              "id": "u1-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u1-l3",
+              "type": "lesson",
+              "title": "Meu nome é...",
+              "lesson": "u1-l3"
+            },
+            {
+              "id": "u1-l4",
+              "type": "lesson",
+              "title": "De onde você é?",
+              "lesson": "u1-l4"
+            },
+            {
+              "id": "u1-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u1-l1",
+                "u1-l2",
+                "u1-l3",
+                "u1-l4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "title": "Pronomes e verbo to be",
+          "subtitle": "Eu sou, você é, nós somos",
+          "color": "#e5e145",
+          "shadow": "#b3b036",
+          "number": 2,
+          "nodes": [
+            {
+              "id": "u2-l1",
+              "type": "lesson",
+              "title": "Eu sou, você é",
+              "lesson": "u2-l1"
+            },
+            {
+              "id": "u2-l2",
+              "type": "lesson",
+              "title": "Nós e eles",
+              "lesson": "u2-l2"
+            },
+            {
+              "id": "u2-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u2-l3",
+              "type": "lesson",
+              "title": "Não sou...",
+              "lesson": "u2-l3"
+            },
+            {
+              "id": "u2-l4",
+              "type": "lesson",
+              "title": "Perguntas",
+              "lesson": "u2-l4"
+            },
+            {
+              "id": "u2-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u2-l1",
+                "u2-l2",
+                "u2-l3",
+                "u2-l4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "title": "Família",
+          "subtitle": "Fale sobre a sua família",
+          "color": "#e5e145",
+          "shadow": "#b3b036",
+          "number": 3,
+          "nodes": [
+            {
+              "id": "u3-l1",
+              "type": "lesson",
+              "title": "Minha família",
+              "lesson": "u3-l1"
+            },
+            {
+              "id": "u3-l2",
+              "type": "lesson",
+              "title": "Irmãos",
+              "lesson": "u3-l2"
+            },
+            {
+              "id": "u3-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u3-l3",
+              "type": "lesson",
+              "title": "Avós e tios",
+              "lesson": "u3-l3"
+            },
+            {
+              "id": "u3-l4",
+              "type": "lesson",
+              "title": "Como eles são",
+              "lesson": "u3-l4"
+            },
+            {
+              "id": "u3-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u3-l1",
+                "u3-l2",
+                "u3-l3",
+                "u3-l4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u4",
+          "title": "Comida e bebida",
+          "subtitle": "Peça e fale sobre comida",
+          "color": "#e5e145",
+          "shadow": "#b3b036",
+          "number": 4,
+          "nodes": [
+            {
+              "id": "u4-l1",
+              "type": "lesson",
+              "title": "Frutas",
+              "lesson": "u4-l1"
+            },
+            {
+              "id": "u4-l2",
+              "type": "lesson",
+              "title": "Bebidas",
+              "lesson": "u4-l2"
+            },
+            {
+              "id": "u4-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u4-l3",
+              "type": "lesson",
+              "title": "Refeições",
+              "lesson": "u4-l3"
+            },
+            {
+              "id": "u4-l4",
+              "type": "lesson",
+              "title": "No restaurante",
+              "lesson": "u4-l4"
+            },
+            {
+              "id": "u4-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u4-l1",
+                "u4-l2",
+                "u4-l3",
+                "u4-l4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u5",
+          "title": "Números e cores",
+          "subtitle": "Conte e descreva o mundo",
+          "color": "#e5e145",
+          "shadow": "#b3b036",
+          "number": 5,
+          "nodes": [
+            {
+              "id": "u5-l1",
+              "type": "lesson",
+              "title": "Números 1 a 5",
+              "lesson": "u5-l1"
+            },
+            {
+              "id": "u5-l2",
+              "type": "lesson",
+              "title": "Números 6 a 10",
+              "lesson": "u5-l2"
+            },
+            {
+              "id": "u5-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u5-l3",
+              "type": "lesson",
+              "title": "Cores",
+              "lesson": "u5-l3"
+            },
+            {
+              "id": "u5-l4",
+              "type": "lesson",
+              "title": "Coisas coloridas",
+              "lesson": "u5-l4"
+            },
+            {
+              "id": "u5-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u5-l1",
+                "u5-l2",
+                "u5-l3",
+                "u5-l4"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

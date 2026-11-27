@@ -1,0 +1,526 @@
+/* ---------- tela de lição ----------
+   Tudo dentro de .lesson usa a escala --s:
+   celular 1 · tablet 1.12 · desktop 1.3 · telas grandes 1.45 */
+.lesson {
+  --s: 1;
+  --lesson-w: 640px;
+  --tile-h: calc(46px * var(--s));
+  --tile-gap: calc(8px * var(--s));
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100dvh;
+  background: var(--bg);
+}
+
+@media (min-width: 720px) {
+  .lesson {
+    --s: 1.12;
+    --lesson-w: 740px;
+  }
+}
+
+@media (min-width: 1000px) and (min-height: 680px) {
+  .lesson {
+    --s: 1.3;
+    --lesson-w: 940px;
+  }
+}
+
+@media (min-width: 1500px) and (min-height: 860px) {
+  .lesson {
+    --s: 1.45;
+    --lesson-w: 1100px;
+  }
+}
+
+/* celular deitado / telas baixas */
+@media (max-height: 560px) {
+  .lesson {
+    --s: 0.9;
+  }
+}
+
+.lesson-top {
+  display: flex;
+  align-items: center;
+  gap: calc(14px * var(--s));
+  width: min(100%, calc(var(--lesson-w) + 200px));
+  margin: 0 auto;
+  padding: calc(20px * var(--s) + env(safe-area-inset-top)) 16px calc(6px * var(--s));
+}
+
+.lesson-top .icon-btn {
+  width: calc(42px * var(--s));
+  height: calc(42px * var(--s));
+}
+
+.lesson-top .icon-btn svg {
+  width: calc(26px * var(--s));
+  height: calc(26px * var(--s));
+}
+
+.lesson-progress {
+  position: relative;
+  flex: 1;
+}
+
+.lesson-progress .bar {
+  height: calc(16px * var(--s));
+  overflow: visible;
+}
+
+.combo {
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 10px;
+  color: var(--orange);
+  font-size: calc(13px * var(--s));
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  animation: pop-in 0.25s cubic-bezier(0.3, 1.6, 0.6, 1);
+}
+
+.hearts-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--red);
+  font-weight: 900;
+  font-size: calc(18px * var(--s));
+}
+
+.hearts-pill svg {
+  width: calc(28px * var(--s));
+  height: calc(28px * var(--s));
+}
+
+.hearts-pill.is-practice {
+  color: var(--blue);
+}
+
+.hearts-pill.is-lost {
+  animation: shake 0.4s;
+}
+
+.lesson-body {
+  display: flex;
+  flex-direction: column;
+  gap: calc(22px * var(--s));
+  width: min(100%, var(--lesson-w));
+  margin: 0 auto;
+  padding: calc(16px * var(--s)) 16px calc(28px * var(--s));
+}
+
+/* no desktop o exercício fica centralizado no espaço disponível */
+@media (min-width: 1000px) and (min-height: 680px) {
+  .lesson-body {
+    justify-content: center;
+    padding-bottom: calc(40px * var(--s));
+  }
+}
+
+.lesson-body.is-enter {
+  animation: slide-in 0.25s ease-out;
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateX(24px); }
+}
+
+.ex-title {
+  font-size: calc(24px * var(--s));
+}
+
+.ex-area {
+  display: flex;
+  flex-direction: column;
+  gap: calc(22px * var(--s));
+}
+
+.retry-tag {
+  color: var(--orange);
+  font-size: calc(14px * var(--s));
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.lesson-loading {
+  display: grid;
+  place-items: center;
+  gap: 12px;
+  min-height: 60dvh;
+  color: var(--text-muted);
+  font-weight: 800;
+  font-size: calc(16px * var(--s));
+}
+
+/* ---------- rodapé com feedback ---------- */
+.lesson-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  border-top: 2px solid var(--border);
+  padding: calc(18px * var(--s)) 16px calc(18px * var(--s) + env(safe-area-inset-bottom));
+  background: var(--bg);
+}
+
+.lesson-footer.is-correct {
+  border-color: transparent;
+  background: var(--green-bg);
+}
+
+.lesson-footer.is-wrong {
+  border-color: transparent;
+  background: var(--red-bg);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: min(100%, calc(var(--lesson-w) + 200px));
+  margin: 0 auto;
+}
+
+.lesson-footer .btn,
+.lesson-end .btn {
+  min-height: calc(50px * var(--s));
+  padding-inline: calc(22px * var(--s));
+  border-radius: calc(16px * var(--s));
+  font-size: calc(15px * var(--s));
+}
+
+.footer-inner .btn {
+  min-width: calc(170px * var(--s));
+}
+
+.feedback {
+  display: flex;
+  align-items: center;
+  gap: calc(14px * var(--s));
+  min-width: 0;
+}
+
+.feedback-icon {
+  display: grid;
+  place-items: center;
+  width: calc(64px * var(--s));
+  height: calc(64px * var(--s));
+  border-radius: 50%;
+  background: var(--surface);
+  flex: none;
+}
+
+.feedback-icon svg {
+  width: calc(34px * var(--s));
+  height: calc(34px * var(--s));
+}
+
+.is-correct .feedback {
+  color: var(--green-text);
+}
+
+.is-wrong .feedback {
+  color: var(--red-text);
+}
+
+.feedback-title {
+  font-size: calc(22px * var(--s));
+  font-weight: 900;
+}
+
+.feedback-text {
+  font-size: calc(17px * var(--s));
+  font-weight: 700;
+}
+
+.feedback-note {
+  font-size: calc(14px * var(--s));
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+/* celular: feedback em cima, "pular" compacto ao lado do botão principal */
+@media (max-width: 719px) {
+  .footer-inner {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .feedback {
+    flex: 1 0 100%;
+  }
+
+  .feedback-icon {
+    display: none;
+  }
+
+  .footer-inner .btn {
+    min-width: 0;
+  }
+
+  .footer-inner .footer-skip {
+    flex: 0 1 auto;
+    max-width: 46%;
+    padding-inline: 14px;
+    font-size: 13px;
+    white-space: normal;
+    line-height: 1.15;
+  }
+
+  .footer-inner > .btn:last-child {
+    flex: 1 1 0;
+  }
+}
+
+/* ---------- tela final ---------- */
+.lesson-end {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(18px * var(--s));
+  width: min(100%, calc(var(--lesson-w) * 0.72));
+  margin: 0 auto;
+  padding: min(calc(32px * var(--s)), 3dvh) 16px;
+  text-align: center;
+}
+
+.lesson-end h1 {
+  font-size: calc(30px * var(--s));
+  color: var(--accent);
+}
+
+.lesson-end > p {
+  font-size: calc(16px * var(--s));
+}
+
+.end-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(12px * var(--s));
+  width: 100%;
+}
+
+.end-stat {
+  border: 2px solid var(--c);
+  border-radius: calc(16px * var(--s));
+  background: var(--c);
+  overflow: hidden;
+}
+
+.end-stat-label {
+  padding: calc(4px * var(--s)) 6px;
+  color: var(--on-accent);
+  font-size: calc(12px * var(--s));
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.end-stat-value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: calc(12px * var(--s)) 6px;
+  border-radius: calc(12px * var(--s));
+  background: var(--bg);
+  color: var(--c);
+  font-size: calc(22px * var(--s));
+  font-weight: 900;
+}
+
+.end-stat-value svg {
+  width: calc(22px * var(--s));
+  height: calc(22px * var(--s));
+}
+
+.end-extras {
+  display: grid;
+  gap: calc(8px * var(--s));
+  width: 100%;
+}
+
+.end-extra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: calc(10px * var(--s)) calc(14px * var(--s));
+  border-radius: calc(16px * var(--s));
+  background: var(--surface);
+  font-weight: 800;
+  font-size: calc(16px * var(--s));
+  text-align: left;
+}
+
+.end-extra .reward svg {
+  width: calc(20px * var(--s));
+  height: calc(20px * var(--s));
+}
+
+.streak-big {
+  font-size: calc(76px * var(--s));
+  font-weight: 900;
+  color: var(--orange);
+  line-height: 1;
+}
+
+.streak-big-flame svg {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  animation: hop 1s ease-in-out infinite;
+}
+
+.lesson-end .streak-big-flame svg {
+  width: calc(120px * var(--s));
+  height: calc(120px * var(--s));
+}
+
+.week-strip {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  width: 100%;
+  padding: 14px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.week-day {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  font-size: calc(13px * var(--s));
+  font-weight: 800;
+  color: var(--text-muted);
+}
+
+.week-dot {
+  display: grid;
+  place-items: center;
+  width: calc(30px * var(--s));
+  height: calc(30px * var(--s));
+  border-radius: 50%;
+  background: var(--locked);
+  color: var(--bg);
+}
+
+.week-dot svg {
+  width: calc(16px * var(--s));
+  height: calc(16px * var(--s));
+}
+
+.week-day.is-hit .week-dot {
+  background: var(--orange);
+}
+
+.week-day.is-frozen .week-dot {
+  background: var(--blue);
+}
+
+.week-day.is-today {
+  color: var(--orange);
+}
+
+@media (max-height: 560px) {
+  .lesson-top {
+    padding-top: calc(10px + env(safe-area-inset-top));
+  }
+
+  .lesson-body {
+    gap: 10px;
+    padding-top: 4px;
+    padding-bottom: 12px;
+  }
+
+  .ex-title {
+    font-size: 20px;
+  }
+
+  .lesson-footer {
+    padding-top: 10px;
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .lesson-footer .btn {
+    min-height: 44px;
+  }
+
+  .feedback-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .lesson-end {
+    padding-block: 12px;
+    gap: 10px;
+  }
+
+  .lesson-end .streak-big-flame svg {
+    width: 84px;
+    height: 84px;
+  }
+
+  .lesson-end h1 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 400px) {
+  .end-stat-label {
+    font-size: 10px;
+    letter-spacing: 0.02em;
+  }
+
+  .end-stat-value {
+    font-size: 19px;
+  }
+}
+
+/* ---------- Teacher Dede reagindo no rodapé ---------- */
+.feedback-dede {
+  position: relative;
+  flex: none;
+  width: calc(84px * var(--s));
+  height: calc(56px * var(--s));
+}
+
+.feedback-dede .dede {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+
+@media (max-width: 719px) {
+  .feedback-dede {
+    width: 64px;
+    height: 46px;
+  }
+}
+
+@media (max-height: 560px) {
+  .feedback-dede {
+    width: 52px;
+    height: 36px;
+  }
+}
+
+/* número do streak com a chama ao lado */
+.streak-big {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.08em;
+}
+
+.lesson-end .streak-big .streak-big-flame svg {
+  width: 0.8em;
+  height: 0.8em;
+  animation: none;
+}

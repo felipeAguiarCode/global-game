@@ -1,0 +1,114 @@
+{
+  "id": "u5-l4",
+  "title": "Coisas coloridas",
+  "words": [
+    {
+      "en": "car",
+      "pt": "carro",
+      "emoji": "🚗"
+    },
+    {
+      "en": "dog",
+      "pt": "cachorro",
+      "emoji": "🐶",
+      "acceptPt": [
+        "cão"
+      ]
+    },
+    {
+      "en": "cat",
+      "pt": "gato",
+      "emoji": "🐱"
+    },
+    {
+      "en": "flower",
+      "pt": "flor",
+      "emoji": "🌻"
+    },
+    {
+      "en": "sky",
+      "pt": "céu",
+      "emoji": "🌌"
+    },
+    {
+      "en": "big",
+      "pt": "grande",
+      "emoji": "🐘"
+    },
+    {
+      "en": "small",
+      "pt": "pequeno",
+      "emoji": "🐭",
+      "acceptPt": [
+        "pequena"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "The sky is blue.",
+      "pt": "O céu é azul.",
+      "acceptPt": [
+        "O céu está azul."
+      ]
+    },
+    {
+      "en": "I have a black cat.",
+      "pt": "Eu tenho um gato preto.",
+      "acceptPt": [
+        "Tenho um gato preto."
+      ]
+    },
+    {
+      "en": "The dog is big.",
+      "pt": "O cachorro é grande.",
+      "acceptPt": [
+        "O cão é grande."
+      ]
+    },
+    {
+      "en": "My car is red.",
+      "pt": "Meu carro é vermelho.",
+      "acceptPt": [
+        "O meu carro é vermelho."
+      ]
+    },
+    {
+      "en": "She has a small house.",
+      "pt": "Ela tem uma casa pequena."
+    },
+    {
+      "en": "The flowers are yellow.",
+      "pt": "As flores são amarelas."
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I have a ___ cat.",
+      "pt": "Eu tenho um gato preto.",
+      "answer": "black",
+      "options": [
+        "black",
+        "big",
+        "blue"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "one",
+        "three",
+        "five",
+        "___"
+      ],
+      "answer": "seven",
+      "options": [
+        "seven",
+        "six",
+        "eight"
+      ],
+      "hint": "números ímpares"
+    }
+  ]
+}

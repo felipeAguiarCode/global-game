@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="48" height="48" rx="11" fill="#15161b"/>
+  <g fill="#e5e145" filter="url(#g)"><circle cx="37.86" cy="29.74" r="4.5"/><circle cx="29.74" cy="37.86" r="4.5"/><circle cx="18.26" cy="37.86" r="4.5"/><circle cx="10.14" cy="29.74" r="4.5"/><circle cx="10.14" cy="18.26" r="4.5"/><circle cx="18.26" cy="10.14" r="4.5"/><circle cx="29.74" cy="10.14" r="4.5"/><circle cx="37.86" cy="18.26" r="4.5"/></g>
+</svg>

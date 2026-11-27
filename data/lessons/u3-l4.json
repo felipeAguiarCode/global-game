@@ -1,0 +1,131 @@
+{
+  "id": "u3-l4",
+  "title": "Como eles são",
+  "words": [
+    {
+      "en": "tall",
+      "pt": "alto",
+      "emoji": "🦒",
+      "acceptPt": [
+        "alta"
+      ]
+    },
+    {
+      "en": "short",
+      "pt": "baixo",
+      "emoji": "🐿️",
+      "acceptPt": [
+        "baixa"
+      ]
+    },
+    {
+      "en": "young",
+      "pt": "jovem",
+      "emoji": "🧑‍🎓",
+      "acceptPt": [
+        "novo",
+        "nova"
+      ]
+    },
+    {
+      "en": "funny",
+      "pt": "engraçado",
+      "emoji": "😂",
+      "acceptPt": [
+        "engraçada"
+      ]
+    },
+    {
+      "en": "smart",
+      "pt": "inteligente",
+      "emoji": "🧠"
+    },
+    {
+      "en": "beautiful",
+      "pt": "bonito",
+      "emoji": "🌸",
+      "acceptPt": [
+        "bonita",
+        "lindo",
+        "linda"
+      ]
+    },
+    {
+      "en": "nice",
+      "pt": "legal",
+      "emoji": "😄",
+      "acceptPt": [
+        "simpático",
+        "simpática",
+        "gentil"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "My father is tall.",
+      "pt": "Meu pai é alto.",
+      "acceptPt": [
+        "O meu pai é alto."
+      ]
+    },
+    {
+      "en": "My sister is short.",
+      "pt": "Minha irmã é baixa.",
+      "acceptPt": [
+        "A minha irmã é baixa."
+      ]
+    },
+    {
+      "en": "Your mother is beautiful.",
+      "pt": "Sua mãe é bonita.",
+      "acceptPt": [
+        "A sua mãe é bonita.",
+        "Sua mãe é linda."
+      ]
+    },
+    {
+      "en": "My uncle is very funny.",
+      "pt": "Meu tio é muito engraçado.",
+      "acceptPt": [
+        "O meu tio é muito engraçado."
+      ]
+    },
+    {
+      "en": "The baby is smart.",
+      "pt": "O bebê é inteligente."
+    },
+    {
+      "en": "My grandmother is nice.",
+      "pt": "Minha avó é legal.",
+      "acceptPt": [
+        "Minha avó é simpática.",
+        "A minha avó é legal."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "My father is ___.",
+      "pt": "Meu pai é alto.",
+      "answer": "tall",
+      "options": [
+        "tall",
+        "short",
+        "young"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "My cousin is very ___.",
+      "pt": "Meu primo é muito engraçado.",
+      "answer": "funny",
+      "options": [
+        "funny",
+        "smart",
+        "tall"
+      ]
+    }
+  ]
+}

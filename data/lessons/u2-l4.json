@@ -1,0 +1,126 @@
+{
+  "id": "u2-l4",
+  "title": "Perguntas",
+  "words": [
+    {
+      "en": "who",
+      "pt": "quem",
+      "emoji": "❓"
+    },
+    {
+      "en": "ready",
+      "pt": "pronto",
+      "emoji": "✅",
+      "acceptPt": [
+        "pronta"
+      ]
+    },
+    {
+      "en": "new",
+      "pt": "novo",
+      "emoji": "✨",
+      "acceptPt": [
+        "nova"
+      ]
+    },
+    {
+      "en": "old",
+      "pt": "velho",
+      "emoji": "🏚️",
+      "acceptPt": [
+        "velha",
+        "antigo",
+        "antiga"
+      ]
+    },
+    {
+      "en": "good",
+      "pt": "bom",
+      "emoji": "👌",
+      "acceptPt": [
+        "boa"
+      ]
+    },
+    {
+      "en": "right",
+      "pt": "certo",
+      "emoji": "✔️",
+      "acceptPt": [
+        "correto"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Are you ready?",
+      "pt": "Você está pronto?",
+      "acceptPt": [
+        "Você está pronta?",
+        "Está pronto?",
+        "Está pronta?"
+      ]
+    },
+    {
+      "en": "Yes, I am.",
+      "pt": "Sim, eu estou.",
+      "acceptPt": [
+        "Sim, estou.",
+        "Sim, eu sou.",
+        "Sim, sou."
+      ]
+    },
+    {
+      "en": "Is she a teacher?",
+      "pt": "Ela é professora?",
+      "acceptPt": [
+        "Ela é uma professora?"
+      ]
+    },
+    {
+      "en": "No, she is not.",
+      "pt": "Não, ela não é.",
+      "acceptEn": [
+        "No, she isn't.",
+        "No, she's not."
+      ],
+      "acceptPt": [
+        "Não, ela não está."
+      ]
+    },
+    {
+      "en": "Who is he?",
+      "pt": "Quem é ele?",
+      "acceptEn": [
+        "Who's he?"
+      ]
+    },
+    {
+      "en": "Is the school new?",
+      "pt": "A escola é nova?"
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "___ you ready?",
+      "pt": "Você está pronto?",
+      "answer": "Are",
+      "options": [
+        "Are",
+        "Is",
+        "Am"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "___ is he?",
+      "pt": "Quem é ele?",
+      "answer": "Who",
+      "options": [
+        "Who",
+        "Where",
+        "How"
+      ]
+    }
+  ]
+}

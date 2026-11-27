@@ -1,0 +1,100 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+
+import { prepareLesson, mergeLessons, generateExercises, checkExercise, tokenize } from '../js/core/generator.js';
+import { seededRng } from '../js/core/rng.js';
+
+const lesson = prepareLesson({
+  id: 't1',
+  words: [
+    { en: 'hello', pt: 'olá', emoji: '👋', acceptEn: ['hi'], acceptPt: ['oi'] },
+    { en: 'hi', pt: 'oi', emoji: '🙋', acceptEn: ['hello'], acceptPt: ['olá'] },
+    { en: 'apple', pt: 'maçã', emoji: '🍎' },
+    { en: 'water', pt: 'água', emoji: '💧' },
+    { en: 'coffee', pt: 'café', emoji: '☕' },
+    { en: 'dog', pt: 'cachorro', emoji: '🐶' },
+  ],
+  sentences: [
+    { en: 'Hello, Ana!', pt: 'Olá, Ana!', acceptPt: ['Oi, Ana!'] },
+    { en: 'I drink water.', pt: 'Eu bebo água.', acceptPt: ['Bebo água.'] },
+    { en: 'I like coffee.', pt: 'Eu gosto de café.' },
+    { en: 'The dog is big.', pt: 'O cachorro é grande.' },
+  ],
+  custom: [
+    { type: 'sequence', items: ['one', 'two', '___'], answer: 'three', options: ['three', 'five', 'one'] },
+    { type: 'fill', en: '___, Ana! Good morning!', pt: 'Olá, Ana! Bom dia!', answer: 'Hello', options: ['Hello', 'Bye', 'No'] },
+  ],
+});
+
+test('tokenize separa pontuação do miolo da palavra', () => {
+  const t = tokenize('Hello, Ana!');
+  assert.deepEqual(t.map((x) => [x.pre, x.core, x.post]), [['', 'Hello', ','], ['', 'Ana', '!']]);
+});
+
+test('gera a quantidade pedida, com ids únicos e um exercício de pares', () => {
+  for (let seed = 0; seed < 30; seed++) {
+    const ex = generateExercises({ pool: lesson, size: 10, rng: seededRng(seed), hasVoice: true });
+    assert.equal(ex.length, 10);
+    assert.equal(new Set(ex.map((e) => e.id)).size, 10);
+    assert.equal(ex.filter((e) => e.type === 'match').length, 1);
+  }
+});
+
+test('sem voz não gera escuta', () => {
+  for (let seed = 0; seed < 30; seed++) {
+    const ex = generateExercises({ pool: lesson, size: 10, rng: seededRng(seed), hasVoice: false });
+    assert.ok(ex.every((e) => e.type !== 'listen'));
+  }
+});
+
+test('múltipla escolha nunca traz um distrator equivalente à resposta', () => {
+  for (let seed = 0; seed < 200; seed++) {
+    const ex = generateExercises({ pool: lesson, size: 10, rng: seededRng(`mc${seed}`) });
+    for (const e of ex.filter((x) => x.type === 'mc')) {
+      const opts = e.options.map((o) => o.toLowerCase());
+      if (e.prompt === 'olá' || e.prompt === 'oi') assert.ok(!(opts.includes('hello') && opts.includes('hi')));
+      if (e.prompt === 'hello' || e.prompt === 'hi') assert.ok(!(opts.includes('olá') && opts.includes('oi')));
+      assert.equal(new Set(opts).size, opts.length);
+    }
+    for (const e of ex.filter((x) => x.type === 'match')) {
+      const ens = e.pairs.map((p) => p.en);
+      assert.ok(!(ens.includes('hello') && ens.includes('hi')));
+    }
+  }
+});
+
+test('as respostas corretas geradas passam no checkExercise', () => {
+  for (let seed = 0; seed < 100; seed++) {
+    const ex = generateExercises({ pool: lesson, size: 10, rng: seededRng(`ok${seed}`), hasVoice: true });
+    for (const e of ex) {
+      let answer;
+      if (['mc', 'emoji', 'fill', 'sequence'].includes(e.type)) answer = e.answer;
+      else if (e.type === 'match') answer = null;
+      else answer = e.solution;
+      assert.equal(checkExercise(e, answer).correct, true, `${e.type} ${e.solution}`);
+      if (e.tiles) {
+        // a solução pode ser montada com os blocos disponíveis
+        const bag = [...e.tiles];
+        for (const w of tokenize(e.solution).map((t) => t.core).filter(Boolean)) {
+          const i = bag.indexOf(w);
+          assert.ok(i >= 0, `bloco ausente: ${w}`);
+          bag.splice(i, 1);
+        }
+      }
+      if (e.type === 'fill') assert.ok(e.options[e.answer]);
+    }
+  }
+});
+
+test('lacuna escrita à mão preserva a pontuação após a lacuna', () => {
+  const ex = generateExercises({ pool: { words: [], sentences: [], custom: [lesson.custom[1]] }, size: 1, rng: seededRng(1), matchCount: 0 });
+  assert.equal(ex[0].type, 'fill');
+  assert.deepEqual(ex[0].parts, [{ text: '' }, { blank: true, pre: '', post: ',' }, { text: 'Ana! Good morning!' }]);
+  assert.equal(ex[0].solution, 'Hello, Ana! Good morning!');
+});
+
+test('mergeLessons remove palavras repetidas entre lições', () => {
+  const other = prepareLesson({ id: 't2', words: [{ en: 'hello', pt: 'olá' }], sentences: [] });
+  const pool = mergeLessons([lesson, other]);
+  assert.equal(pool.words.filter((w) => w.en === 'hello').length, 1);
+});

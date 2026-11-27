@@ -1,0 +1,150 @@
+{
+  "id": "u1-l3",
+  "title": "Meu nome é...",
+  "words": [
+    {
+      "en": "name",
+      "pt": "nome",
+      "emoji": "📛"
+    },
+    {
+      "en": "my",
+      "pt": "meu",
+      "acceptPt": [
+        "minha"
+      ]
+    },
+    {
+      "en": "your",
+      "pt": "seu",
+      "acceptPt": [
+        "sua",
+        "teu",
+        "tua"
+      ]
+    },
+    {
+      "en": "I",
+      "pt": "eu",
+      "emoji": "🙋‍♂️"
+    },
+    {
+      "en": "you",
+      "pt": "você",
+      "emoji": "👉",
+      "acceptPt": [
+        "tu"
+      ]
+    },
+    {
+      "en": "nice to meet you",
+      "pt": "prazer",
+      "emoji": "🤝",
+      "acceptPt": [
+        "muito prazer",
+        "prazer em conhecer você",
+        "prazer em te conhecer"
+      ]
+    },
+    {
+      "en": "too",
+      "pt": "também",
+      "emoji": "➕"
+    },
+    {
+      "en": "and",
+      "pt": "e",
+      "emoji": "🔗"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "My name is Ana.",
+      "pt": "Meu nome é Ana.",
+      "acceptEn": [
+        "My name's Ana."
+      ],
+      "acceptPt": [
+        "O meu nome é Ana.",
+        "Meu nome é a Ana."
+      ]
+    },
+    {
+      "en": "What is your name?",
+      "pt": "Qual é o seu nome?",
+      "acceptEn": [
+        "What's your name?"
+      ],
+      "acceptPt": [
+        "Qual o seu nome?",
+        "Qual é seu nome?",
+        "Qual seu nome?",
+        "Como você se chama?"
+      ]
+    },
+    {
+      "en": "I am Leo.",
+      "pt": "Eu sou o Leo.",
+      "acceptEn": [
+        "I'm Leo."
+      ],
+      "acceptPt": [
+        "Eu sou Leo.",
+        "Sou o Leo.",
+        "Sou Leo."
+      ]
+    },
+    {
+      "en": "Nice to meet you, Ana.",
+      "pt": "Prazer, Ana.",
+      "acceptPt": [
+        "Muito prazer, Ana.",
+        "Prazer em conhecer você, Ana.",
+        "Prazer em te conhecer, Ana."
+      ]
+    },
+    {
+      "en": "Nice to meet you too.",
+      "pt": "Prazer em conhecer você também.",
+      "acceptPt": [
+        "Prazer em te conhecer também.",
+        "Prazer também.",
+        "Igualmente."
+      ]
+    },
+    {
+      "en": "You are Ana.",
+      "pt": "Você é a Ana.",
+      "acceptEn": [
+        "You're Ana."
+      ],
+      "acceptPt": [
+        "Você é Ana."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "My ___ is Leo.",
+      "pt": "Meu nome é Leo.",
+      "answer": "name",
+      "options": [
+        "name",
+        "friend",
+        "morning"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "What is ___ name?",
+      "pt": "Qual é o seu nome?",
+      "answer": "your",
+      "options": [
+        "your",
+        "my",
+        "you"
+      ]
+    }
+  ]
+}

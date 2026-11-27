@@ -1,0 +1,126 @@
+{
+  "id": "u1-l2",
+  "title": "Como vai?",
+  "words": [
+    {
+      "en": "good afternoon",
+      "pt": "boa tarde",
+      "emoji": "🌤️"
+    },
+    {
+      "en": "good evening",
+      "pt": "boa noite",
+      "emoji": "🌆"
+    },
+    {
+      "en": "please",
+      "pt": "por favor",
+      "emoji": "🥺"
+    },
+    {
+      "en": "sorry",
+      "pt": "desculpe",
+      "emoji": "😅",
+      "acceptPt": [
+        "desculpa"
+      ]
+    },
+    {
+      "en": "welcome",
+      "pt": "bem-vindo",
+      "emoji": "🤗",
+      "acceptPt": [
+        "bem-vinda",
+        "bem-vindos"
+      ]
+    },
+    {
+      "en": "friend",
+      "pt": "amigo",
+      "emoji": "🤝",
+      "acceptPt": [
+        "amiga"
+      ]
+    },
+    {
+      "en": "fine",
+      "pt": "bem",
+      "emoji": "🙂"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Good afternoon, Ana!",
+      "pt": "Boa tarde, Ana!"
+    },
+    {
+      "en": "How are you?",
+      "pt": "Como vai você?",
+      "acceptPt": [
+        "Como você está?",
+        "Tudo bem?",
+        "Como vai?"
+      ]
+    },
+    {
+      "en": "I am fine, thank you.",
+      "pt": "Eu estou bem, obrigado.",
+      "acceptEn": [
+        "I'm fine, thank you.",
+        "I am fine, thanks."
+      ],
+      "acceptPt": [
+        "Estou bem, obrigado.",
+        "Eu estou bem, obrigada.",
+        "Estou bem, obrigada.",
+        "Eu vou bem, obrigado."
+      ]
+    },
+    {
+      "en": "Sorry, Leo!",
+      "pt": "Desculpe, Leo!",
+      "acceptPt": [
+        "Desculpa, Leo!"
+      ]
+    },
+    {
+      "en": "Welcome, my friend!",
+      "pt": "Bem-vindo, meu amigo!",
+      "acceptPt": [
+        "Bem-vinda, minha amiga!"
+      ]
+    },
+    {
+      "en": "A coffee, please.",
+      "pt": "Um café, por favor."
+    }
+  ],
+  "custom": [
+    {
+      "type": "sequence",
+      "items": [
+        "good morning",
+        "good afternoon",
+        "___"
+      ],
+      "answer": "good evening",
+      "options": [
+        "good evening",
+        "goodbye",
+        "good friend"
+      ],
+      "hint": "manhã → tarde → noite"
+    },
+    {
+      "type": "fill",
+      "en": "How ___ you?",
+      "pt": "Como vai você?",
+      "answer": "are",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ]
+    }
+  ]
+}

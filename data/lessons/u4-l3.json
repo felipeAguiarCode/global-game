@@ -1,0 +1,120 @@
+{
+  "id": "u4-l3",
+  "title": "Refeições",
+  "words": [
+    {
+      "en": "breakfast",
+      "pt": "café da manhã",
+      "emoji": "🥞"
+    },
+    {
+      "en": "lunch",
+      "pt": "almoço",
+      "emoji": "🍛"
+    },
+    {
+      "en": "dinner",
+      "pt": "jantar",
+      "emoji": "🍝",
+      "acceptPt": [
+        "janta"
+      ]
+    },
+    {
+      "en": "bread",
+      "pt": "pão",
+      "emoji": "🍞"
+    },
+    {
+      "en": "rice",
+      "pt": "arroz",
+      "emoji": "🍚"
+    },
+    {
+      "en": "beans",
+      "pt": "feijão",
+      "emoji": "🫘"
+    },
+    {
+      "en": "egg",
+      "pt": "ovo",
+      "emoji": "🥚"
+    },
+    {
+      "en": "eat",
+      "pt": "comer",
+      "emoji": "😋",
+      "acceptPt": [
+        "como",
+        "come"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I eat rice and beans.",
+      "pt": "Eu como arroz e feijão.",
+      "acceptPt": [
+        "Como arroz e feijão."
+      ]
+    },
+    {
+      "en": "Breakfast is ready.",
+      "pt": "O café da manhã está pronto."
+    },
+    {
+      "en": "We eat bread for breakfast.",
+      "pt": "Nós comemos pão no café da manhã.",
+      "acceptPt": [
+        "Comemos pão no café da manhã."
+      ]
+    },
+    {
+      "en": "Lunch is good.",
+      "pt": "O almoço está bom.",
+      "acceptPt": [
+        "O almoço é bom."
+      ]
+    },
+    {
+      "en": "She eats an egg.",
+      "pt": "Ela come um ovo."
+    },
+    {
+      "en": "We eat dinner at home.",
+      "pt": "Nós jantamos em casa.",
+      "acceptPt": [
+        "Jantamos em casa.",
+        "Nós comemos o jantar em casa."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "sequence",
+      "items": [
+        "breakfast",
+        "lunch",
+        "___"
+      ],
+      "answer": "dinner",
+      "options": [
+        "dinner",
+        "bread",
+        "water"
+      ],
+      "hint": "refeições do dia: manhã → tarde → noite"
+    },
+    {
+      "type": "fill",
+      "en": "I eat rice and ___.",
+      "pt": "Eu como arroz e feijão.",
+      "answer": "beans",
+      "options": [
+        "beans",
+        "milk",
+        "tea"
+      ]
+    }
+  ]
+}

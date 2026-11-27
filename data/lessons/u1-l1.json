@@ -1,0 +1,161 @@
+{
+  "id": "u1-l1",
+  "title": "Olá!",
+  "words": [
+    {
+      "en": "hello",
+      "pt": "olá",
+      "emoji": "👋",
+      "acceptEn": [
+        "hi"
+      ],
+      "acceptPt": [
+        "oi"
+      ]
+    },
+    {
+      "en": "hi",
+      "pt": "oi",
+      "emoji": "🙋",
+      "acceptEn": [
+        "hello"
+      ],
+      "acceptPt": [
+        "olá"
+      ]
+    },
+    {
+      "en": "bye",
+      "pt": "tchau",
+      "emoji": "🚪",
+      "acceptEn": [
+        "goodbye"
+      ],
+      "acceptPt": [
+        "adeus"
+      ]
+    },
+    {
+      "en": "good morning",
+      "pt": "bom dia",
+      "emoji": "☀️"
+    },
+    {
+      "en": "good night",
+      "pt": "boa noite",
+      "emoji": "🌙"
+    },
+    {
+      "en": "thank you",
+      "pt": "obrigado",
+      "emoji": "🙏",
+      "acceptEn": [
+        "thanks"
+      ],
+      "acceptPt": [
+        "obrigada"
+      ]
+    },
+    {
+      "en": "yes",
+      "pt": "sim",
+      "emoji": "👍"
+    },
+    {
+      "en": "no",
+      "pt": "não",
+      "emoji": "👎"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Hello, Ana!",
+      "pt": "Olá, Ana!",
+      "acceptEn": [
+        "Hi, Ana!"
+      ],
+      "acceptPt": [
+        "Oi, Ana!"
+      ]
+    },
+    {
+      "en": "Hi, I am Leo.",
+      "pt": "Oi, eu sou o Leo.",
+      "acceptEn": [
+        "Hello, I am Leo.",
+        "Hi, I'm Leo."
+      ],
+      "acceptPt": [
+        "Olá, eu sou o Leo.",
+        "Oi, eu sou Leo.",
+        "Oi, sou o Leo.",
+        "Olá, sou o Leo."
+      ]
+    },
+    {
+      "en": "Thank you, Leo!",
+      "pt": "Obrigado, Leo!",
+      "acceptEn": [
+        "Thanks, Leo!"
+      ],
+      "acceptPt": [
+        "Obrigada, Leo!"
+      ]
+    },
+    {
+      "en": "Good night, Ana.",
+      "pt": "Boa noite, Ana."
+    },
+    {
+      "en": "Bye, Leo!",
+      "pt": "Tchau, Leo!",
+      "acceptEn": [
+        "Goodbye, Leo!"
+      ]
+    },
+    {
+      "en": "Yes, thank you.",
+      "pt": "Sim, obrigado.",
+      "acceptEn": [
+        "Yes, thanks."
+      ],
+      "acceptPt": [
+        "Sim, obrigada."
+      ]
+    },
+    {
+      "en": "No, thank you.",
+      "pt": "Não, obrigado.",
+      "acceptEn": [
+        "No, thanks."
+      ],
+      "acceptPt": [
+        "Não, obrigada."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "___, Ana! Good morning!",
+      "pt": "Olá, Ana! Bom dia!",
+      "answer": "Hello",
+      "options": [
+        "Hello",
+        "Bye",
+        "No"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Good ___, Leo!",
+      "pt": "Bom dia, Leo!",
+      "answer": "morning",
+      "options": [
+        "morning",
+        "night",
+        "bye"
+      ]
+    }
+  ]
+}

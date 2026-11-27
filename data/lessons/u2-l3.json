@@ -1,0 +1,136 @@
+{
+  "id": "u2-l3",
+  "title": "Não sou...",
+  "words": [
+    {
+      "en": "not",
+      "pt": "não",
+      "emoji": "🚫"
+    },
+    {
+      "en": "sad",
+      "pt": "triste",
+      "emoji": "😢"
+    },
+    {
+      "en": "hungry",
+      "pt": "com fome",
+      "emoji": "🍽️",
+      "acceptPt": [
+        "faminto",
+        "faminta"
+      ]
+    },
+    {
+      "en": "cold",
+      "pt": "com frio",
+      "emoji": "🥶",
+      "acceptPt": [
+        "frio"
+      ]
+    },
+    {
+      "en": "hot",
+      "pt": "com calor",
+      "emoji": "🥵",
+      "acceptPt": [
+        "calor",
+        "quente"
+      ]
+    },
+    {
+      "en": "late",
+      "pt": "atrasado",
+      "emoji": "⏰",
+      "acceptPt": [
+        "atrasada"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I am not tired.",
+      "pt": "Eu não estou cansado.",
+      "acceptEn": [
+        "I'm not tired."
+      ],
+      "acceptPt": [
+        "Não estou cansado.",
+        "Eu não estou cansada.",
+        "Não estou cansada."
+      ]
+    },
+    {
+      "en": "She is not sad.",
+      "pt": "Ela não está triste.",
+      "acceptEn": [
+        "She isn't sad.",
+        "She's not sad."
+      ]
+    },
+    {
+      "en": "We are not late.",
+      "pt": "Nós não estamos atrasados.",
+      "acceptEn": [
+        "We aren't late.",
+        "We're not late."
+      ],
+      "acceptPt": [
+        "Não estamos atrasados.",
+        "Nós não estamos atrasadas."
+      ]
+    },
+    {
+      "en": "He is hungry.",
+      "pt": "Ele está com fome.",
+      "acceptEn": [
+        "He's hungry."
+      ]
+    },
+    {
+      "en": "They are not cold.",
+      "pt": "Eles não estão com frio.",
+      "acceptEn": [
+        "They aren't cold.",
+        "They're not cold."
+      ],
+      "acceptPt": [
+        "Elas não estão com frio."
+      ]
+    },
+    {
+      "en": "I am hot.",
+      "pt": "Eu estou com calor.",
+      "acceptEn": [
+        "I'm hot."
+      ],
+      "acceptPt": [
+        "Estou com calor."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "She is ___ tired.",
+      "pt": "Ela não está cansada.",
+      "answer": "not",
+      "options": [
+        "not",
+        "no",
+        "is"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I am ___.",
+      "pt": "Eu estou com fome.",
+      "answer": "hungry",
+      "options": [
+        "hungry",
+        "late",
+        "cold"
+      ]
+    }
+  ]
+}

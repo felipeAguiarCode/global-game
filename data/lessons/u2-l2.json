@@ -1,0 +1,143 @@
+{
+  "id": "u2-l2",
+  "title": "Nós e eles",
+  "words": [
+    {
+      "en": "we",
+      "pt": "nós",
+      "emoji": "👥"
+    },
+    {
+      "en": "they",
+      "pt": "eles",
+      "emoji": "👫",
+      "acceptPt": [
+        "elas"
+      ]
+    },
+    {
+      "en": "friends",
+      "pt": "amigos",
+      "emoji": "🧑‍🤝‍🧑",
+      "acceptPt": [
+        "amigas"
+      ]
+    },
+    {
+      "en": "here",
+      "pt": "aqui",
+      "emoji": "⬇️"
+    },
+    {
+      "en": "home",
+      "pt": "casa",
+      "emoji": "🏠",
+      "acceptPt": [
+        "lar"
+      ]
+    },
+    {
+      "en": "school",
+      "pt": "escola",
+      "emoji": "🏫"
+    },
+    {
+      "en": "busy",
+      "pt": "ocupado",
+      "emoji": "📅",
+      "acceptPt": [
+        "ocupada",
+        "ocupados",
+        "ocupadas"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "We are friends.",
+      "pt": "Nós somos amigos.",
+      "acceptEn": [
+        "We're friends."
+      ],
+      "acceptPt": [
+        "Somos amigos.",
+        "Nós somos amigas.",
+        "Somos amigas."
+      ]
+    },
+    {
+      "en": "They are at school.",
+      "pt": "Eles estão na escola.",
+      "acceptEn": [
+        "They're at school."
+      ],
+      "acceptPt": [
+        "Elas estão na escola.",
+        "Estão na escola."
+      ]
+    },
+    {
+      "en": "We are at home.",
+      "pt": "Nós estamos em casa.",
+      "acceptEn": [
+        "We're at home."
+      ],
+      "acceptPt": [
+        "Estamos em casa."
+      ]
+    },
+    {
+      "en": "They are busy.",
+      "pt": "Eles estão ocupados.",
+      "acceptEn": [
+        "They're busy."
+      ],
+      "acceptPt": [
+        "Elas estão ocupadas.",
+        "Estão ocupados."
+      ]
+    },
+    {
+      "en": "Ana and Leo are here.",
+      "pt": "Ana e Leo estão aqui.",
+      "acceptPt": [
+        "A Ana e o Leo estão aqui."
+      ]
+    },
+    {
+      "en": "We are happy here.",
+      "pt": "Nós estamos felizes aqui.",
+      "acceptEn": [
+        "We're happy here."
+      ],
+      "acceptPt": [
+        "Estamos felizes aqui.",
+        "Nós somos felizes aqui."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "We ___ friends.",
+      "pt": "Nós somos amigos.",
+      "answer": "are",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "They are at ___.",
+      "pt": "Eles estão em casa.",
+      "answer": "home",
+      "options": [
+        "home",
+        "here",
+        "busy"
+      ]
+    }
+  ]
+}

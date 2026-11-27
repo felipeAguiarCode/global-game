@@ -15,6 +15,7 @@ import { sfx } from '../ui/sfx.js';
 import { navigate } from '../router.js';
 
 const NAV = [
+  { name: 'home', label: 'Início', href: '#/home' },
   { name: 'learn', label: 'Aprender', href: '#/learn' },
   { name: 'practice', label: 'Praticar', href: '#/practice' },
   { name: 'quests', label: 'Quests', href: '#/quests' },
@@ -58,7 +59,7 @@ export function renderNav() {
   setCollapsed(readCollapsed(), toggle);
   nav.replaceChildren(
     toggle,
-    h('a', { class: 'brand', href: '#/learn', 'aria-label': 'Global Adventures — início', title: 'Global Adventures' },
+    h('a', { class: 'brand', href: '#/home', 'aria-label': 'Global Adventures — início', title: 'Global Adventures' },
       raw(icons.logo, 'brand-logo'),
       h('span', { class: 'brand-name' }, h('span', null, 'Global'), h('span', null, 'Adventures')),
     ),

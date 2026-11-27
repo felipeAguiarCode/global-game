@@ -312,10 +312,15 @@
   }
 
   .nav-link {
-    padding: 6px 10px;
+    padding: 6px 8px;
   }
 
   .nav-label {
+    display: none;
+  }
+
+  /* no celular o English 4 Tech fica na Home */
+  .nav-list li:has(.is-external) {
     display: none;
   }
 

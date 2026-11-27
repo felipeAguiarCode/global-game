@@ -1,6 +1,7 @@
 // Rotas por hash (#/learn) — funciona no GitHub Pages sem configuração de servidor.
 
 const ROUTES = [
+  { name: 'home', re: /^\/home$/ },
   { name: 'learn', re: /^\/learn$/ },
   { name: 'practice', re: /^\/practice$/ },
   { name: 'quests', re: /^\/quests$/ },
@@ -13,7 +14,7 @@ const ROUTES = [
 ];
 
 export function parseHash(hash = location.hash) {
-  const path = hash.replace(/^#/, '') || '/learn';
+  const path = hash.replace(/^#/, '') || '/home';
   for (const r of ROUTES) {
     const m = path.match(r.re);
     if (!m) continue;

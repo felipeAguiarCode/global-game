@@ -29,7 +29,7 @@ export function renderOnboarding(root) {
         step > 0 ? back : h('span', { style: { width: '40px' } }),
         h('div', { class: 'bar' }, h('div', { class: 'bar-fill', style: { width: `${(step / 3) * 100}%` } })),
       ),
-      h('div', { class: `onb-body${center ? ' is-center' : ''}` }, body),
+      h('div', { class: `onb-body onb-step-${step}${center ? ' is-center' : ''}` }, body),
       h('div', { class: 'onb-foot' }, h('div', { class: 'onb-foot-inner' }, button, extra)),
     ));
   }
@@ -79,7 +79,7 @@ export function renderOnboarding(root) {
   }
 
   function askGoal() {
-    const list = h('div', { class: 'choice-grid' });
+    const list = h('div', { class: 'choice-grid goal-grid' });
     const paint = () => list.replaceChildren(...CONFIG.DAILY_GOALS.map((g) =>
       h('button', { class: `choice${g.xp === data.dailyGoal ? ' is-selected' : ''}`, 'aria-pressed': String(g.xp === data.dailyGoal), onClick: () => { data.dailyGoal = g.xp; sfx('tap'); paint(); } },
         h('span', null, g.label, h('small', null, g.desc)),
@@ -90,7 +90,7 @@ export function renderOnboarding(root) {
       body: [
         h('div', { class: 'speech' }, dede('askGoal'), h('div', { class: 'speech-bubble' }, 'Quanto tempo por dia você quer estudar comigo?')),
         list,
-        h('p', { class: 'muted', style: { fontWeight: 700, fontSize: '14px' } }, 'Bater a meta todo dia mantém seu streak 🔥. Dá para mudar depois no Perfil.'),
+        h('p', { class: 'muted onb-goal-note', style: { fontWeight: 700 } }, 'Bater a meta todo dia mantém seu streak 🔥. Dá para mudar depois no Perfil.'),
       ],
       button: h('button', { class: 'btn btn-block', onClick: finish }, 'Vamos lá!'),
     });
@@ -99,7 +99,7 @@ export function renderOnboarding(root) {
   function finish() {
     startProfile({ name: data.name.trim().slice(0, 20), avatar: data.avatar, dailyGoal: data.dailyGoal }, Date.now(), { hasVoice: hasVoice() });
     sfx('complete');
-    navigate('/learn');
+    navigate('/home');
   }
 
   function importBackup() {
@@ -108,7 +108,7 @@ export function renderOnboarding(root) {
       const file = input.files?.[0];
       input.remove();
       if (!file) return;
-      if (importState(await file.text())) navigate('/learn');
+      if (importState(await file.text())) navigate('/home');
       else openModal({ title: 'Arquivo inválido', body: 'Esse arquivo não parece um backup da Teacher Dede.', mood: 'invalid', actions: [{ label: 'Ok' }] });
     });
     document.body.append(input);

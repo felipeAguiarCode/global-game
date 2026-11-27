@@ -19,8 +19,10 @@ import { renderShop } from './views/shop.js';
 import { renderProfile } from './views/profile.js';
 import { renderOnboarding } from './views/onboarding.js';
 import { renderGallery } from './views/gallery.js';
+import { renderHome } from './views/home.js';
 
 const VIEWS = {
+  home: renderHome,
   gallery: renderGallery,
   learn: renderLearn,
   lesson: renderLesson,
@@ -37,9 +39,9 @@ let cleanup = null;
 
 function route() {
   const r = parseHash();
-  if (!r) return navigate('/learn', { replace: true });
+  if (!r) return navigate('/home', { replace: true });
   if (!hasProfile() && r.name !== 'onboarding') return navigate('/onboarding', { replace: true });
-  if (hasProfile() && r.name === 'onboarding') return navigate('/learn', { replace: true });
+  if (hasProfile() && r.name === 'onboarding') return navigate('/home', { replace: true });
 
   try {
     cleanup?.();

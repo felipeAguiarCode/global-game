@@ -4,6 +4,7 @@ import { setDailyGoal, updateProfile, setMutedSetting } from '../game.js';
 import { dayKey, monthKey, lastNDays, weekday, daysInMonth } from '../core/dates.js';
 import { h, MONTHS, WEEKDAYS, WEEKDAYS_SHORT } from '../ui/dom.js';
 import { openModal, confirmModal } from '../ui/modal.js';
+import { dede } from '../ui/dede.js';
 import { toast } from '../ui/toast.js';
 import { navigate } from '../router.js';
 
@@ -140,7 +141,10 @@ export function renderProfile(root) {
         h('button', { class: 'btn btn-secondary btn-sm', onClick: editProfile }, 'Editar'),
       ),
 
-      h('h2', { class: 'section-title', style: { marginTop: 0 } }, 'Recordes pessoais'),
+      h('div', { class: 'records-head' },
+        h('h2', { class: 'section-title', style: { margin: 0 } }, 'Recordes pessoais'),
+        h('div', { class: 'profile-dede' }, dede('profile', { pop: false })),
+      ),
       h('div', { class: 'stat-grid' },
         statBox('🔥', s.streak.current, 'streak atual'),
         statBox('🏆', s.streak.best, 'maior streak'),

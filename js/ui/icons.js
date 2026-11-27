@@ -43,7 +43,8 @@ export const icons = {
 
 /** Ícones coloridos para a navegação. */
 export const navIcons = {
-  learn: svg('<path d="M4 15.5 16 4l12 11.5V27a2 2 0 0 1-2 2h-6.5v-7.5h-7V29H6a2 2 0 0 1-2-2V15.5Z" fill="#FF9F1C"/><path d="M2.5 15.6 16 3l13.5 12.6" stroke="#E07F00" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="12.5" y="21.5" width="7" height="7.5" rx="1" fill="#C98B4F"/>', '0 0 32 32'),
+  home: svg('<path d="M4 15.5 16 4l12 11.5V27a2 2 0 0 1-2 2h-6.5v-7.5h-7V29H6a2 2 0 0 1-2-2V15.5Z" fill="#FF9F1C"/><path d="M2.5 15.6 16 3l13.5 12.6" stroke="#E07F00" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="12.5" y="21.5" width="7" height="7.5" rx="1" fill="#C98B4F"/>', '0 0 32 32'),
+  learn: svg('<path d="M3 7.5c4.2-2.3 8.6-2.1 12.2.6v19c-3.6-2.7-8-2.9-12.2-.6Z" fill="#E5E145"/><path d="M29 7.5c-4.2-2.3-8.6-2.1-12.2.6v19c3.6-2.7 8-2.9 12.2-.6Z" fill="#B3B036"/><path d="M6 12.5c2.4-.9 4.8-.8 6.8.3M6 16.5c2.4-.9 4.8-.8 6.8.3" stroke="#15161B" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>', '0 0 32 32'),
   practice: svg('<rect x="2" y="12" width="4" height="8" rx="1.6" fill="#3BA7F5"/><rect x="5.5" y="8" width="5" height="16" rx="2" fill="#1E86D1"/><rect x="21.5" y="8" width="5" height="16" rx="2" fill="#1E86D1"/><rect x="26" y="12" width="4" height="8" rx="1.6" fill="#3BA7F5"/><rect x="10.5" y="14" width="11" height="4" rx="1.4" fill="#ABB8C3"/>', '0 0 32 32'),
   quests: svg('<path d="M6 4h17l-3 6 3 6H6Z" fill="#FF5A5F"/><path d="M6 3v26" stroke="#A06A35" stroke-width="3.4" stroke-linecap="round"/><circle cx="14" cy="10" r="3" fill="#fff" opacity=".85"/>', '0 0 32 32'),
   shop: svg('<path d="M4 12h24l-2 15a2.4 2.4 0 0 1-2.4 2H8.4A2.4 2.4 0 0 1 6 27L4 12Z" fill="#9B6BDB"/><path d="M10.5 12V9.5a5.5 5.5 0 0 1 11 0V12" stroke="#7A4DB8" stroke-width="3" fill="none"/><circle cx="16" cy="20" r="3.4" fill="#FFC83D"/>', '0 0 32 32'),

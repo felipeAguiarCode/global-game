@@ -69,48 +69,48 @@
   ],
   "sentences": [
     {
-      "en": "Hello, Ana!",
-      "pt": "Olá, Ana!",
+      "en": "Hello, Dede!",
+      "pt": "Olá, Dede!",
       "acceptEn": [
-        "Hi, Ana!"
+        "Hi, Dede!"
       ],
       "acceptPt": [
-        "Oi, Ana!"
+        "Oi, Dede!"
       ]
     },
     {
-      "en": "Hi, I am Leo.",
-      "pt": "Oi, eu sou o Leo.",
+      "en": "Hi, I am Dede.",
+      "pt": "Oi, eu sou a Dede.",
       "acceptEn": [
-        "Hello, I am Leo.",
-        "Hi, I'm Leo."
+        "Hello, I am Dede.",
+        "Hi, I'm Dede."
       ],
       "acceptPt": [
-        "Olá, eu sou o Leo.",
-        "Oi, eu sou Leo.",
-        "Oi, sou o Leo.",
-        "Olá, sou o Leo."
+        "Olá, eu sou a Dede.",
+        "Oi, eu sou Dede.",
+        "Oi, sou a Dede.",
+        "Olá, sou a Dede."
       ]
     },
     {
-      "en": "Thank you, Leo!",
-      "pt": "Obrigado, Leo!",
+      "en": "Thank you, Dede!",
+      "pt": "Obrigado, Dede!",
       "acceptEn": [
-        "Thanks, Leo!"
+        "Thanks, Dede!"
       ],
       "acceptPt": [
-        "Obrigada, Leo!"
+        "Obrigada, Dede!"
       ]
     },
     {
-      "en": "Good night, Ana.",
-      "pt": "Boa noite, Ana."
+      "en": "Good night, Dede.",
+      "pt": "Boa noite, Dede."
     },
     {
-      "en": "Bye, Leo!",
-      "pt": "Tchau, Leo!",
+      "en": "Bye, Dede!",
+      "pt": "Tchau, Dede!",
       "acceptEn": [
-        "Goodbye, Leo!"
+        "Goodbye, Dede!"
       ]
     },
     {
@@ -137,8 +137,8 @@
   "custom": [
     {
       "type": "fill",
-      "en": "___, Ana! Good morning!",
-      "pt": "Olá, Ana! Bom dia!",
+      "en": "___, Dede! Good morning!",
+      "pt": "Olá, Dede! Bom dia!",
       "answer": "Hello",
       "options": [
         "Hello",
@@ -148,8 +148,8 @@
     },
     {
       "type": "fill",
-      "en": "Good ___, Leo!",
-      "pt": "Bom dia, Leo!",
+      "en": "Good ___, Dede!",
+      "pt": "Bom dia, Dede!",
       "answer": "morning",
       "options": [
         "morning",

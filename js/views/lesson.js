@@ -16,6 +16,9 @@ import { confetti } from '../ui/confetti.js';
 import { navigate } from '../router.js';
 import { weekStrip } from './chrome.js';
 
+// atividades sem balão de fala ganham a Dede "treinadora" ao lado do título
+const COACHED = new Set(['emoji', 'fill', 'sequence', 'match', 'listen']);
+
 const PRAISE = ['Muito bem!', 'Excelente!', 'Mandou bem!', 'Perfeito!', 'Isso aí!', 'Incrível!', 'Arrasou!'];
 
 export function renderLesson(root, { nodeId }) {
@@ -189,9 +192,12 @@ function startSession(root, data, { mode, exitTo, usesHearts, setPrimary, isAliv
     body.classList.remove('is-enter');
     void body.offsetWidth;
     body.classList.add('is-enter');
-    const head = h('div', null,
-      S.retry.has(ex.id) ? h('p', { class: 'retry-tag' }, '↻ Erro anterior') : null,
-      h('h1', { class: 'ex-title' }, ex.instruction),
+    const head = h('div', { class: 'ex-head' },
+      h('div', null,
+        S.retry.has(ex.id) ? h('p', { class: 'retry-tag' }, '↻ Erro anterior') : null,
+        h('h1', { class: 'ex-title' }, ex.instruction),
+      ),
+      COACHED.has(ex.type) ? h('div', { class: 'ex-coach' }, dede('coach', { key: ex.type })) : null,
     );
     body.append(head);
     const area = h('div', { class: 'ex-area' });
@@ -402,7 +408,7 @@ function startSession(root, data, { mode, exitTo, usesHearts, setPrimary, isAliv
     );
   }
 
-  preloadPoses(['correct', 'combo', 'almost', 'wrong', 'skipped', 'noHearts', 'quit', 'endLesson', 'endPerfect', 'endPractice', 'streak']);
+  preloadPoses(['coach', 'prompt', 'correct', 'combo', 'almost', 'wrong', 'skipped', 'noHearts', 'quit', 'endLesson', 'endPerfect', 'endPractice', 'streak']);
   renderHearts();
   renderProgress();
   showExercise();

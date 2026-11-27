@@ -50,8 +50,8 @@
   ],
   "sentences": [
     {
-      "en": "Good afternoon, Ana!",
-      "pt": "Boa tarde, Ana!"
+      "en": "Good afternoon, Dede!",
+      "pt": "Boa tarde, Dede!"
     },
     {
       "en": "How are you?",
@@ -77,10 +77,10 @@
       ]
     },
     {
-      "en": "Sorry, Leo!",
-      "pt": "Desculpe, Leo!",
+      "en": "Sorry, Dede!",
+      "pt": "Desculpe, Dede!",
       "acceptPt": [
-        "Desculpa, Leo!"
+        "Desculpa, Dede!"
       ]
     },
     {

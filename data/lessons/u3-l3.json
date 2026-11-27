@@ -71,11 +71,11 @@
       ]
     },
     {
-      "en": "Leo is my cousin.",
-      "pt": "Leo é meu primo.",
+      "en": "Dede is my cousin.",
+      "pt": "Dede é minha prima.",
       "acceptPt": [
-        "O Leo é meu primo.",
-        "Leo é o meu primo."
+        "A Dede é minha prima.",
+        "Dede é a minha prima."
       ]
     },
     {
@@ -86,11 +86,11 @@
       ]
     },
     {
-      "en": "Ana is my wife.",
-      "pt": "Ana é minha esposa.",
+      "en": "Denize is my wife.",
+      "pt": "Denize é minha esposa.",
       "acceptPt": [
-        "A Ana é minha esposa.",
-        "Ana é minha mulher."
+        "A Denize é minha esposa.",
+        "Denize é minha mulher."
       ]
     },
     {

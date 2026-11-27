@@ -18,21 +18,36 @@ Web app para brasileiros aprenderem inglês do zero (nível A1), no estilo dos a
 | **Quests** | 3 diárias (fácil, média e difícil) que pagam moedas, mais um desafio mensal que dá medalha. |
 | **Praticar** | Revisa primeiro o que você errou. Não gasta corações. |
 | **Perfil** | Recordes, gráfico de XP de 7 dias, calendário de streak, medalhas, meta, som, exportar, importar e resetar. |
-| **Menu** | Recolhível no desktop, e o link **English 4 Tech** abre o curso da DIO em nova aba. |
+| **Home** | Dashboard com o streak em destaque, a Teacher Dede, a caixa para continuar o **English 4 Tech** e os exercícios feitos. O logo leva para cá. |
+| **Menu** | Recolhível no desktop (vira um menu hambúrguer), e o link **English 4 Tech** abre o curso da DIO em nova aba. |
 
 ## Teacher Dede
 
-As 36 poses vêm de `assets/character/dede.png`, um spritesheet 6×6 com fundo magenta. Elas são recortadas para `assets/character/sprites/*.webp` com fundo transparente:
+As 72 poses vêm de dois spritesheets 6×6 com fundo magenta: `assets/character/dede.png` e `dede-2.png`. Elas são recortadas para `assets/character/sprites/*.webp` com fundo transparente. O recorte separa cada sprite por ilha de pixels, então braços que passam da célula não são cortados, e todas as poses usam o mesmo enquadramento para se misturarem nas animações quadro a quadro:
 
 ```bash
 pip install pillow numpy
 python tools/cut_sprites.py            # recorta de novo (opcional: caminho para salvar uma prévia)
 ```
 
-Cada situação do app (boas-vindas, acerto, erro, combo, fim da lição, sem corações…) tem pose ou animação quadro a quadro, movimento, efeitos e entrada próprios, definidos em `SCENES` (`js/ui/dede.js`). Os efeitos visuais ficam em `css/dede.css`:
+Cada situação do app (boas-vindas, acerto, erro, combo, fim da lição, sem corações…) tem pose ou animação quadro a quadro, movimento, efeitos e entrada próprios, definidos em `SCENES` (`js/ui/dede.js`):
 
-- **Movimentos:** flutuar e virar como papel, balançar, pulinhos, quicar, pirueta, giro, andar e correr virando nas pontas, tremer, coração batendo, deriva e esvoaçar.
-- **Efeitos:** faíscas, estrelas, corações, nuvem de chuva, `?`, `!`, lâmpada, notas musicais, poeira, brasas, Zzz, confete, raios e brilho recortado no sprite.
+- **Atividades:** todo tipo de exercício tem a Dede. Nos enunciados com balão ela fala; nos outros aparece como treinadora ao lado do título:
+  - emoji: olhando ao longe;
+  - lacuna: escrevendo e lendo;
+  - sequência: pensando até ter a ideia;
+  - pares: jogando videogame;
+  - escuta: pedindo silêncio, com ondas de som.
+- **Unidades não iniciadas:** cada unidade bloqueada tem sua cena:
+  - to be: estudando;
+  - família: sonhando com corações;
+  - comida: tomando café;
+  - números: jogando.
+
+Os efeitos visuais ficam em `css/dede.css`:
+
+- **22 movimentos:** flutuar e virar como papel, balançar, pulinhos, quicar, pirueta, giro, andar, correr e rastejar virando nas pontas, tremer, coração batendo, deriva, esvoaçar, concordar, rebolado, cadeira de balanço, estrela no ar, dobrar papel, papel ao vento, flexão, surgir do chão e tomar um gole.
+- **25 efeitos:** faíscas, estrelas, corações, chuva, neve, `?`, `!`, lâmpada, notas, poeira, brasas, Zzz, confete, raios, brilho recortado, letras, folhas voando, vapor, código, suor, ✕, ✓, linhas de velocidade, ondas de som e pixels.
 - **Entradas:** papel virando, cair do alto, livro pop-up e giro.
 
 A galeria em **`#/dede`** (Perfil → Animações da Teacher Dede) mostra todas as combinações.
@@ -95,7 +110,7 @@ Cada lição é um JSON em `data/lessons/`. O gerador monta exercícios variados
     { "en": "hello", "pt": "olá", "emoji": "👋", "acceptEn": ["hi"], "acceptPt": ["oi"] }
   ],
   "sentences": [
-    { "en": "Hi, I am Leo.", "pt": "Oi, eu sou o Leo.", "acceptEn": ["Hi, I'm Leo."], "acceptPt": ["Oi, sou o Leo."] }
+    { "en": "Hi, I am Dede.", "pt": "Oi, eu sou a Dede.", "acceptEn": ["Hi, I'm Dede."], "acceptPt": ["Oi, sou a Dede."] }
   ],
   "custom": [
     { "type": "fill", "en": "How ___ you?", "pt": "Como vai você?", "answer": "are", "options": ["are", "is", "am"] },
@@ -104,6 +119,7 @@ Cada lição é um JSON em `data/lessons/`. O gerador monta exercícios variados
 }
 ```
 
+- Nos exemplos com nomes, use sempre **Denize** ou o apelido **Dede**.
 - `acceptEn` e `acceptPt` listam respostas alternativas. A comparação ignora maiúsculas, pontuação e espaços extras, e expande contrações (`I'm` = `I am`). Erros de acento ou de 1 letra são aceitos com um aviso.
 - `emoji` é opcional. Sem ele, a palavra não aparece no exercício "escolha o emoji". Evite bandeiras, porque o Windows mostra só as letras.
 - Para criar uma nova lição, adicione o JSON e um nó em `data/course.json`.

@@ -524,3 +524,16 @@
   height: 0.8em;
   animation: none;
 }
+
+/* título + Dede treinadora (atividades sem balão) */
+.ex-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ex-coach {
+  flex: none;
+  margin-bottom: -6px;
+}

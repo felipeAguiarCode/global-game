@@ -70,7 +70,7 @@ export function renderLearn(root) {
         const unitDone = doneCount === unit.nodes.length;
         const unitCurrent = unit.nodes.some((n) => status[n.id] === 'current');
         path.append(h('div', { class: `path-mascot ${mirrored ? 'is-left' : 'is-right'}` },
-          dede(unitDone ? 'pathDone' : unitCurrent ? 'pathCurrent' : 'pathLocked', { pop: false })));
+          dede(unitDone ? 'pathDone' : unitCurrent ? 'pathCurrent' : 'pathLocked', { pop: false, key: unit.id })));
 
         page.append(h('section', { class: 'unit', style: { '--unit': unit.color, '--unit-shadow': unit.shadow } },
           h('header', { class: 'unit-banner' },

@@ -59,14 +59,14 @@
   ],
   "sentences": [
     {
-      "en": "My name is Ana.",
-      "pt": "Meu nome é Ana.",
+      "en": "My name is Denize.",
+      "pt": "Meu nome é Denize.",
       "acceptEn": [
-        "My name's Ana."
+        "My name's Denize."
       ],
       "acceptPt": [
-        "O meu nome é Ana.",
-        "Meu nome é a Ana."
+        "O meu nome é Denize.",
+        "Meu nome é a Denize."
       ]
     },
     {
@@ -83,24 +83,24 @@
       ]
     },
     {
-      "en": "I am Leo.",
-      "pt": "Eu sou o Leo.",
+      "en": "I am Dede.",
+      "pt": "Eu sou a Dede.",
       "acceptEn": [
-        "I'm Leo."
+        "I'm Dede."
       ],
       "acceptPt": [
-        "Eu sou Leo.",
-        "Sou o Leo.",
-        "Sou Leo."
+        "Eu sou Dede.",
+        "Sou a Dede.",
+        "Sou Dede."
       ]
     },
     {
-      "en": "Nice to meet you, Ana.",
-      "pt": "Prazer, Ana.",
+      "en": "Nice to meet you, Dede.",
+      "pt": "Prazer, Dede.",
       "acceptPt": [
-        "Muito prazer, Ana.",
-        "Prazer em conhecer você, Ana.",
-        "Prazer em te conhecer, Ana."
+        "Muito prazer, Dede.",
+        "Prazer em conhecer você, Dede.",
+        "Prazer em te conhecer, Dede."
       ]
     },
     {
@@ -113,21 +113,21 @@
       ]
     },
     {
-      "en": "You are Ana.",
-      "pt": "Você é a Ana.",
+      "en": "You are Denize.",
+      "pt": "Você é a Denize.",
       "acceptEn": [
-        "You're Ana."
+        "You're Denize."
       ],
       "acceptPt": [
-        "Você é Ana."
+        "Você é Denize."
       ]
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "My ___ is Leo.",
-      "pt": "Meu nome é Leo.",
+      "en": "My ___ is Denize.",
+      "pt": "Meu nome é Denize.",
       "answer": "name",
       "options": [
         "name",

@@ -12,27 +12,43 @@ const SCENE_LABEL = {
   goalPending: 'Meta pendente', pathCurrent: 'Caminho: unidade atual', pathDone: 'Caminho: unidade concluída',
   pathLocked: 'Caminho: unidade bloqueada', courseDone: 'Curso concluído', practice: 'Praticar erros',
   practiceClean: 'Praticar sem erros pendentes', practiceEmpty: 'Praticar (nada liberado)', quests: 'Quests',
-  questsDone: 'Quests concluídas', hearts: 'Corações', shopHearts: 'Loja: recarga de corações', shopFreeze: 'Loja: streak freeze', reset: 'Resetar progresso', invalid: 'Arquivo inválido',
+  questsDone: 'Quests concluídas', hearts: 'Corações', shopHearts: 'Loja: recarga de corações', homeMet: 'Home: meta batida', homePending: 'Home: streak em risco', homeStart: 'Home: começar streak', shopFreeze: 'Loja: streak freeze', reset: 'Resetar progresso', invalid: 'Arquivo inválido',
   error: 'Erro',
+};
+
+const VARIANT_LABEL = {
+  mc: 'múltipla escolha', wordbank: 'montar frase', type: 'digitar', default: 'padrão', emoji: 'emoji', fill: 'lacuna',
+  sequence: 'sequência', match: 'pares', listen: 'escuta', u1: 'unidade 1', u2: 'unidade 2 (to be)', u3: 'unidade 3 (família)',
+  u4: 'unidade 4 (comida)', u5: 'unidade 5 (números e cores)',
 };
 
 const MOTION_LABEL = {
   float: 'Flutuar + virar papel', sway: 'Balançar', hop: 'Pulinhos', bounce: 'Quicar', jumpspin: 'Pirueta no pulo',
   spin: 'Giro de papel', walk: 'Andar e virar', run: 'Correr e virar', shake: 'Tremidinha', heartbeat: 'Coração batendo',
-  drift: 'Deriva em 8', flutter: 'Esvoaçar',
+  drift: 'Deriva em 8', flutter: 'Esvoaçar', nod: 'Concordar', wiggle: 'Rebolado', rock: 'Cadeira de balanço',
+  tumble: 'Estrela no ar', fold: 'Dobrar papel', wavy: 'Papel ao vento', pushup: 'Flexão', creep: 'Rastejar',
+  peek: 'Surgir do chão', sip: 'Tomar um gole',
 };
-const MOTION_POSE = { walk: 'walk', run: 'run', hop: 'cheer', jumpspin: 'jump', heartbeat: 'heart', shake: 'cry', flutter: 'sit', spin: 'peace' };
+const MOTION_POSE = {
+  walk: 'walk', run: 'run', hop: 'cheer', jumpspin: 'jump', heartbeat: 'heart', shake: 'cry', flutter: 'sit', spin: 'peace',
+  nod: 'read', wiggle: 'giggle', rock: 'hug-knees', tumble: 'balance', fold: 'facepalm', wavy: 'headache', pushup: 'plank',
+  creep: 'crawl', peek: 'kneel-look', sip: 'coffee', drift: 'lookout', bounce: 'ok', sway: 'offer', float: 'proud',
+};
 
 const FX_LABEL = {
   sparkles: 'Faíscas', stars: 'Estrelas', hearts: 'Corações', rain: 'Nuvem de chuva', snow: 'Neve', question: 'Interrogação',
   exclaim: 'Exclamação', idea: 'Lâmpada', notes: 'Notas musicais', dust: 'Poeira', embers: 'Brasas', zzz: 'Zzz',
-  confetti: 'Confete', rays: 'Raios', shine: 'Brilho recortado',
+  confetti: 'Confete', rays: 'Raios', shine: 'Brilho recortado', letters: 'Letras', pages: 'Folhas voando',
+  steam: 'Vapor', code: 'Código', sweat: 'Suor', cross: 'X de erro', check: 'Check', speed: 'Velocidade',
+  sound: 'Ondas de som', pixels: 'Pixels 8 bits',
 };
 const FX_POSE = {
   sparkles: ['smile', 'float'], stars: ['thumbs-up', 'hop'], hearts: ['heart', 'heartbeat'], rain: ['sad', 'float'], snow: ['serious', 'shake'],
   question: ['confused', 'sway'], exclaim: ['surprised', 'shake'], idea: ['idea', 'bounce'], notes: ['dance', 'bounce'],
   dust: ['run', 'run'], embers: ['fist', 'hop'], zzz: ['sit', 'flutter'], confetti: ['cheer', 'hop'],
-  rays: ['confident', 'float'], shine: ['wink', 'float'],
+  rays: ['confident', 'float'], shine: ['wink', 'float'], letters: ['write', 'nod'], pages: ['read', 'nod'],
+  steam: ['coffee', 'sip'], code: ['laptop', 'nod'], sweat: ['push', 'shake'], cross: ['no', 'shake'], check: ['ok', 'bounce'],
+  speed: ['dash', 'run'], sound: ['shush', 'sway'], pixels: ['gamepad', 'wiggle'],
 };
 
 const ENTER_LABEL = { pop: 'Papel virando', drop: 'Cai do alto', rise: 'Livro pop-up', twirl: 'Giro de entrada' };
@@ -55,10 +71,14 @@ export function renderGallery(root) {
     entrances.replaceChildren(...ENTRANCES.map((e) => card(ENTER_LABEL[e], dede('wave', { motion: 'float', fx: ['sparkles'], enter: e }), e)));
   drawEntrances();
 
-  const scenes = Object.keys(SCENES).map((name) => {
-    const r = resolveScene(name);
-    const sub = `${r.poses.join(' → ')} · ${r.motion}${r.fx.length ? ` · ${r.fx.join(', ')}` : ''}`;
-    return card(SCENE_LABEL[name] ?? name, dede(name), sub);
+  const scenes = Object.entries(SCENES).flatMap(([name, sc]) => {
+    const keys = sc.variants ? Object.keys(sc.variants) : [undefined];
+    return keys.map((key) => {
+      const r = resolveScene(name, key);
+      const sub = `${r.poses.join(' → ')} · ${r.motion}${r.fx.length ? ` · ${r.fx.join(', ')}` : ''}`;
+      const title = `${SCENE_LABEL[name] ?? name}${key ? ` · ${VARIANT_LABEL[key] ?? key}` : ''}`;
+      return card(title, dede(name, { key }), sub);
+    });
   });
 
   const motions = MOTIONS.map((m) => card(MOTION_LABEL[m], dede(MOTION_POSE[m] ?? 'idle', { motion: m, fx: [], enter: 'pop' }), m));
@@ -66,7 +86,7 @@ export function renderGallery(root) {
     const [pose, motion] = FX_POSE[fx];
     return card(FX_LABEL[fx], dede(pose, { motion, fx: [fx], enter: 'pop' }), fx);
   });
-  const moods = ['float', 'sway', 'bounce', 'flutter', 'heartbeat', 'drift'];
+  const moods = ['float', 'sway', 'bounce', 'flutter', 'nod', 'wiggle', 'rock', 'drift'];
   const poses = POSES.map((p, i) => card(p, dede(p, { motion: moods[i % moods.length], fx: ['sparkles'], enter: 'pop' })));
 
   root.replaceChildren(h('div', { class: 'page page--wide' },

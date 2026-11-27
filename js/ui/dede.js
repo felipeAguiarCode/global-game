@@ -19,18 +19,26 @@ export const POSES = [
   'back', 'balance', 'crawl', 'push', 'sit-legs', 'squat',
   'hug-knees', 'meditate', 'plank', 'lie-dream', 'tie-shoe', 'proud',
   'dash', 'kneel-look', 'flex', 'lookout', 'ready', 'giggle',
+  // folha 3 (objetos)
+  'magnify', 'binoculars', 'flashlight', 'key', 'measure', 'compass',
+  'origami', 'sew', 'cut-star', 'paint', 'pottery', 'tangle',
+  'icecream', 'lemon', 'soup', 'toast', 'noodles', 'orange-head',
+  'yoyo', 'juggle', 'paper-plane', 'spin-top', 'bubbles', 'snowglobe',
+  'harmonica', 'maracas', 'triangle', 'tambourine', 'sing', 'party-horn',
+  'water-plant', 'sweep', 'box', 'cable', 'padlock', 'gift',
 ];
 
 /** Movimentos (classes dede--<nome> em css/dede.css). */
 export const MOTIONS = [
   'float', 'sway', 'hop', 'bounce', 'jumpspin', 'spin', 'walk', 'run', 'shake', 'heartbeat', 'drift', 'flutter',
-  'nod', 'wiggle', 'rock', 'tumble', 'fold', 'wavy', 'pushup', 'creep', 'peek', 'sip',
+  'nod', 'wiggle', 'rock', 'tumble', 'fold', 'wavy', 'pushup', 'creep', 'peek', 'sip', 'bob', 'shimmy',
 ];
 
 /** Efeitos sobrepostos (classes dede-fx--<nome>). */
 export const EFFECTS = [
   'sparkles', 'stars', 'hearts', 'rain', 'snow', 'question', 'exclaim', 'idea', 'notes', 'dust', 'embers', 'zzz',
   'confetti', 'rays', 'shine', 'letters', 'pages', 'steam', 'code', 'sweat', 'cross', 'check', 'speed', 'sound', 'pixels',
+  'bubbles',
 ];
 
 /** Entradas (classes dede--in-<nome>). */
@@ -49,18 +57,18 @@ export const SCENES = {
   welcome: { frames: ['wave', 'hi'], fps: 2.2, motion: 'float', fx: ['sparkles', 'shine'], enter: 'drop' },
   askName: { frames: ['present', 'offer'], fps: 1.2, motion: 'sway', fx: ['question'] },
   askAvatar: { frames: ['wink', 'ok'], fps: 1.4, motion: 'bounce', fx: ['hearts'] },
-  askGoal: { frames: ['watch', 'lookout'], fps: 1, motion: 'sway', fx: ['sparkles'] },
+  askGoal: { frames: ['watch', 'compass'], fps: 1, motion: 'sway', fx: ['sparkles'] },
   // reação a cada avatar escolhido no onboarding
   avatar: {
     variants: {
-      fox: { frames: ['wink', 'idea'], fps: 1.4, motion: 'wiggle', fx: ['sparkles', 'shine'] },
-      panda: { frames: ['meditate', 'smile'], fps: 0.8, motion: 'rock', fx: ['zzz', 'sparkles'] },
-      koala: { frames: ['hug-knees', 'sleepy'], fps: 0.7, motion: 'flutter', fx: ['zzz'] },
-      frog: { frames: ['jump', 'balance'], fps: 1.8, motion: 'hop', fx: ['stars'] },
+      fox: { frames: ['magnify', 'wink'], fps: 1.2, motion: 'wiggle', fx: ['sparkles', 'shine'] },
+      panda: { frames: ['noodles', 'meditate'], fps: 0.9, motion: 'rock', fx: ['steam', 'sparkles'] },
+      koala: { frames: ['water-plant', 'sleepy'], fps: 0.8, motion: 'flutter', fx: ['zzz'] },
+      frog: { frames: ['bubbles', 'jump'], fps: 1.4, motion: 'hop', fx: ['bubbles'] },
       tiger: { frames: ['ready', 'push'], fps: 1.6, motion: 'shake', fx: ['embers'] },
-      octopus: { frames: ['dance', 'balance'], fps: 1.6, motion: 'wavy', fx: ['notes'] },
+      octopus: { frames: ['juggle', 'dance'], fps: 1.6, motion: 'wavy', fx: ['notes'] },
       lion: { frames: ['proud', 'confident'], fps: 1, motion: 'bounce', fx: ['rays', 'shine'] },
-      penguin: { frames: ['shy', 'meh'], fps: 1.2, motion: 'wiggle', fx: ['snow'] },
+      penguin: { frames: ['snowglobe', 'icecream'], fps: 1, motion: 'wiggle', fx: ['snow'] },
     },
   },
 
@@ -68,20 +76,30 @@ export const SCENES = {
   prompt: {
     variants: {
       mc: { frames: ['smile', 'offer'], fps: 1, motion: 'float', fx: ['sparkles'] },
-      wordbank: { frames: ['present', 'ok'], fps: 1.1, motion: 'sway', fx: ['letters'] },
+      wordbank: { frames: ['present', 'origami'], fps: 1, motion: 'sway', fx: ['letters'] },
       type: { pose: 'laptop', motion: 'nod', fx: ['code', 'letters'] },
       default: { pose: 'smile', motion: 'float', fx: ['sparkles'] },
     },
   },
-  // treinadora ao lado do título (atividades sem balão)
+  // Dede em cena nas atividades sem balão próprio
   coach: {
     variants: {
-      emoji: { frames: ['lookout', 'point'], fps: 1, motion: 'sway', fx: ['sparkles'] },
+      emoji: { frames: ['binoculars', 'magnify', 'lookout'], fps: 0.9, motion: 'sway', fx: ['sparkles'] },
       fill: { frames: ['write', 'read'], fps: 0.8, motion: 'nod', fx: ['pages'] },
       sequence: { frames: ['headache', 'idea'], fps: 0.9, motion: 'flutter', fx: ['question'] },
-      match: { frames: ['gamepad', 'tablet'], fps: 1, motion: 'wiggle', fx: ['pixels'] },
-      listen: { pose: 'shush', motion: 'sway', fx: ['sound'] },
+      match: { frames: ['gamepad', 'juggle'], fps: 1, motion: 'wiggle', fx: ['pixels'] },
+      listen: { frames: ['shush', 'harmonica'], fps: 0.8, motion: 'sway', fx: ['sound'] },
       default: { pose: 'smile', motion: 'float', fx: ['sparkles'] },
+    },
+  },
+  // pensando enquanto você responde (já escolheu algo, ainda não verificou)
+  pondering: {
+    random: true,
+    variants: {
+      think: { frames: ['think', 'idea'], fps: 1.2, motion: 'flutter', fx: ['question'], enter: 'pop' },
+      look: { frames: ['lookout', 'shush'], fps: 1, motion: 'sway', fx: ['sparkles'], enter: 'pop' },
+      read: { pose: 'read', motion: 'nod', fx: ['pages'], enter: 'pop' },
+      magnify: { pose: 'magnify', motion: 'bob', fx: ['question'], enter: 'pop' },
     },
   },
 
@@ -92,9 +110,10 @@ export const SCENES = {
       thumbs: { pose: ['thumbs-up', 'peace', 'ok'], motion: 'hop', fx: ['stars'], enter: 'rise' },
       laugh: { pose: ['laugh', 'giggle', 'lol'], motion: 'wiggle', fx: ['check', 'sparkles'], enter: 'rise' },
       proud: { pose: ['excited', 'proud', 'wink'], motion: 'bounce', fx: ['sparkles', 'shine'], enter: 'twirl' },
+      party: { pose: ['party-horn', 'tambourine'], motion: 'shimmy', fx: ['confetti'], enter: 'drop' },
     },
   },
-  combo: { frames: ['flex', 'jump', 'cheer'], fps: 3, motion: 'tumble', fx: ['embers', 'stars'], enter: 'twirl' },
+  combo: { frames: ['juggle', 'flex', 'jump'], fps: 3, motion: 'tumble', fx: ['embers', 'stars'], enter: 'twirl' },
   almost: { pose: 'ok', motion: 'bounce', fx: ['check', 'idea'], enter: 'rise' },
   wrong: {
     random: true,
@@ -105,17 +124,25 @@ export const SCENES = {
       facepalm: { pose: 'facepalm', motion: 'fold', fx: ['sweat'], enter: 'rise' },
       headache: { pose: 'headache', motion: 'wavy', fx: ['sweat', 'question'], enter: 'rise' },
       no: { pose: 'no', motion: 'shake', fx: ['cross'], enter: 'rise' },
+      lemon: { pose: 'lemon', motion: 'shake', fx: ['sweat'], enter: 'rise' },
+      tangle: { pose: 'cable', motion: 'wavy', fx: ['question'], enter: 'rise' },
     },
   },
-  skipped: { pose: 'sheepish', motion: 'wiggle', fx: ['sweat'], enter: 'rise' },
+  skipped: { frames: ['sheepish', 'paper-plane'], fps: 1.2, motion: 'wiggle', fx: ['sweat'], enter: 'rise' },
 
   // lição: carregando, corações, sair, fim
-  loading: { frames: ['run', 'dash'], fps: 4, motion: 'run', fx: ['dust', 'speed'] },
+  loading: {
+    random: true,
+    variants: {
+      run: { frames: ['run', 'dash'], fps: 4, motion: 'run', fx: ['dust', 'speed'] },
+      box: { pose: 'box', motion: 'shake', fx: ['sweat'] },
+    },
+  },
   noHearts: { frames: ['cry', 'hug-knees'], fps: 0.8, motion: 'shake', fx: ['rain'] },
   quit: { frames: ['pray', 'sad'], fps: 1, motion: 'sway', fx: ['rain'] },
-  endLesson: { frames: ['cheer', 'jump', 'giggle'], fps: 2.5, motion: 'hop', fx: ['confetti', 'sparkles'], enter: 'drop' },
-  endPerfect: { frames: ['jump', 'flex', 'cheer', 'dance'], fps: 3, motion: 'jumpspin', fx: ['rays', 'stars', 'shine'], enter: 'twirl' },
-  endPractice: { frames: ['dance', 'whistle'], fps: 2, motion: 'bounce', fx: ['notes', 'sparkles'], enter: 'drop' },
+  endLesson: { frames: ['cheer', 'party-horn', 'jump'], fps: 2.5, motion: 'hop', fx: ['confetti', 'sparkles'], enter: 'drop' },
+  endPerfect: { frames: ['jump', 'party-horn', 'flex', 'cheer'], fps: 3, motion: 'jumpspin', fx: ['rays', 'stars', 'shine'], enter: 'twirl' },
+  endPractice: { frames: ['maracas', 'tambourine', 'dance'], fps: 2, motion: 'shimmy', fx: ['notes', 'sparkles'], enter: 'drop' },
   streak: { frames: ['fist', 'flex'], fps: 1.6, motion: 'hop', fx: ['embers', 'rays'], enter: 'drop' },
   streakLost: { frames: ['cry', 'facepalm'], fps: 0.8, motion: 'shake', fx: ['rain'] },
 
@@ -123,36 +150,47 @@ export const SCENES = {
   goalMet: { frames: ['excited', 'heart'], fps: 1.5, motion: 'bounce', fx: ['hearts'] },
   goalPending: { frames: ['watch', 'lookout'], fps: 0.8, motion: 'sway', fx: [] },
   pathCurrent: { frames: ['walk', 'run'], fps: 3, motion: 'walk', fx: ['dust'] },
-  pathDone: { frames: ['kneel', 'thumbs-up', 'proud'], fps: 1.2, motion: 'float', fx: ['stars', 'shine'] },
+  pathDone: { frames: ['kneel', 'water-plant', 'proud'], fps: 1.2, motion: 'float', fx: ['stars', 'shine'] },
   // unidades ainda não iniciadas: cada uma com sua cena, ligada ao tema
   pathLocked: {
     variants: {
-      u1: { frames: ['meditate', 'sit-legs'], fps: 0.6, motion: 'rock', fx: ['zzz'] },
-      u2: { frames: ['read', 'write', 'idea'], fps: 0.8, motion: 'nod', fx: ['letters', 'pages'] },
-      u3: { frames: ['lie-dream', 'hug-knees', 'heart'], fps: 0.7, motion: 'rock', fx: ['hearts', 'sparkles'] },
-      u4: { frames: ['coffee', 'sheepish'], fps: 0.8, motion: 'sip', fx: ['steam', 'sparkles'] },
-      u5: { frames: ['gamepad', 'tablet'], fps: 1, motion: 'wiggle', fx: ['pixels', 'stars'] },
+      u1: { frames: ['water-plant', 'meditate'], fps: 0.6, motion: 'rock', fx: ['sparkles'] },
+      u2: { frames: ['coffee', 'read', 'write'], fps: 0.8, motion: 'sip', fx: ['steam', 'pages'] },
+      u3: { frames: ['sing', 'laptop', 'shush'], fps: 0.8, motion: 'sway', fx: ['sound'] },
+      u4: { frames: ['magnify', 'cable', 'laptop'], fps: 0.8, motion: 'nod', fx: ['code', 'sweat'] },
+      u5: { frames: ['measure', 'watch', 'compass'], fps: 0.8, motion: 'bob', fx: ['sparkles'] },
       default: { frames: ['sit', 'meditate'], fps: 0.7, motion: 'peek', fx: ['zzz'] },
     },
   },
-  courseDone: { frames: ['cheer', 'jump', 'dance', 'flex'], fps: 3, motion: 'jumpspin', fx: ['rays', 'confetti'], enter: 'twirl' },
-  practice: { frames: ['read', 'write'], fps: 0.8, motion: 'nod', fx: ['pages', 'idea'] },
-  practiceClean: { pose: 'coffee', motion: 'sip', fx: ['steam', 'sparkles'] },
+  courseDone: { frames: ['cheer', 'party-horn', 'dance', 'flex'], fps: 3, motion: 'jumpspin', fx: ['rays', 'confetti'], enter: 'twirl' },
+  chest: { frames: ['gift', 'excited'], fps: 1.4, motion: 'hop', fx: ['confetti', 'stars'], enter: 'drop' },
+  practice: { frames: ['magnify', 'read', 'write'], fps: 0.8, motion: 'nod', fx: ['pages', 'idea'] },
+  practiceClean: { frames: ['coffee', 'toast'], fps: 0.7, motion: 'sip', fx: ['steam', 'sparkles'] },
   practiceEmpty: { frames: ['offer', 'point'], fps: 1, motion: 'sway', fx: ['exclaim'] },
-  quests: { frames: ['lookout', 'ready'], fps: 1.1, motion: 'drift', fx: ['sparkles', 'shine'] },
-  questsDone: { frames: ['flex', 'cheer'], fps: 2, motion: 'hop', fx: ['confetti', 'stars'] },
+  quests: { frames: ['binoculars', 'compass', 'ready'], fps: 1, motion: 'drift', fx: ['sparkles', 'shine'] },
+  questsDone: { frames: ['gift', 'cheer'], fps: 1.6, motion: 'hop', fx: ['confetti', 'stars'] },
   hearts: { frames: ['heart', 'kiss'], fps: 1.2, motion: 'heartbeat', fx: ['hearts'] },
-  homeMet: { frames: ['flex', 'fist'], fps: 1.4, motion: 'hop', fx: ['embers', 'rays'], enter: 'drop' },
+  homeMet: { frames: ['flex', 'fist', 'party-horn'], fps: 1.4, motion: 'hop', fx: ['embers', 'rays'], enter: 'drop' },
   homePending: { frames: ['watch', 'ready'], fps: 1, motion: 'sway', fx: ['exclaim'], enter: 'rise' },
-  homeStart: { frames: ['wave', 'offer'], fps: 1.2, motion: 'sway', fx: ['sparkles'], enter: 'drop' },
-  homeStats: { frames: ['write', 'read'], fps: 0.8, motion: 'nod', fx: ['pages'] },
-  e4t: { pose: 'laptop', motion: 'nod', fx: ['code'] },
-  profile: { frames: ['proud', 'confident'], fps: 0.8, motion: 'float', fx: ['shine', 'sparkles'] },
+  homeStart: { frames: ['wave', 'compass'], fps: 1.2, motion: 'sway', fx: ['sparkles'], enter: 'drop' },
+  homeStats: { frames: ['write', 'measure'], fps: 0.8, motion: 'nod', fx: ['pages'] },
+  e4t: { frames: ['laptop', 'paper-plane'], fps: 0.8, motion: 'nod', fx: ['code'] },
+  profile: { frames: ['proud', 'paint'], fps: 0.8, motion: 'float', fx: ['shine', 'sparkles'] },
   shopHearts: { frames: ['heart', 'kiss'], fps: 1.1, motion: 'heartbeat', fx: ['hearts', 'sparkles'] },
-  shopFreeze: { frames: ['serious', 'shy'], fps: 0.9, motion: 'shake', fx: ['snow'] },
-  reset: { frames: ['stop', 'surprised'], fps: 1.2, motion: 'shake', fx: ['exclaim'] },
-  invalid: { frames: ['no', 'yuck'], fps: 1, motion: 'shake', fx: ['cross'] },
-  error: { frames: ['facepalm', 'shrug'], fps: 0.9, motion: 'wavy', fx: ['sweat', 'question'] },
+  shopFreeze: { frames: ['snowglobe', 'serious', 'shy'], fps: 0.9, motion: 'shake', fx: ['snow'] },
+  reset: { frames: ['sweep', 'stop'], fps: 1, motion: 'shake', fx: ['exclaim'] },
+  invalid: { frames: ['padlock', 'no'], fps: 1, motion: 'shake', fx: ['cross'] },
+  error: { frames: ['cable', 'facepalm', 'shrug'], fps: 0.9, motion: 'wavy', fx: ['sweat', 'question'] },
+
+  // mini-game Word Rush
+  rushMenu: { frames: ['juggle', 'yoyo', 'gamepad'], fps: 1.1, motion: 'bob', fx: ['pixels', 'sparkles'], enter: 'drop' },
+  rushIdle: { frames: ['gamepad', 'yoyo'], fps: 1, motion: 'wiggle', fx: ['pixels'] },
+  rushGreen: { frames: ['party-horn', 'cheer'], fps: 2.5, motion: 'hop', fx: ['confetti', 'stars'], enter: 'pop' },
+  rushYellow: { pose: ['thumbs-up', 'ok', 'tambourine'], motion: 'bounce', fx: ['stars'], enter: 'pop' },
+  rushRed: { pose: ['sheepish', 'spin-top'], motion: 'wiggle', fx: ['sweat'], enter: 'pop' },
+  rushMiss: { pose: ['lemon', 'facepalm'], motion: 'shake', fx: ['cross'], enter: 'pop' },
+  rushWin: { frames: ['party-horn', 'juggle', 'cheer', 'maracas'], fps: 2.5, motion: 'jumpspin', fx: ['rays', 'confetti'], enter: 'twirl' },
+  rushLose: { frames: ['cry', 'lemon'], fps: 0.9, motion: 'shake', fx: ['rain'], enter: 'drop' },
 };
 
 // efeitos que acompanham o corpo (andam e viram junto com ela)
@@ -161,7 +199,7 @@ const FX_WITH_BODY = new Set(['dust', 'speed']);
 const FX_COUNT = {
   sparkles: 5, stars: 8, hearts: 5, rain: 6, snow: 9, question: 3, exclaim: 1, idea: 1, notes: 4, dust: 4,
   embers: 8, zzz: 3, confetti: 12, rays: 1, shine: 1, letters: 5, pages: 4, steam: 3, code: 4, sweat: 4,
-  cross: 1, check: 3, speed: 5, sound: 3, pixels: 7,
+  cross: 1, check: 3, speed: 5, sound: 3, pixels: 7, bubbles: 6,
 };
 const FX_GLYPH = {
   snow: '❄', hearts: '♥', question: '?', exclaim: '!', idea: '💡', notes: ['♪', '♫'], zzz: 'z',

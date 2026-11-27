@@ -89,7 +89,7 @@ function distractorTiles(item, lang, words, rng, D) {
       if (i > 0 && t.core) add(t.core);
     });
   }
-  for (const w of D.words) if (!w[lang].includes(' ')) add(w[lang]);
+  for (const w of D.vocab ?? D.words) if (!w[lang].includes(' ')) add(w[lang]);
   const n = Math.min(4, Math.max(2, Math.ceil(words.length / 2)));
   return sample([...pool.values()], n, rng);
 }
@@ -146,7 +146,7 @@ function buildWordBank(item, rng, D) {
 function buildFill(item, rng, D) {
   if (!item) return null;
   const toks = tokenize(item.en);
-  const vocab = new Map(D.words.filter((w) => !w.en.includes(' ')).map((w) => [w.en.toLowerCase(), w.en]));
+  const vocab = new Map((D.vocab ?? D.words).filter((w) => !w.en.includes(' ')).map((w) => [w.en.toLowerCase(), w.en]));
   let idxs = toks.map((_, i) => i).filter((i) => toks[i].core && vocab.has(toks[i].core.toLowerCase()));
   if (!idxs.length) {
     idxs = toks.map((_, i) => i).filter((i) => {
@@ -270,9 +270,14 @@ function order(list, rng) {
  * @param {number} [o.matchCount]                    quantos exercícios de pares
  */
 export function generateExercises({ pool, distractors, size, rng = Math.random, hasVoice = false, customLimit = 2, matchCount = 1 }) {
-  const P = { words: pool.words ?? [], sentences: pool.sentences ?? [], custom: pool.custom ?? [] };
+  // Termos iguais nos dois idiomas (commit, deploy, bug…) não servem para
+  // exercícios de palavra solta ("commit ↔ commit"); continuam nas frases.
+  const isLoan = (w) => normalize(w.en) === normalize(w.pt);
+  const P = { words: (pool.words ?? []).filter((w) => !isLoan(w)), sentences: pool.sentences ?? [], custom: pool.custom ?? [] };
+  const vocab = dedupe([...(pool.words ?? []), ...(distractors?.words ?? [])]);
   const D = {
-    words: dedupe([...P.words, ...(distractors?.words ?? [])]),
+    words: vocab.filter((w) => !isLoan(w)),
+    vocab, // todas as palavras (lacuna e blocos distratores podem usar os termos iguais)
     sentences: dedupe([...P.sentences, ...(distractors?.sentences ?? [])]),
   };
   const usage = new Map();

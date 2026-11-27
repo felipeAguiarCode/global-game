@@ -1,129 +1,126 @@
 {
   "id": "u5-l3",
-  "title": "Cores",
+  "title": "Números e estimativas",
   "words": [
     {
-      "en": "red",
-      "pt": "vermelho",
-      "emoji": "🔴",
+      "en": "one",
+      "pt": "um",
+      "emoji": "1️⃣",
       "acceptPt": [
-        "vermelha"
+        "uma"
       ]
     },
     {
-      "en": "blue",
-      "pt": "azul",
-      "emoji": "🔵"
-    },
-    {
-      "en": "green",
-      "pt": "verde",
-      "emoji": "🟢"
-    },
-    {
-      "en": "yellow",
-      "pt": "amarelo",
-      "emoji": "🟡",
+      "en": "two",
+      "pt": "dois",
+      "emoji": "2️⃣",
       "acceptPt": [
-        "amarela"
+        "duas"
       ]
     },
     {
-      "en": "black",
-      "pt": "preto",
-      "emoji": "⚫",
-      "acceptPt": [
-        "preta"
-      ]
+      "en": "three",
+      "pt": "três",
+      "emoji": "3️⃣"
     },
     {
-      "en": "white",
-      "pt": "branco",
-      "emoji": "⚪",
-      "acceptPt": [
-        "branca"
-      ]
+      "en": "five",
+      "pt": "cinco",
+      "emoji": "5️⃣"
     },
     {
-      "en": "color",
-      "pt": "cor",
-      "emoji": "🎨",
-      "acceptEn": [
-        "colour"
-      ]
+      "en": "ten",
+      "pt": "dez",
+      "emoji": "🔟"
+    },
+    {
+      "en": "hour",
+      "pt": "hora",
+      "emoji": "⌛"
+    },
+    {
+      "en": "day",
+      "pt": "dia",
+      "emoji": "🌞"
     }
   ],
   "sentences": [
     {
-      "en": "The apple is red.",
-      "pt": "A maçã é vermelha.",
+      "en": "It takes two days.",
+      "pt": "Leva dois dias.",
       "acceptPt": [
-        "A maçã está vermelha."
+        "Vai levar dois dias.",
+        "Demora dois dias."
       ]
     },
     {
-      "en": "The banana is yellow.",
-      "pt": "A banana é amarela.",
+      "en": "I need one hour.",
+      "pt": "Eu preciso de uma hora.",
       "acceptPt": [
-        "A banana está amarela."
+        "Preciso de uma hora."
       ]
     },
     {
-      "en": "My favorite color is blue.",
-      "pt": "Minha cor favorita é azul.",
-      "acceptEn": [
-        "My favourite colour is blue."
-      ],
+      "en": "The task is three points.",
+      "pt": "A tarefa vale três pontos.",
       "acceptPt": [
-        "A minha cor favorita é azul.",
-        "Minha cor preferida é azul."
+        "A tarefa tem três pontos.",
+        "A tarefa é de três pontos."
       ]
     },
     {
-      "en": "The lemon is green.",
-      "pt": "O limão é verde."
-    },
-    {
-      "en": "Milk is white.",
-      "pt": "O leite é branco.",
+      "en": "We have five bugs.",
+      "pt": "Nós temos cinco bugs.",
       "acceptPt": [
-        "Leite é branco."
+        "Temos cinco bugs.",
+        "Nós temos cinco erros.",
+        "Temos cinco erros."
       ]
     },
     {
-      "en": "Coffee is black.",
-      "pt": "O café é preto.",
+      "en": "The meeting is ten minutes.",
+      "pt": "A reunião é de dez minutos.",
       "acceptPt": [
-        "Café é preto."
+        "A reunião dura dez minutos.",
+        "A reunião tem dez minutos."
       ]
+    },
+    {
+      "en": "One more day, please.",
+      "pt": "Mais um dia, por favor."
     }
   ],
   "custom": [
     {
-      "type": "fill",
-      "en": "The banana is ___.",
-      "pt": "A banana é amarela.",
-      "answer": "yellow",
+      "type": "sequence",
+      "items": [
+        "one",
+        "two",
+        "three",
+        "___"
+      ],
+      "answer": "four",
       "options": [
-        "yellow",
-        "blue",
-        "red"
+        "four",
+        "five",
+        "ten"
       ]
     },
     {
       "type": "sequence",
       "items": [
-        "green",
-        "yellow",
+        "two",
+        "four",
+        "six",
         "___"
       ],
-      "answer": "red",
+      "answer": "eight",
       "options": [
-        "red",
-        "blue",
-        "white"
+        "eight",
+        "seven",
+        "ten"
       ],
-      "hint": "semáforo 🚦"
+      "hint": "de 2 em 2"
     }
   ]
 }

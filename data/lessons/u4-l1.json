@@ -1,109 +1,135 @@
 {
   "id": "u4-l1",
-  "title": "Frutas",
+  "title": "Bugs",
   "words": [
     {
-      "en": "apple",
-      "pt": "maçã",
-      "emoji": "🍎"
+      "en": "bug",
+      "pt": "bug",
+      "emoji": "🐛",
+      "acceptPt": [
+        "erro",
+        "defeito"
+      ]
     },
     {
-      "en": "banana",
-      "pt": "banana",
-      "emoji": "🍌"
+      "en": "error",
+      "pt": "erro",
+      "emoji": "❌"
     },
     {
-      "en": "orange",
-      "pt": "laranja",
-      "emoji": "🍊"
+      "en": "fix",
+      "pt": "corrigir",
+      "emoji": "🔧",
+      "acceptPt": [
+        "consertar",
+        "corrijo"
+      ]
     },
     {
-      "en": "grape",
-      "pt": "uva",
-      "emoji": "🍇"
+      "en": "broken",
+      "pt": "quebrado",
+      "emoji": "💥",
+      "acceptPt": [
+        "quebrada"
+      ]
     },
     {
-      "en": "strawberry",
-      "pt": "morango",
-      "emoji": "🍓"
+      "en": "works",
+      "pt": "funciona",
+      "emoji": "🟢",
+      "acceptPt": [
+        "está funcionando"
+      ]
     },
     {
-      "en": "lemon",
-      "pt": "limão",
-      "emoji": "🍋"
+      "en": "page",
+      "pt": "página",
+      "emoji": "📄"
     },
     {
-      "en": "fruit",
-      "pt": "fruta",
-      "emoji": "🍉"
+      "en": "login",
+      "pt": "login",
+      "emoji": "🔑"
     }
   ],
   "sentences": [
     {
-      "en": "I like apples.",
-      "pt": "Eu gosto de maçãs.",
+      "en": "There is a bug in the login.",
+      "pt": "Tem um bug no login.",
+      "acceptEn": [
+        "There's a bug in the login."
+      ],
       "acceptPt": [
-        "Gosto de maçãs.",
-        "Eu gosto de maçã.",
-        "Gosto de maçã."
+        "Há um bug no login.",
+        "Existe um bug no login.",
+        "Tem um erro no login."
       ]
     },
     {
-      "en": "The orange is good.",
-      "pt": "A laranja é boa.",
+      "en": "I can fix it.",
+      "pt": "Eu consigo corrigir.",
       "acceptPt": [
-        "A laranja está boa."
+        "Consigo corrigir.",
+        "Eu posso corrigir.",
+        "Posso corrigir.",
+        "Eu consigo consertar."
       ]
     },
     {
-      "en": "She likes strawberries.",
-      "pt": "Ela gosta de morangos.",
+      "en": "The page is broken.",
+      "pt": "A página está quebrada.",
       "acceptPt": [
-        "Ela gosta de morango."
+        "A página quebrou."
       ]
     },
     {
-      "en": "I have a lemon.",
-      "pt": "Eu tenho um limão.",
+      "en": "Now it works!",
+      "pt": "Agora funciona!",
       "acceptPt": [
-        "Tenho um limão."
+        "Agora está funcionando!",
+        "Agora deu certo!"
       ]
     },
     {
-      "en": "We like fruit.",
-      "pt": "Nós gostamos de fruta.",
+      "en": "I see an error.",
+      "pt": "Eu vejo um erro.",
       "acceptPt": [
-        "Gostamos de fruta.",
-        "Nós gostamos de frutas.",
-        "Gostamos de frutas."
+        "Vejo um erro.",
+        "Estou vendo um erro.",
+        "Eu estou vendo um erro."
       ]
     },
     {
-      "en": "An apple, please.",
-      "pt": "Uma maçã, por favor."
+      "en": "Who can fix this bug?",
+      "pt": "Quem pode corrigir esse bug?",
+      "acceptPt": [
+        "Quem consegue corrigir esse bug?",
+        "Quem pode corrigir este bug?",
+        "Quem pode consertar esse bug?"
+      ]
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "I ___ apples.",
-      "pt": "Eu gosto de maçãs.",
-      "answer": "like",
+      "en": "I can ___ it.",
+      "pt": "Eu consigo corrigir.",
+      "answer": "fix",
       "options": [
-        "like",
-        "likes",
-        "am"
+        "fix",
+        "see",
+        "works"
       ]
     },
     {
       "type": "fill",
-      "en": "She ___ grapes.",
-      "pt": "Ela gosta de uvas.",
-      "answer": "likes",
+      "en": "The page is ___.",
+      "pt": "A página está quebrada.",
+      "answer": "broken",
       "options": [
-        "likes",
-        "like",
-        "is"
+        "broken",
+        "fix",
+        "error"
       ]
     }
   ]

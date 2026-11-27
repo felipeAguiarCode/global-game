@@ -16,8 +16,24 @@ import { confetti } from '../ui/confetti.js';
 import { navigate } from '../router.js';
 import { weekStrip } from './chrome.js';
 
-// atividades sem balão de fala ganham a Dede "treinadora" ao lado do título
-const COACHED = new Set(['emoji', 'fill', 'sequence', 'match', 'listen']);
+// Toda atividade tem a Teacher Dede em cena: personagem + balão de fala.
+// mc, wordbank e type já trazem o enunciado no balão; os demais ganham a dica
+// do exercício (lacuna/sequência) ou uma fala de incentivo.
+const SCENE_LINES = {
+  emoji: ['Procure a figura certa! 👀', 'Qual figura combina com a palavra?'],
+  match: ['Combine os pares! 🎮', 'Ligue cada palavra à sua tradução!'],
+  listen: ['Escute com atenção… 🤫', 'Ouvidos atentos! Dá para ouvir devagar também 🐢'],
+  sequence: ['Qual vem depois? 🤔', 'Descubra o padrão!'],
+  fill: ['Qual palavra completa a frase? ✍️'],
+};
+const PROMPT_KEY = { mc: 'mc', wordbank: 'wordbank', type: 'type' };
+const pickLine = (list) => list[Math.floor(Math.random() * list.length)];
+
+function sceneLine(ex) {
+  if (ex.type === 'fill' && ex.hint) return `“${ex.hint}”`;
+  if (ex.type === 'sequence' && ex.hint) return `Dica: ${ex.hint}`;
+  return pickLine(SCENE_LINES[ex.type] ?? ['Vamos lá!']);
+}
 
 const PRAISE = ['Muito bem!', 'Excelente!', 'Mandou bem!', 'Perfeito!', 'Isso aí!', 'Incrível!', 'Arrasou!'];
 
@@ -181,8 +197,22 @@ function startSession(root, data, { mode, exitTo, usesHearts, setPrimary, isAliv
     } else comboEl.hidden = true;
   }
 
+  /** Troca a Dede da cena (mesmo lugar, nova animação). */
+  function setSceneDede(scene, key) {
+    const old = S.scene?.querySelector(':scope > .dede');
+    if (old) old.replaceWith(dede(scene, { key }));
+  }
+
   function updateMain() {
-    if (S.phase === 'answer') mainBtn.disabled = !S.api?.isReady();
+    if (S.phase !== 'answer') return;
+    const ready = !!S.api?.isReady();
+    mainBtn.disabled = !ready;
+    // a Dede reage enquanto você responde: pensativa com resposta, normal sem
+    if (ready !== S.ready) {
+      S.ready = ready;
+      if (ready) setSceneDede('pondering');
+      else setSceneDede(S.base.scene, S.base.key);
+    }
   }
 
   function showExercise() {
@@ -197,12 +227,23 @@ function startSession(root, data, { mode, exitTo, usesHearts, setPrimary, isAliv
         S.retry.has(ex.id) ? h('p', { class: 'retry-tag' }, '↻ Erro anterior') : null,
         h('h1', { class: 'ex-title' }, ex.instruction),
       ),
-      COACHED.has(ex.type) ? h('div', { class: 'ex-coach' }, dede('coach', { key: ex.type })) : null,
     );
     body.append(head);
     const area = h('div', { class: 'ex-area' });
     body.append(area);
+    S.ready = false;
     S.api = EXERCISES[ex.type](area, ex, ctx);
+    // a Dede sempre em cena: exercício sem balão próprio ganha um
+    if (!area.querySelector('.speech')) {
+      area.prepend(h('div', { class: 'speech ex-speech' },
+        dede('coach', { key: ex.type }),
+        h('div', { class: 'speech-bubble' }, sceneLine(ex)),
+      ));
+      S.base = { scene: 'coach', key: ex.type };
+    } else {
+      S.base = { scene: 'prompt', key: PROMPT_KEY[ex.type] ?? 'default' };
+    }
+    S.scene = area.querySelector('.speech');
 
     footer.className = 'lesson-footer';
     feedback.hidden = true;
@@ -263,6 +304,8 @@ function startSession(root, data, { mode, exitTo, usesHearts, setPrimary, isAliv
       }
     }
     S.api.reveal(res);
+    // reação da Dede na própria cena
+    setSceneDede(res.correct ? (res.note ? 'almost' : S.combo >= 5 ? 'combo' : 'correct') : skipped ? 'skipped' : 'wrong');
     renderHearts(lost);
     renderProgress();
     showFeedback(ex, res, skipped);
@@ -280,8 +323,7 @@ function startSession(root, data, { mode, exitTo, usesHearts, setPrimary, isAliv
       lines.push(h('div', { class: 'feedback-text' }, ex.solution));
     }
     if (ex.type === 'listen' && ex.hint) lines.push(h('div', { class: 'feedback-note' }, 'Tradução: ', ex.hint));
-    const scene = res.correct ? (res.note ? 'almost' : S.combo >= 5 ? 'combo' : 'correct') : skipped ? 'skipped' : 'wrong';
-    feedback.replaceChildren(h('div', { class: 'feedback-dede' }, dede(scene)), h('div', null, lines));
+    feedback.replaceChildren(h('div', { class: 'feedback-icon' }, raw(res.correct ? icons.check : icons.close)), h('div', null, lines));
     feedback.hidden = false;
     skipBtn.hidden = true;
     mainBtn.hidden = false;
@@ -408,7 +450,7 @@ function startSession(root, data, { mode, exitTo, usesHearts, setPrimary, isAliv
     );
   }
 
-  preloadPoses(['coach', 'prompt', 'correct', 'combo', 'almost', 'wrong', 'skipped', 'noHearts', 'quit', 'endLesson', 'endPerfect', 'endPractice', 'streak']);
+  preloadPoses(['coach', 'prompt', 'pondering', 'correct', 'combo', 'almost', 'wrong', 'skipped', 'noHearts', 'quit', 'endLesson', 'endPerfect', 'endPractice', 'streak']);
   renderHearts();
   renderProgress();
   showExercise();

@@ -22,9 +22,27 @@
     <link rel="stylesheet" href="css/exercises.css" />
     <link rel="stylesheet" href="css/pages.css" />
     <link rel="stylesheet" href="css/dede.css" />
+    <link rel="stylesheet" href="css/rush.css" />
     <script type="module" src="js/main.js"></script>
   </head>
   <body>
+    <!-- splash: símbolo do DIO Global animado enquanto o app carrega -->
+    <div id="splash" class="splash" role="status" aria-label="Carregando Global Adventures">
+      <svg class="splash-logo" viewBox="0 0 48 48" aria-hidden="true">
+        <g fill="#e5e145">
+          <circle cx="37.86" cy="29.74" r="4.5" style="--i: 0" />
+          <circle cx="29.74" cy="37.86" r="4.5" style="--i: 1" />
+          <circle cx="18.26" cy="37.86" r="4.5" style="--i: 2" />
+          <circle cx="10.14" cy="29.74" r="4.5" style="--i: 3" />
+          <circle cx="10.14" cy="18.26" r="4.5" style="--i: 4" />
+          <circle cx="18.26" cy="10.14" r="4.5" style="--i: 5" />
+          <circle cx="29.74" cy="10.14" r="4.5" style="--i: 6" />
+          <circle cx="37.86" cy="18.26" r="4.5" style="--i: 7" />
+        </g>
+      </svg>
+      <p class="splash-title">Global <span>Adventures</span></p>
+      <p class="splash-text">a tool from <b>DIO Global</b></p>
+    </div>
     <div class="shell">
       <nav id="sidenav" class="sidenav" aria-label="Navegação principal"></nav>
       <header id="topbar" class="topbar"></header>

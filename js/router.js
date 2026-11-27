@@ -9,6 +9,7 @@ const ROUTES = [
   { name: 'profile', re: /^\/profile$/ },
   { name: 'lesson', re: /^\/lesson\/([\w-]+)$/, full: true, keys: ['nodeId'] },
   { name: 'practiceSession', re: /^\/practice\/go$/, full: true },
+  { name: 'rush', re: /^\/practice\/rush$/, full: true },
   { name: 'gallery', re: /^\/dede$/ },
   { name: 'onboarding', re: /^\/onboarding$/, full: true },
 ];

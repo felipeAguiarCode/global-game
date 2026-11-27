@@ -133,7 +133,8 @@ export function completeSession(sum, now = Date.now()) {
   const today = dayKey(now);
   const isPractice = sum.mode === 'practice';
   const perfect = !isPractice && sum.mistakes === 0;
-  const xp = CONFIG.XP[sum.mode] + (perfect ? CONFIG.XP.perfectBonus : 0);
+  // mini-games informam o XP pela pontuação; lições usam o valor fixo
+  const xp = sum.xp ?? CONFIG.XP[sum.mode] + (perfect ? CONFIG.XP.perfectBonus : 0);
   const coins = CONFIG.COINS[sum.mode] ?? 0;
   const result = { xp, coins, perfect, goalReached: false, streakIncreased: false, streak: 0, quests: [], questCoins: 0, medal: null, heartGained: false };
 
@@ -218,4 +219,20 @@ export function setMutedSetting(muted) {
 
 export function monthName(month) {
   return monthLabel(month);
+}
+
+// ---------- mini-games ----------
+
+/** Guarda o recorde do Word Rush por dificuldade. Devolve true se foi recorde. */
+export function recordRushScore(level, score) {
+  const best = getState().stats.rushBest?.[level] ?? 0;
+  if (score <= best) return false;
+  update((s) => {
+    s.stats.rushBest = { ...(s.stats.rushBest ?? {}), [level]: score };
+  });
+  return true;
+}
+
+export function rushBest(level, s = getState()) {
+  return s.stats.rushBest?.[level] ?? 0;
 }

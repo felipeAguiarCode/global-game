@@ -1,130 +1,140 @@
 {
   "id": "u3-l4",
-  "title": "Como eles são",
+  "title": "Fechando a reunião",
   "words": [
     {
-      "en": "tall",
-      "pt": "alto",
-      "emoji": "🦒",
+      "en": "thanks",
+      "pt": "obrigado",
+      "emoji": "🙏",
+      "acceptEn": [
+        "thank you"
+      ],
       "acceptPt": [
-        "alta"
+        "obrigada",
+        "valeu"
       ]
     },
     {
-      "en": "short",
-      "pt": "baixo",
-      "emoji": "🐿️",
+      "en": "later",
+      "pt": "mais tarde",
+      "emoji": "🕒",
       "acceptPt": [
-        "baixa"
+        "depois"
       ]
     },
     {
-      "en": "young",
-      "pt": "jovem",
-      "emoji": "🧑‍🎓",
+      "en": "bye",
+      "pt": "tchau",
+      "emoji": "🚪"
+    },
+    {
+      "en": "notes",
+      "pt": "anotações",
+      "emoji": "🗒️",
       "acceptPt": [
-        "novo",
-        "nova"
+        "notas"
       ]
     },
     {
-      "en": "funny",
-      "pt": "engraçado",
-      "emoji": "😂",
+      "en": "plan",
+      "pt": "plano",
+      "emoji": "🗺️"
+    },
+    {
+      "en": "next",
+      "pt": "próximo",
+      "emoji": "⏭️",
       "acceptPt": [
-        "engraçada"
+        "próxima"
       ]
     },
     {
-      "en": "smart",
-      "pt": "inteligente",
-      "emoji": "🧠"
-    },
-    {
-      "en": "beautiful",
-      "pt": "bonito",
-      "emoji": "🌸",
-      "acceptPt": [
-        "bonita",
-        "lindo",
-        "linda"
-      ]
-    },
-    {
-      "en": "nice",
-      "pt": "legal",
-      "emoji": "😄",
-      "acceptPt": [
-        "simpático",
-        "simpática",
-        "gentil"
-      ]
+      "en": "week",
+      "pt": "semana",
+      "emoji": "📆"
     }
   ],
   "sentences": [
     {
-      "en": "My father is tall.",
-      "pt": "Meu pai é alto.",
+      "en": "Thanks, everyone!",
+      "pt": "Obrigado, pessoal!",
       "acceptPt": [
-        "O meu pai é alto."
+        "Obrigada, pessoal!",
+        "Valeu, pessoal!",
+        "Obrigado a todos!",
+        "Obrigada a todos!"
       ]
     },
     {
-      "en": "My sister is short.",
-      "pt": "Minha irmã é baixa.",
+      "en": "See you later!",
+      "pt": "Até mais tarde!",
       "acceptPt": [
-        "A minha irmã é baixa."
+        "Até mais!",
+        "Até logo!",
+        "Te vejo mais tarde!"
       ]
     },
     {
-      "en": "Your mother is beautiful.",
-      "pt": "Sua mãe é bonita.",
+      "en": "I will send the notes.",
+      "pt": "Eu vou mandar as anotações.",
+      "acceptEn": [
+        "I'll send the notes."
+      ],
       "acceptPt": [
-        "A sua mãe é bonita.",
-        "Sua mãe é linda."
+        "Vou mandar as anotações.",
+        "Eu vou enviar as anotações.",
+        "Vou enviar as anotações."
       ]
     },
     {
-      "en": "My uncle is very funny.",
-      "pt": "Meu tio é muito engraçado.",
+      "en": "What is the plan?",
+      "pt": "Qual é o plano?",
+      "acceptEn": [
+        "What's the plan?"
+      ],
       "acceptPt": [
-        "O meu tio é muito engraçado."
+        "Qual o plano?"
       ]
     },
     {
-      "en": "The baby is smart.",
-      "pt": "O bebê é inteligente."
+      "en": "See you next week!",
+      "pt": "Até a próxima semana!",
+      "acceptPt": [
+        "Até semana que vem!",
+        "Até a semana que vem!",
+        "Te vejo na próxima semana!"
+      ]
     },
     {
-      "en": "My grandmother is nice.",
-      "pt": "Minha avó é legal.",
-      "acceptPt": [
-        "Minha avó é simpática.",
-        "A minha avó é legal."
-      ]
+      "en": "Bye, Dede!",
+      "pt": "Tchau, Dede!"
     }
   ],
   "custom": [
     {
-      "type": "fill",
-      "en": "My father is ___.",
-      "pt": "Meu pai é alto.",
-      "answer": "tall",
+      "type": "sequence",
+      "items": [
+        "hello",
+        "meeting",
+        "___"
+      ],
+      "answer": "bye",
       "options": [
-        "tall",
-        "short",
-        "young"
-      ]
+        "bye",
+        "coffee",
+        "code"
+      ],
+      "hint": "começo → reunião → ?"
     },
     {
       "type": "fill",
-      "en": "My cousin is very ___.",
-      "pt": "Meu primo é muito engraçado.",
-      "answer": "funny",
+      "en": "See you ___ week!",
+      "pt": "Até a próxima semana!",
+      "answer": "next",
       "options": [
-        "funny",
-        "smart",
-        "tall"
+        "next",
+        "later",
+        "plan"
       ]
     }
   ]

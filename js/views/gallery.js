@@ -5,6 +5,20 @@ import { dede, SCENES, POSES, MOTIONS, EFFECTS, ENTRANCES, resolveScene } from '
 
 const SCENE_LABEL = {
   avatar: 'Reação ao avatar',
+  coach: 'Dede em cena no exercício',
+  chest: 'Baú aberto',
+  e4t: 'Caixa English 4 Tech',
+  homeStats: 'Home: exercícios feitos',
+  profile: 'Perfil: recordes',
+  rushMenu: 'Word Rush: menu',
+  rushIdle: 'Word Rush: jogando',
+  rushGreen: 'Word Rush: acerto na verde',
+  rushYellow: 'Word Rush: acerto na amarela',
+  rushRed: 'Word Rush: acerto na vermelha',
+  rushMiss: 'Word Rush: palavra perdida',
+  rushWin: 'Word Rush: vitória',
+  rushLose: 'Word Rush: fim de jogo',
+  pondering: 'Pensando na resposta',
   welcome: 'Boas-vindas', askName: 'Pergunta o nome', askAvatar: 'Escolha do avatar',
   askGoal: 'Meta diária', prompt: 'Enunciado', correct: 'Acertou', combo: 'Combo (5+ seguidas)',
   almost: 'Quase (acento ou digitação)', wrong: 'Errou', skipped: 'Pulou', loading: 'Carregando',
@@ -19,8 +33,9 @@ const SCENE_LABEL = {
 
 const VARIANT_LABEL = {
   mc: 'múltipla escolha', wordbank: 'montar frase', type: 'digitar', default: 'padrão', emoji: 'emoji', fill: 'lacuna',
-  sequence: 'sequência', match: 'pares', listen: 'escuta', u1: 'unidade 1', u2: 'unidade 2 (to be)', u3: 'unidade 3 (família)',
-  u4: 'unidade 4 (comida)', u5: 'unidade 5 (números e cores)', fox: '🦊 raposa', panda: '🐼 panda', koala: '🐨 coala',
+  sequence: 'sequência', match: 'pares', listen: 'escuta', u1: 'unidade 1 (primeiro dia)', u2: 'unidade 2 (daily)',
+  u3: 'unidade 3 (reuniões)', u4: 'unidade 4 (código e bugs)', u5: 'unidade 5 (prazos)', think: 'pensando', look: 'olhando',
+  read: 'lendo', magnify: 'lupa', party: 'festa', lemon: 'limão', tangle: 'cabo embolado', run: 'correndo', box: 'carregando caixa', thumbs: 'joinha', laugh: 'rindo', proud: 'orgulhosa', confused: 'confusa', shrug: 'ombros', sad: 'triste', facepalm: 'mão na testa', headache: 'dor de cabeça', no: 'não', fox: '🦊 raposa', panda: '🐼 panda', koala: '🐨 coala',
   frog: '🐸 sapo', tiger: '🐯 tigre', octopus: '🐙 polvo', lion: '🦁 leão', penguin: '🐧 pinguim',
 };
 
@@ -29,12 +44,13 @@ const MOTION_LABEL = {
   spin: 'Giro de papel', walk: 'Andar e virar', run: 'Correr e virar', shake: 'Tremidinha', heartbeat: 'Coração batendo',
   drift: 'Deriva em 8', flutter: 'Esvoaçar', nod: 'Concordar', wiggle: 'Rebolado', rock: 'Cadeira de balanço',
   tumble: 'Estrela no ar', fold: 'Dobrar papel', wavy: 'Papel ao vento', pushup: 'Flexão', creep: 'Rastejar',
-  peek: 'Surgir do chão', sip: 'Tomar um gole',
+  peek: 'Surgir do chão', sip: 'Tomar um gole', bob: 'Quique de ioiô', shimmy: 'Chacoalhar',
 };
 const MOTION_POSE = {
   walk: 'walk', run: 'run', hop: 'cheer', jumpspin: 'jump', heartbeat: 'heart', shake: 'cry', flutter: 'sit', spin: 'peace',
   nod: 'read', wiggle: 'giggle', rock: 'hug-knees', tumble: 'balance', fold: 'facepalm', wavy: 'headache', pushup: 'plank',
   creep: 'crawl', peek: 'kneel-look', sip: 'coffee', drift: 'lookout', bounce: 'ok', sway: 'offer', float: 'proud',
+  bob: 'yoyo', shimmy: 'maracas',
 };
 
 const FX_LABEL = {
@@ -42,7 +58,7 @@ const FX_LABEL = {
   exclaim: 'Exclamação', idea: 'Lâmpada', notes: 'Notas musicais', dust: 'Poeira', embers: 'Brasas', zzz: 'Zzz',
   confetti: 'Confete', rays: 'Raios', shine: 'Brilho recortado', letters: 'Letras', pages: 'Folhas voando',
   steam: 'Vapor', code: 'Código', sweat: 'Suor', cross: 'X de erro', check: 'Check', speed: 'Velocidade',
-  sound: 'Ondas de som', pixels: 'Pixels 8 bits',
+  sound: 'Ondas de som', pixels: 'Pixels 8 bits', bubbles: 'Bolhas de sabão',
 };
 const FX_POSE = {
   sparkles: ['smile', 'float'], stars: ['thumbs-up', 'hop'], hearts: ['heart', 'heartbeat'], rain: ['sad', 'float'], snow: ['serious', 'shake'],
@@ -50,7 +66,7 @@ const FX_POSE = {
   dust: ['run', 'run'], embers: ['fist', 'hop'], zzz: ['sit', 'flutter'], confetti: ['cheer', 'hop'],
   rays: ['confident', 'float'], shine: ['wink', 'float'], letters: ['write', 'nod'], pages: ['read', 'nod'],
   steam: ['coffee', 'sip'], code: ['laptop', 'nod'], sweat: ['push', 'shake'], cross: ['no', 'shake'], check: ['ok', 'bounce'],
-  speed: ['dash', 'run'], sound: ['shush', 'sway'], pixels: ['gamepad', 'wiggle'],
+  speed: ['dash', 'run'], sound: ['shush', 'sway'], pixels: ['gamepad', 'wiggle'], bubbles: ['bubbles', 'bob'],
 };
 
 const ENTER_LABEL = { pop: 'Papel virando', drop: 'Cai do alto', rise: 'Livro pop-up', twirl: 'Giro de entrada' };
@@ -83,10 +99,11 @@ export function renderGallery(root) {
     });
   });
 
-  const motions = MOTIONS.map((m) => card(MOTION_LABEL[m], dede(MOTION_POSE[m] ?? 'idle', { motion: m, fx: [], enter: 'pop' }), m));
+  // efeitos/movimentos sem rótulo ainda aparecem com o nome técnico (não quebra a galeria)
+  const motions = MOTIONS.map((m) => card(MOTION_LABEL[m] ?? m, dede(MOTION_POSE[m] ?? 'idle', { motion: m, fx: [], enter: 'pop' }), m));
   const effects = EFFECTS.map((fx) => {
-    const [pose, motion] = FX_POSE[fx];
-    return card(FX_LABEL[fx], dede(pose, { motion, fx: [fx], enter: 'pop' }), fx);
+    const [pose, motion] = FX_POSE[fx] ?? ['smile', 'float'];
+    return card(FX_LABEL[fx] ?? fx, dede(pose, { motion, fx: [fx], enter: 'pop' }), fx);
   });
   const moods = ['float', 'sway', 'bounce', 'flutter', 'nod', 'wiggle', 'rock', 'drift'];
   const poses = POSES.map((p, i) => card(p, dede(p, { motion: moods[i % moods.length], fx: ['sparkles'], enter: 'pop' })));

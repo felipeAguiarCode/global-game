@@ -58,7 +58,7 @@ export function renderOnboarding(root) {
       body: [
         dede('welcome', { className: 'is-big' }),
         h('h1', null, 'Hi! Eu sou a Teacher Dede, do DIO Global.'),
-        h('p', { class: 'lead' }, 'Bem-vindo ao Global Adventures! Vou te ajudar a aprender inglês do zero, um pouquinho por dia, jogando. Bora começar?'),
+        h('p', { class: 'lead' }, 'Bem-vindo ao Global Adventures! Vou te ajudar com o inglês do dia a dia de dev: dailies, reuniões, bugs e deploys. Bora começar?'),
       ],
       button: h('button', { class: 'btn btn-block', onClick: () => go(1) }, 'Começar'),
       extra: h('button', { class: 'btn btn-ghost btn-block', onClick: importBackup }, 'Já tenho um backup'),

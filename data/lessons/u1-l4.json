@@ -1,129 +1,122 @@
 {
   "id": "u1-l4",
-  "title": "De onde você é?",
+  "title": "Meu stack",
   "words": [
     {
-      "en": "Brazil",
-      "pt": "Brasil"
+      "en": "code",
+      "pt": "código",
+      "emoji": "⌨️"
     },
     {
-      "en": "the United States",
-      "pt": "os Estados Unidos",
-      "acceptEn": [
-        "the USA"
-      ],
+      "en": "language",
+      "pt": "linguagem",
+      "emoji": "🗣️",
       "acceptPt": [
-        "Estados Unidos",
-        "os EUA",
-        "EUA"
+        "língua"
       ]
     },
     {
-      "en": "from",
-      "pt": "de",
+      "en": "database",
+      "pt": "banco de dados",
+      "emoji": "🗄️"
+    },
+    {
+      "en": "app",
+      "pt": "aplicativo",
+      "emoji": "📱",
       "acceptPt": [
-        "do",
-        "da"
+        "app"
       ]
     },
     {
-      "en": "where",
-      "pt": "onde",
-      "emoji": "📍"
+      "en": "website",
+      "pt": "site",
+      "emoji": "🌐"
     },
     {
-      "en": "country",
-      "pt": "país",
-      "emoji": "🌎"
-    },
-    {
-      "en": "city",
-      "pt": "cidade",
-      "emoji": "🏙️"
-    },
-    {
-      "en": "Brazilian",
-      "pt": "brasileiro",
+      "en": "learn",
+      "pt": "aprender",
+      "emoji": "📚",
       "acceptPt": [
-        "brasileira"
+        "aprendo"
       ]
     },
     {
-      "en": "American",
-      "pt": "americano",
-      "acceptPt": [
-        "americana"
-      ]
+      "en": "project",
+      "pt": "projeto",
+      "emoji": "📁"
     }
   ],
   "sentences": [
     {
-      "en": "I am from Brazil.",
-      "pt": "Eu sou do Brasil.",
-      "acceptEn": [
-        "I'm from Brazil."
-      ],
+      "en": "I write code every day.",
+      "pt": "Eu escrevo código todo dia.",
       "acceptPt": [
-        "Sou do Brasil."
+        "Escrevo código todo dia.",
+        "Eu escrevo código todos os dias.",
+        "Escrevo código todos os dias."
       ]
     },
     {
-      "en": "Where are you from?",
-      "pt": "De onde você é?",
+      "en": "I like JavaScript.",
+      "pt": "Eu gosto de JavaScript.",
       "acceptPt": [
-        "Você é de onde?"
+        "Gosto de JavaScript."
       ]
     },
     {
-      "en": "Dede is Brazilian.",
-      "pt": "Dede é brasileira.",
+      "en": "This app is my project.",
+      "pt": "Este aplicativo é meu projeto.",
       "acceptPt": [
-        "A Dede é brasileira."
+        "Esse aplicativo é meu projeto.",
+        "Este app é meu projeto.",
+        "Esse app é meu projeto.",
+        "Este aplicativo é o meu projeto."
       ]
     },
     {
-      "en": "My friend is from the United States.",
-      "pt": "Meu amigo é dos Estados Unidos.",
+      "en": "We use a database.",
+      "pt": "Nós usamos um banco de dados.",
       "acceptPt": [
-        "Minha amiga é dos Estados Unidos."
+        "Usamos um banco de dados."
       ]
     },
     {
-      "en": "Rio is a city.",
-      "pt": "Rio é uma cidade.",
+      "en": "I want to learn Python.",
+      "pt": "Eu quero aprender Python.",
       "acceptPt": [
-        "O Rio é uma cidade."
+        "Quero aprender Python."
       ]
     },
     {
-      "en": "Brazil is a big country.",
-      "pt": "O Brasil é um país grande.",
+      "en": "The website is fast.",
+      "pt": "O site é rápido.",
       "acceptPt": [
-        "Brasil é um país grande."
+        "O site está rápido."
       ]
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "I am ___ Brazil.",
-      "pt": "Eu sou do Brasil.",
-      "answer": "from",
+      "en": "I write ___ every day.",
+      "pt": "Eu escrevo código todo dia.",
+      "answer": "code",
       "options": [
-        "from",
-        "to",
-        "is"
+        "code",
+        "app",
+        "project"
       ]
     },
     {
       "type": "fill",
-      "en": "___ are you from?",
-      "pt": "De onde você é?",
-      "answer": "Where",
+      "en": "I want to ___ English.",
+      "pt": "Eu quero aprender inglês.",
+      "answer": "learn",
       "options": [
-        "Where",
-        "What",
-        "How"
+        "learn",
+        "code",
+        "website"
       ]
     }
   ]

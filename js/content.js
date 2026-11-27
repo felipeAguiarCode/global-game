@@ -108,3 +108,15 @@ export async function buildPracticeSession(state, { hasVoice }) {
     exercises: generateExercises({ pool, distractors: all, size: CONFIG.SIZES.practice, hasVoice, customLimit: 2, matchCount: 1 }),
   };
 }
+
+/**
+ * Vocabulário do Word Rush: palavras das lições concluídas + as duas
+ * primeiras (para dar para jogar desde o começo). Só itens curtos.
+ */
+export async function buildRushPool(state) {
+  const first = flat.filter((n) => n.type === 'lesson').slice(0, 2).map((n) => n.lesson);
+  const ids = [...new Set([...first, ...completedLessonIds(state)])];
+  const all = mergeLessons(await loadLessons(ids));
+  // só itens curtos, e sem termos iguais nos dois idiomas (commit, deploy…)
+  return all.words.filter((w) => w.en.split(' ').length <= 3 && w.pt.split(' ').length <= 3 && w.en.toLowerCase() !== w.pt.toLowerCase());
+}

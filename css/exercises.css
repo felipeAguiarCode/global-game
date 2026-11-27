@@ -569,12 +569,7 @@
   }
 
   .speech-bubble {
-    margin-bottom: 0;
-  }
-
-  .speech-bubble::before,
-  .speech-bubble::after {
-    display: none;
+    margin-bottom: 8px;
   }
 
   .answer-area {

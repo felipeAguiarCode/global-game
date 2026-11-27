@@ -1,126 +1,119 @@
 {
   "id": "u3-l2",
-  "title": "Irmãos",
+  "title": "Compartilhando a tela",
   "words": [
     {
-      "en": "brother",
-      "pt": "irmão",
-      "emoji": "🧒"
+      "en": "screen",
+      "pt": "tela",
+      "emoji": "🖥️"
     },
     {
-      "en": "sister",
-      "pt": "irmã",
-      "emoji": "👱‍♀️"
+      "en": "share",
+      "pt": "compartilhar",
+      "emoji": "📤"
     },
     {
-      "en": "twin",
-      "pt": "gêmeo",
-      "emoji": "👯",
+      "en": "slide",
+      "pt": "slide",
+      "emoji": "📊"
+    },
+    {
+      "en": "link",
+      "pt": "link",
+      "emoji": "🔗"
+    },
+    {
+      "en": "chat",
+      "pt": "chat",
+      "emoji": "💬",
       "acceptPt": [
-        "gêmea"
+        "bate-papo"
       ]
     },
     {
-      "en": "older",
-      "pt": "mais velho",
-      "emoji": "⬆️",
-      "acceptPt": [
-        "mais velha"
-      ]
+      "en": "minute",
+      "pt": "minuto",
+      "emoji": "⏱️"
     },
     {
-      "en": "younger",
-      "pt": "mais novo",
-      "emoji": "⬇️",
+      "en": "wait",
+      "pt": "esperar",
+      "emoji": "✋",
       "acceptPt": [
-        "mais nova"
-      ]
-    },
-    {
-      "en": "have",
-      "pt": "ter",
-      "emoji": "🤲",
-      "acceptPt": [
-        "tenho",
-        "tem"
-      ]
-    },
-    {
-      "en": "two",
-      "pt": "dois",
-      "emoji": "2️⃣",
-      "acceptPt": [
-        "duas"
+        "espera",
+        "espere"
       ]
     }
   ],
   "sentences": [
     {
-      "en": "I have a brother.",
-      "pt": "Eu tenho um irmão.",
+      "en": "Let me share my screen.",
+      "pt": "Deixa eu compartilhar minha tela.",
       "acceptPt": [
-        "Tenho um irmão."
+        "Vou compartilhar minha tela.",
+        "Deixe-me compartilhar minha tela.",
+        "Deixa eu compartilhar a minha tela."
       ]
     },
     {
-      "en": "She has two sisters.",
-      "pt": "Ela tem duas irmãs."
-    },
-    {
-      "en": "My sister is older.",
-      "pt": "Minha irmã é mais velha.",
+      "en": "Can you see my screen?",
+      "pt": "Você consegue ver minha tela?",
       "acceptPt": [
-        "A minha irmã é mais velha."
+        "Você vê minha tela?",
+        "Dá para ver minha tela?",
+        "Você consegue ver a minha tela?"
       ]
     },
     {
-      "en": "My brother is younger.",
-      "pt": "Meu irmão é mais novo.",
-      "acceptPt": [
-        "O meu irmão é mais novo."
-      ]
-    },
-    {
-      "en": "We are twins.",
-      "pt": "Nós somos gêmeos.",
+      "en": "I will send the link in the chat.",
+      "pt": "Eu vou mandar o link no chat.",
       "acceptEn": [
-        "We're twins."
+        "I'll send the link in the chat."
       ],
       "acceptPt": [
-        "Somos gêmeos.",
-        "Nós somos gêmeas.",
-        "Somos gêmeas."
+        "Vou mandar o link no chat.",
+        "Eu vou enviar o link no chat.",
+        "Vou enviar o link no chat."
       ]
     },
     {
-      "en": "Do you have a sister?",
-      "pt": "Você tem uma irmã?",
+      "en": "Wait a minute, please.",
+      "pt": "Espere um minuto, por favor.",
       "acceptPt": [
-        "Tem uma irmã?"
+        "Espera um minuto, por favor.",
+        "Aguarde um minuto, por favor."
       ]
+    },
+    {
+      "en": "Next slide, please.",
+      "pt": "Próximo slide, por favor."
+    },
+    {
+      "en": "Is the link working?",
+      "pt": "O link está funcionando?"
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "I ___ a brother.",
-      "pt": "Eu tenho um irmão.",
-      "answer": "have",
+      "en": "Let me ___ my screen.",
+      "pt": "Deixa eu compartilhar minha tela.",
+      "answer": "share",
       "options": [
-        "have",
-        "has",
-        "am"
+        "share",
+        "wait",
+        "chat"
       ]
     },
     {
       "type": "fill",
-      "en": "She ___ two sisters.",
-      "pt": "Ela tem duas irmãs.",
-      "answer": "has",
+      "en": "Next ___, please.",
+      "pt": "Próximo slide, por favor.",
+      "answer": "slide",
       "options": [
-        "has",
-        "have",
-        "is"
+        "slide",
+        "screen",
+        "chat"
       ]
     }
   ]

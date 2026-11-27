@@ -6,7 +6,7 @@ import { getCourse, getFlat } from '../content.js';
 import { nodeStatuses, isCourseComplete } from '../core/progress.js';
 import { openChest } from '../game.js';
 import { h, raw } from '../ui/dom.js';
-import { icons, chestBig } from '../ui/icons.js';
+import { icons } from '../ui/icons.js';
 import { dede } from '../ui/dede.js';
 import { openModal } from '../ui/modal.js';
 import { confetti } from '../ui/confetti.js';
@@ -150,7 +150,7 @@ export function renderLearn(root) {
     confetti({ count: 90 });
     openModal({
       title: 'Baú aberto!',
-      icon: h('div', { class: 'chest-open' }, raw(chestBig)),
+      mood: 'chest',
       body: h('div', null,
         h('div', { class: 'chest-amount' }, `+${amount}`, raw(icons.coin)),
         h('p', null, 'Use suas moedas na Loja para recarregar corações ou comprar streak freeze.'),

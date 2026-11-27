@@ -35,6 +35,14 @@ SHEETS = [
         ['hug-knees', 'meditate', 'plank', 'lie-dream', 'tie-shoe', 'proud'],
         ['dash', 'kneel-look', 'flex', 'lookout', 'ready', 'giggle'],
     ]),
+    ('assets/character/dede-3.png', [
+        ['magnify', 'binoculars', 'flashlight', 'key', 'measure', 'compass'],
+        ['origami', 'sew', 'cut-star', 'paint', 'pottery', 'tangle'],
+        ['icecream', 'lemon', 'soup', 'toast', 'noodles', 'orange-head'],
+        ['yoyo', 'juggle', 'paper-plane', 'spin-top', 'bubbles', 'snowglobe'],
+        ['harmonica', 'maracas', 'triangle', 'tambourine', 'sing', 'party-horn'],
+        ['water-plant', 'sweep', 'box', 'cable', 'padlock', 'gift'],
+    ]),
 ]
 
 

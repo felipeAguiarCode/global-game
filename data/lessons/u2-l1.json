@@ -1,153 +1,133 @@
 {
   "id": "u2-l1",
-  "title": "Eu sou, você é",
+  "title": "Ontem, hoje, amanhã",
   "words": [
     {
-      "en": "he",
-      "pt": "ele",
-      "emoji": "👨"
+      "en": "yesterday",
+      "pt": "ontem",
+      "emoji": "⏪"
     },
     {
-      "en": "she",
-      "pt": "ela",
-      "emoji": "👩"
+      "en": "today",
+      "pt": "hoje",
+      "emoji": "📅"
     },
     {
-      "en": "am",
-      "pt": "sou",
+      "en": "tomorrow",
+      "pt": "amanhã",
+      "emoji": "⏩"
+    },
+    {
+      "en": "task",
+      "pt": "tarefa",
+      "emoji": "📝"
+    },
+    {
+      "en": "finish",
+      "pt": "terminar",
+      "emoji": "🏁",
       "acceptPt": [
-        "estou"
+        "termino",
+        "terminei"
       ]
     },
     {
-      "en": "student",
-      "pt": "estudante",
-      "emoji": "🎒",
+      "en": "start",
+      "pt": "começar",
+      "emoji": "▶️",
       "acceptPt": [
-        "aluno",
-        "aluna"
+        "começo",
+        "comecei"
       ]
     },
     {
-      "en": "teacher",
-      "pt": "professor",
-      "emoji": "🧑‍🏫",
+      "en": "daily",
+      "pt": "daily",
+      "emoji": "🗓️",
       "acceptPt": [
-        "professora"
-      ]
-    },
-    {
-      "en": "happy",
-      "pt": "feliz",
-      "emoji": "😊"
-    },
-    {
-      "en": "tired",
-      "pt": "cansado",
-      "emoji": "😴",
-      "acceptPt": [
-        "cansada"
+        "reunião diária"
       ]
     }
   ],
   "sentences": [
     {
-      "en": "I am a student.",
-      "pt": "Eu sou estudante.",
+      "en": "Today I am working on the login page.",
+      "pt": "Hoje eu estou trabalhando na página de login.",
       "acceptEn": [
-        "I'm a student."
+        "Today I'm working on the login page."
       ],
       "acceptPt": [
-        "Sou estudante.",
-        "Eu sou um estudante.",
-        "Eu sou uma estudante.",
-        "Eu sou aluno.",
-        "Eu sou aluna."
+        "Hoje estou trabalhando na página de login."
       ]
     },
     {
-      "en": "You are a teacher.",
-      "pt": "Você é professor.",
-      "acceptEn": [
-        "You're a teacher."
-      ],
+      "en": "Yesterday I finished my task.",
+      "pt": "Ontem eu terminei minha tarefa.",
       "acceptPt": [
-        "Você é professora.",
-        "Você é um professor.",
-        "Você é uma professora."
+        "Ontem terminei minha tarefa.",
+        "Ontem eu terminei a minha tarefa."
       ]
     },
     {
-      "en": "He is happy.",
-      "pt": "Ele está feliz.",
-      "acceptEn": [
-        "He's happy."
-      ],
+      "en": "Tomorrow I start a new task.",
+      "pt": "Amanhã eu começo uma nova tarefa.",
       "acceptPt": [
-        "Ele é feliz."
+        "Amanhã começo uma nova tarefa.",
+        "Amanhã eu começo uma tarefa nova."
       ]
     },
     {
-      "en": "She is tired.",
-      "pt": "Ela está cansada.",
-      "acceptEn": [
-        "She's tired."
+      "en": "Good morning, everyone!",
+      "pt": "Bom dia, pessoal!",
+      "acceptPt": [
+        "Bom dia a todos!",
+        "Bom dia, galera!"
       ]
     },
     {
-      "en": "I am happy.",
-      "pt": "Eu estou feliz.",
+      "en": "Let's start the daily.",
+      "pt": "Vamos começar a daily.",
       "acceptEn": [
-        "I'm happy."
+        "Let us start the daily."
       ],
       "acceptPt": [
-        "Estou feliz.",
-        "Eu sou feliz."
+        "Vamos começar a reunião diária."
       ]
     },
     {
-      "en": "She is a teacher.",
-      "pt": "Ela é professora.",
-      "acceptEn": [
-        "She's a teacher."
-      ],
+      "en": "My task is almost done.",
+      "pt": "Minha tarefa está quase pronta.",
       "acceptPt": [
-        "Ela é uma professora."
+        "A minha tarefa está quase pronta.",
+        "Minha tarefa está quase terminada."
       ]
     }
   ],
   "custom": [
     {
-      "type": "fill",
-      "en": "He ___ happy.",
-      "pt": "Ele está feliz.",
-      "answer": "is",
+      "type": "sequence",
+      "items": [
+        "yesterday",
+        "today",
+        "___"
+      ],
+      "answer": "tomorrow",
       "options": [
-        "is",
-        "am",
-        "are"
-      ]
+        "tomorrow",
+        "task",
+        "start"
+      ],
+      "hint": "ontem → hoje → ?"
     },
     {
       "type": "fill",
-      "en": "I ___ a student.",
-      "pt": "Eu sou estudante.",
-      "answer": "am",
+      "en": "___ I finished the task.",
+      "pt": "Ontem eu terminei a tarefa.",
+      "answer": "Yesterday",
       "options": [
-        "am",
-        "is",
-        "are"
-      ]
-    },
-    {
-      "type": "fill",
-      "en": "You ___ tired.",
-      "pt": "Você está cansado.",
-      "answer": "are",
-      "options": [
-        "are",
-        "is",
-        "am"
+        "Yesterday",
+        "Tomorrow",
+        "Today"
       ]
     }
   ]

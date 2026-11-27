@@ -1,135 +1,128 @@
 {
   "id": "u2-l3",
-  "title": "Não sou...",
+  "title": "Status da tarefa",
   "words": [
     {
-      "en": "not",
-      "pt": "não",
-      "emoji": "🚫"
-    },
-    {
-      "en": "sad",
-      "pt": "triste",
-      "emoji": "😢"
-    },
-    {
-      "en": "hungry",
-      "pt": "com fome",
-      "emoji": "🍽️",
+      "en": "done",
+      "pt": "feito",
+      "emoji": "✔️",
       "acceptPt": [
-        "faminto",
-        "faminta"
+        "pronto",
+        "concluído"
       ]
     },
     {
-      "en": "cold",
-      "pt": "com frio",
-      "emoji": "🥶",
+      "en": "progress",
+      "pt": "progresso",
+      "emoji": "📈",
       "acceptPt": [
-        "frio"
+        "avanço"
       ]
     },
     {
-      "en": "hot",
-      "pt": "com calor",
-      "emoji": "🥵",
+      "en": "update",
+      "pt": "atualização",
+      "emoji": "🔄",
       "acceptPt": [
-        "calor",
-        "quente"
+        "novidade"
       ]
     },
     {
-      "en": "late",
-      "pt": "atrasado",
-      "emoji": "⏰",
-      "acceptPt": [
-        "atrasada"
-      ]
+      "en": "review",
+      "pt": "revisão",
+      "emoji": "🔍"
+    },
+    {
+      "en": "still",
+      "pt": "ainda",
+      "emoji": "⏳"
+    },
+    {
+      "en": "almost",
+      "pt": "quase",
+      "emoji": "🤏"
     }
   ],
   "sentences": [
     {
-      "en": "I am not tired.",
-      "pt": "Eu não estou cansado.",
+      "en": "I am still testing.",
+      "pt": "Eu ainda estou testando.",
       "acceptEn": [
-        "I'm not tired."
+        "I'm still testing."
       ],
       "acceptPt": [
-        "Não estou cansado.",
-        "Eu não estou cansada.",
-        "Não estou cansada."
+        "Ainda estou testando."
       ]
     },
     {
-      "en": "She is not sad.",
-      "pt": "Ela não está triste.",
-      "acceptEn": [
-        "She isn't sad.",
-        "She's not sad."
+      "en": "The task is done.",
+      "pt": "A tarefa está feita.",
+      "acceptPt": [
+        "A tarefa está pronta.",
+        "A tarefa está concluída."
       ]
     },
     {
-      "en": "We are not late.",
-      "pt": "Nós não estamos atrasados.",
+      "en": "Any updates?",
+      "pt": "Alguma novidade?",
+      "acceptPt": [
+        "Alguma atualização?",
+        "Tem novidades?"
+      ]
+    },
+    {
+      "en": "My code is in review.",
+      "pt": "Meu código está em revisão.",
+      "acceptPt": [
+        "O meu código está em revisão."
+      ]
+    },
+    {
+      "en": "I am almost done.",
+      "pt": "Eu estou quase terminando.",
       "acceptEn": [
-        "We aren't late.",
-        "We're not late."
+        "I'm almost done."
       ],
       "acceptPt": [
-        "Não estamos atrasados.",
-        "Nós não estamos atrasadas."
+        "Estou quase terminando.",
+        "Eu estou quase pronto.",
+        "Estou quase pronto.",
+        "Estou quase pronta."
       ]
     },
     {
-      "en": "He is hungry.",
-      "pt": "Ele está com fome.",
-      "acceptEn": [
-        "He's hungry."
-      ]
-    },
-    {
-      "en": "They are not cold.",
-      "pt": "Eles não estão com frio.",
-      "acceptEn": [
-        "They aren't cold.",
-        "They're not cold."
-      ],
+      "en": "Good progress today!",
+      "pt": "Bom progresso hoje!",
       "acceptPt": [
-        "Elas não estão com frio."
-      ]
-    },
-    {
-      "en": "I am hot.",
-      "pt": "Eu estou com calor.",
-      "acceptEn": [
-        "I'm hot."
-      ],
-      "acceptPt": [
-        "Estou com calor."
+        "Bons avanços hoje!"
       ]
     }
   ],
   "custom": [
     {
-      "type": "fill",
-      "en": "She is ___ tired.",
-      "pt": "Ela não está cansada.",
-      "answer": "not",
+      "type": "sequence",
+      "items": [
+        "to do",
+        "doing",
+        "___"
+      ],
+      "answer": "done",
       "options": [
-        "not",
-        "no",
-        "is"
-      ]
+        "done",
+        "review",
+        "coffee"
+      ],
+      "hint": "colunas do quadro kanban"
     },
     {
       "type": "fill",
-      "en": "I am ___.",
-      "pt": "Eu estou com fome.",
-      "answer": "hungry",
+      "en": "The task is ___.",
+      "pt": "A tarefa está feita.",
+      "answer": "done",
       "options": [
-        "hungry",
-        "late",
-        "cold"
+        "done",
+        "still",
+        "review"
       ]
     }
   ]

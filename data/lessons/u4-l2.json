@@ -1,125 +1,136 @@
 {
   "id": "u4-l2",
-  "title": "Bebidas",
+  "title": "Testes",
   "words": [
     {
-      "en": "water",
-      "pt": "água",
-      "emoji": "💧"
-    },
-    {
-      "en": "coffee",
-      "pt": "café",
-      "emoji": "☕"
-    },
-    {
-      "en": "milk",
-      "pt": "leite",
-      "emoji": "🥛"
-    },
-    {
-      "en": "juice",
-      "pt": "suco",
-      "emoji": "🧃"
-    },
-    {
-      "en": "tea",
-      "pt": "chá",
-      "emoji": "🍵"
-    },
-    {
-      "en": "drink",
-      "pt": "beber",
-      "emoji": "🥤",
+      "en": "test",
+      "pt": "teste",
+      "emoji": "🧪",
       "acceptPt": [
-        "bebo",
-        "bebe",
-        "tomar"
+        "testar"
       ]
     },
     {
-      "en": "want",
-      "pt": "querer",
-      "emoji": "🙏",
+      "en": "pass",
+      "pt": "passar",
+      "emoji": "✅",
       "acceptPt": [
-        "quero",
-        "quer"
+        "passa"
       ]
+    },
+    {
+      "en": "fail",
+      "pt": "falhar",
+      "emoji": "🔴",
+      "acceptPt": [
+        "falha"
+      ]
+    },
+    {
+      "en": "run",
+      "pt": "rodar",
+      "emoji": "🏃",
+      "acceptPt": [
+        "executar",
+        "roda"
+      ]
+    },
+    {
+      "en": "check",
+      "pt": "verificar",
+      "emoji": "🔍",
+      "acceptPt": [
+        "conferir",
+        "checar"
+      ]
+    },
+    {
+      "en": "result",
+      "pt": "resultado",
+      "emoji": "📊"
     }
   ],
   "sentences": [
     {
-      "en": "I drink water.",
-      "pt": "Eu bebo água.",
+      "en": "Run the tests, please.",
+      "pt": "Rode os testes, por favor.",
       "acceptPt": [
-        "Bebo água.",
-        "Eu tomo água.",
-        "Tomo água."
+        "Execute os testes, por favor.",
+        "Roda os testes, por favor.",
+        "Rodem os testes, por favor."
       ]
     },
     {
-      "en": "I want coffee, please.",
-      "pt": "Eu quero café, por favor.",
+      "en": "All tests pass.",
+      "pt": "Todos os testes passam.",
       "acceptPt": [
-        "Quero café, por favor.",
-        "Eu quero um café, por favor.",
-        "Quero um café, por favor."
+        "Todos os testes passaram.",
+        "Todos os testes estão passando."
       ]
     },
     {
-      "en": "She drinks milk.",
-      "pt": "Ela bebe leite.",
+      "en": "One test fails.",
+      "pt": "Um teste falha.",
       "acceptPt": [
-        "Ela toma leite."
+        "Um teste falhou.",
+        "Um teste está falhando."
       ]
     },
     {
-      "en": "Do you want juice?",
-      "pt": "Você quer suco?",
+      "en": "Can you check the result?",
+      "pt": "Você pode verificar o resultado?",
       "acceptPt": [
-        "Quer suco?",
-        "Você quer um suco?"
+        "Pode verificar o resultado?",
+        "Você pode conferir o resultado?",
+        "Você pode checar o resultado?"
       ]
     },
     {
-      "en": "We drink tea.",
-      "pt": "Nós bebemos chá.",
+      "en": "The test is green.",
+      "pt": "O teste está verde.",
       "acceptPt": [
-        "Bebemos chá.",
-        "Nós tomamos chá.",
-        "Tomamos chá."
+        "O teste passou."
       ]
     },
     {
-      "en": "The water is cold.",
-      "pt": "A água está fria.",
+      "en": "I am writing a new test.",
+      "pt": "Eu estou escrevendo um teste novo.",
+      "acceptEn": [
+        "I'm writing a new test."
+      ],
       "acceptPt": [
-        "A água é fria."
+        "Estou escrevendo um teste novo.",
+        "Eu estou escrevendo um novo teste.",
+        "Estou escrevendo um novo teste."
       ]
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "I want ___, please.",
-      "pt": "Eu quero café, por favor.",
-      "answer": "coffee",
+      "en": "All tests ___.",
+      "pt": "Todos os testes passam.",
+      "answer": "pass",
       "options": [
-        "coffee",
-        "milk",
-        "tea"
+        "pass",
+        "fail",
+        "run"
       ]
     },
     {
-      "type": "fill",
-      "en": "She ___ milk.",
-      "pt": "Ela bebe leite.",
-      "answer": "drinks",
+      "type": "sequence",
+      "items": [
+        "write",
+        "run",
+        "___"
+      ],
+      "answer": "pass",
       "options": [
-        "drinks",
-        "drink",
-        "is"
-      ]
+        "pass",
+        "lunch",
+        "camera"
+      ],
+      "hint": "escrever o teste → rodar → ?"
     }
   ]
 }

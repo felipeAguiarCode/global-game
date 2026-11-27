@@ -1,123 +1,129 @@
 {
   "id": "u3-l1",
-  "title": "Minha família",
+  "title": "Na call",
   "words": [
     {
-      "en": "family",
-      "pt": "família",
-      "emoji": "👨‍👩‍👧"
-    },
-    {
-      "en": "mother",
-      "pt": "mãe",
-      "emoji": "👩‍🍼",
-      "acceptEn": [
-        "mom"
-      ]
-    },
-    {
-      "en": "father",
-      "pt": "pai",
-      "emoji": "👨‍🦱",
-      "acceptEn": [
-        "dad"
-      ]
-    },
-    {
-      "en": "son",
-      "pt": "filho",
-      "emoji": "👦"
-    },
-    {
-      "en": "daughter",
-      "pt": "filha",
-      "emoji": "👧"
-    },
-    {
-      "en": "baby",
-      "pt": "bebê",
-      "emoji": "👶"
-    },
-    {
-      "en": "love",
-      "pt": "amor",
-      "emoji": "❤️",
+      "en": "call",
+      "pt": "chamada",
+      "emoji": "📞",
       "acceptPt": [
-        "amo",
-        "amar"
+        "ligação",
+        "call"
       ]
+    },
+    {
+      "en": "meeting",
+      "pt": "reunião",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "en": "camera",
+      "pt": "câmera",
+      "emoji": "📷"
+    },
+    {
+      "en": "microphone",
+      "pt": "microfone",
+      "emoji": "🎤",
+      "acceptEn": [
+        "mic"
+      ]
+    },
+    {
+      "en": "mute",
+      "pt": "mudo",
+      "emoji": "🔇"
+    },
+    {
+      "en": "hear",
+      "pt": "ouvir",
+      "emoji": "👂",
+      "acceptPt": [
+        "escutar"
+      ]
+    },
+    {
+      "en": "see",
+      "pt": "ver",
+      "emoji": "👀"
     }
   ],
   "sentences": [
     {
-      "en": "This is my family.",
-      "pt": "Esta é a minha família.",
+      "en": "Can you hear me?",
+      "pt": "Você consegue me ouvir?",
       "acceptPt": [
-        "Essa é a minha família.",
-        "Esta é minha família.",
-        "Essa é minha família."
+        "Você me ouve?",
+        "Dá para me ouvir?",
+        "Você pode me ouvir?"
       ]
     },
     {
-      "en": "My mother is a teacher.",
-      "pt": "Minha mãe é professora.",
+      "en": "You are on mute.",
+      "pt": "Você está no mudo.",
+      "acceptEn": [
+        "You're on mute."
+      ],
       "acceptPt": [
-        "A minha mãe é professora."
+        "Você está mudo.",
+        "Você está muda."
       ]
     },
     {
-      "en": "My father is happy.",
-      "pt": "Meu pai está feliz.",
+      "en": "I can see your screen.",
+      "pt": "Eu consigo ver sua tela.",
       "acceptPt": [
-        "O meu pai está feliz.",
-        "Meu pai é feliz."
+        "Consigo ver sua tela.",
+        "Eu vejo sua tela.",
+        "Vejo sua tela.",
+        "Eu consigo ver a sua tela."
       ]
     },
     {
-      "en": "I love my family.",
-      "pt": "Eu amo a minha família.",
+      "en": "My camera is off.",
+      "pt": "Minha câmera está desligada.",
       "acceptPt": [
-        "Eu amo minha família.",
-        "Amo minha família.",
-        "Amo a minha família."
+        "A minha câmera está desligada."
       ]
     },
     {
-      "en": "She is my daughter.",
-      "pt": "Ela é minha filha.",
+      "en": "Sorry, my microphone is bad.",
+      "pt": "Desculpe, meu microfone está ruim.",
       "acceptPt": [
-        "Ela é a minha filha."
+        "Desculpa, meu microfone está ruim.",
+        "Desculpe, o meu microfone está ruim."
       ]
     },
     {
-      "en": "The baby is tired.",
-      "pt": "O bebê está cansado.",
+      "en": "The meeting starts now.",
+      "pt": "A reunião começa agora.",
       "acceptPt": [
-        "O bebê está cansada."
+        "A reunião vai começar agora.",
+        "A reunião está começando agora."
       ]
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "This is my ___.",
-      "pt": "Esta é a minha mãe.",
-      "answer": "mother",
+      "en": "You are on ___.",
+      "pt": "Você está no mudo.",
+      "answer": "mute",
       "options": [
-        "mother",
-        "school",
-        "country"
+        "mute",
+        "camera",
+        "call"
       ]
     },
     {
       "type": "fill",
-      "en": "I ___ my family.",
-      "pt": "Eu amo a minha família.",
-      "answer": "love",
+      "en": "Can you ___ me?",
+      "pt": "Você consegue me ouvir?",
+      "answer": "hear",
       "options": [
-        "love",
-        "am",
-        "is"
+        "hear",
+        "see",
+        "mute"
       ]
     }
   ]

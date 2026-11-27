@@ -1,136 +1,137 @@
 {
   "id": "u5-l2",
-  "title": "Números 6 a 10",
+  "title": "Horários",
   "words": [
     {
-      "en": "six",
-      "pt": "seis",
-      "emoji": "6️⃣"
+      "en": "time",
+      "pt": "hora",
+      "emoji": "🕐",
+      "acceptPt": [
+        "horário"
+      ]
     },
     {
-      "en": "seven",
-      "pt": "sete",
-      "emoji": "7️⃣"
+      "en": "morning",
+      "pt": "manhã",
+      "emoji": "🌅"
     },
     {
-      "en": "eight",
-      "pt": "oito",
-      "emoji": "8️⃣"
+      "en": "afternoon",
+      "pt": "tarde",
+      "emoji": "🌇"
     },
     {
-      "en": "nine",
-      "pt": "nove",
-      "emoji": "9️⃣"
+      "en": "late",
+      "pt": "atrasado",
+      "emoji": "⏰",
+      "acceptPt": [
+        "atrasada"
+      ]
     },
     {
-      "en": "ten",
-      "pt": "dez",
-      "emoji": "🔟"
+      "en": "early",
+      "pt": "cedo",
+      "emoji": "🐓"
     },
     {
-      "en": "zero",
-      "pt": "zero",
-      "emoji": "0️⃣"
+      "en": "now",
+      "pt": "agora",
+      "emoji": "⌚"
+    },
+    {
+      "en": "free",
+      "pt": "livre",
+      "emoji": "🆓",
+      "acceptPt": [
+        "disponível"
+      ]
     }
   ],
   "sentences": [
     {
-      "en": "I am ten years old.",
-      "pt": "Eu tenho dez anos.",
+      "en": "The daily is at ten.",
+      "pt": "A daily é às dez.",
+      "acceptPt": [
+        "A reunião diária é às dez."
+      ]
+    },
+    {
+      "en": "What time is the meeting?",
+      "pt": "Que horas é a reunião?",
+      "acceptPt": [
+        "A reunião é que horas?",
+        "Qual é o horário da reunião?",
+        "Que horas vai ser a reunião?"
+      ]
+    },
+    {
+      "en": "Sorry, I am late.",
+      "pt": "Desculpe, estou atrasado.",
       "acceptEn": [
-        "I'm ten years old.",
-        "I am ten."
+        "Sorry, I'm late."
       ],
       "acceptPt": [
-        "Tenho dez anos."
+        "Desculpa, estou atrasado.",
+        "Desculpe, estou atrasada.",
+        "Desculpa, estou atrasada.",
+        "Desculpe, eu estou atrasado."
       ]
     },
     {
-      "en": "She has six cousins.",
-      "pt": "Ela tem seis primos.",
+      "en": "I start work early.",
+      "pt": "Eu começo a trabalhar cedo.",
       "acceptPt": [
-        "Ela tem seis primas."
+        "Começo a trabalhar cedo.",
+        "Eu começo cedo."
       ]
     },
     {
-      "en": "We have eight apples.",
-      "pt": "Nós temos oito maçãs.",
+      "en": "Can we talk in the afternoon?",
+      "pt": "Podemos conversar à tarde?",
       "acceptPt": [
-        "Temos oito maçãs."
+        "Nós podemos conversar à tarde?",
+        "A gente pode conversar à tarde?",
+        "Podemos falar à tarde?"
       ]
     },
     {
-      "en": "My number is nine.",
-      "pt": "Meu número é nove.",
-      "acceptPt": [
-        "O meu número é nove."
-      ]
-    },
-    {
-      "en": "Two plus two is four.",
-      "pt": "Dois mais dois é quatro.",
+      "en": "I am free now.",
+      "pt": "Eu estou livre agora.",
       "acceptEn": [
-        "Two plus two equals four.",
-        "Two and two is four.",
-        "Two and two are four."
+        "I'm free now."
       ],
       "acceptPt": [
-        "Dois mais dois são quatro.",
-        "Dois mais dois dá quatro."
+        "Estou livre agora.",
+        "Estou disponível agora."
       ]
-    },
-    {
-      "en": "The table is for seven.",
-      "pt": "A mesa é para sete."
     }
   ],
   "custom": [
     {
       "type": "sequence",
       "items": [
-        "two",
-        "four",
-        "six",
+        "morning",
+        "afternoon",
         "___"
       ],
-      "answer": "eight",
+      "answer": "night",
       "options": [
-        "eight",
-        "seven",
-        "ten"
+        "night",
+        "early",
+        "late"
       ],
-      "hint": "de 2 em 2"
+      "hint": "manhã → tarde → ?"
     },
     {
-      "type": "sequence",
-      "items": [
-        "six",
-        "seven",
-        "eight",
-        "___"
-      ],
-      "answer": "nine",
+      "type": "fill",
+      "en": "Sorry, I am ___.",
+      "pt": "Desculpe, estou atrasado.",
+      "answer": "late",
       "options": [
-        "nine",
-        "ten",
-        "five"
+        "late",
+        "early",
+        "free"
       ]
-    },
-    {
-      "type": "sequence",
-      "items": [
-        "ten",
-        "nine",
-        "eight",
-        "___"
-      ],
-      "answer": "seven",
-      "options": [
-        "seven",
-        "six",
-        "nine"
-      ],
-      "hint": "contagem regressiva"
     }
   ]
 }

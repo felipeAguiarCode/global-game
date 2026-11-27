@@ -1,114 +1,126 @@
 {
   "id": "u5-l4",
-  "title": "Coisas coloridas",
+  "title": "Prazos",
   "words": [
     {
-      "en": "car",
-      "pt": "carro",
-      "emoji": "🚗"
-    },
-    {
-      "en": "dog",
-      "pt": "cachorro",
-      "emoji": "🐶",
+      "en": "deadline",
+      "pt": "prazo",
+      "emoji": "📌",
       "acceptPt": [
-        "cão"
+        "data de entrega"
       ]
     },
     {
-      "en": "cat",
-      "pt": "gato",
-      "emoji": "🐱"
-    },
-    {
-      "en": "flower",
-      "pt": "flor",
-      "emoji": "🌻"
-    },
-    {
-      "en": "sky",
-      "pt": "céu",
-      "emoji": "🌌"
-    },
-    {
-      "en": "big",
-      "pt": "grande",
-      "emoji": "🐘"
-    },
-    {
-      "en": "small",
-      "pt": "pequeno",
-      "emoji": "🐭",
+      "en": "soon",
+      "pt": "logo",
+      "emoji": "🔜",
       "acceptPt": [
-        "pequena"
+        "em breve"
+      ]
+    },
+    {
+      "en": "delay",
+      "pt": "atraso",
+      "emoji": "🐌"
+    },
+    {
+      "en": "priority",
+      "pt": "prioridade",
+      "emoji": "🔥"
+    },
+    {
+      "en": "urgent",
+      "pt": "urgente",
+      "emoji": "🚨"
+    },
+    {
+      "en": "end",
+      "pt": "fim",
+      "emoji": "🏁",
+      "acceptPt": [
+        "final"
       ]
     }
   ],
   "sentences": [
     {
-      "en": "The sky is blue.",
-      "pt": "O céu é azul.",
+      "en": "The deadline is on Friday.",
+      "pt": "O prazo é na sexta.",
       "acceptPt": [
-        "O céu está azul."
+        "O prazo é na sexta-feira.",
+        "O prazo é sexta."
       ]
     },
     {
-      "en": "I have a black cat.",
-      "pt": "Eu tenho um gato preto.",
+      "en": "This bug is urgent.",
+      "pt": "Este bug é urgente.",
       "acceptPt": [
-        "Tenho um gato preto."
+        "Esse bug é urgente.",
+        "Este erro é urgente."
       ]
     },
     {
-      "en": "The dog is big.",
-      "pt": "O cachorro é grande.",
+      "en": "What is the priority?",
+      "pt": "Qual é a prioridade?",
+      "acceptEn": [
+        "What's the priority?"
+      ],
       "acceptPt": [
-        "O cão é grande."
+        "Qual a prioridade?"
       ]
     },
     {
-      "en": "My car is red.",
-      "pt": "Meu carro é vermelho.",
+      "en": "We have a small delay.",
+      "pt": "Nós temos um pequeno atraso.",
       "acceptPt": [
-        "O meu carro é vermelho."
+        "Temos um pequeno atraso.",
+        "Nós temos um atraso pequeno.",
+        "Temos um atraso pequeno."
       ]
     },
     {
-      "en": "She has a small house.",
-      "pt": "Ela tem uma casa pequena."
+      "en": "It will be ready soon.",
+      "pt": "Vai ficar pronto logo.",
+      "acceptEn": [
+        "It'll be ready soon."
+      ],
+      "acceptPt": [
+        "Vai estar pronto em breve.",
+        "Vai ficar pronto em breve.",
+        "Logo vai ficar pronto."
+      ]
     },
     {
-      "en": "The flowers are yellow.",
-      "pt": "As flores são amarelas."
+      "en": "End of the sprint!",
+      "pt": "Fim da sprint!",
+      "acceptPt": [
+        "Fim do sprint!",
+        "Final da sprint!"
+      ]
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "I have a ___ cat.",
-      "pt": "Eu tenho um gato preto.",
-      "answer": "black",
+      "en": "The ___ is on Friday.",
+      "pt": "O prazo é na sexta.",
+      "answer": "deadline",
       "options": [
-        "black",
-        "big",
-        "blue"
+        "deadline",
+        "priority",
+        "delay"
       ]
     },
     {
-      "type": "sequence",
-      "items": [
-        "one",
-        "three",
-        "five",
-        "___"
-      ],
-      "answer": "seven",
+      "type": "fill",
+      "en": "This bug is ___.",
+      "pt": "Este bug é urgente.",
+      "answer": "urgent",
       "options": [
-        "seven",
-        "six",
-        "eight"
-      ],
-      "hint": "números ímpares"
+        "urgent",
+        "soon",
+        "end"
+      ]
     }
   ]
 }

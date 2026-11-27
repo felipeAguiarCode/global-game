@@ -63,7 +63,7 @@ export function mountFill(root, ex, ctx) {
     blank.post ? h('span', { class: 'blank-post' }, blank.post) : null,
     after.text ? h('span', null, after.text) : null,
   );
-  root.append(sentence, ex.hint ? h('p', { class: 'hint' }, ex.hint) : null, choice.bank);
+  root.append(sentence, choice.bank);
   return {
     isReady: choice.isReady,
     getAnswer: choice.getAnswer,
@@ -79,7 +79,7 @@ export function mountSequence(root, ex, ctx) {
     if (i > 0) row.append(h('span', { class: 'seq-arrow', 'aria-hidden': 'true' }, '→'));
     row.append(item === null ? choice.slot : h('span', { class: 'seq-item' }, item));
   });
-  root.append(row, ex.hint ? h('p', { class: 'hint' }, ex.hint) : null, choice.bank);
+  root.append(row, choice.bank);
   return {
     isReady: choice.isReady,
     getAnswer: choice.getAnswer,

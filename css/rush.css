@@ -1,0 +1,542 @@
+/* ---------- Word Rush (mini-game) ---------- */
+.rush {
+  --green-zone: #2fbf71;
+  --yellow-zone: #e5e145;
+  --red-zone: #ff5a5f;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  height: 100dvh;
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.rush-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  padding: clamp(10px, 2dvh, 20px) 16px 8px;
+}
+
+.rush-brand {
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--accent);
+}
+
+.rush-hud {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px 18px;
+  font-weight: 800;
+}
+
+.rush-score {
+  margin-right: auto;
+  font-size: 18px;
+  color: var(--text-muted);
+}
+
+.rush-score strong {
+  font-size: 28px;
+  color: var(--accent);
+}
+
+.rush-combo {
+  color: var(--orange);
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.rush-left {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.rush-lives {
+  display: inline-flex;
+  gap: 2px;
+  font-size: 22px;
+  color: var(--locked);
+}
+
+.rush-lives .is-on {
+  color: var(--red);
+}
+
+/* ---------- menu ---------- */
+.rush-menu {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 2dvh, 18px);
+  width: min(100%, 860px);
+  min-height: 0;
+  margin: 0 auto;
+  padding: 8px 20px;
+  overflow-y: auto;
+}
+
+.rush-menu .speech .dede {
+  width: min(170px, 20dvh);
+  height: min(170px, 20dvh);
+}
+
+.rush-menu .speech-bubble {
+  font-size: clamp(16px, 2.4dvh, 21px);
+}
+
+.rush-h2 {
+  font-size: 18px;
+}
+
+.rush-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rush-chip {
+  padding: 4px 12px;
+  border: 2px solid var(--border);
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.rush-chip.is-green { border-color: var(--green-zone); color: var(--green-zone); }
+.rush-chip.is-yellow { border-color: var(--yellow-zone); color: var(--yellow-zone); }
+.rush-chip.is-red { border-color: var(--red-zone); color: var(--red-zone); }
+.rush-chip.is-miss { color: var(--text-muted); }
+
+.rush-levels {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.rush-level {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  text-align: left;
+}
+
+.rush-level-name {
+  font-size: 20px;
+}
+
+.rush-best {
+  color: var(--text-soft) !important;
+}
+
+/* barrinha com o tamanho de cada zona */
+.rush-zonebar {
+  display: flex;
+  height: 10px;
+  overflow: hidden;
+  border-radius: 99px;
+}
+
+.rush-zonebar i {
+  display: block;
+}
+
+.rush-zonebar .is-green { background: var(--green-zone); }
+.rush-zonebar .is-yellow { background: var(--yellow-zone); }
+.rush-zonebar .is-red { background: var(--red-zone); }
+
+.rush-dirs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.rush-dir {
+  padding: 12px;
+  border: 2px solid var(--border);
+  border-bottom-width: 4px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.rush-dir.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.rush-foot {
+  width: min(100%, 860px);
+  margin: 0 auto;
+  padding: clamp(8px, 1.6dvh, 16px) 16px calc(clamp(8px, 1.6dvh, 16px) + env(safe-area-inset-bottom));
+}
+
+.rush-foot .btn {
+  min-height: 54px;
+}
+
+/* ---------- jogo ---------- */
+.rush-stage {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 16px;
+  width: min(100%, 1100px);
+  min-height: 0;
+  margin: 0 auto;
+  padding: 4px 16px;
+}
+
+.rush-dede {
+  align-self: end;
+  padding-bottom: 10px;
+}
+
+.rush-dede .dede {
+  width: clamp(110px, 22dvh, 190px);
+  height: clamp(110px, 22dvh, 190px);
+}
+
+.rush-field-wrap {
+  position: relative;
+  min-height: 0;
+}
+
+.rush-field {
+  position: relative;
+  height: 100%;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.rush-field.is-shake {
+  animation: shake 0.35s;
+}
+
+.rush-zone {
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 2px dashed rgba(255, 255, 255, 0.12);
+}
+
+.rush-zone span {
+  position: absolute;
+  right: 10px;
+  top: 6px;
+  font-size: 20px;
+  font-weight: 900;
+  opacity: 0.9;
+}
+
+.rush-zone.is-green { background: linear-gradient(rgba(47, 191, 113, 0.16), rgba(47, 191, 113, 0.08)); color: var(--green-zone); }
+.rush-zone.is-yellow { background: linear-gradient(rgba(229, 225, 69, 0.14), rgba(229, 225, 69, 0.07)); color: var(--yellow-zone); }
+.rush-zone.is-red { background: linear-gradient(rgba(255, 90, 95, 0.12), rgba(255, 90, 95, 0.22)); color: var(--red-zone); border-bottom: 4px solid var(--red-zone); }
+
+.rush-lane-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* palavra caindo */
+.rush-word {
+  position: absolute;
+  top: 0;
+  z-index: 2;
+  max-width: calc(100% / 3 - 12px);
+  padding: 10px 16px;
+  border: 2px solid var(--border-strong);
+  border-bottom-width: 5px;
+  border-radius: 14px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: clamp(16px, 2.6dvh, 22px);
+  font-weight: 900;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transform: translate(-50%, 0);
+  will-change: transform;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.rush-word[data-zone='green'] { border-color: var(--green-zone); }
+.rush-word[data-zone='yellow'] { border-color: var(--yellow-zone); }
+.rush-word[data-zone='red'] { border-color: var(--red-zone); }
+
+.rush-word.is-target {
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 0 0 4px var(--accent-soft), 0 0 22px rgba(229, 225, 69, 0.5);
+}
+
+.rush-word.is-hit-green,
+.rush-word.is-hit-yellow,
+.rush-word.is-hit-red {
+  animation: rush-burst 0.45s ease-out forwards;
+}
+
+.rush-word.is-hit-green { background: var(--green-zone); color: var(--on-accent); }
+.rush-word.is-hit-yellow { background: var(--yellow-zone); color: var(--on-accent); }
+.rush-word.is-hit-red { background: var(--red-zone); color: var(--on-accent); }
+
+.rush-word.is-missed {
+  animation: rush-fallout 0.45s ease-in forwards;
+  border-color: var(--red-zone);
+}
+
+@keyframes rush-burst {
+  to { opacity: 0; filter: blur(2px); scale: 1.5; }
+}
+
+@keyframes rush-fallout {
+  to { opacity: 0; translate: 0 40px; rotate: 12deg; }
+}
+
+/* pontos subindo */
+.rush-pop {
+  position: absolute;
+  z-index: 3;
+  transform: translate(-50%, -20%);
+  font-size: 20px;
+  font-weight: 900;
+  white-space: nowrap;
+  pointer-events: none;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.5);
+  animation: rush-pop 0.9s ease-out forwards;
+}
+
+.rush-pop.is-green { color: var(--green-zone); }
+.rush-pop.is-yellow { color: var(--yellow-zone); }
+.rush-pop.is-red { color: var(--red-zone); }
+.rush-pop.is-miss { top: auto !important; bottom: 10px; color: var(--text); font-size: 16px; padding: 4px 10px; border-radius: 10px; background: rgba(255, 90, 95, 0.85); }
+
+@keyframes rush-pop {
+  0% { opacity: 0; translate: 0 10px; scale: 0.8; }
+  20% { opacity: 1; scale: 1.15; }
+  100% { opacity: 0; translate: 0 -50px; scale: 1; }
+}
+
+/* contagem 3-2-1 */
+.rush-countdown {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  font-size: clamp(64px, 14dvh, 140px);
+  font-weight: 900;
+  text-shadow: 0 6px 0 rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+.rush-countdown.is-pulse {
+  animation: pop-in 0.45s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+.rush-foot--play {
+  display: flex;
+  gap: 10px;
+  width: min(100%, 1100px);
+}
+
+.rush-input {
+  flex: 1;
+  font-size: clamp(18px, 2.6dvh, 22px);
+}
+
+.rush-input.is-wrong {
+  border-color: var(--red);
+  animation: shake 0.35s;
+}
+
+.rush-send {
+  flex: none;
+  min-width: 120px;
+}
+
+/* ---------- resultado ---------- */
+.rush--end .lesson-end {
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.rush-record {
+  color: var(--accent);
+  font-weight: 900;
+  font-size: 18px;
+}
+
+.rush-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.rush-stat {
+  display: grid;
+  gap: 2px;
+  padding: 12px 8px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.rush-stat strong {
+  font-size: 24px;
+  color: var(--accent);
+}
+
+.rush-stat span {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.rush-zone-summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.rush-foot--end {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr;
+  gap: 12px;
+}
+
+.rush-exit {
+  border: 2px solid var(--border);
+}
+
+@media (max-width: 560px) {
+  .rush-foot--end {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .rush-foot--end .rush-exit {
+    grid-column: 1 / -1;
+    order: 3;
+  }
+}
+
+/* ---------- cartão do mini-game na tela Praticar ---------- */
+.game-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border-color: var(--accent-line);
+  background: linear-gradient(135deg, rgba(229, 225, 69, 0.1), transparent 60%), var(--surface);
+}
+
+.game-card-dede .dede {
+  width: 110px;
+  height: 110px;
+}
+
+.game-card-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.game-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.game-card-title h2 {
+  font-size: 22px;
+}
+
+.game-card-body p {
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.game-card-chips {
+  justify-content: flex-start;
+  margin: 10px 0 0;
+}
+
+@media (max-width: 719px) {
+  .rush-levels {
+    grid-template-columns: 1fr;
+  }
+
+  .rush-level {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: 12px;
+  }
+
+  .rush-level .rush-zonebar,
+  .rush-level .rush-best {
+    grid-column: 1 / -1;
+  }
+
+  .rush-stage {
+    grid-template-columns: 1fr;
+    position: relative;
+  }
+
+  .rush-dede {
+    position: absolute;
+    right: 22px;
+    bottom: 8px;
+    z-index: 4;
+    padding: 0;
+    pointer-events: none;
+  }
+
+  .rush-dede .dede {
+    width: 84px;
+    height: 84px;
+  }
+
+  .rush-word {
+    padding: 8px 10px;
+  }
+
+  .rush-send {
+    min-width: 0;
+  }
+
+  .rush-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .game-card {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: left;
+  }
+
+  .game-card-dede {
+    align-self: center;
+  }
+}
+
+/* resultado: só conteúdo + rodapé (2 linhas) */
+.rush--end {
+  grid-template-rows: minmax(0, 1fr) auto;
+}

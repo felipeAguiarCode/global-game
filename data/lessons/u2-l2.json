@@ -1,142 +1,136 @@
 {
   "id": "u2-l2",
-  "title": "Nós e eles",
+  "title": "Bloqueios",
   "words": [
     {
-      "en": "we",
-      "pt": "nós",
-      "emoji": "👥"
-    },
-    {
-      "en": "they",
-      "pt": "eles",
-      "emoji": "👫",
+      "en": "blocker",
+      "pt": "bloqueio",
+      "emoji": "🚧",
       "acceptPt": [
-        "elas"
+        "impedimento"
       ]
     },
     {
-      "en": "friends",
-      "pt": "amigos",
-      "emoji": "🧑‍🤝‍🧑",
+      "en": "help",
+      "pt": "ajuda",
+      "emoji": "🆘",
       "acceptPt": [
-        "amigas"
+        "ajudar"
       ]
     },
     {
-      "en": "here",
-      "pt": "aqui",
-      "emoji": "⬇️"
+      "en": "problem",
+      "pt": "problema",
+      "emoji": "⚠️"
     },
     {
-      "en": "home",
-      "pt": "casa",
-      "emoji": "🏠",
+      "en": "stuck",
+      "pt": "travado",
+      "emoji": "🧱",
       "acceptPt": [
-        "lar"
+        "travada",
+        "preso",
+        "presa"
       ]
     },
     {
-      "en": "school",
-      "pt": "escola",
-      "emoji": "🏫"
+      "en": "question",
+      "pt": "pergunta",
+      "emoji": "❓",
+      "acceptPt": [
+        "dúvida"
+      ]
     },
     {
-      "en": "busy",
-      "pt": "ocupado",
-      "emoji": "📅",
+      "en": "ready",
+      "pt": "pronto",
+      "emoji": "✅",
       "acceptPt": [
-        "ocupada",
-        "ocupados",
-        "ocupadas"
+        "pronta"
       ]
     }
   ],
   "sentences": [
     {
-      "en": "We are friends.",
-      "pt": "Nós somos amigos.",
-      "acceptEn": [
-        "We're friends."
-      ],
+      "en": "I have no blockers.",
+      "pt": "Eu não tenho bloqueios.",
       "acceptPt": [
-        "Somos amigos.",
-        "Nós somos amigas.",
-        "Somos amigas."
+        "Não tenho bloqueios.",
+        "Eu não tenho impedimentos.",
+        "Não tenho impedimentos."
       ]
     },
     {
-      "en": "They are at school.",
-      "pt": "Eles estão na escola.",
+      "en": "I am stuck on this bug.",
+      "pt": "Eu estou travado neste bug.",
       "acceptEn": [
-        "They're at school."
+        "I'm stuck on this bug."
       ],
       "acceptPt": [
-        "Elas estão na escola.",
-        "Estão na escola."
+        "Estou travado neste bug.",
+        "Eu estou travada neste bug.",
+        "Estou travada neste bug.",
+        "Eu estou travado nesse bug.",
+        "Estou travado nesse bug."
       ]
     },
     {
-      "en": "We are at home.",
-      "pt": "Nós estamos em casa.",
-      "acceptEn": [
-        "We're at home."
-      ],
+      "en": "Can you help me?",
+      "pt": "Você pode me ajudar?",
       "acceptPt": [
-        "Estamos em casa."
+        "Pode me ajudar?",
+        "Você consegue me ajudar?"
       ]
     },
     {
-      "en": "They are busy.",
-      "pt": "Eles estão ocupados.",
-      "acceptEn": [
-        "They're busy."
-      ],
+      "en": "I have a question.",
+      "pt": "Eu tenho uma pergunta.",
       "acceptPt": [
-        "Elas estão ocupadas.",
-        "Estão ocupados."
+        "Tenho uma pergunta.",
+        "Eu tenho uma dúvida.",
+        "Tenho uma dúvida."
       ]
     },
     {
-      "en": "Dede and my friends are here.",
-      "pt": "A Dede e meus amigos estão aqui.",
+      "en": "It is not a big problem.",
+      "pt": "Não é um problema grande.",
+      "acceptEn": [
+        "It's not a big problem.",
+        "It isn't a big problem."
+      ],
       "acceptPt": [
-        "Dede e meus amigos estão aqui."
+        "Não é um grande problema."
       ]
     },
     {
-      "en": "We are happy here.",
-      "pt": "Nós estamos felizes aqui.",
-      "acceptEn": [
-        "We're happy here."
-      ],
+      "en": "The feature is ready.",
+      "pt": "A funcionalidade está pronta.",
       "acceptPt": [
-        "Estamos felizes aqui.",
-        "Nós somos felizes aqui."
+        "A feature está pronta."
       ]
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "We ___ friends.",
-      "pt": "Nós somos amigos.",
-      "answer": "are",
+      "en": "Can you ___ me?",
+      "pt": "Você pode me ajudar?",
+      "answer": "help",
       "options": [
-        "are",
-        "is",
-        "am"
+        "help",
+        "have",
+        "start"
       ]
     },
     {
       "type": "fill",
-      "en": "They are at ___.",
-      "pt": "Eles estão em casa.",
-      "answer": "home",
+      "en": "I have no ___.",
+      "pt": "Eu não tenho bloqueios.",
+      "answer": "blockers",
       "options": [
-        "home",
-        "here",
-        "busy"
+        "blockers",
+        "coffee",
+        "ready"
       ]
     }
   ]

@@ -1,131 +1,135 @@
 {
   "id": "u3-l3",
-  "title": "Avós e tios",
+  "title": "Opiniões e perguntas",
   "words": [
     {
-      "en": "grandmother",
-      "pt": "avó",
-      "emoji": "👵",
-      "acceptEn": [
-        "grandma"
-      ]
-    },
-    {
-      "en": "grandfather",
-      "pt": "avô",
-      "emoji": "👴",
-      "acceptEn": [
-        "grandpa"
-      ]
-    },
-    {
-      "en": "uncle",
-      "pt": "tio",
-      "emoji": "🧔"
-    },
-    {
-      "en": "aunt",
-      "pt": "tia",
-      "emoji": "👩‍🦰"
-    },
-    {
-      "en": "cousin",
-      "pt": "primo",
-      "emoji": "🧑",
+      "en": "agree",
+      "pt": "concordar",
+      "emoji": "🤝",
       "acceptPt": [
-        "prima"
+        "concordo"
       ]
     },
     {
-      "en": "husband",
-      "pt": "marido",
-      "emoji": "🤵",
+      "en": "idea",
+      "pt": "ideia",
+      "emoji": "💡"
+    },
+    {
+      "en": "think",
+      "pt": "achar",
+      "emoji": "🤔",
       "acceptPt": [
-        "esposo"
+        "acho",
+        "pensar"
       ]
     },
     {
-      "en": "wife",
-      "pt": "esposa",
-      "emoji": "👰",
+      "en": "question",
+      "pt": "pergunta",
+      "emoji": "❓",
       "acceptPt": [
-        "mulher"
+        "dúvida"
       ]
+    },
+    {
+      "en": "good",
+      "pt": "bom",
+      "emoji": "👍",
+      "acceptPt": [
+        "boa"
+      ]
+    },
+    {
+      "en": "sure",
+      "pt": "claro",
+      "emoji": "👌",
+      "acceptPt": [
+        "com certeza"
+      ]
+    },
+    {
+      "en": "repeat",
+      "pt": "repetir",
+      "emoji": "🔁"
     }
   ],
   "sentences": [
     {
-      "en": "My grandmother is happy.",
-      "pt": "Minha avó está feliz.",
+      "en": "I agree with you.",
+      "pt": "Eu concordo com você.",
       "acceptPt": [
-        "A minha avó está feliz.",
-        "Minha avó é feliz."
+        "Concordo com você."
       ]
     },
     {
-      "en": "My grandfather is old.",
-      "pt": "Meu avô é velho.",
+      "en": "That is a good idea.",
+      "pt": "Essa é uma boa ideia.",
+      "acceptEn": [
+        "That's a good idea."
+      ],
       "acceptPt": [
-        "O meu avô é velho.",
-        "Meu avô é idoso."
+        "É uma boa ideia.",
+        "Isso é uma boa ideia."
       ]
     },
     {
-      "en": "Dede is my cousin.",
-      "pt": "Dede é minha prima.",
+      "en": "I think it is a bug.",
+      "pt": "Eu acho que é um bug.",
+      "acceptEn": [
+        "I think it's a bug."
+      ],
       "acceptPt": [
-        "A Dede é minha prima.",
-        "Dede é a minha prima."
+        "Acho que é um bug.",
+        "Eu acho que é um erro."
       ]
     },
     {
-      "en": "My aunt and my uncle are here.",
-      "pt": "Minha tia e meu tio estão aqui.",
+      "en": "Can you repeat, please?",
+      "pt": "Você pode repetir, por favor?",
       "acceptPt": [
-        "A minha tia e o meu tio estão aqui."
+        "Pode repetir, por favor?",
+        "Você poderia repetir, por favor?"
       ]
     },
     {
-      "en": "Denize is my wife.",
-      "pt": "Denize é minha esposa.",
+      "en": "Any questions?",
+      "pt": "Alguma pergunta?",
       "acceptPt": [
-        "A Denize é minha esposa.",
-        "Denize é minha mulher."
+        "Alguma dúvida?",
+        "Perguntas?"
       ]
     },
     {
-      "en": "My grandparents are from Brazil.",
-      "pt": "Meus avós são do Brasil.",
+      "en": "Sure, no problem.",
+      "pt": "Claro, sem problema.",
       "acceptPt": [
-        "Os meus avós são do Brasil."
+        "Claro, sem problemas.",
+        "Com certeza, sem problema."
       ]
     }
   ],
   "custom": [
     {
-      "type": "sequence",
-      "items": [
-        "grandfather",
-        "father",
-        "___"
-      ],
-      "answer": "son",
+      "type": "fill",
+      "en": "I ___ with you.",
+      "pt": "Eu concordo com você.",
+      "answer": "agree",
       "options": [
-        "son",
-        "uncle",
-        "cousin"
-      ],
-      "hint": "avô → pai → ?"
+        "agree",
+        "think",
+        "repeat"
+      ]
     },
     {
       "type": "fill",
-      "en": "My ___ is my father's brother.",
-      "pt": "Meu tio é o irmão do meu pai.",
-      "answer": "uncle",
+      "en": "That is a good ___.",
+      "pt": "Essa é uma boa ideia.",
+      "answer": "idea",
       "options": [
-        "uncle",
-        "aunt",
-        "cousin"
+        "idea",
+        "sure",
+        "repeat"
       ]
     }
   ]

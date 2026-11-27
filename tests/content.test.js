@@ -75,3 +75,18 @@ test('revisão de cada unidade gera 15 exercícios válidos', () => {
     }
   }
 });
+
+test('termos iguais nos dois idiomas não viram pares nem múltipla escolha de palavra', () => {
+  const same = (a, b) => a.trim().toLowerCase() === b.trim().toLowerCase();
+  for (const l of Object.values(lessons)) {
+    const unitLessons = Object.values(lessons).filter((x) => x.id.split('-')[0] === l.id.split('-')[0]);
+    for (let seed = 0; seed < 25; seed++) {
+      const ex = generateExercises({ pool: l, distractors: mergeLessons(unitLessons), size: 10, rng: seededRng(`loan:${l.id}:${seed}`), hasVoice: true });
+      for (const e of ex) {
+        if (e.type === 'match') for (const p of e.pairs) assert.ok(!same(p.en, p.pt), `${l.id}: par ${p.en} ↔ ${p.pt}`);
+        if (e.type === 'mc' && typeof e.prompt === 'string') assert.ok(!e.options.some((o) => same(o, e.prompt)), `${l.id}: opção igual ao enunciado "${e.prompt}"`);
+        if (e.type === 'type' && e.answers) assert.ok(!same(e.prompt, e.answers[0]), `${l.id}: digitar "${e.prompt}"`);
+      }
+    }
+  }
+});

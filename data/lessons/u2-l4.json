@@ -1,125 +1,130 @@
 {
   "id": "u2-l4",
-  "title": "Perguntas",
+  "title": "Pausa pro café",
   "words": [
     {
-      "en": "who",
-      "pt": "quem",
-      "emoji": "❓"
-    },
-    {
-      "en": "ready",
-      "pt": "pronto",
-      "emoji": "✅",
+      "en": "break",
+      "pt": "pausa",
+      "emoji": "⏸️",
       "acceptPt": [
-        "pronta"
+        "intervalo"
       ]
     },
     {
-      "en": "new",
-      "pt": "novo",
-      "emoji": "✨",
+      "en": "lunch",
+      "pt": "almoço",
+      "emoji": "🍽️"
+    },
+    {
+      "en": "coffee",
+      "pt": "café",
+      "emoji": "☕"
+    },
+    {
+      "en": "water",
+      "pt": "água",
+      "emoji": "💧"
+    },
+    {
+      "en": "tired",
+      "pt": "cansado",
+      "emoji": "😴",
       "acceptPt": [
-        "nova"
+        "cansada"
       ]
     },
     {
-      "en": "old",
-      "pt": "velho",
-      "emoji": "🏚️",
-      "acceptPt": [
-        "velha",
-        "antigo",
-        "antiga"
-      ]
+      "en": "weekend",
+      "pt": "fim de semana",
+      "emoji": "🎉"
     },
     {
-      "en": "good",
-      "pt": "bom",
-      "emoji": "👌",
-      "acceptPt": [
-        "boa"
-      ]
-    },
-    {
-      "en": "right",
-      "pt": "certo",
-      "emoji": "✔️",
-      "acceptPt": [
-        "correto"
-      ]
+      "en": "back",
+      "pt": "de volta",
+      "emoji": "🔙"
     }
   ],
   "sentences": [
     {
-      "en": "Are you ready?",
-      "pt": "Você está pronto?",
-      "acceptPt": [
-        "Você está pronta?",
-        "Está pronto?",
-        "Está pronta?"
-      ]
-    },
-    {
-      "en": "Yes, I am.",
-      "pt": "Sim, eu estou.",
-      "acceptPt": [
-        "Sim, estou.",
-        "Sim, eu sou.",
-        "Sim, sou."
-      ]
-    },
-    {
-      "en": "Is she a teacher?",
-      "pt": "Ela é professora?",
-      "acceptPt": [
-        "Ela é uma professora?"
-      ]
-    },
-    {
-      "en": "No, she is not.",
-      "pt": "Não, ela não é.",
+      "en": "Let's take a break.",
+      "pt": "Vamos fazer uma pausa.",
       "acceptEn": [
-        "No, she isn't.",
-        "No, she's not."
+        "Let us take a break."
       ],
       "acceptPt": [
-        "Não, ela não está."
+        "Vamos dar uma pausa.",
+        "Vamos fazer um intervalo."
       ]
     },
     {
-      "en": "Who is he?",
-      "pt": "Quem é ele?",
+      "en": "I am going to lunch.",
+      "pt": "Eu vou almoçar.",
       "acceptEn": [
-        "Who's he?"
+        "I'm going to lunch."
+      ],
+      "acceptPt": [
+        "Vou almoçar.",
+        "Eu estou indo almoçar.",
+        "Estou indo almoçar."
       ]
     },
     {
-      "en": "Is the school new?",
-      "pt": "A escola é nova?"
+      "en": "I am back!",
+      "pt": "Voltei!",
+      "acceptEn": [
+        "I'm back!"
+      ],
+      "acceptPt": [
+        "Estou de volta!",
+        "Eu estou de volta!",
+        "Eu voltei!"
+      ]
+    },
+    {
+      "en": "How was your weekend?",
+      "pt": "Como foi seu fim de semana?",
+      "acceptPt": [
+        "Como foi o seu fim de semana?"
+      ]
+    },
+    {
+      "en": "I am a little tired today.",
+      "pt": "Eu estou um pouco cansado hoje.",
+      "acceptEn": [
+        "I'm a little tired today."
+      ],
+      "acceptPt": [
+        "Estou um pouco cansado hoje.",
+        "Eu estou um pouco cansada hoje.",
+        "Estou um pouco cansada hoje."
+      ]
+    },
+    {
+      "en": "Coffee time!",
+      "pt": "Hora do café!"
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "___ you ready?",
-      "pt": "Você está pronto?",
-      "answer": "Are",
+      "en": "Let's take a ___.",
+      "pt": "Vamos fazer uma pausa.",
+      "answer": "break",
       "options": [
-        "Are",
-        "Is",
-        "Am"
+        "break",
+        "lunch",
+        "water"
       ]
     },
     {
       "type": "fill",
-      "en": "___ is he?",
-      "pt": "Quem é ele?",
-      "answer": "Who",
+      "en": "I am ___!",
+      "pt": "Voltei!",
+      "answer": "back",
       "options": [
-        "Who",
-        "Where",
-        "How"
+        "back",
+        "break",
+        "lunch"
       ]
     }
   ]

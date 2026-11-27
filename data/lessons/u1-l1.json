@@ -1,6 +1,6 @@
 {
   "id": "u1-l1",
-  "title": "Olá!",
+  "title": "Hello, team!",
   "words": [
     {
       "en": "hello",
@@ -14,25 +14,37 @@
       ]
     },
     {
-      "en": "hi",
-      "pt": "oi",
-      "emoji": "🙋",
-      "acceptEn": [
-        "hello"
-      ],
+      "en": "team",
+      "pt": "time",
+      "emoji": "👥",
       "acceptPt": [
-        "olá"
+        "equipe"
       ]
     },
     {
-      "en": "bye",
-      "pt": "tchau",
-      "emoji": "🚪",
+      "en": "developer",
+      "pt": "desenvolvedor",
+      "emoji": "👩‍💻",
       "acceptEn": [
-        "goodbye"
+        "dev"
       ],
       "acceptPt": [
-        "adeus"
+        "desenvolvedora",
+        "dev"
+      ]
+    },
+    {
+      "en": "company",
+      "pt": "empresa",
+      "emoji": "🏢"
+    },
+    {
+      "en": "welcome",
+      "pt": "bem-vindo",
+      "emoji": "🤗",
+      "acceptPt": [
+        "bem-vinda",
+        "bem-vindos"
       ]
     },
     {
@@ -41,120 +53,103 @@
       "emoji": "☀️"
     },
     {
-      "en": "good night",
-      "pt": "boa noite",
-      "emoji": "🌙"
-    },
-    {
-      "en": "thank you",
-      "pt": "obrigado",
-      "emoji": "🙏",
-      "acceptEn": [
-        "thanks"
-      ],
+      "en": "new",
+      "pt": "novo",
+      "emoji": "✨",
       "acceptPt": [
-        "obrigada"
+        "nova"
       ]
-    },
-    {
-      "en": "yes",
-      "pt": "sim",
-      "emoji": "👍"
-    },
-    {
-      "en": "no",
-      "pt": "não",
-      "emoji": "👎"
     }
   ],
   "sentences": [
     {
-      "en": "Hello, Dede!",
-      "pt": "Olá, Dede!",
+      "en": "Hello, team!",
+      "pt": "Olá, time!",
       "acceptEn": [
-        "Hi, Dede!"
+        "Hi, team!"
       ],
       "acceptPt": [
-        "Oi, Dede!"
+        "Oi, time!",
+        "Olá, equipe!",
+        "Oi, equipe!"
+      ]
+    },
+    {
+      "en": "Good morning, Dede!",
+      "pt": "Bom dia, Dede!"
+    },
+    {
+      "en": "I am a developer.",
+      "pt": "Eu sou desenvolvedor.",
+      "acceptEn": [
+        "I'm a developer."
+      ],
+      "acceptPt": [
+        "Eu sou desenvolvedora.",
+        "Sou desenvolvedor.",
+        "Sou desenvolvedora.",
+        "Eu sou dev.",
+        "Sou dev."
+      ]
+    },
+    {
+      "en": "I am new on the team.",
+      "pt": "Eu sou novo no time.",
+      "acceptEn": [
+        "I'm new on the team.",
+        "I am new in the team."
+      ],
+      "acceptPt": [
+        "Sou novo no time.",
+        "Eu sou nova no time.",
+        "Sou nova no time.",
+        "Eu sou novo na equipe.",
+        "Eu sou nova na equipe."
+      ]
+    },
+    {
+      "en": "Welcome to the company!",
+      "pt": "Bem-vindo à empresa!",
+      "acceptPt": [
+        "Bem-vinda à empresa!",
+        "Bem-vindos à empresa!"
       ]
     },
     {
       "en": "Hi, I am Dede.",
       "pt": "Oi, eu sou a Dede.",
       "acceptEn": [
-        "Hello, I am Dede.",
-        "Hi, I'm Dede."
+        "Hi, I'm Dede.",
+        "Hello, I am Dede."
       ],
       "acceptPt": [
         "Olá, eu sou a Dede.",
-        "Oi, eu sou Dede.",
         "Oi, sou a Dede.",
-        "Olá, sou a Dede."
-      ]
-    },
-    {
-      "en": "Thank you, Dede!",
-      "pt": "Obrigado, Dede!",
-      "acceptEn": [
-        "Thanks, Dede!"
-      ],
-      "acceptPt": [
-        "Obrigada, Dede!"
-      ]
-    },
-    {
-      "en": "Good night, Dede.",
-      "pt": "Boa noite, Dede."
-    },
-    {
-      "en": "Bye, Dede!",
-      "pt": "Tchau, Dede!",
-      "acceptEn": [
-        "Goodbye, Dede!"
-      ]
-    },
-    {
-      "en": "Yes, thank you.",
-      "pt": "Sim, obrigado.",
-      "acceptEn": [
-        "Yes, thanks."
-      ],
-      "acceptPt": [
-        "Sim, obrigada."
-      ]
-    },
-    {
-      "en": "No, thank you.",
-      "pt": "Não, obrigado.",
-      "acceptEn": [
-        "No, thanks."
-      ],
-      "acceptPt": [
-        "Não, obrigada."
+        "Oi, eu sou Dede."
       ]
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "___, Dede! Good morning!",
-      "pt": "Olá, Dede! Bom dia!",
-      "answer": "Hello",
+      "en": "I am a ___.",
+      "pt": "Eu sou desenvolvedor.",
+      "answer": "developer",
       "options": [
-        "Hello",
-        "Bye",
-        "No"
+        "developer",
+        "team",
+        "company"
       ]
     },
     {
       "type": "fill",
-      "en": "Good ___, Dede!",
-      "pt": "Bom dia, Dede!",
-      "answer": "morning",
+      "en": "___ to the team!",
+      "pt": "Bem-vindo ao time!",
+      "answer": "Welcome",
       "options": [
-        "morning",
-        "night",
-        "bye"
+        "Welcome",
+        "Hello",
+        "New"
       ]
     }
   ]

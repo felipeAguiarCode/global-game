@@ -1,86 +1,111 @@
 {
   "id": "u5-l1",
-  "title": "Números 1 a 5",
+  "title": "Dias da semana",
   "words": [
     {
-      "en": "one",
-      "pt": "um",
-      "emoji": "1️⃣",
+      "en": "Monday",
+      "pt": "segunda-feira",
       "acceptPt": [
-        "uma"
+        "segunda"
       ]
     },
     {
-      "en": "two",
-      "pt": "dois",
-      "emoji": "2️⃣",
+      "en": "Tuesday",
+      "pt": "terça-feira",
       "acceptPt": [
-        "duas"
+        "terça"
       ]
     },
     {
-      "en": "three",
-      "pt": "três",
-      "emoji": "3️⃣"
+      "en": "Wednesday",
+      "pt": "quarta-feira",
+      "acceptPt": [
+        "quarta"
+      ]
     },
     {
-      "en": "four",
-      "pt": "quatro",
-      "emoji": "4️⃣"
+      "en": "Thursday",
+      "pt": "quinta-feira",
+      "acceptPt": [
+        "quinta"
+      ]
     },
     {
-      "en": "five",
-      "pt": "cinco",
-      "emoji": "5️⃣"
+      "en": "Friday",
+      "pt": "sexta-feira",
+      "emoji": "🎉",
+      "acceptPt": [
+        "sexta"
+      ]
     },
     {
-      "en": "number",
-      "pt": "número",
-      "emoji": "🔢"
+      "en": "sprint",
+      "pt": "sprint",
+      "emoji": "🏃‍♀️"
+    },
+    {
+      "en": "demo",
+      "pt": "demo",
+      "emoji": "🎬",
+      "acceptPt": [
+        "demonstração"
+      ]
     }
   ],
   "sentences": [
     {
-      "en": "I have two brothers.",
-      "pt": "Eu tenho dois irmãos.",
+      "en": "The sprint starts on Monday.",
+      "pt": "A sprint começa na segunda.",
       "acceptPt": [
-        "Tenho dois irmãos."
+        "A sprint começa na segunda-feira.",
+        "O sprint começa na segunda.",
+        "O sprint começa na segunda-feira."
       ]
     },
     {
-      "en": "Three coffees, please.",
-      "pt": "Três cafés, por favor."
-    },
-    {
-      "en": "She has four cousins.",
-      "pt": "Ela tem quatro primos.",
+      "en": "We have a meeting on Tuesday.",
+      "pt": "Nós temos uma reunião na terça.",
       "acceptPt": [
-        "Ela tem quatro primas."
+        "Temos uma reunião na terça.",
+        "Nós temos uma reunião na terça-feira.",
+        "Temos uma reunião na terça-feira."
       ]
     },
     {
-      "en": "One apple and five grapes.",
-      "pt": "Uma maçã e cinco uvas."
+      "en": "Is Wednesday good for you?",
+      "pt": "Quarta é bom para você?",
+      "acceptPt": [
+        "Quarta-feira é bom para você?",
+        "Quarta está bom para você?",
+        "Quarta funciona para você?"
+      ]
     },
     {
-      "en": "We are five.",
-      "pt": "Nós somos cinco.",
+      "en": "I am off on Friday.",
+      "pt": "Eu estou de folga na sexta.",
       "acceptEn": [
-        "We're five."
+        "I'm off on Friday."
       ],
       "acceptPt": [
-        "Somos cinco."
+        "Estou de folga na sexta.",
+        "Eu estou de folga na sexta-feira.",
+        "Estou de folga na sexta-feira."
       ]
     },
     {
-      "en": "What is your number?",
-      "pt": "Qual é o seu número?",
-      "acceptEn": [
-        "What's your number?"
-      ],
+      "en": "Thursday is demo day.",
+      "pt": "Quinta é dia de demo.",
       "acceptPt": [
-        "Qual o seu número?",
-        "Qual é seu número?"
+        "Quinta-feira é dia de demo.",
+        "Quinta é dia de demonstração."
+      ]
+    },
+    {
+      "en": "See you on Monday!",
+      "pt": "Até segunda!",
+      "acceptPt": [
+        "Até segunda-feira!",
+        "Te vejo na segunda!"
       ]
     }
   ],
@@ -88,33 +113,30 @@
     {
       "type": "sequence",
       "items": [
-        "one",
-        "two",
-        "three",
+        "Monday",
+        "Tuesday",
         "___"
       ],
-      "answer": "four",
+      "answer": "Wednesday",
       "options": [
-        "four",
-        "five",
-        "two"
+        "Wednesday",
+        "Friday",
+        "Thursday"
       ]
     },
     {
       "type": "sequence",
       "items": [
-        "five",
-        "four",
-        "three",
+        "Wednesday",
+        "Thursday",
         "___"
       ],
-      "answer": "two",
+      "answer": "Friday",
       "options": [
-        "two",
-        "one",
-        "five"
-      ],
-      "hint": "contagem regressiva"
+        "Friday",
+        "Monday",
+        "Tuesday"
+      ]
     }
   ]
 }

@@ -1,126 +1,135 @@
 {
   "id": "u4-l4",
-  "title": "No restaurante",
+  "title": "Deploy",
   "words": [
     {
-      "en": "menu",
-      "pt": "cardápio",
-      "emoji": "📋",
+      "en": "deploy",
+      "pt": "deploy",
+      "emoji": "🚀",
       "acceptPt": [
-        "menu"
+        "implantação",
+        "publicação"
       ]
     },
     {
-      "en": "table",
-      "pt": "mesa",
-      "emoji": "🪑"
+      "en": "production",
+      "pt": "produção",
+      "emoji": "🏭"
     },
     {
-      "en": "waiter",
-      "pt": "garçom",
-      "emoji": "🧑‍🍳",
+      "en": "server",
+      "pt": "servidor",
+      "emoji": "🗄️"
+    },
+    {
+      "en": "release",
+      "pt": "versão",
+      "emoji": "📦",
       "acceptPt": [
-        "garçonete"
+        "lançamento"
       ]
     },
     {
-      "en": "check",
-      "pt": "conta",
-      "emoji": "🧾",
-      "acceptEn": [
-        "bill"
+      "en": "fast",
+      "pt": "rápido",
+      "emoji": "⚡",
+      "acceptPt": [
+        "rápida"
       ]
     },
     {
-      "en": "chicken",
-      "pt": "frango",
-      "emoji": "🍗"
-    },
-    {
-      "en": "fish",
-      "pt": "peixe",
-      "emoji": "🐟"
-    },
-    {
-      "en": "salad",
-      "pt": "salada",
-      "emoji": "🥗"
-    },
-    {
-      "en": "delicious",
-      "pt": "delicioso",
-      "emoji": "🤤",
+      "en": "slow",
+      "pt": "lento",
+      "emoji": "🐢",
       "acceptPt": [
-        "deliciosa",
-        "gostoso",
-        "gostosa"
+        "lenta"
+      ]
+    },
+    {
+      "en": "online",
+      "pt": "no ar",
+      "emoji": "🛰️",
+      "acceptPt": [
+        "online"
       ]
     }
   ],
   "sentences": [
     {
-      "en": "The menu, please.",
-      "pt": "O cardápio, por favor."
-    },
-    {
-      "en": "A table for two, please.",
-      "pt": "Uma mesa para dois, por favor."
-    },
-    {
-      "en": "I want chicken and salad.",
-      "pt": "Eu quero frango e salada.",
+      "en": "We deploy on Friday.",
+      "pt": "Nós fazemos deploy na sexta.",
       "acceptPt": [
-        "Quero frango e salada."
+        "Fazemos deploy na sexta.",
+        "Nós fazemos o deploy na sexta-feira.",
+        "Fazemos o deploy na sexta."
       ]
     },
     {
-      "en": "The fish is delicious.",
-      "pt": "O peixe está delicioso.",
+      "en": "The server is slow.",
+      "pt": "O servidor está lento.",
       "acceptPt": [
-        "O peixe é delicioso.",
-        "O peixe está gostoso."
+        "O servidor é lento."
       ]
     },
     {
-      "en": "The check, please.",
-      "pt": "A conta, por favor.",
-      "acceptEn": [
-        "The bill, please."
+      "en": "The new release is online.",
+      "pt": "A nova versão está no ar.",
+      "acceptPt": [
+        "A nova versão está online.",
+        "O novo release está no ar."
       ]
     },
     {
-      "en": "We are hungry.",
-      "pt": "Nós estamos com fome.",
-      "acceptEn": [
-        "We're hungry."
-      ],
+      "en": "Is it in production?",
+      "pt": "Está em produção?",
       "acceptPt": [
-        "Estamos com fome."
+        "Isso está em produção?",
+        "Já está em produção?"
+      ]
+    },
+    {
+      "en": "The app is fast now.",
+      "pt": "O aplicativo está rápido agora.",
+      "acceptPt": [
+        "O app está rápido agora.",
+        "Agora o aplicativo está rápido."
+      ]
+    },
+    {
+      "en": "Deploy done!",
+      "pt": "Deploy feito!",
+      "acceptPt": [
+        "Deploy concluído!",
+        "Deploy pronto!"
       ]
     }
   ],
   "custom": [
     {
       "type": "fill",
-      "en": "A ___ for two, please.",
-      "pt": "Uma mesa para dois, por favor.",
-      "answer": "table",
+      "en": "The server is ___.",
+      "pt": "O servidor está lento.",
+      "answer": "slow",
       "options": [
-        "table",
-        "menu",
-        "fish"
+        "slow",
+        "fast",
+        "online"
       ]
     },
     {
-      "type": "fill",
-      "en": "The ___, please.",
-      "pt": "A conta, por favor.",
-      "answer": "check",
+      "type": "sequence",
+      "items": [
+        "code",
+        "test",
+        "___"
+      ],
+      "answer": "deploy",
       "options": [
-        "check",
-        "chicken",
-        "table"
-      ]
+        "deploy",
+        "lunch",
+        "mute"
+      ],
+      "hint": "o caminho até produção"
     }
   ]
 }

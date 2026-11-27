@@ -20,9 +20,11 @@ import { renderProfile } from './views/profile.js';
 import { renderOnboarding } from './views/onboarding.js';
 import { renderGallery } from './views/gallery.js';
 import { renderHome } from './views/home.js';
+import { renderRush } from './views/rush.js';
 
 const VIEWS = {
   home: renderHome,
+  rush: renderRush,
   gallery: renderGallery,
   learn: renderLearn,
   lesson: renderLesson,
@@ -90,6 +92,20 @@ function fatal(err) {
   ));
 }
 
+// splash do DIO Global: fica no mínimo SPLASH_MIN ms e some com fade
+const SPLASH_MIN = 3200;
+const bootStarted = performance.now();
+
+function hideSplash() {
+  const splash = document.getElementById('splash');
+  if (!splash) return;
+  const wait = Math.max(0, SPLASH_MIN - (performance.now() - bootStarted));
+  setTimeout(() => {
+    splash.classList.add('is-leaving');
+    setTimeout(() => splash.remove(), 600);
+  }, wait);
+}
+
 async function boot() {
   initStore();
   setMuted(getState()?.settings?.muted);
@@ -98,6 +114,7 @@ async function boot() {
     await loadCourse();
   } catch (err) {
     document.body.classList.add('is-full');
+    hideSplash();
     return fatal(err);
   }
   await initSpeech();
@@ -115,6 +132,7 @@ async function boot() {
   });
   window.addEventListener('hashchange', route);
   route();
+  hideSplash();
 }
 
 boot();

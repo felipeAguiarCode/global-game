@@ -1,119 +1,138 @@
 {
   "id": "u4-l3",
-  "title": "Refeições",
+  "title": "Git e pull requests",
   "words": [
     {
-      "en": "breakfast",
-      "pt": "café da manhã",
-      "emoji": "🥞"
-    },
-    {
-      "en": "lunch",
-      "pt": "almoço",
-      "emoji": "🍛"
-    },
-    {
-      "en": "dinner",
-      "pt": "jantar",
-      "emoji": "🍝",
+      "en": "branch",
+      "pt": "branch",
+      "emoji": "🌿",
       "acceptPt": [
-        "janta"
+        "ramo"
       ]
     },
     {
-      "en": "bread",
-      "pt": "pão",
-      "emoji": "🍞"
+      "en": "commit",
+      "pt": "commit",
+      "emoji": "📌"
     },
     {
-      "en": "rice",
-      "pt": "arroz",
-      "emoji": "🍚"
-    },
-    {
-      "en": "beans",
-      "pt": "feijão",
-      "emoji": "🫘"
-    },
-    {
-      "en": "egg",
-      "pt": "ovo",
-      "emoji": "🥚"
-    },
-    {
-      "en": "eat",
-      "pt": "comer",
-      "emoji": "😋",
+      "en": "push",
+      "pt": "enviar",
+      "emoji": "⬆️",
       "acceptPt": [
-        "como",
-        "come"
+        "fazer push"
       ]
+    },
+    {
+      "en": "pull request",
+      "pt": "pull request",
+      "emoji": "🔃",
+      "acceptEn": [
+        "PR"
+      ],
+      "acceptPt": [
+        "PR"
+      ]
+    },
+    {
+      "en": "merge",
+      "pt": "merge",
+      "emoji": "🔀",
+      "acceptPt": [
+        "mesclar"
+      ]
+    },
+    {
+      "en": "approve",
+      "pt": "aprovar",
+      "emoji": "👍",
+      "acceptPt": [
+        "aprovo"
+      ]
+    },
+    {
+      "en": "review",
+      "pt": "revisão",
+      "emoji": "🔍"
     }
   ],
   "sentences": [
     {
-      "en": "I eat rice and beans.",
-      "pt": "Eu como arroz e feijão.",
+      "en": "I created a new branch.",
+      "pt": "Eu criei uma branch nova.",
       "acceptPt": [
-        "Como arroz e feijão."
+        "Criei uma branch nova.",
+        "Eu criei uma nova branch.",
+        "Criei uma nova branch."
       ]
     },
     {
-      "en": "Breakfast is ready.",
-      "pt": "O café da manhã está pronto."
-    },
-    {
-      "en": "We eat bread for breakfast.",
-      "pt": "Nós comemos pão no café da manhã.",
+      "en": "Please review my pull request.",
+      "pt": "Por favor, revise meu pull request.",
       "acceptPt": [
-        "Comemos pão no café da manhã."
+        "Por favor, revise o meu pull request.",
+        "Por favor, revisa meu pull request.",
+        "Revise meu pull request, por favor."
       ]
     },
     {
-      "en": "Lunch is good.",
-      "pt": "O almoço está bom.",
+      "en": "I will push the code now.",
+      "pt": "Eu vou enviar o código agora.",
+      "acceptEn": [
+        "I'll push the code now."
+      ],
       "acceptPt": [
-        "O almoço é bom."
+        "Vou enviar o código agora.",
+        "Eu vou fazer push do código agora.",
+        "Vou fazer o push do código agora."
       ]
     },
     {
-      "en": "She eats an egg.",
-      "pt": "Ela come um ovo."
+      "en": "The pull request is approved.",
+      "pt": "O pull request está aprovado.",
+      "acceptPt": [
+        "O pull request foi aprovado.",
+        "O PR está aprovado."
+      ]
     },
     {
-      "en": "We eat dinner at home.",
-      "pt": "Nós jantamos em casa.",
+      "en": "Can I merge it?",
+      "pt": "Posso fazer o merge?",
       "acceptPt": [
-        "Jantamos em casa.",
-        "Nós comemos o jantar em casa."
+        "Eu posso fazer o merge?",
+        "Posso mesclar?"
       ]
+    },
+    {
+      "en": "Small commits are better.",
+      "pt": "Commits pequenos são melhores."
     }
   ],
   "custom": [
     {
       "type": "sequence",
       "items": [
-        "breakfast",
-        "lunch",
+        "commit",
+        "push",
         "___"
       ],
-      "answer": "dinner",
+      "answer": "pull request",
       "options": [
-        "dinner",
-        "bread",
-        "water"
+        "pull request",
+        "coffee",
+        "bye"
       ],
-      "hint": "refeições do dia: manhã → tarde → noite"
+      "hint": "o fluxo do Git"
     },
     {
       "type": "fill",
-      "en": "I eat rice and ___.",
-      "pt": "Eu como arroz e feijão.",
-      "answer": "beans",
+      "en": "Please ___ my pull request.",
+      "pt": "Por favor, revise meu pull request.",
+      "answer": "review",
       "options": [
-        "beans",
-        "milk",
-        "tea"
+        "review",
+        "push",
+        "merge"
       ]
     }
   ]

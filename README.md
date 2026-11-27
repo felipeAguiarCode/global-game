@@ -1,6 +1,6 @@
 # Global Adventures — inglês com a Teacher Dede
 
-Web app para brasileiros aprenderem inglês do zero (nível A1), no estilo dos apps de idiomas gamificados: caminho de lições, streak, quests, corações, moedas e vários tipos de exercício. A **Teacher Dede, do DIO Global**, acompanha você em cada passo, sempre animada.
+Web app de **English 4 Tech**: inglês A1 para o dia a dia de devs brasileiros (dailies, reuniões, código, bugs, deploys e prazos), no estilo dos apps de idiomas gamificados: caminho de lições, streak, quests, corações, moedas e vários tipos de exercício. A **Teacher Dede, do DIO Global**, acompanha você em cada passo, sempre animada.
 
 - **HTML, CSS e JavaScript puros**: sem framework, sem build, sem dependências.
 - **Sem backend**: o progresso fica no `localStorage` do navegador, com backup em arquivo `.json`.
@@ -10,20 +10,22 @@ Web app para brasileiros aprenderem inglês do zero (nível A1), no estilo dos a
 
 | | |
 |---|---|
-| **Learn path** | 1 seção A1 com 5 unidades (cumprimentos, verbo *to be*, família, comida, números e cores). Cada unidade tem 4 lições, 1 baú e 1 revisão. Desbloqueio linear. |
+| **Learn path** | 1 seção A1 com 5 unidades: Primeiro dia no time, Daily standup, Reuniões e calls, Código/bugs/deploy e Agenda e prazos. Cada unidade tem 4 lições, 1 baú e 1 revisão. Desbloqueio linear. |
 | **Exercícios** | Múltipla escolha (EN↔PT), montar frase com blocos, pares, completar a lacuna, digitar a resposta, sequência lógica, escuta (voz do navegador) e escolher o emoji. |
 | **Lição** | 10 exercícios. Errou, a questão volta no fim. Combo de acertos seguidos, sons e atalhos de teclado. A Dede reage a cada resposta. |
 | **Streak** | Sobe quando você bate a meta diária de XP (10/20/30/50). Streak freeze protege 1 dia perdido. |
 | **Corações** | 5 corações. Cada erro custa 1, e eles regeneram 1 a cada 15 min. Praticar devolve 1, e a Loja recarrega tudo. |
 | **Quests** | 3 diárias (fácil, média e difícil) que pagam moedas, mais um desafio mensal que dá medalha. |
 | **Praticar** | Revisa primeiro o que você errou. Não gasta corações. |
+| **Word Rush** | Mini-game: as palavras caem por 3 pistas, passando pelas zonas verde (×3), amarela (×2) e vermelha (×1). Você digita a tradução e aperta Enter, e quanto antes digitar, maior o multiplicador. Tem 3 dificuldades (velocidade e tamanho das zonas), 3 vidas, combo, recorde por dificuldade, e o XP entra na meta diária. |
 | **Perfil** | Recordes, gráfico de XP de 7 dias, calendário de streak, medalhas, meta, som, exportar, importar e resetar. |
 | **Home** | Dashboard com o streak em destaque, a Teacher Dede, a caixa para continuar o **English 4 Tech** e os exercícios feitos. O logo leva para cá. |
+| **Splash** | Símbolo do DIO Global animado com "a tool from DIO Global" na abertura do app. |
 | **Menu** | Recolhível no desktop (vira um menu hambúrguer), e o link **English 4 Tech** abre o curso da DIO em nova aba. |
 
 ## Teacher Dede
 
-As 72 poses vêm de dois spritesheets 6×6 com fundo magenta: `assets/character/dede.png` e `dede-2.png`. Elas são recortadas para `assets/character/sprites/*.webp` com fundo transparente. O recorte separa cada sprite por ilha de pixels, então braços que passam da célula não são cortados, e todas as poses usam o mesmo enquadramento para se misturarem nas animações quadro a quadro:
+As 108 poses vêm de três spritesheets 6×6 com fundo magenta: `assets/character/dede.png`, `dede-2.png` e `dede-3.png` (poses com objetos). Elas são recortadas para `assets/character/sprites/*.webp` com fundo transparente. O recorte separa cada sprite por ilha de pixels, então braços que passam da célula não são cortados, e todas as poses usam o mesmo enquadramento para se misturarem nas animações quadro a quadro:
 
 ```bash
 pip install pillow numpy
@@ -32,22 +34,22 @@ python tools/cut_sprites.py            # recorta de novo (opcional: caminho para
 
 Cada situação do app (boas-vindas, acerto, erro, combo, fim da lição, sem corações…) tem pose ou animação quadro a quadro, movimento, efeitos e entrada próprios, definidos em `SCENES` (`js/ui/dede.js`):
 
-- **Atividades:** todo tipo de exercício tem a Dede. Nos enunciados com balão ela fala; nos outros aparece como treinadora ao lado do título:
-  - emoji: olhando ao longe;
+- **Atividades:** todo exercício tem a Dede em cena, com um balão de fala: o enunciado, a dica ou um incentivo. Ela fica pensativa enquanto você responde e reage no mesmo lugar quando você verifica. Por tipo:
+  - emoji: binóculo e lupa;
   - lacuna: escrevendo e lendo;
   - sequência: pensando até ter a ideia;
-  - pares: jogando videogame;
-  - escuta: pedindo silêncio, com ondas de som.
+  - pares: videogame e malabares;
+  - escuta: pedindo silêncio e tocando gaita, com ondas de som.
 - **Unidades não iniciadas:** cada unidade bloqueada tem sua cena:
-  - to be: estudando;
-  - família: sonhando com corações;
-  - comida: tomando café;
-  - números: jogando.
+  - daily: café e anotações;
+  - reuniões: cantando no microfone;
+  - código: lupa e cabo embolado;
+  - prazos: trena e bússola.
 
 Os efeitos visuais ficam em `css/dede.css`:
 
-- **22 movimentos:** flutuar e virar como papel, balançar, pulinhos, quicar, pirueta, giro, andar, correr e rastejar virando nas pontas, tremer, coração batendo, deriva, esvoaçar, concordar, rebolado, cadeira de balanço, estrela no ar, dobrar papel, papel ao vento, flexão, surgir do chão e tomar um gole.
-- **25 efeitos:** faíscas, estrelas, corações, chuva, neve, `?`, `!`, lâmpada, notas, poeira, brasas, Zzz, confete, raios, brilho recortado, letras, folhas voando, vapor, código, suor, ✕, ✓, linhas de velocidade, ondas de som e pixels.
+- **24 movimentos:** flutuar e virar como papel, balançar, pulinhos, quicar, pirueta, giro, andar, correr e rastejar virando nas pontas, tremer, coração batendo, deriva, esvoaçar, concordar, rebolado, cadeira de balanço, estrela no ar, dobrar papel, papel ao vento, flexão, surgir do chão, tomar um gole, quique de ioiô e chacoalhar.
+- **26 efeitos:** faíscas, estrelas, corações, chuva, neve, `?`, `!`, lâmpada, notas, poeira, brasas, Zzz, confete, raios, brilho recortado, letras, folhas voando, vapor, código, suor, ✕, ✓, linhas de velocidade, ondas de som, pixels e bolhas de sabão.
 - **Entradas:** papel virando, cair do alto, livro pop-up e giro.
 
 A galeria em **`#/dede`** (Perfil → Animações da Teacher Dede) mostra todas as combinações.

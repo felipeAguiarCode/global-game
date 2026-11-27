@@ -1,125 +1,141 @@
 {
   "id": "u1-l2",
-  "title": "Como vai?",
+  "title": "Cargos no time",
   "words": [
     {
-      "en": "good afternoon",
-      "pt": "boa tarde",
-      "emoji": "🌤️"
+      "en": "designer",
+      "pt": "designer",
+      "emoji": "🎨"
     },
     {
-      "en": "good evening",
-      "pt": "boa noite",
-      "emoji": "🌆"
-    },
-    {
-      "en": "please",
-      "pt": "por favor",
-      "emoji": "🥺"
-    },
-    {
-      "en": "sorry",
-      "pt": "desculpe",
-      "emoji": "😅",
+      "en": "tester",
+      "pt": "testador",
+      "emoji": "🧪",
+      "acceptEn": [
+        "QA"
+      ],
       "acceptPt": [
-        "desculpa"
+        "testadora",
+        "QA"
       ]
     },
     {
-      "en": "welcome",
-      "pt": "bem-vindo",
-      "emoji": "🤗",
+      "en": "manager",
+      "pt": "gerente",
+      "emoji": "📋"
+    },
+    {
+      "en": "engineer",
+      "pt": "engenheiro",
+      "emoji": "🛠️",
       "acceptPt": [
-        "bem-vinda",
-        "bem-vindos"
+        "engenheira"
       ]
     },
     {
-      "en": "friend",
-      "pt": "amigo",
-      "emoji": "🤝",
+      "en": "intern",
+      "pt": "estagiário",
+      "emoji": "🎓",
       "acceptPt": [
-        "amiga"
+        "estagiária"
       ]
     },
     {
-      "en": "fine",
-      "pt": "bem",
-      "emoji": "🙂"
+      "en": "boss",
+      "pt": "chefe",
+      "emoji": "👔"
+    },
+    {
+      "en": "work",
+      "pt": "trabalhar",
+      "emoji": "💼",
+      "acceptPt": [
+        "trabalho"
+      ]
     }
   ],
   "sentences": [
     {
-      "en": "Good afternoon, Dede!",
-      "pt": "Boa tarde, Dede!"
-    },
-    {
-      "en": "How are you?",
-      "pt": "Como vai você?",
-      "acceptPt": [
-        "Como você está?",
-        "Tudo bem?",
-        "Como vai?"
-      ]
-    },
-    {
-      "en": "I am fine, thank you.",
-      "pt": "Eu estou bem, obrigado.",
+      "en": "She is a designer.",
+      "pt": "Ela é designer.",
       "acceptEn": [
-        "I'm fine, thank you.",
-        "I am fine, thanks."
+        "She's a designer."
       ],
       "acceptPt": [
-        "Estou bem, obrigado.",
-        "Eu estou bem, obrigada.",
-        "Estou bem, obrigada.",
-        "Eu vou bem, obrigado."
+        "Ela é uma designer."
       ]
     },
     {
-      "en": "Sorry, Dede!",
-      "pt": "Desculpe, Dede!",
+      "en": "He is my manager.",
+      "pt": "Ele é meu gerente.",
+      "acceptEn": [
+        "He's my manager."
+      ],
       "acceptPt": [
-        "Desculpa, Dede!"
+        "Ele é o meu gerente."
       ]
     },
     {
-      "en": "Welcome, my friend!",
-      "pt": "Bem-vindo, meu amigo!",
+      "en": "I am an intern.",
+      "pt": "Eu sou estagiário.",
+      "acceptEn": [
+        "I'm an intern."
+      ],
       "acceptPt": [
-        "Bem-vinda, minha amiga!"
+        "Eu sou estagiária.",
+        "Sou estagiário.",
+        "Sou estagiária."
       ]
     },
     {
-      "en": "A coffee, please.",
-      "pt": "Um café, por favor."
+      "en": "Dede is a software engineer.",
+      "pt": "Dede é engenheira de software.",
+      "acceptPt": [
+        "A Dede é engenheira de software."
+      ]
+    },
+    {
+      "en": "We work on the same team.",
+      "pt": "Nós trabalhamos no mesmo time.",
+      "acceptEn": [
+        "We work in the same team."
+      ],
+      "acceptPt": [
+        "Trabalhamos no mesmo time.",
+        "Nós trabalhamos na mesma equipe.",
+        "Trabalhamos na mesma equipe."
+      ]
+    },
+    {
+      "en": "What do you do?",
+      "pt": "O que você faz?",
+      "acceptPt": [
+        "Você faz o quê?",
+        "Qual é o seu trabalho?"
+      ]
     }
   ],
   "custom": [
     {
-      "type": "sequence",
-      "items": [
-        "good morning",
-        "good afternoon",
-        "___"
-      ],
-      "answer": "good evening",
+      "type": "fill",
+      "en": "She ___ a tester.",
+      "pt": "Ela é testadora.",
+      "answer": "is",
       "options": [
-        "good evening",
-        "goodbye",
-        "good friend"
-      ],
-      "hint": "manhã → tarde → noite"
+        "is",
+        "am",
+        "are"
+      ]
     },
     {
       "type": "fill",
-      "en": "How ___ you?",
-      "pt": "Como vai você?",
-      "answer": "are",
+      "en": "I work as an ___.",
+      "pt": "Eu trabalho como engenheiro.",
+      "answer": "engineer",
       "options": [
-        "are",
-        "is",
-        "am"
+        "engineer",
+        "manager",
+        "designer"
       ]
     }
   ]

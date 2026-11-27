@@ -286,3 +286,53 @@
   width: 36px;
   height: 36px;
 }
+
+/* ---------- módulos: Dede no banner e nas janelinhas ---------- */
+.unit-side {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.unit-dede .dede {
+  width: 84px;
+  height: 84px;
+  margin: -18px -6px -16px 0;
+}
+
+.unit-dede .dede-img {
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.35));
+}
+
+.unit-dede .dede-glow {
+  display: none;
+}
+
+.node-pop-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.node-pop-head p {
+  margin-bottom: 0;
+}
+
+.node-pop-dede .dede {
+  width: 76px;
+  height: 76px;
+}
+
+.node-pop-dede .dede-img {
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.35));
+}
+
+@media (max-width: 719px) {
+  .unit-dede .dede {
+    width: 66px;
+    height: 66px;
+    margin: -12px -4px -12px 0;
+  }
+}

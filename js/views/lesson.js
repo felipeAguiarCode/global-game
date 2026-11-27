@@ -15,6 +15,7 @@ import { speak, hasVoice, stopSpeaking } from '../ui/speech.js';
 import { confetti } from '../ui/confetti.js';
 import { navigate } from '../router.js';
 import { weekStrip } from './chrome.js';
+import { maybePromo } from '../ui/promo.js';
 
 // Toda atividade tem a Teacher Dede em cena: personagem + balão de fala.
 // mc, wordbank e type já trazem o enunciado no balão; os demais ganham a dica
@@ -432,8 +433,14 @@ function startSession(root, data, { mode, exitTo, usesHearts, setPrimary, isAliv
         ),
         extras.length ? h('div', { class: 'end-extras' }, extras) : null,
       ),
-      () => (result.streakIncreased ? renderStreak(result) : navigate(exitTo)),
+      () => (result.streakIncreased ? renderStreak(result) : leave(result)),
     );
+  }
+
+  // sai da tela final e, de tempos em tempos, convida para o English 4 Tech
+  function leave(result, trigger = mode) {
+    navigate(exitTo);
+    maybePromo(trigger, { streak: result.streak });
   }
 
   function renderStreak(result) {
@@ -446,7 +453,7 @@ function startSession(root, data, { mode, exitTo, usesHearts, setPrimary, isAliv
         h('p', { class: 'muted', style: { fontWeight: 700 } }, result.streak === 1 ? 'Você bateu sua meta de hoje. Volte amanhã para aumentar o streak!' : 'Meta do dia batida. Continue assim!'),
         weekStrip(getState()),
       ),
-      () => navigate(exitTo),
+      () => leave(result, 'streak'),
     );
   }
 

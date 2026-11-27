@@ -2,7 +2,7 @@
 // Digite a tradução e aperte Enter; quanto antes, maior o multiplicador.
 
 import { getState } from '../store.js';
-import { buildRushPool } from '../content.js';
+import { buildRushPool, loadRushPack } from '../content.js';
 import { shuffle } from '../core/rng.js';
 import {
   RUSH_LEVELS, RUSH_ZONES, RUSH_LIVES, RUSH_LANES, RUSH_MIN_FALL,
@@ -16,14 +16,15 @@ import { sfx } from '../ui/sfx.js';
 import { confetti } from '../ui/confetti.js';
 import { confirmModal, isModalOpen } from '../ui/modal.js';
 import { navigate } from '../router.js';
+import { maybePromo } from '../ui/promo.js';
 
 const PREFS_KEY = 'ga:rush';
 
 function readPrefs() {
   try {
-    return { level: 'easy', dir: 'en-pt', ...JSON.parse(localStorage.getItem(PREFS_KEY) ?? '{}') };
+    return { level: 'easy', dir: 'en-pt', theme: 'all', ...JSON.parse(localStorage.getItem(PREFS_KEY) ?? '{}') };
   } catch {
-    return { level: 'easy', dir: 'en-pt' };
+    return { level: 'easy', dir: 'en-pt', theme: 'all' };
   }
 }
 
@@ -44,7 +45,7 @@ function zoneBar(zones) {
 export function renderRush(root) {
   let teardown = null;
   const prefs = readPrefs();
-  preloadPoses(['rushMenu', 'rushIdle', 'rushGreen', 'rushYellow', 'rushRed', 'rushMiss', 'rushWin', 'rushLose']);
+  preloadPoses(['rushMenu', 'rushIdle', 'rushGreen', 'rushYellow', 'rushRed', 'rushMiss', 'rushTypo', 'rushCombo', 'rushDanger', 'rushWin', 'rushLose']);
 
   const close = () => navigate('/practice');
 
@@ -70,6 +71,18 @@ export function renderRush(root) {
       h('button', { class: `rush-dir${prefs.dir === id ? ' is-selected' : ''}`, 'aria-pressed': String(prefs.dir === id), onClick: () => { prefs.dir = id; savePrefs(prefs); sfx('tap'); paintDirs(); } }, label)));
     paintDirs();
 
+    // temas do pacote de palavras (escritório, código, reuniões, carreira)
+    const themes = h('div', { class: 'rush-dirs rush-themes', role: 'group', 'aria-label': 'Tema das palavras' });
+    let themeList = [['all', 'Tudo']];
+    const paintThemes = () => themes.replaceChildren(...themeList.map(([id, label]) =>
+      h('button', { class: `rush-dir${prefs.theme === id ? ' is-selected' : ''}`, 'aria-pressed': String(prefs.theme === id), onClick: () => { prefs.theme = id; savePrefs(prefs); sfx('tap'); paintThemes(); } }, label)));
+    paintThemes();
+    loadRushPack().then((pack) => {
+      themeList = [['all', 'Tudo'], ...Object.entries(pack.categories ?? {})];
+      if (!themeList.some(([id]) => id === prefs.theme)) prefs.theme = 'all';
+      paintThemes();
+    }).catch(() => { /* sem pacote: só "Tudo" */ });
+
     root.replaceChildren(h('div', { class: 'rush rush--menu' },
       h('header', { class: 'rush-top' }, h('button', { class: 'icon-btn', 'aria-label': 'Voltar', onClick: close }, raw(icons.close)), h('span', { class: 'rush-brand' }, 'Word Rush')),
       h('main', { class: 'rush-menu' },
@@ -81,6 +94,8 @@ export function renderRush(root) {
         ),
         h('h2', { class: 'rush-h2' }, 'Dificuldade'),
         levels,
+        h('h2', { class: 'rush-h2' }, 'Tema'),
+        themes,
         h('h2', { class: 'rush-h2' }, 'Direção'),
         dirs,
       ),
@@ -91,7 +106,7 @@ export function renderRush(root) {
   async function start() {
     teardown?.();
     root.replaceChildren(h('div', { class: 'rush' }, h('div', { class: 'lesson-loading' }, dede('loading'), h('p', null, 'Separando as palavras…'))));
-    const pool = await buildRushPool(getState());
+    const pool = await buildRushPool(getState(), prefs.theme);
     if (!pool.length) return menu();
     teardown = play(pool, RUSH_LEVELS[prefs.level], prefs);
   }
@@ -197,7 +212,8 @@ export function renderRush(root) {
       popup(w, `+${pts} ${RUSH_ZONES[zone].label}`, `is-${RUSH_ZONES[zone].id}`);
       removeWord(w, `is-hit-${RUSH_ZONES[zone].id}`);
       sfx(zone === 0 ? 'coin' : 'correct');
-      react(['rushGreen', 'rushYellow', 'rushRed'][zone]);
+      if (G.combo % 5 === 0) react('rushCombo', true);
+      else react(['rushGreen', 'rushYellow', 'rushRed'][zone]);
       renderHud();
     }
 
@@ -208,7 +224,7 @@ export function renderRush(root) {
       popup(w, `${w.prompt} = ${w.answers[0]}`, 'is-miss');
       removeWord(w, 'is-missed');
       sfx('wrong');
-      react('rushMiss', true);
+      react(G.lives === 1 ? 'rushDanger' : 'rushMiss', true);
       field.classList.remove('is-shake');
       void field.offsetWidth;
       field.classList.add('is-shake');
@@ -230,6 +246,7 @@ export function renderRush(root) {
       input.classList.remove('is-wrong');
       void input.offsetWidth;
       input.classList.add('is-wrong');
+      react('rushTypo');
       renderHud();
     }
 
@@ -310,6 +327,10 @@ export function renderRush(root) {
         ),
       ));
       root.querySelector('.rush-foot .btn:last-child')?.focus();
+      // convite para o English 4 Tech (só se a pessoa ainda estiver no resultado)
+      setTimeout(() => {
+        if (root.querySelector('.rush--end')) maybePromo('rush', { record: isRecord, delay: 0 });
+      }, 1800);
     }
 
     async function quit() {

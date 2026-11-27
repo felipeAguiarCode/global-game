@@ -207,6 +207,17 @@
 .dede--shimmy .dede-body { animation: dede-shimmy 0.42s ease-in-out infinite var(--delay); }
 .dede--shimmy .dede-turn { animation: dede-turn 6s ease-in-out infinite; }
 
+/* digitando rápido (tremidinha curta, no ritmo das teclas) */
+.dede--typing .dede-body { animation: dede-typing 0.28s steps(2, end) infinite var(--delay); }
+.dede--typing .dede-turn { animation: dede-turn 12s ease-in-out infinite; }
+
+/* decolagem: sobe como foguete e pousa devagar (deploy) */
+.dede--launch .dede-body { animation: dede-launch 2.4s cubic-bezier(0.3, 0, 0.3, 1) infinite var(--delay); }
+.dede--launch .dede-shadow { animation: dede-shadow-launch 2.4s cubic-bezier(0.3, 0, 0.3, 1) infinite var(--delay); }
+
+/* pânico: chacoalhão rápido + respira (conflito, incêndio em produção) */
+.dede--panic .dede-body { animation: dede-panic 1.6s ease-in-out infinite var(--delay); }
+
 /* ==========================================================================
    Entradas
    ========================================================================== */
@@ -583,6 +594,44 @@
   animation-delay: calc(var(--i) * -0.5s);
 }
 
+/* código binário caindo (estilo terminal) */
+.dede-fx--binary i {
+  top: -8%;
+  left: calc(4% + var(--i) * 12%);
+  color: #6ee7a0;
+  font: 800 9cqw ui-monospace, Consolas, monospace;
+  text-shadow: 0 0 2cqw rgba(110, 231, 160, 0.8);
+  opacity: 0;
+  animation: fx-binary 2.2s linear infinite;
+  animation-delay: calc(var(--r) * -2.2s);
+}
+
+/* engrenagens girando */
+.dede-fx--gears i {
+  color: var(--text-muted);
+  font-size: 18cqw;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.4);
+  animation: fx-gear 3s linear infinite;
+}
+.dede-fx--gears i:nth-child(1) { top: -4%; left: 70%; }
+.dede-fx--gears i:nth-child(2) { top: 10%; left: 86%; font-size: 12cqw; animation-direction: reverse; color: var(--accent); }
+.dede-fx--gears i:nth-child(3) { top: 6%; left: 2%; font-size: 14cqw; }
+
+/* fogo (incêndio em produção / foguete) */
+.dede-fx--fire i {
+  bottom: 2%;
+  left: calc(26% + var(--i) * 12%);
+  width: 9cqw;
+  height: 14cqw;
+  border-radius: 50% 50% 35% 35% / 60% 60% 40% 40%;
+  background: radial-gradient(circle at 50% 70%, #fff3b0 0 18%, #ffb347 35%, #ff5a1f 70%, transparent 72%);
+  filter: blur(0.3cqw) drop-shadow(0 0 2cqw rgba(255, 120, 30, 0.8));
+  opacity: 0;
+  transform-origin: 50% 100%;
+  animation: fx-fire 0.9s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -0.18s);
+}
+
 /* raios girando atrás (poder de estrela) */
 .dede-fx--rays {
   inset: -28%;
@@ -921,6 +970,49 @@
   15% { opacity: 1; }
   80% { opacity: 0.9; }
   100% { opacity: 0; transform: translate(calc((var(--r) - 0.5) * 24cqw), -70cqh) scale(1.15); }
+}
+
+@keyframes dede-typing {
+  0% { transform: translateY(0) rotate(-0.8deg); }
+  100% { transform: translateY(-1.2%) rotate(0.8deg); }
+}
+
+@keyframes dede-launch {
+  0%, 100% { transform: translateY(0) scale(1.05, 0.95); }
+  12% { transform: translateY(0) scale(0.95, 1.06); }
+  45% { transform: translateY(-26%) scale(0.97, 1.03); }
+  70% { transform: translateY(-14%) scale(1); }
+  90% { transform: translateY(0) scale(1.04, 0.96); }
+}
+
+@keyframes dede-shadow-launch {
+  0%, 12%, 90%, 100% { transform: scaleX(1); opacity: 0.55; }
+  45% { transform: scaleX(0.45); opacity: 0.15; }
+}
+
+@keyframes dede-panic {
+  0%, 30%, 100% { transform: translate(0, 0) rotate(0) scale(1); }
+  4% { transform: translate(-4%, -2%) rotate(-4deg) scale(1.03); }
+  8% { transform: translate(4%, 0) rotate(4deg); }
+  12% { transform: translate(-3%, -2%) rotate(-3deg); }
+  16% { transform: translate(3%, 0) rotate(3deg); }
+  20% { transform: translate(-2%, -1%) rotate(-2deg); }
+  60% { transform: translateY(-3%) scale(1.02); }
+}
+
+@keyframes fx-binary {
+  0% { opacity: 0; transform: translateY(0); }
+  15% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(110cqh); }
+}
+
+@keyframes fx-gear {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fx-fire {
+  0%, 100% { opacity: 0.85; transform: scale(0.9, 0.95) translateY(0); }
+  50% { opacity: 1; transform: scale(1.1, 1.25) translateY(-6%); }
 }
 
 @keyframes fx-rays {

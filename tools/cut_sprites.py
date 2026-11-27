@@ -43,6 +43,14 @@ SHEETS = [
         ['harmonica', 'maracas', 'triangle', 'tambourine', 'sing', 'party-horn'],
         ['water-plant', 'sweep', 'box', 'cable', 'padlock', 'gift'],
     ]),
+    ('assets/character/dede-4.png', [
+        ['code-laptop', 'terminal', 'keyboard', 'code-scroll', 'semicolon', 'braces'],
+        ['rubber-duck', 'debug', 'run-play', 'tests', 'diff', 'perf'],
+        ['git-branch', 'merge-conflict', 'review-pen', 'approve', 'kanban', 'package'],
+        ['database', 'api', 'auth', 'server-fix', 'blocks', 'secure-db'],
+        ['design', 'responsive', 'wireframe', 'ui-tablet', 'a11y', 'component'],
+        ['coffee-code', 'deploy', 'panic-button', 'monitoring', 'sleep-keyboard', 'hotfix'],
+    ]),
 ]
 
 

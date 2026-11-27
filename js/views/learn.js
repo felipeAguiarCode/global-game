@@ -14,6 +14,7 @@ import { sfx } from '../ui/sfx.js';
 import { toast } from '../ui/toast.js';
 import { navigate } from '../router.js';
 import { showHeartsModal } from './chrome.js';
+import { maybePromo } from '../ui/promo.js';
 
 const OFFSETS = [0, -48, -76, -48, 0, 48, 76, 48];
 const NODE_ICON = { lesson: icons.star, chest: icons.chest, review: icons.trophy };
@@ -62,7 +63,7 @@ export function renderLearn(root) {
           );
           btn.addEventListener('click', (e) => {
             e.stopPropagation();
-            onNodeClick(node, st, row, lessonIndex, lessons.length);
+            onNodeClick(node, st, row, lessonIndex, lessons.length, unit.id);
           });
           path.append(row);
         });
@@ -79,7 +80,10 @@ export function renderLearn(root) {
               h('h2', null, unit.title),
               h('p', null, unit.subtitle),
             ),
-            h('span', { class: 'unit-progress' }, `${doneCount}/${unit.nodes.length}`),
+            h('div', { class: 'unit-side' },
+              h('span', { class: 'unit-progress' }, `${doneCount}/${unit.nodes.length}`),
+              h('span', { class: 'unit-dede' }, dede('moduleBanner', { key: unit.id, pop: false, effects: true })),
+            ),
           ),
           path,
         ));
@@ -100,7 +104,7 @@ export function renderLearn(root) {
     });
   }
 
-  function onNodeClick(node, st, row, lessonIndex, lessonCount) {
+  function onNodeClick(node, st, row, lessonIndex, lessonCount, unitId) {
     const wasOpen = popover && popover.parentElement === row;
     closePopover();
     if (node.type === 'chest' && st === 'current') return doOpenChest(node);
@@ -123,9 +127,12 @@ export function renderLearn(root) {
       action = { label: `${st === 'done' ? 'Praticar de novo' : 'Começar'} +${CONFIG.XP.lesson} XP`, go: () => startNode(node) };
     }
 
+    const popKey = node.type === 'lesson' ? node.id : node.type;
     popover = h('div', { class: `node-pop${st === 'locked' ? ' is-locked' : ''}`, onClick: (e) => e.stopPropagation() },
-      h('h3', null, title),
-      h('p', null, text),
+      h('div', { class: 'node-pop-head' },
+        h('span', { class: 'node-pop-dede' }, dede(st === 'locked' ? 'pathLocked' : 'lessonPop', { key: st === 'locked' ? unitId : popKey, enter: 'pop' })),
+        h('div', null, h('h3', null, title), h('p', null, text)),
+      ),
       action
         ? h('button', { class: 'btn', onClick: action.go }, action.label)
         : h('button', { class: 'btn', disabled: true }, st === 'locked' ? 'Bloqueado' : 'Aberto'),
@@ -159,6 +166,7 @@ export function renderLearn(root) {
       onClose: () => {
         draw();
         toast(`+${amount} moedas`, { icon: '🪙' });
+        maybePromo('chest', { delay: 700 });
       },
     });
   }

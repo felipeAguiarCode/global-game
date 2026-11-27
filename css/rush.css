@@ -172,6 +172,10 @@
   color: var(--accent);
 }
 
+/* temas: 5 botões que quebram em 3 colunas no celular */
+.rush-themes { grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); }
+.rush-themes .rush-dir { padding: 10px 6px; font-size: .95rem; }
+
 .rush-foot {
   width: min(100%, 860px);
   margin: 0 auto;

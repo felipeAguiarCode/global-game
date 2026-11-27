@@ -17,15 +17,16 @@ Web app de **English 4 Tech**: inglês A1 para o dia a dia de devs brasileiros (
 | **Corações** | 5 corações. Cada erro custa 1, e eles regeneram 1 a cada 15 min. Praticar devolve 1, e a Loja recarrega tudo. |
 | **Quests** | 3 diárias (fácil, média e difícil) que pagam moedas, mais um desafio mensal que dá medalha. |
 | **Praticar** | Revisa primeiro o que você errou. Não gasta corações. |
-| **Word Rush** | Mini-game: as palavras caem por 3 pistas, passando pelas zonas verde (×3), amarela (×2) e vermelha (×1). Você digita a tradução e aperta Enter, e quanto antes digitar, maior o multiplicador. Tem 3 dificuldades (velocidade e tamanho das zonas), 3 vidas, combo, recorde por dificuldade, e o XP entra na meta diária. |
+| **Word Rush** | Mini-game: as palavras caem por 3 pistas, passando pelas zonas verde (×3), amarela (×2) e vermelha (×1). Você digita a tradução e aperta Enter, e quanto antes digitar, maior o multiplicador. Tem 3 dificuldades (velocidade e tamanho das zonas), 3 vidas, combo, recorde por dificuldade, e o XP entra na meta diária. O pacote tem ~190 palavras de escritório e vida de dev (`data/rush-words.json`), em 4 temas: Escritório, Código, Reuniões e Carreira (ou Tudo). A Dede reage a cada zona, ao combo de 5, a palavras perdidas, a algo digitado que não existe e à última vida. |
 | **Perfil** | Recordes, gráfico de XP de 7 dias, calendário de streak, medalhas, meta, som, exportar, importar e resetar. |
 | **Home** | Dashboard com o streak em destaque, a Teacher Dede, a caixa para continuar o **English 4 Tech** e os exercícios feitos. O logo leva para cá. |
 | **Splash** | Símbolo do DIO Global animado com "a tool from DIO Global" na abertura do app. |
+| **Convite English 4 Tech** | De tempos em tempos, ao fim de uma lição, revisão, prática, Word Rush, baú ou streak, abre um modal com a Dede, uma frase motivacional e um botão para continuar no [English 4 Tech](https://web.dio.me/english-4-tech). São 14 variações. A regra fica em `js/core/promo.js`: o primeiro convite vem depois da 2ª atividade e os seguintes a cada 3, com pelo menos 6 min entre eles e no máximo 4 por dia. Revisão, streak e recorde furam a contagem. |
 | **Menu** | Recolhível no desktop (vira um menu hambúrguer), e o link **English 4 Tech** abre o curso da DIO em nova aba. |
 
 ## Teacher Dede
 
-As 108 poses vêm de três spritesheets 6×6 com fundo magenta: `assets/character/dede.png`, `dede-2.png` e `dede-3.png` (poses com objetos). Elas são recortadas para `assets/character/sprites/*.webp` com fundo transparente. O recorte separa cada sprite por ilha de pixels, então braços que passam da célula não são cortados, e todas as poses usam o mesmo enquadramento para se misturarem nas animações quadro a quadro:
+As 144 poses vêm de quatro spritesheets 6×6 com fundo magenta: `assets/character/dede.png`, `dede-2.png`, `dede-3.png` (poses com objetos) e `dede-4.png` (vida de dev: terminal, pato de borracha, conflito de merge, deploy, hotfix, banco de dados, acessibilidade…). Elas são recortadas para `assets/character/sprites/*.webp` com fundo transparente. O recorte separa cada sprite por ilha de pixels, então braços que passam da célula não são cortados, e todas as poses usam o mesmo enquadramento para se misturarem nas animações quadro a quadro:
 
 ```bash
 pip install pillow numpy
@@ -45,14 +46,15 @@ Cada situação do app (boas-vindas, acerto, erro, combo, fim da lição, sem co
   - reuniões: cantando no microfone;
   - código: lupa e cabo embolado;
   - prazos: trena e bússola.
+- **Módulos:** o banner de cada unidade tem uma cena com as poses de dev (laptop e terminal, kanban, review, deploy, monitoramento…), e o popover de cada lição traz uma animação própria ligada ao tema dela.
 
 Os efeitos visuais ficam em `css/dede.css`:
 
-- **24 movimentos:** flutuar e virar como papel, balançar, pulinhos, quicar, pirueta, giro, andar, correr e rastejar virando nas pontas, tremer, coração batendo, deriva, esvoaçar, concordar, rebolado, cadeira de balanço, estrela no ar, dobrar papel, papel ao vento, flexão, surgir do chão, tomar um gole, quique de ioiô e chacoalhar.
-- **26 efeitos:** faíscas, estrelas, corações, chuva, neve, `?`, `!`, lâmpada, notas, poeira, brasas, Zzz, confete, raios, brilho recortado, letras, folhas voando, vapor, código, suor, ✕, ✓, linhas de velocidade, ondas de som, pixels e bolhas de sabão.
+- **27 movimentos:** flutuar e virar como papel, balançar, pulinhos, quicar, pirueta, giro, andar, correr e rastejar virando nas pontas, tremer, coração batendo, deriva, esvoaçar, concordar, rebolado, cadeira de balanço, estrela no ar, dobrar papel, papel ao vento, flexão, surgir do chão, tomar um gole, quique de ioiô, chacoalhar, digitando, decolar e pânico.
+- **29 efeitos:** faíscas, estrelas, corações, chuva, neve, `?`, `!`, lâmpada, notas, poeira, brasas, Zzz, confete, raios, brilho recortado, letras, folhas voando, vapor, código, suor, ✕, ✓, linhas de velocidade, ondas de som, pixels, bolhas de sabão, zeros e uns, engrenagens e fogo.
 - **Entradas:** papel virando, cair do alto, livro pop-up e giro.
 
-A galeria em **`#/dede`** (Perfil → Animações da Teacher Dede) mostra todas as combinações.
+A galeria em **`#/dede`** (Perfil → Animações da Teacher Dede) mostra todas as combinações e a vitrine dos convites.
 
 ## Rodar localmente
 

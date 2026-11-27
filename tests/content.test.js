@@ -90,3 +90,17 @@ test('termos iguais nos dois idiomas não viram pares nem múltipla escolha de p
     }
   }
 });
+
+test('pacote do Word Rush: grande, sem repetidas e sem termos iguais nos dois idiomas', () => {
+  const pack = read('data/rush-words.json');
+  assert.ok(pack.words.length >= 150, `só ${pack.words.length} palavras`);
+  const seen = new Set();
+  for (const w of pack.words) {
+    assert.ok(pack.categories[w.cat], `tema desconhecido: ${w.cat}`);
+    assert.ok(w.en && w.pt, JSON.stringify(w));
+    assert.notEqual(w.en.toLowerCase(), w.pt.toLowerCase(), w.en);
+    assert.ok(!seen.has(w.en.toLowerCase()), `repetida: ${w.en}`);
+    seen.add(w.en.toLowerCase());
+  }
+  for (const cat of Object.keys(pack.categories)) assert.ok(pack.words.filter((w) => w.cat === cat).length >= 30, cat);
+});

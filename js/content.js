@@ -109,14 +109,37 @@ export async function buildPracticeSession(state, { hasVoice }) {
   };
 }
 
+let rushPack = null;
+
+/** Pacote de palavras do Word Rush (escritório e vida de dev). */
+export async function loadRushPack() {
+  if (!rushPack) {
+    rushPack = fetchJSON('data/rush-words.json').catch((err) => {
+      rushPack = null;
+      throw err;
+    });
+  }
+  return rushPack;
+}
+
 /**
- * Vocabulário do Word Rush: palavras das lições concluídas + as duas
- * primeiras (para dar para jogar desde o começo). Só itens curtos.
+ * Vocabulário do Word Rush.
+ * theme 'all' = pacote inteiro + palavras das lições concluídas (e das duas primeiras);
+ * outro tema = só as palavras daquele tema do pacote. Sem termos iguais nos dois idiomas.
  */
-export async function buildRushPool(state) {
-  const first = flat.filter((n) => n.type === 'lesson').slice(0, 2).map((n) => n.lesson);
-  const ids = [...new Set([...first, ...completedLessonIds(state)])];
-  const all = mergeLessons(await loadLessons(ids));
-  // só itens curtos, e sem termos iguais nos dois idiomas (commit, deploy…)
-  return all.words.filter((w) => w.en.split(' ').length <= 3 && w.pt.split(' ').length <= 3 && w.en.toLowerCase() !== w.pt.toLowerCase());
+export async function buildRushPool(state, theme = 'all') {
+  const pack = await loadRushPack();
+  let words = pack.words.filter((w) => theme === 'all' || w.cat === theme);
+  if (theme === 'all') {
+    const first = flat.filter((n) => n.type === 'lesson').slice(0, 2).map((n) => n.lesson);
+    const ids = [...new Set([...first, ...completedLessonIds(state)])];
+    words = [...words, ...mergeLessons(await loadLessons(ids)).words];
+  }
+  const seen = new Set();
+  return words.filter((w) => {
+    const k = w.en.toLowerCase();
+    if (seen.has(k) || k === w.pt.toLowerCase() || w.en.split(' ').length > 3 || w.pt.split(' ').length > 3) return false;
+    seen.add(k);
+    return true;
+  });
 }

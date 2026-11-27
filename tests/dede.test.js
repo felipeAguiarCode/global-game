@@ -27,7 +27,7 @@ test('toda cena usa poses, movimentos e efeitos válidos (até 4 quadros)', () =
 });
 
 test('resolveScene: variante explícita, padrão e cena sorteada', () => {
-  assert.deepEqual(resolveScene('coach', 'fill').poses, ['write', 'read']);
+  assert.deepEqual(resolveScene('coach', 'fill').poses, SCENES.coach.variants.fill.frames);
   assert.deepEqual(resolveScene('pathLocked', 'zzz').poses, SCENES.pathLocked.variants.default.frames);
   for (let i = 0; i < 20; i++) assert.ok(resolveScene('wrong').poses.length >= 1);
   assert.deepEqual(resolveScene('idle').poses, ['idle']);

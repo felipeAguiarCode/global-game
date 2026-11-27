@@ -5,6 +5,7 @@ import { createStreak } from './core/streak.js';
 import { createHearts } from './core/hearts.js';
 import { createQuestState } from './core/quests.js';
 import { dayKey, monthKey } from './core/dates.js';
+import { createPromoState } from './core/promo.js';
 
 let state = null;
 const listeners = new Set();
@@ -23,6 +24,7 @@ export function createInitialState({ name, avatar, dailyGoal }, now = Date.now()
     medals: [],
     stats: { lessons: 0, practices: 0, correct: 0, answered: 0, wordsLearned: [], timeMs: 0 },
     settings: { muted: false },
+    promo: createPromoState(),
   };
 }
 

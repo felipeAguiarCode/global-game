@@ -7,7 +7,7 @@ let openCount = 0;
  * Abre um modal. `actions`: [{label, variant, onClick, disabled}].
  * Devolve a função que fecha o modal.
  */
-export function openModal({ title, body, mood, icon, actions = [], dismissable = true, onClose } = {}) {
+export function openModal({ title, body, mood, icon, actions = [], dismissable = true, onClose, className = '' } = {}) {
   const previous = document.activeElement;
   let closed = false;
 
@@ -42,7 +42,7 @@ export function openModal({ title, body, mood, icon, actions = [], dismissable =
     }, a.label),
   );
 
-  const box = h('div', { class: 'modal', role: 'dialog', 'aria-modal': 'true', 'aria-label': title ?? '' },
+  const box = h('div', { class: `modal ${className}`.trim(), role: 'dialog', 'aria-modal': 'true', 'aria-label': title ?? '' },
     mood ? h('div', { class: 'modal-mascot' }, dede(mood)) : null,
     icon ?? null,
     title ? h('h2', null, title) : null,

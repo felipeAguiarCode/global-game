@@ -46,6 +46,51 @@
       "en": "see",
       "pt": "ver",
       "emoji": "👀"
+    },
+    {
+      "en": "speak",
+      "pt": "falar",
+      "emoji": "🗣️",
+      "acceptEn": [
+        "talk"
+      ],
+      "acceptPt": [
+        "fale"
+      ]
+    },
+    {
+      "en": "sound",
+      "pt": "som",
+      "emoji": "🔊",
+      "acceptEn": [
+        "audio"
+      ],
+      "acceptPt": [
+        "áudio"
+      ]
+    },
+    {
+      "en": "join",
+      "pt": "entrar",
+      "emoji": "📲",
+      "acceptPt": [
+        "participar"
+      ]
+    },
+    {
+      "en": "frozen",
+      "pt": "congelado",
+      "emoji": "🥶",
+      "acceptPt": [
+        "congelada",
+        "travado",
+        "travada"
+      ]
+    },
+    {
+      "en": "voice",
+      "pt": "voz",
+      "emoji": "👄"
     }
   ],
   "sentences": [
@@ -55,7 +100,13 @@
       "acceptPt": [
         "Você me ouve?",
         "Dá para me ouvir?",
-        "Você pode me ouvir?"
+        "Você pode me ouvir?",
+        "Consegue me ouvir?",
+        "Você está me ouvindo?",
+        "Está me ouvindo?",
+        "Você consegue me escutar?",
+        "Consegue me escutar?",
+        "Você me escuta?"
       ]
     },
     {
@@ -66,7 +117,8 @@
       ],
       "acceptPt": [
         "Você está mudo.",
-        "Você está muda."
+        "Você está muda.",
+        "Você está no mute."
       ]
     },
     {
@@ -76,14 +128,19 @@
         "Consigo ver sua tela.",
         "Eu vejo sua tela.",
         "Vejo sua tela.",
-        "Eu consigo ver a sua tela."
+        "Eu consigo ver a sua tela.",
+        "Consigo ver a sua tela.",
+        "Eu vejo a sua tela.",
+        "Vejo a sua tela."
       ]
     },
     {
       "en": "My camera is off.",
       "pt": "Minha câmera está desligada.",
       "acceptPt": [
-        "A minha câmera está desligada."
+        "A minha câmera está desligada.",
+        "Minha câmera está fechada.",
+        "A minha câmera está fechada."
       ]
     },
     {
@@ -91,7 +148,8 @@
       "pt": "Desculpe, meu microfone está ruim.",
       "acceptPt": [
         "Desculpa, meu microfone está ruim.",
-        "Desculpe, o meu microfone está ruim."
+        "Desculpe, o meu microfone está ruim.",
+        "Desculpa, o meu microfone está ruim."
       ]
     },
     {
@@ -100,6 +158,165 @@
       "acceptPt": [
         "A reunião vai começar agora.",
         "A reunião está começando agora."
+      ]
+    },
+    {
+      "en": "Can you see me?",
+      "pt": "Você consegue me ver?",
+      "acceptPt": [
+        "Consegue me ver?",
+        "Você me vê?",
+        "Dá para me ver?",
+        "Você pode me ver?",
+        "Você está me vendo?",
+        "Está me vendo?"
+      ]
+    },
+    {
+      "en": "I can't hear you.",
+      "pt": "Eu não consigo te ouvir.",
+      "acceptEn": [
+        "I cannot hear you."
+      ],
+      "acceptPt": [
+        "Não consigo te ouvir.",
+        "Eu não consigo ouvir você.",
+        "Não consigo ouvir você.",
+        "Eu não te ouço.",
+        "Não te ouço.",
+        "Eu não estou te ouvindo.",
+        "Não estou te ouvindo.",
+        "Eu não consigo te escutar.",
+        "Não consigo te escutar.",
+        "Eu não ouço você.",
+        "Não ouço você."
+      ]
+    },
+    {
+      "en": "My connection is bad.",
+      "pt": "Minha conexão está ruim.",
+      "acceptPt": [
+        "A minha conexão está ruim.",
+        "Minha conexão é ruim.",
+        "A minha conexão é ruim."
+      ]
+    },
+    {
+      "en": "I have no sound.",
+      "pt": "Eu estou sem som.",
+      "acceptEn": [
+        "I don't have sound.",
+        "I don't have any sound."
+      ],
+      "acceptPt": [
+        "Estou sem som.",
+        "Eu não tenho som.",
+        "Não tenho som.",
+        "Eu estou sem áudio.",
+        "Estou sem áudio.",
+        "Eu não tenho áudio.",
+        "Não tenho áudio."
+      ]
+    },
+    {
+      "en": "You are frozen.",
+      "pt": "Você está congelado.",
+      "acceptPt": [
+        "Você está congelada.",
+        "Você está travado.",
+        "Você está travada.",
+        "Você congelou.",
+        "Você travou."
+      ]
+    },
+    {
+      "en": "Please turn on your camera.",
+      "pt": "Por favor, ligue sua câmera.",
+      "acceptEn": [
+        "Please turn your camera on.",
+        "Turn on your camera, please.",
+        "Turn your camera on, please."
+      ],
+      "acceptPt": [
+        "Por favor, liga sua câmera.",
+        "Por favor, ligue a sua câmera.",
+        "Por favor, liga a sua câmera.",
+        "Por favor, ligue a câmera.",
+        "Por favor, liga a câmera.",
+        "Ligue sua câmera, por favor.",
+        "Liga sua câmera, por favor.",
+        "Ligue a sua câmera, por favor.",
+        "Liga a sua câmera, por favor.",
+        "Por favor, abra sua câmera.",
+        "Por favor, abre sua câmera.",
+        "Por favor, abra a sua câmera.",
+        "Por favor, abre a sua câmera."
+      ]
+    },
+    {
+      "en": "I can't join the meeting.",
+      "pt": "Eu não consigo entrar na reunião.",
+      "acceptEn": [
+        "I cannot join the meeting."
+      ],
+      "acceptPt": [
+        "Não consigo entrar na reunião.",
+        "Eu não posso entrar na reunião.",
+        "Não posso entrar na reunião.",
+        "Eu não consigo participar da reunião.",
+        "Não consigo participar da reunião.",
+        "Eu não posso participar da reunião.",
+        "Não posso participar da reunião."
+      ]
+    },
+    {
+      "en": "Who wants to speak first?",
+      "pt": "Quem quer falar primeiro?",
+      "acceptEn": [
+        "Who wants to talk first?"
+      ]
+    },
+    {
+      "en": "Sorry, I was on mute.",
+      "pt": "Desculpe, eu estava no mudo.",
+      "acceptEn": [
+        "Sorry, I was muted."
+      ],
+      "acceptPt": [
+        "Desculpe, estava no mudo.",
+        "Desculpa, eu estava no mudo.",
+        "Desculpa, estava no mudo.",
+        "Desculpe, eu estava mudo.",
+        "Desculpa, eu estava mudo.",
+        "Desculpe, eu estava muda.",
+        "Desculpa, eu estava muda.",
+        "Desculpe, eu estava no mute.",
+        "Desculpa, eu estava no mute.",
+        "Foi mal, eu estava no mudo."
+      ]
+    },
+    {
+      "en": "Is my microphone working?",
+      "pt": "Meu microfone está funcionando?",
+      "acceptEn": [
+        "Is my mic working?"
+      ],
+      "acceptPt": [
+        "O meu microfone está funcionando?",
+        "Meu microfone funciona?",
+        "O meu microfone funciona?"
+      ]
+    },
+    {
+      "en": "Your voice is very low.",
+      "pt": "Sua voz está muito baixa.",
+      "acceptEn": [
+        "Your voice is too low."
+      ],
+      "acceptPt": [
+        "A sua voz está muito baixa.",
+        "Sua voz está bem baixa.",
+        "A sua voz está bem baixa."
       ]
     }
   ],
@@ -124,6 +341,80 @@
         "hear",
         "see",
         "mute"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a melhor opção",
+      "prompt": "Você quer saber se as pessoas conseguem te ouvir. O que você diz?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Can you hear me?",
+      "options": [
+        "Can you hear me?",
+        "My camera is off.",
+        "See you next week!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "You are on mute!",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Oh, sorry! Can you hear me now?",
+      "options": [
+        "Oh, sorry! Can you hear me now?",
+        "Yes, I can see your screen.",
+        "Good morning, team!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que isso quer dizer?",
+      "prompt": "You are frozen.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Sua imagem travou.",
+      "options": [
+        "Sua imagem travou.",
+        "Você está no mudo.",
+        "Sua câmera está desligada."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a melhor opção",
+      "prompt": "Sua internet está ruim e a call está travando. O que você diz?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Sorry, my connection is bad.",
+      "options": [
+        "Sorry, my connection is bad.",
+        "Sorry, I agree with you.",
+        "Sorry, I am a new intern."
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Please turn ___ your camera.",
+      "pt": "Por favor, ligue sua câmera.",
+      "answer": "on",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I can't ___ the meeting.",
+      "pt": "Eu não consigo entrar na reunião.",
+      "answer": "join",
+      "options": [
+        "join",
+        "speak",
+        "frozen"
       ]
     }
   ]

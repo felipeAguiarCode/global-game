@@ -50,6 +50,54 @@
       "en": "login",
       "pt": "login",
       "emoji": "🔑"
+    },
+    {
+      "en": "button",
+      "pt": "botão",
+      "emoji": "🔘"
+    },
+    {
+      "en": "message",
+      "pt": "mensagem",
+      "emoji": "✉️",
+      "acceptPt": [
+        "mensagens"
+      ]
+    },
+    {
+      "en": "empty",
+      "pt": "vazio",
+      "emoji": "📭",
+      "acceptPt": [
+        "vazia"
+      ]
+    },
+    {
+      "en": "user",
+      "pt": "usuário",
+      "emoji": "👤",
+      "acceptPt": [
+        "usuária"
+      ]
+    },
+    {
+      "en": "find",
+      "pt": "encontrar",
+      "emoji": "🕵️",
+      "acceptPt": [
+        "achar",
+        "encontro",
+        "acho"
+      ]
+    },
+    {
+      "en": "again",
+      "pt": "de novo",
+      "emoji": "🔁",
+      "acceptPt": [
+        "novamente",
+        "outra vez"
+      ]
     }
   ],
   "sentences": [
@@ -62,7 +110,9 @@
       "acceptPt": [
         "Há um bug no login.",
         "Existe um bug no login.",
-        "Tem um erro no login."
+        "Tem um erro no login.",
+        "Há um erro no login.",
+        "Existe um erro no login."
       ]
     },
     {
@@ -72,7 +122,14 @@
         "Consigo corrigir.",
         "Eu posso corrigir.",
         "Posso corrigir.",
-        "Eu consigo consertar."
+        "Eu consigo consertar.",
+        "Consigo consertar.",
+        "Eu posso consertar.",
+        "Posso consertar.",
+        "Eu consigo corrigir isso.",
+        "Consigo corrigir isso.",
+        "Eu posso corrigir isso.",
+        "Posso corrigir isso."
       ]
     },
     {
@@ -87,7 +144,8 @@
       "pt": "Agora funciona!",
       "acceptPt": [
         "Agora está funcionando!",
-        "Agora deu certo!"
+        "Agora deu certo!",
+        "Agora funcionou!"
       ]
     },
     {
@@ -105,7 +163,168 @@
       "acceptPt": [
         "Quem consegue corrigir esse bug?",
         "Quem pode corrigir este bug?",
-        "Quem pode consertar esse bug?"
+        "Quem pode consertar esse bug?",
+        "Quem consegue consertar esse bug?",
+        "Quem pode consertar este bug?",
+        "Quem consegue corrigir este bug?"
+      ]
+    },
+    {
+      "en": "The button does not work.",
+      "pt": "O botão não funciona.",
+      "acceptEn": [
+        "The button is not working."
+      ],
+      "acceptPt": [
+        "O botão não está funcionando."
+      ]
+    },
+    {
+      "en": "I click the button and nothing happens.",
+      "pt": "Eu clico no botão e nada acontece.",
+      "acceptEn": [
+        "I click on the button and nothing happens."
+      ],
+      "acceptPt": [
+        "Clico no botão e nada acontece.",
+        "Eu clico no botão e não acontece nada.",
+        "Clico no botão e não acontece nada."
+      ]
+    },
+    {
+      "en": "The user sees an error.",
+      "pt": "O usuário vê um erro.",
+      "acceptPt": [
+        "O usuário está vendo um erro.",
+        "A usuária vê um erro.",
+        "A usuária está vendo um erro."
+      ]
+    },
+    {
+      "en": "The password is wrong.",
+      "pt": "A senha está errada.",
+      "acceptEn": [
+        "The password is incorrect."
+      ],
+      "acceptPt": [
+        "A senha está incorreta."
+      ]
+    },
+    {
+      "en": "Try again, please.",
+      "pt": "Tente de novo, por favor.",
+      "acceptEn": [
+        "Please try again."
+      ],
+      "acceptPt": [
+        "Tente novamente, por favor.",
+        "Tenta de novo, por favor.",
+        "Tenta novamente, por favor.",
+        "Por favor, tente de novo.",
+        "Por favor, tente novamente.",
+        "Por favor, tenta de novo.",
+        "Tente outra vez, por favor."
+      ]
+    },
+    {
+      "en": "I found the bug!",
+      "pt": "Eu encontrei o bug!",
+      "acceptPt": [
+        "Encontrei o bug!",
+        "Eu achei o bug!",
+        "Achei o bug!",
+        "Eu encontrei o erro!",
+        "Encontrei o erro!",
+        "Eu achei o erro!",
+        "Achei o erro!"
+      ]
+    },
+    {
+      "en": "The error is on this page.",
+      "pt": "O erro está nesta página.",
+      "acceptPt": [
+        "O erro está nessa página.",
+        "O erro é nesta página.",
+        "O erro é nessa página."
+      ]
+    },
+    {
+      "en": "It works on my machine.",
+      "pt": "Funciona na minha máquina.",
+      "acceptPt": [
+        "Na minha máquina funciona.",
+        "Isso funciona na minha máquina.",
+        "Ele funciona na minha máquina.",
+        "Está funcionando na minha máquina.",
+        "Na minha máquina está funcionando."
+      ]
+    },
+    {
+      "en": "The user cannot log in.",
+      "pt": "O usuário não consegue fazer login.",
+      "acceptEn": [
+        "The user cannot login."
+      ],
+      "acceptPt": [
+        "O usuário não consegue entrar.",
+        "O usuário não consegue logar.",
+        "O usuário não pode fazer login.",
+        "O usuário não pode entrar.",
+        "A usuária não consegue fazer login.",
+        "A usuária não consegue entrar."
+      ]
+    },
+    {
+      "en": "The bug is fixed.",
+      "pt": "O bug está corrigido.",
+      "acceptPt": [
+        "O bug foi corrigido.",
+        "O bug está consertado.",
+        "O bug foi consertado.",
+        "O erro está corrigido.",
+        "O erro foi corrigido."
+      ]
+    },
+    {
+      "en": "It is broken again.",
+      "pt": "Está quebrado de novo.",
+      "acceptPt": [
+        "Está quebrado novamente.",
+        "Está quebrado outra vez.",
+        "Quebrou de novo.",
+        "Quebrou novamente.",
+        "Quebrou outra vez.",
+        "Está quebrada de novo.",
+        "Isso está quebrado de novo."
+      ]
+    },
+    {
+      "en": "I cannot find the error.",
+      "pt": "Eu não consigo encontrar o erro.",
+      "acceptPt": [
+        "Não consigo encontrar o erro.",
+        "Eu não consigo achar o erro.",
+        "Não consigo achar o erro.",
+        "Eu não encontro o erro.",
+        "Não encontro o erro.",
+        "Eu não acho o erro.",
+        "Não acho o erro."
+      ]
+    },
+    {
+      "en": "Read the error message.",
+      "pt": "Leia a mensagem de erro.",
+      "acceptPt": [
+        "Lê a mensagem de erro.",
+        "Leia a mensagem do erro.",
+        "Lê a mensagem do erro."
+      ]
+    },
+    {
+      "en": "The page is empty.",
+      "pt": "A página está vazia.",
+      "acceptPt": [
+        "A página está em branco."
       ]
     }
   ],
@@ -131,6 +350,93 @@
         "fix",
         "error"
       ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "The login is broken!",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "OK, I can fix it.",
+      "options": [
+        "OK, I can fix it.",
+        "Nice to meet you!",
+        "I like coffee."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a frase certa",
+      "prompt": "Você clica no botão e nada acontece. O que você diz ao time?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "The button does not work.",
+      "options": [
+        "The button does not work.",
+        "Now it works!",
+        "The test is green."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "It works on my machine.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Funciona na minha máquina.",
+      "options": [
+        "Funciona na minha máquina.",
+        "Eu trabalho na máquina.",
+        "Minha máquina quebrou."
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The password is ___.",
+      "pt": "A senha está errada.",
+      "answer": "wrong",
+      "options": [
+        "wrong",
+        "login",
+        "again"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Try ___, please.",
+      "pt": "Tente de novo, por favor.",
+      "answer": "again",
+      "options": [
+        "again",
+        "broken",
+        "user"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ the button and nothing happens.",
+      "pt": "Eu clico no botão e nada acontece.",
+      "answer": "click",
+      "options": [
+        "click",
+        "page",
+        "error"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "find",
+        "fix",
+        "___"
+      ],
+      "answer": "test",
+      "options": [
+        "test",
+        "login",
+        "password"
+      ],
+      "hint": "achar o bug → corrigir → ?"
     }
   ]
 }

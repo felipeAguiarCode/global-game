@@ -4,7 +4,7 @@ import { CONFIG } from '../config.js';
 import { getState } from '../store.js';
 import { buildNodeSession, buildPracticeSession, getNode } from '../content.js';
 import { checkExercise } from '../core/generator.js';
-import { spendHeart, recordWrong, completeSession, buyRefill, canRefill } from '../game.js';
+import { spendHeart, recordWrong, completeSession, buyRefill, canRefill, recentKeys, rememberSeen } from '../game.js';
 import { EXERCISES } from '../exercises/index.js';
 import { h, raw, formatTime } from '../ui/dom.js';
 import { icons } from '../ui/icons.js';
@@ -38,6 +38,12 @@ function sceneLine(ex) {
 
 const PRAISE = ['Muito bem!', 'Excelente!', 'Mandou bem!', 'Perfeito!', 'Isso aí!', 'Incrível!', 'Arrasou!'];
 
+/** Anota o que caiu nesta sessão para a próxima de `poolId` sortear outros itens primeiro. */
+const remember = (poolId) => (data) => {
+  if (data?.exercises?.length) rememberSeen(poolId, data.exercises);
+  return data;
+};
+
 export function renderLesson(root, { nodeId }) {
   const node = getNode(nodeId);
   if (!node || (node.type !== 'lesson' && node.type !== 'review')) {
@@ -47,7 +53,7 @@ export function renderLesson(root, { nodeId }) {
   return runSession(root, {
     mode: node.type,
     exitTo: '/learn',
-    load: () => buildNodeSession(nodeId, { hasVoice: hasVoice() }),
+    load: () => buildNodeSession(nodeId, { hasVoice: hasVoice(), recent: recentKeys(nodeId) }).then(remember(nodeId)),
   });
 }
 
@@ -55,7 +61,7 @@ export function renderPracticeSession(root) {
   return runSession(root, {
     mode: 'practice',
     exitTo: '/practice',
-    load: () => buildPracticeSession(getState(), { hasVoice: hasVoice() }),
+    load: () => buildPracticeSession(getState(), { hasVoice: hasVoice(), recent: recentKeys('practice') }).then(remember('practice')),
   });
 }
 

@@ -11,22 +11,33 @@ const CONTRACTIONS = {
   "how's": 'how is', "name's": 'name is',
 };
 
+// Números por extenso valem o mesmo que em algarismos ("at three" = "at 3").
+// "um/uma" fica de fora porque em português também é artigo.
+const NUMBERS = Object.fromEntries([
+  ...['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'].map((w, i) => [w, String(i)]),
+  ['fifteen', '15'], ['twenty', '20'], ['thirty', '30'], ['forty', '40'], ['fifty', '50'], ['sixty', '60'],
+  ['dois', '2'], ['duas', '2'], ['três', '3'], ['tres', '3'], ['quatro', '4'], ['cinco', '5'], ['seis', '6'], ['sete', '7'],
+  ['oito', '8'], ['nove', '9'], ['dez', '10'], ['onze', '11'], ['doze', '12'], ['quinze', '15'], ['vinte', '20'], ['trinta', '30'],
+]);
+
 export function stripAccents(s) {
   return s.normalize('NFD').replace(/[̀-ͯ]/g, '');
 }
 
 /**
  * Minúsculas, apóstrofos unificados, sem pontuação, espaços colapsados,
- * contrações expandidas. Acentos são mantidos por padrão.
+ * contrações expandidas e números por extenso em algarismos. Acentos são
+ * mantidos por padrão. `numbers: false` mantém os números por extenso (chaves
+ * de conteúdo e a detecção de termos iguais nos dois idiomas).
  */
-export function normalize(input, { accents = true } = {}) {
+export function normalize(input, { accents = true, numbers = true } = {}) {
   let s = String(input ?? '').toLowerCase().replace(/[’‘`´]/g, "'");
   if (!accents) s = stripAccents(s);
   s = s.replace(/[.,!?;:"“”«»¿¡()[\]{}…\-–—/]/g, ' ');
   return s
     .split(/\s+/)
     .filter(Boolean)
-    .map((w) => CONTRACTIONS[w] ?? w)
+    .map((w) => CONTRACTIONS[w] ?? (numbers ? NUMBERS[w] : null) ?? w)
     .join(' ')
     .replace(/'/g, '')
     .trim();

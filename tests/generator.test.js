@@ -93,6 +93,48 @@ test('lacuna escrita à mão preserva a pontuação após a lacuna', () => {
   assert.equal(ex[0].solution, 'Hello, Ana! Good morning!');
 });
 
+test('itens escritos à mão que caíram nas últimas sessões ficam para depois', () => {
+  const custom = ['one', 'two', 'three', 'four'].map((w, i) => ({ type: 'sequence', items: ['zero', '___'], answer: w, options: [w, 'x', 'y'], i }));
+  const big = prepareLesson({ id: 'c4', words: lesson.words, sentences: lesson.sentences, custom });
+  const seen = [big.custom[0].key, big.custom[1].key];
+  for (let seed = 0; seed < 30; seed++) {
+    const ex = generateExercises({ pool: big, size: 10, rng: seededRng(`rc${seed}`), customLimit: 2, recent: seen });
+    const keys = ex.filter((e) => e.type === 'sequence').map((e) => e.keys[0]);
+    assert.deepEqual(keys.sort(), [big.custom[2].key, big.custom[3].key].sort());
+  }
+});
+
+test('com o histórico, a sessão seguinte repete bem menos itens', () => {
+  const n = 24;
+  const big = prepareLesson({
+    id: 'big',
+    words: Array.from({ length: n }, (_, i) => ({ en: `word${i}`, pt: `palavra${i}`, emoji: String.fromCodePoint(0x1f600 + i) })),
+    sentences: Array.from({ length: n }, (_, i) => ({ en: `I like word${i} today.`, pt: `Eu gosto de palavra${i} hoje.` })),
+  });
+  const overlap = (a, b) => {
+    const ka = new Set(a.flatMap((e) => e.keys));
+    return b.flatMap((e) => e.keys).filter((k) => ka.has(k)).length;
+  };
+  let plain = 0;
+  let fresh = 0;
+  for (let seed = 0; seed < 40; seed++) {
+    const first = generateExercises({ pool: big, size: 10, rng: seededRng(`h${seed}`) });
+    const recent = first.flatMap((e) => e.keys);
+    plain += overlap(first, generateExercises({ pool: big, size: 10, rng: seededRng(`h2${seed}`) }));
+    fresh += overlap(first, generateExercises({ pool: big, size: 10, rng: seededRng(`h2${seed}`), recent }));
+  }
+  assert.ok(fresh < plain * 0.25, `repetições: ${fresh} com histórico vs ${plain} sem`);
+});
+
+test('múltipla escolha escrita à mão com enunciado em inglês é lida em voz alta', () => {
+  const c = { type: 'mc', instruction: 'Qual é a melhor resposta?', prompt: 'How are you?', promptLang: 'en', optionLang: 'en', answer: "I'm fine, thanks!", options: ["I'm fine, thanks!", 'Bye!', 'Monday'] };
+  const pool = prepareLesson({ id: 'mc1', words: [], sentences: [], custom: [c, { ...c, promptLang: 'pt', prompt: 'Alguém pergunta como você está.' }] });
+  const ex = generateExercises({ pool, size: 2, rng: seededRng(1), matchCount: 0 });
+  assert.equal(ex.find((e) => e.prompt === 'How are you?').speak, 'How are you?');
+  assert.equal(ex.find((e) => e.promptLang === 'pt').speak, null);
+  for (const e of ex) assert.equal(checkExercise(e, e.answer).correct, true);
+});
+
 test('mergeLessons remove palavras repetidas entre lições', () => {
   const other = prepareLesson({ id: 't2', words: [{ en: 'hello', pt: 'olá' }], sentences: [] });
   const pool = mergeLessons([lesson, other]);

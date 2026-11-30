@@ -59,6 +59,69 @@
       "acceptPt": [
         "nova"
       ]
+    },
+    {
+      "en": "name",
+      "pt": "nome",
+      "emoji": "📛"
+    },
+    {
+      "en": "meet",
+      "pt": "conhecer",
+      "emoji": "🤝",
+      "acceptEn": [
+        "know"
+      ],
+      "acceptPt": [
+        "encontrar",
+        "reunir",
+        "se reunir"
+      ]
+    },
+    {
+      "en": "colleague",
+      "pt": "colega",
+      "emoji": "🧑‍🤝‍🧑",
+      "acceptEn": [
+        "coworker",
+        "co-worker"
+      ],
+      "acceptPt": [
+        "colega de trabalho"
+      ]
+    },
+    {
+      "en": "happy",
+      "pt": "feliz",
+      "emoji": "😊",
+      "acceptEn": [
+        "glad"
+      ],
+      "acceptPt": [
+        "contente",
+        "alegre"
+      ]
+    },
+    {
+      "en": "everyone",
+      "pt": "todo mundo",
+      "emoji": "🙌",
+      "acceptEn": [
+        "everybody"
+      ],
+      "acceptPt": [
+        "todos",
+        "todas",
+        "pessoal"
+      ]
+    },
+    {
+      "en": "first",
+      "pt": "primeiro",
+      "emoji": "🥇",
+      "acceptPt": [
+        "primeira"
+      ]
     }
   ],
   "sentences": [
@@ -104,7 +167,9 @@
         "Eu sou nova no time.",
         "Sou nova no time.",
         "Eu sou novo na equipe.",
-        "Eu sou nova na equipe."
+        "Eu sou nova na equipe.",
+        "Sou nova na equipe.",
+        "Sou novo na equipe."
       ]
     },
     {
@@ -112,7 +177,9 @@
       "pt": "Bem-vindo à empresa!",
       "acceptPt": [
         "Bem-vinda à empresa!",
-        "Bem-vindos à empresa!"
+        "Bem-vindos à empresa!",
+        "Seja bem-vindo à empresa!",
+        "Seja bem-vinda à empresa!"
       ]
     },
     {
@@ -126,6 +193,202 @@
         "Olá, eu sou a Dede.",
         "Oi, sou a Dede.",
         "Oi, eu sou Dede."
+      ]
+    },
+    {
+      "en": "My name is Denize.",
+      "pt": "Meu nome é Denize.",
+      "acceptEn": [
+        "I am Denize.",
+        "Denize is my name."
+      ],
+      "acceptPt": [
+        "O meu nome é Denize.",
+        "Eu me chamo Denize.",
+        "Me chamo Denize.",
+        "Eu sou a Denize.",
+        "Sou a Denize."
+      ]
+    },
+    {
+      "en": "Nice to meet you!",
+      "pt": "Prazer em te conhecer!",
+      "acceptEn": [
+        "It is nice to meet you!",
+        "Pleased to meet you!",
+        "Glad to meet you!",
+        "Good to meet you!",
+        "Pleasure to meet you!",
+        "It is a pleasure to meet you!"
+      ],
+      "acceptPt": [
+        "Prazer em conhecer você!",
+        "Prazer em conhecê-lo!",
+        "Prazer em conhecê-la!",
+        "Muito prazer!",
+        "Prazer!",
+        "É um prazer te conhecer!",
+        "Prazer te conhecer!"
+      ]
+    },
+    {
+      "en": "Welcome to the team, everyone!",
+      "pt": "Bem-vindos ao time, pessoal!",
+      "acceptEn": [
+        "Welcome to the team, everybody!",
+        "Welcome to the team, all!",
+        "Welcome to the team, guys!",
+        "Everyone, welcome to the team!"
+      ],
+      "acceptPt": [
+        "Bem-vindos à equipe, pessoal!",
+        "Sejam bem-vindos ao time, pessoal!",
+        "Sejam bem-vindos à equipe, pessoal!",
+        "Bem-vindos ao time, gente!",
+        "Bem-vindos ao time, todos!",
+        "Bem-vindos à equipe, todos!",
+        "Pessoal, bem-vindos ao time!",
+        "Bem-vindos ao time, todo mundo!"
+      ]
+    },
+    {
+      "en": "I am from Brazil.",
+      "pt": "Eu sou do Brasil.",
+      "acceptEn": [
+        "I am Brazilian.",
+        "I come from Brazil."
+      ],
+      "acceptPt": [
+        "Sou do Brasil.",
+        "Eu venho do Brasil.",
+        "Venho do Brasil.",
+        "Eu sou brasileiro.",
+        "Sou brasileiro.",
+        "Eu sou brasileira.",
+        "Sou brasileira."
+      ]
+    },
+    {
+      "en": "I am happy to be here.",
+      "pt": "Estou feliz de estar aqui.",
+      "acceptEn": [
+        "I am glad to be here."
+      ],
+      "acceptPt": [
+        "Eu estou feliz de estar aqui.",
+        "Estou feliz por estar aqui.",
+        "Eu estou feliz por estar aqui.",
+        "Estou feliz em estar aqui.",
+        "Eu estou feliz em estar aqui.",
+        "Fico feliz de estar aqui.",
+        "Eu fico feliz de estar aqui.",
+        "Fico feliz em estar aqui.",
+        "Eu fico feliz em estar aqui.",
+        "Estou contente de estar aqui.",
+        "Eu estou contente de estar aqui."
+      ]
+    },
+    {
+      "en": "Dede is my colleague.",
+      "pt": "A Dede é minha colega.",
+      "acceptEn": [
+        "Dede is my coworker.",
+        "Dede is my co-worker."
+      ],
+      "acceptPt": [
+        "Dede é minha colega.",
+        "A Dede é a minha colega.",
+        "Dede é a minha colega.",
+        "A Dede é minha colega de trabalho.",
+        "Dede é minha colega de trabalho."
+      ]
+    },
+    {
+      "en": "What is your name?",
+      "pt": "Qual é o seu nome?",
+      "acceptPt": [
+        "Qual o seu nome?",
+        "Qual é seu nome?",
+        "Qual seu nome?",
+        "Qual é o teu nome?",
+        "Qual o teu nome?",
+        "Como você se chama?",
+        "Como é o seu nome?"
+      ]
+    },
+    {
+      "en": "The team is very nice.",
+      "pt": "O time é muito legal.",
+      "acceptEn": [
+        "The team is very cool.",
+        "The team is really nice.",
+        "The team is really cool."
+      ],
+      "acceptPt": [
+        "A equipe é muito legal.",
+        "O time é muito bacana.",
+        "A equipe é muito bacana.",
+        "O time é muito simpático.",
+        "A equipe é muito simpática.",
+        "O pessoal é muito legal."
+      ]
+    },
+    {
+      "en": "We have a new developer.",
+      "pt": "Nós temos um novo desenvolvedor.",
+      "acceptEn": [
+        "We have a new dev.",
+        "We have got a new developer."
+      ],
+      "acceptPt": [
+        "Temos um novo desenvolvedor.",
+        "Nós temos um desenvolvedor novo.",
+        "Temos um desenvolvedor novo.",
+        "Nós temos uma nova desenvolvedora.",
+        "Temos uma nova desenvolvedora.",
+        "Nós temos uma desenvolvedora nova.",
+        "Temos uma desenvolvedora nova.",
+        "Temos um novo dev.",
+        "Temos um dev novo.",
+        "Nós temos um novo dev."
+      ]
+    },
+    {
+      "en": "This is my first day.",
+      "pt": "Este é o meu primeiro dia.",
+      "acceptEn": [
+        "Today is my first day.",
+        "It is my first day."
+      ],
+      "acceptPt": [
+        "Este é meu primeiro dia.",
+        "Esse é o meu primeiro dia.",
+        "Esse é meu primeiro dia.",
+        "É o meu primeiro dia.",
+        "É meu primeiro dia.",
+        "Hoje é o meu primeiro dia.",
+        "Hoje é meu primeiro dia."
+      ]
+    },
+    {
+      "en": "Hi, I am new here.",
+      "pt": "Oi, eu sou novo aqui.",
+      "acceptEn": [
+        "Hello, I am new here.",
+        "Hey, I am new here."
+      ],
+      "acceptPt": [
+        "Oi, sou novo aqui.",
+        "Oi, eu sou nova aqui.",
+        "Oi, sou nova aqui.",
+        "Olá, eu sou novo aqui.",
+        "Olá, sou novo aqui.",
+        "Olá, eu sou nova aqui.",
+        "Olá, sou nova aqui.",
+        "Oi, eu sou novo por aqui.",
+        "Oi, eu sou nova por aqui.",
+        "Oi, sou novo por aqui.",
+        "Oi, sou nova por aqui."
       ]
     }
   ],
@@ -151,6 +414,106 @@
         "Hello",
         "New"
       ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Nice to meet you!",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Nice to meet you too!",
+      "options": [
+        "Nice to meet you too!",
+        "See you tomorrow!",
+        "I need coffee."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What is your name?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "My name is Denize.",
+      "options": [
+        "My name is Denize.",
+        "I am fine, thanks.",
+        "I work from home."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você chega ao escritório às 9h. Como cumprimenta o time?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Good morning, team!",
+      "options": [
+        "Good morning, team!",
+        "Good night, team!",
+        "Goodbye, team!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Where are you from?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I am from Brazil.",
+      "options": [
+        "I am from Brazil.",
+        "I am a developer.",
+        "I am new here."
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "My ___ is Denize.",
+      "pt": "Meu nome é Denize.",
+      "answer": "name",
+      "options": [
+        "name",
+        "team",
+        "company"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Nice to ___ you!",
+      "pt": "Prazer em te conhecer!",
+      "answer": "meet",
+      "options": [
+        "meet",
+        "welcome",
+        "work"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I am ___ Brazil.",
+      "pt": "Eu sou do Brasil.",
+      "answer": "from",
+      "options": [
+        "from",
+        "to",
+        "on"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "good morning",
+        "good afternoon",
+        "___"
+      ],
+      "answer": "good evening",
+      "options": [
+        "good evening",
+        "good job",
+        "good luck"
+      ],
+      "hint": "manhã → tarde → noite"
     }
   ]
 }

@@ -12,12 +12,13 @@ Web app de **English 4 Tech**: inglês A1 para o dia a dia de devs brasileiros (
 |---|---|
 | **Learn path** | 1 seção A1 com 5 unidades: Primeiro dia no time, Daily standup, Reuniões e calls, Código/bugs/deploy e Agenda e prazos. Cada unidade tem 4 lições, 1 baú e 1 revisão. Desbloqueio linear. |
 | **Exercícios** | Múltipla escolha (EN↔PT), montar frase com blocos, pares, completar a lacuna, digitar a resposta, sequência lógica, escuta (voz do navegador) e escolher o emoji. |
-| **Lição** | 10 exercícios. Errou, a questão volta no fim. Combo de acertos seguidos, sons e atalhos de teclado. A Dede reage a cada resposta. |
+| **Lição** | 10 exercícios sorteados de um leque grande por lição (11+ palavras, 14+ frases e 7+ itens escritos à mão, incluindo situações do dia a dia). O sorteio lembra o que caiu nas 2 últimas sessões de cada lição, revisão e prática e puxa primeiro o que ainda não apareceu. Errou, a questão volta no fim. Combo de acertos seguidos, sons e atalhos de teclado. A Dede reage a cada resposta. |
 | **Streak** | Sobe quando você bate a meta diária de XP (10/20/30/50). Streak freeze protege 1 dia perdido. |
 | **Corações** | 5 corações. Cada erro custa 1, e eles regeneram 1 a cada 15 min. Praticar devolve 1, e a Loja recarrega tudo. |
 | **Quests** | 3 diárias (fácil, média e difícil) que pagam moedas, mais um desafio mensal que dá medalha. |
 | **Praticar** | Revisa primeiro o que você errou. Não gasta corações. |
-| **Word Rush** | Mini-game: as palavras caem por 3 pistas, passando pelas zonas verde (×3), amarela (×2) e vermelha (×1). Você digita a tradução e aperta Enter, e quanto antes digitar, maior o multiplicador. Tem 3 dificuldades (velocidade e tamanho das zonas), 3 vidas, combo, recorde por dificuldade, e o XP entra na meta diária. O pacote tem ~190 palavras de escritório e vida de dev (`data/rush-words.json`), em 4 temas: Escritório, Código, Reuniões e Carreira (ou Tudo). A Dede reage a cada zona, ao combo de 5, a palavras perdidas, a algo digitado que não existe e à última vida. |
+| **Word Rush** | Mini-game: as palavras caem por 3 pistas, passando pelas zonas verde (×3), amarela (×2) e vermelha (×1). Você digita a tradução e aperta Enter, e quanto antes digitar, maior o multiplicador. Tem 3 dificuldades (velocidade e tamanho das zonas), 3 vidas, combo, recorde por dificuldade, e o XP entra na meta diária. O pacote tem ~490 palavras de escritório e vida de dev (mais de 100 por tema) (`data/rush-words.json`), em 4 temas: Escritório, Código, Reuniões e Carreira (ou Tudo). A Dede reage a cada zona, ao combo de 5, a palavras perdidas, a algo digitado que não existe e à última vida. |
+| **Bug Hunt** | Mini-game de code review de inglês: cada frase tem uma palavra errada (o bug), com a tradução do que a pessoa quis dizer. Toque no bug antes do tempo acabar, escolha a correção entre 3 opções e a Dede explica a regra num diff (− errado / + certo). Achar rápido vale ×3, ×2 ou ×1 (mesmas zonas do Word Rush), com combo, 3 vidas, 3 dificuldades (20 s/8 frases, 13 s/10, 8 s/12), recorde por dificuldade e XP na meta diária. No fim, a lista "Para revisar" mostra os bugs que escaparam. As frases ficam em `data/bug-hunt.json`, em 4 temas com os erros mais comuns de brasileiros: Gramática, Falsos cognatos, Preposições e Inglês de dev. O sorteio evita as frases das 2 últimas partidas. |
 | **Perfil** | Recordes, gráfico de XP de 7 dias, calendário de streak, medalhas, meta, som, exportar, importar e resetar. |
 | **Home** | Dashboard com o streak em destaque, a Teacher Dede, a caixa para continuar o **English 4 Tech** e os exercícios feitos. O logo leva para cá. |
 | **Splash** | Símbolo do DIO Global animado com "a tool from DIO Global" na abertura do app. |
@@ -118,15 +119,21 @@ Cada lição é um JSON em `data/lessons/`. O gerador monta exercícios variados
   ],
   "custom": [
     { "type": "fill", "en": "How ___ you?", "pt": "Como vai você?", "answer": "are", "options": ["are", "is", "am"] },
-    { "type": "sequence", "items": ["one", "two", "___"], "answer": "three", "options": ["three", "five", "one"], "hint": "conte" }
+    { "type": "sequence", "items": ["one", "two", "___"], "answer": "three", "options": ["three", "five", "one"], "hint": "conte" },
+    { "type": "mc", "instruction": "Qual é a melhor resposta?", "prompt": "How are you?", "promptLang": "en", "optionLang": "en", "answer": "I'm fine, thanks!", "options": ["I'm fine, thanks!", "I'm a developer.", "See you tomorrow!"] }
   ]
 }
 ```
 
+- Cada sessão usa só uma parte do conteúdo, então quanto maior o leque, menos a lição se repete. O teste de conteúdo exige pelo menos 11 palavras, 14 frases e 7 itens em `custom` (2+ do tipo `mc`) por lição.
+- Acrescente frases e itens `custom` **no fim** das listas: as chaves deles são pela posição (`s:u1-l1:3`) e ficam salvas nos erros de quem já jogou.
+- No `mc`, use `promptLang: "en"` quando o enunciado estiver em inglês (ele é lido em voz alta) e `"pt"` quando descrever uma situação em português.
+
 - Nos exemplos com nomes, use sempre **Denize** ou o apelido **Dede**.
-- `acceptEn` e `acceptPt` listam respostas alternativas. A comparação ignora maiúsculas, pontuação e espaços extras, e expande contrações (`I'm` = `I am`). Erros de acento ou de 1 letra são aceitos com um aviso.
+- `acceptEn` e `acceptPt` listam respostas alternativas. A comparação ignora maiúsculas, pontuação e espaços extras, expande contrações (`I'm` = `I am`) e trata números por extenso como algarismos (`three` = `3`, `três` = `3`). Erros de acento ou de 1 letra são aceitos com um aviso.
 - `emoji` é opcional. Sem ele, a palavra não aparece no exercício "escolha o emoji". Evite bandeiras, porque o Windows mostra só as letras.
 - Para criar uma nova lição, adicione o JSON e um nó em `data/course.json`.
+- Bug Hunt (`data/bug-hunt.json`): cada item tem `text` (a frase com o erro), `bug` (a palavra errada, que aparece uma vez só), `fix` (uma palavra que conserta a frase sozinha), `options` (3 palavras, com o `fix` e sem o `bug`), `pt` (tradução da frase corrigida) e `why` (explicação curta). O teste exige pelo menos 35 frases por tema.
 - Rode `npm test` depois de editar. O teste de conteúdo garante que toda lição gera exercícios válidos.
 
 ## Paleta e balanceamento

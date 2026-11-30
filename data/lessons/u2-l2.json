@@ -48,6 +48,62 @@
       "acceptPt": [
         "pronta"
       ]
+    },
+    {
+      "en": "need",
+      "pt": "precisar",
+      "emoji": "🙏",
+      "acceptPt": [
+        "preciso"
+      ]
+    },
+    {
+      "en": "access",
+      "pt": "acesso",
+      "emoji": "🔑",
+      "acceptPt": [
+        "acessar"
+      ]
+    },
+    {
+      "en": "permission",
+      "pt": "permissão",
+      "emoji": "🔐"
+    },
+    {
+      "en": "solve",
+      "pt": "resolver",
+      "emoji": "🧩",
+      "acceptPt": [
+        "resolvo",
+        "solucionar"
+      ]
+    },
+    {
+      "en": "explain",
+      "pt": "explicar",
+      "emoji": "🗣️",
+      "acceptPt": [
+        "explica",
+        "explico"
+      ]
+    },
+    {
+      "en": "difficult",
+      "pt": "difícil",
+      "emoji": "😓",
+      "acceptEn": [
+        "hard"
+      ]
+    },
+    {
+      "en": "together",
+      "pt": "juntos",
+      "emoji": "👥",
+      "acceptPt": [
+        "juntas",
+        "junto"
+      ]
     }
   ],
   "sentences": [
@@ -79,7 +135,9 @@
       "pt": "Você pode me ajudar?",
       "acceptPt": [
         "Pode me ajudar?",
-        "Você consegue me ajudar?"
+        "Você consegue me ajudar?",
+        "Você poderia me ajudar?",
+        "Pode me dar uma ajuda?"
       ]
     },
     {
@@ -106,7 +164,143 @@
       "en": "The feature is ready.",
       "pt": "A funcionalidade está pronta.",
       "acceptPt": [
-        "A feature está pronta."
+        "A feature está pronta.",
+        "O recurso está pronto."
+      ]
+    },
+    {
+      "en": "I need help with the tests.",
+      "pt": "Eu preciso de ajuda com os testes.",
+      "acceptPt": [
+        "Preciso de ajuda com os testes.",
+        "Eu preciso de ajuda nos testes.",
+        "Preciso de ajuda nos testes."
+      ]
+    },
+    {
+      "en": "I need access to the database.",
+      "pt": "Eu preciso de acesso ao banco de dados.",
+      "acceptPt": [
+        "Preciso de acesso ao banco de dados.",
+        "Eu preciso de acesso ao banco.",
+        "Preciso de acesso ao banco.",
+        "Eu preciso acessar o banco de dados.",
+        "Preciso acessar o banco de dados."
+      ]
+    },
+    {
+      "en": "I don't have the password.",
+      "pt": "Eu não tenho a senha.",
+      "acceptPt": [
+        "Não tenho a senha."
+      ]
+    },
+    {
+      "en": "Can you explain this task?",
+      "pt": "Você pode explicar esta tarefa?",
+      "acceptPt": [
+        "Pode explicar esta tarefa?",
+        "Você pode explicar essa tarefa?",
+        "Pode explicar essa tarefa?",
+        "Você pode me explicar esta tarefa?",
+        "Você pode me explicar essa tarefa?",
+        "Pode me explicar esta tarefa?",
+        "Pode me explicar essa tarefa?",
+        "Você consegue explicar esta tarefa?",
+        "Você consegue explicar essa tarefa?",
+        "Você poderia explicar esta tarefa?",
+        "Você poderia explicar essa tarefa?"
+      ]
+    },
+    {
+      "en": "Let's solve it together.",
+      "pt": "Vamos resolver juntos.",
+      "acceptEn": [
+        "Let's solve this together."
+      ],
+      "acceptPt": [
+        "Vamos resolver isso juntos.",
+        "Vamos resolver juntas.",
+        "Vamos resolver isso juntas.",
+        "Vamos resolver juntos isso."
+      ]
+    },
+    {
+      "en": "This bug is difficult.",
+      "pt": "Este bug é difícil.",
+      "acceptEn": [
+        "This bug is hard."
+      ],
+      "acceptPt": [
+        "Esse bug é difícil.",
+        "Este erro é difícil.",
+        "Esse erro é difícil."
+      ]
+    },
+    {
+      "en": "I am waiting for an answer.",
+      "pt": "Eu estou esperando uma resposta.",
+      "acceptPt": [
+        "Estou esperando uma resposta.",
+        "Eu estou aguardando uma resposta.",
+        "Estou aguardando uma resposta.",
+        "Eu estou esperando por uma resposta.",
+        "Estou esperando por uma resposta."
+      ]
+    },
+    {
+      "en": "Who can help me with this?",
+      "pt": "Quem pode me ajudar com isso?",
+      "acceptPt": [
+        "Quem pode me ajudar com isto?",
+        "Quem consegue me ajudar com isso?",
+        "Quem consegue me ajudar com isto?"
+      ]
+    },
+    {
+      "en": "The problem is in the API.",
+      "pt": "O problema está na API.",
+      "acceptPt": [
+        "O problema é na API."
+      ]
+    },
+    {
+      "en": "Thanks for the help!",
+      "pt": "Obrigado pela ajuda!",
+      "acceptEn": [
+        "Thank you for the help!",
+        "Thanks for your help!",
+        "Thank you for your help!"
+      ],
+      "acceptPt": [
+        "Obrigada pela ajuda!",
+        "Valeu pela ajuda!"
+      ]
+    },
+    {
+      "en": "I can't solve this problem.",
+      "pt": "Eu não consigo resolver este problema.",
+      "acceptPt": [
+        "Não consigo resolver este problema.",
+        "Eu não consigo resolver esse problema.",
+        "Não consigo resolver esse problema.",
+        "Eu não posso resolver este problema.",
+        "Não posso resolver este problema.",
+        "Eu não posso resolver esse problema.",
+        "Não posso resolver esse problema."
+      ]
+    },
+    {
+      "en": "I don't have permission to deploy.",
+      "pt": "Eu não tenho permissão para fazer deploy.",
+      "acceptPt": [
+        "Não tenho permissão para fazer deploy.",
+        "Eu não tenho permissão pra fazer deploy.",
+        "Não tenho permissão pra fazer deploy.",
+        "Eu não tenho permissão para fazer o deploy.",
+        "Não tenho permissão para fazer o deploy.",
+        "Eu não tenho permissão para o deploy.",
+        "Não tenho permissão para o deploy."
       ]
     }
   ],
@@ -131,6 +325,93 @@
         "blockers",
         "coffee",
         "ready"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I need ___ to the database.",
+      "pt": "Eu preciso de acesso ao banco de dados.",
+      "answer": "access",
+      "options": [
+        "access",
+        "coffee",
+        "tomorrow"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Let's solve it ___.",
+      "pt": "Vamos resolver juntos.",
+      "answer": "together",
+      "options": [
+        "together",
+        "password",
+        "yesterday"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você está travado num bug. O que você conta na daily?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I am stuck on a bug.",
+      "options": [
+        "I am stuck on a bug.",
+        "I have no blockers.",
+        "The feature is ready."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Any blockers?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "No, I have no blockers.",
+      "options": [
+        "No, I have no blockers.",
+        "Yes, I am a developer.",
+        "See you tomorrow!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "I am stuck.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Estou travado.",
+      "options": [
+        "Estou travado.",
+        "Estou pronto.",
+        "Estou cansado."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual palavra combina?",
+      "prompt": "Você precisa dela para entrar no sistema.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "password",
+      "options": [
+        "password",
+        "question",
+        "blocker"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer que um colega explique a tarefa.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Can you explain the task?",
+      "options": [
+        "Can you explain the task?",
+        "I explained the task.",
+        "The task is ready."
       ]
     }
   ]

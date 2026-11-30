@@ -52,6 +52,56 @@
       "en": "week",
       "pt": "semana",
       "emoji": "📆"
+    },
+    {
+      "en": "leave",
+      "pt": "sair",
+      "emoji": "🚶",
+      "acceptEn": [
+        "exit",
+        "go out"
+      ],
+      "acceptPt": [
+        "ir embora"
+      ]
+    },
+    {
+      "en": "summary",
+      "pt": "resumo",
+      "emoji": "🧾"
+    },
+    {
+      "en": "great",
+      "pt": "ótimo",
+      "emoji": "🌟",
+      "acceptPt": [
+        "ótima"
+      ]
+    },
+    {
+      "en": "talk",
+      "pt": "conversar",
+      "emoji": "🗨️",
+      "acceptPt": [
+        "falar"
+      ]
+    },
+    {
+      "en": "decision",
+      "pt": "decisão",
+      "emoji": "⚖️"
+    },
+    {
+      "en": "topic",
+      "pt": "assunto",
+      "emoji": "🏷️",
+      "acceptEn": [
+        "subject"
+      ],
+      "acceptPt": [
+        "tópico",
+        "tema"
+      ]
     }
   ],
   "sentences": [
@@ -62,7 +112,11 @@
         "Obrigada, pessoal!",
         "Valeu, pessoal!",
         "Obrigado a todos!",
-        "Obrigada a todos!"
+        "Obrigada a todos!",
+        "Obrigado, gente!",
+        "Obrigada, gente!",
+        "Obrigado, galera!",
+        "Valeu, galera!"
       ]
     },
     {
@@ -71,19 +125,23 @@
       "acceptPt": [
         "Até mais!",
         "Até logo!",
-        "Te vejo mais tarde!"
+        "Te vejo mais tarde!",
+        "Até depois!"
       ]
     },
     {
       "en": "I will send the notes.",
       "pt": "Eu vou mandar as anotações.",
       "acceptEn": [
-        "I'll send the notes."
+        "I'll send the notes.",
+        "I am going to send the notes."
       ],
       "acceptPt": [
         "Vou mandar as anotações.",
         "Eu vou enviar as anotações.",
-        "Vou enviar as anotações."
+        "Vou enviar as anotações.",
+        "Eu vou mandar as notas.",
+        "Vou mandar as notas."
       ]
     },
     {
@@ -102,12 +160,185 @@
       "acceptPt": [
         "Até semana que vem!",
         "Até a semana que vem!",
-        "Te vejo na próxima semana!"
+        "Te vejo na próxima semana!",
+        "Te vejo semana que vem!",
+        "Te vejo na semana que vem!"
       ]
     },
     {
       "en": "Bye, Dede!",
       "pt": "Tchau, Dede!"
+    },
+    {
+      "en": "I need to leave now.",
+      "pt": "Eu preciso sair agora.",
+      "acceptEn": [
+        "I have to leave now."
+      ],
+      "acceptPt": [
+        "Preciso sair agora.",
+        "Eu tenho que sair agora.",
+        "Tenho que sair agora.",
+        "Eu preciso ir embora agora.",
+        "Preciso ir embora agora.",
+        "Eu tenho que ir embora agora.",
+        "Tenho que ir embora agora."
+      ]
+    },
+    {
+      "en": "Here is the summary.",
+      "pt": "Aqui está o resumo.",
+      "acceptEn": [
+        "Here's the summary.",
+        "This is the summary."
+      ],
+      "acceptPt": [
+        "Este é o resumo.",
+        "Esse é o resumo.",
+        "Segue o resumo."
+      ]
+    },
+    {
+      "en": "Let's talk tomorrow.",
+      "pt": "Vamos conversar amanhã.",
+      "acceptEn": [
+        "Let's speak tomorrow."
+      ],
+      "acceptPt": [
+        "Vamos falar amanhã.",
+        "A gente conversa amanhã.",
+        "A gente se fala amanhã.",
+        "Conversamos amanhã.",
+        "Falamos amanhã.",
+        "Nos falamos amanhã."
+      ]
+    },
+    {
+      "en": "Great meeting, everyone!",
+      "pt": "Ótima reunião, pessoal!",
+      "acceptEn": [
+        "Great meeting, everybody!"
+      ],
+      "acceptPt": [
+        "Ótima reunião, gente!",
+        "Ótima reunião, galera!",
+        "Ótima reunião a todos!",
+        "Ótima reunião, todos!",
+        "Ótima reunião, todo mundo!"
+      ]
+    },
+    {
+      "en": "What are the next steps?",
+      "pt": "Quais são os próximos passos?",
+      "acceptPt": [
+        "Quais os próximos passos?",
+        "Quais são as próximas etapas?",
+        "Quais as próximas etapas?"
+      ]
+    },
+    {
+      "en": "Thanks for your time.",
+      "pt": "Obrigado pelo seu tempo.",
+      "acceptEn": [
+        "Thank you for your time."
+      ],
+      "acceptPt": [
+        "Obrigada pelo seu tempo.",
+        "Obrigado pelo tempo.",
+        "Obrigada pelo tempo.",
+        "Valeu pelo seu tempo.",
+        "Valeu pelo tempo."
+      ]
+    },
+    {
+      "en": "Have a nice day!",
+      "pt": "Tenha um bom dia!",
+      "acceptEn": [
+        "Have a good day!",
+        "Have a great day!"
+      ],
+      "acceptPt": [
+        "Um bom dia!",
+        "Tenha um ótimo dia!"
+      ]
+    },
+    {
+      "en": "See you tomorrow, everyone!",
+      "pt": "Até amanhã, pessoal!",
+      "acceptEn": [
+        "See you tomorrow, everybody!",
+        "See you all tomorrow!"
+      ],
+      "acceptPt": [
+        "Até amanhã, gente!",
+        "Até amanhã, galera!",
+        "Até amanhã a todos!",
+        "Até amanhã, todos!",
+        "Vejo vocês amanhã, pessoal!",
+        "Vejo vocês amanhã!"
+      ]
+    },
+    {
+      "en": "Does everyone agree with the plan?",
+      "pt": "Todos concordam com o plano?",
+      "acceptEn": [
+        "Does everybody agree with the plan?",
+        "Do you all agree with the plan?"
+      ],
+      "acceptPt": [
+        "Todo mundo concorda com o plano?",
+        "Vocês concordam com o plano?",
+        "Todos estão de acordo com o plano?",
+        "Todas concordam com o plano?"
+      ]
+    },
+    {
+      "en": "Let's finish the meeting.",
+      "pt": "Vamos terminar a reunião.",
+      "acceptEn": [
+        "Let's end the meeting."
+      ],
+      "acceptPt": [
+        "Vamos encerrar a reunião.",
+        "Vamos finalizar a reunião.",
+        "Vamos acabar a reunião."
+      ]
+    },
+    {
+      "en": "We have a plan!",
+      "pt": "Nós temos um plano!",
+      "acceptPt": [
+        "Temos um plano!",
+        "A gente tem um plano!"
+      ]
+    },
+    {
+      "en": "We need a decision today.",
+      "pt": "Nós precisamos de uma decisão hoje.",
+      "acceptEn": [
+        "We need to make a decision today."
+      ],
+      "acceptPt": [
+        "Precisamos de uma decisão hoje.",
+        "A gente precisa de uma decisão hoje.",
+        "Nós precisamos tomar uma decisão hoje.",
+        "Precisamos tomar uma decisão hoje.",
+        "A gente precisa tomar uma decisão hoje."
+      ]
+    },
+    {
+      "en": "Any other topics?",
+      "pt": "Mais algum assunto?",
+      "acceptEn": [
+        "Any other topic?"
+      ],
+      "acceptPt": [
+        "Algum outro assunto?",
+        "Mais algum tópico?",
+        "Algum outro tópico?",
+        "Tem mais algum assunto?",
+        "Outros assuntos?"
+      ]
     }
   ],
   "custom": [
@@ -136,6 +367,95 @@
         "later",
         "plan"
       ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a melhor opção",
+      "prompt": "A reunião acabou. O que você diz para o time?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Thanks, everyone! See you!",
+      "options": [
+        "Thanks, everyone! See you!",
+        "Can you hear me?",
+        "Let me share my screen."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Thanks for your time!",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "You're welcome! Bye!",
+      "options": [
+        "You're welcome! Bye!",
+        "I'm on mute.",
+        "Next slide, please."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que a pessoa quer saber?",
+      "prompt": "What are the next steps?",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "O que fazer depois da reunião.",
+      "options": [
+        "O que fazer depois da reunião.",
+        "Quantos degraus tem a escada.",
+        "Quem vai sair agora."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a melhor opção",
+      "prompt": "Você precisa sair da call antes do fim. O que você diz?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Sorry, I need to leave now.",
+      "options": [
+        "Sorry, I need to leave now.",
+        "Sorry, I need a new laptop.",
+        "Sorry, can you share your screen?"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Let's ___ tomorrow.",
+      "pt": "Vamos conversar amanhã.",
+      "answer": "talk",
+      "options": [
+        "talk",
+        "bye",
+        "notes"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Thanks ___ your time.",
+      "pt": "Obrigado pelo seu tempo.",
+      "answer": "for",
+      "options": [
+        "for",
+        "to",
+        "at"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "today",
+        "tomorrow",
+        "___"
+      ],
+      "answer": "next week",
+      "options": [
+        "next week",
+        "last week",
+        "yesterday"
+      ],
+      "hint": "hoje → amanhã → ?"
     }
   ]
 }

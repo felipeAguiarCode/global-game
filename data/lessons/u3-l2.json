@@ -43,6 +43,53 @@
         "espera",
         "espere"
       ]
+    },
+    {
+      "en": "window",
+      "pt": "janela",
+      "emoji": "🪟"
+    },
+    {
+      "en": "send",
+      "pt": "enviar",
+      "emoji": "📨",
+      "acceptPt": [
+        "mandar"
+      ]
+    },
+    {
+      "en": "show",
+      "pt": "mostrar",
+      "emoji": "👉",
+      "acceptPt": [
+        "mostre"
+      ]
+    },
+    {
+      "en": "presentation",
+      "pt": "apresentação",
+      "emoji": "📽️"
+    },
+    {
+      "en": "tab",
+      "pt": "aba",
+      "emoji": "🗂️",
+      "acceptPt": [
+        "guia"
+      ]
+    },
+    {
+      "en": "browser",
+      "pt": "navegador",
+      "emoji": "🧭"
+    },
+    {
+      "en": "image",
+      "pt": "imagem",
+      "emoji": "🖼️",
+      "acceptEn": [
+        "picture"
+      ]
     }
   ],
   "sentences": [
@@ -52,7 +99,11 @@
       "acceptPt": [
         "Vou compartilhar minha tela.",
         "Deixe-me compartilhar minha tela.",
-        "Deixa eu compartilhar a minha tela."
+        "Deixa eu compartilhar a minha tela.",
+        "Deixe-me compartilhar a minha tela.",
+        "Vou compartilhar a minha tela.",
+        "Deixe eu compartilhar minha tela.",
+        "Deixe eu compartilhar a minha tela."
       ]
     },
     {
@@ -61,19 +112,29 @@
       "acceptPt": [
         "Você vê minha tela?",
         "Dá para ver minha tela?",
-        "Você consegue ver a minha tela?"
+        "Você consegue ver a minha tela?",
+        "Consegue ver minha tela?",
+        "Consegue ver a minha tela?",
+        "Você vê a minha tela?",
+        "Você pode ver minha tela?",
+        "Dá para ver a minha tela?"
       ]
     },
     {
       "en": "I will send the link in the chat.",
       "pt": "Eu vou mandar o link no chat.",
       "acceptEn": [
-        "I'll send the link in the chat."
+        "I'll send the link in the chat.",
+        "I am going to send the link in the chat."
       ],
       "acceptPt": [
         "Vou mandar o link no chat.",
         "Eu vou enviar o link no chat.",
-        "Vou enviar o link no chat."
+        "Vou enviar o link no chat.",
+        "Eu vou mandar o link pelo chat.",
+        "Vou mandar o link pelo chat.",
+        "Eu vou enviar o link pelo chat.",
+        "Vou enviar o link pelo chat."
       ]
     },
     {
@@ -81,16 +142,192 @@
       "pt": "Espere um minuto, por favor.",
       "acceptPt": [
         "Espera um minuto, por favor.",
-        "Aguarde um minuto, por favor."
+        "Aguarde um minuto, por favor.",
+        "Por favor, espere um minuto.",
+        "Por favor, espera um minuto."
       ]
     },
     {
       "en": "Next slide, please.",
-      "pt": "Próximo slide, por favor."
+      "pt": "Próximo slide, por favor.",
+      "acceptPt": [
+        "Por favor, próximo slide."
+      ]
     },
     {
       "en": "Is the link working?",
       "pt": "O link está funcionando?"
+    },
+    {
+      "en": "Click on the link, please.",
+      "pt": "Clique no link, por favor.",
+      "acceptEn": [
+        "Please click on the link.",
+        "Click the link, please.",
+        "Please click the link."
+      ],
+      "acceptPt": [
+        "Clica no link, por favor.",
+        "Por favor, clique no link.",
+        "Por favor, clica no link."
+      ]
+    },
+    {
+      "en": "Let me show you the code.",
+      "pt": "Deixa eu te mostrar o código.",
+      "acceptEn": [
+        "Let me show the code."
+      ],
+      "acceptPt": [
+        "Deixe-me mostrar o código.",
+        "Deixe-me te mostrar o código.",
+        "Deixa eu mostrar o código.",
+        "Deixe eu te mostrar o código.",
+        "Deixe eu mostrar o código.",
+        "Vou te mostrar o código.",
+        "Vou mostrar o código para você.",
+        "Deixa eu mostrar o código para você.",
+        "Deixe-me mostrar o código para você."
+      ]
+    },
+    {
+      "en": "I will open the presentation.",
+      "pt": "Eu vou abrir a apresentação.",
+      "acceptEn": [
+        "I am going to open the presentation."
+      ],
+      "acceptPt": [
+        "Vou abrir a apresentação."
+      ]
+    },
+    {
+      "en": "Can you send me the link?",
+      "pt": "Você pode me mandar o link?",
+      "acceptEn": [
+        "Could you send me the link?"
+      ],
+      "acceptPt": [
+        "Pode me mandar o link?",
+        "Você pode me enviar o link?",
+        "Pode me enviar o link?",
+        "Você consegue me mandar o link?",
+        "Você poderia me mandar o link?",
+        "Você pode mandar o link para mim?",
+        "Me manda o link?"
+      ]
+    },
+    {
+      "en": "I am sharing the wrong window.",
+      "pt": "Eu estou compartilhando a janela errada.",
+      "acceptPt": [
+        "Estou compartilhando a janela errada."
+      ]
+    },
+    {
+      "en": "The text is too small.",
+      "pt": "O texto está muito pequeno.",
+      "acceptEn": [
+        "The text is very small."
+      ],
+      "acceptPt": [
+        "O texto está pequeno demais.",
+        "O texto está bem pequeno.",
+        "A letra está muito pequena.",
+        "A letra está pequena demais."
+      ]
+    },
+    {
+      "en": "Please open the other window.",
+      "pt": "Por favor, abra a outra janela.",
+      "acceptEn": [
+        "Open the other window, please."
+      ],
+      "acceptPt": [
+        "Por favor, abre a outra janela.",
+        "Abra a outra janela, por favor.",
+        "Abre a outra janela, por favor."
+      ]
+    },
+    {
+      "en": "I will send the file now.",
+      "pt": "Eu vou mandar o arquivo agora.",
+      "acceptEn": [
+        "I am going to send the file now."
+      ],
+      "acceptPt": [
+        "Vou mandar o arquivo agora.",
+        "Eu vou enviar o arquivo agora.",
+        "Vou enviar o arquivo agora."
+      ]
+    },
+    {
+      "en": "Can you stop sharing your screen?",
+      "pt": "Você pode parar de compartilhar sua tela?",
+      "acceptEn": [
+        "Could you stop sharing your screen?"
+      ],
+      "acceptPt": [
+        "Pode parar de compartilhar sua tela?",
+        "Você pode parar de compartilhar a sua tela?",
+        "Pode parar de compartilhar a sua tela?",
+        "Você pode parar de compartilhar a tela?",
+        "Pode parar de compartilhar a tela?",
+        "Você consegue parar de compartilhar sua tela?"
+      ]
+    },
+    {
+      "en": "This is my first slide.",
+      "pt": "Este é o meu primeiro slide.",
+      "acceptPt": [
+        "Este é meu primeiro slide.",
+        "Esse é meu primeiro slide.",
+        "Esse é o meu primeiro slide."
+      ]
+    },
+    {
+      "en": "Open a new tab, please.",
+      "pt": "Abra uma nova aba, por favor.",
+      "acceptEn": [
+        "Please open a new tab."
+      ],
+      "acceptPt": [
+        "Abre uma nova aba, por favor.",
+        "Abra uma aba nova, por favor.",
+        "Abre uma aba nova, por favor.",
+        "Por favor, abra uma nova aba.",
+        "Por favor, abre uma nova aba.",
+        "Por favor, abra uma aba nova.",
+        "Por favor, abre uma aba nova.",
+        "Abra uma nova guia, por favor.",
+        "Por favor, abra uma nova guia."
+      ]
+    },
+    {
+      "en": "Which browser do you use?",
+      "pt": "Qual navegador você usa?",
+      "acceptEn": [
+        "What browser do you use?"
+      ],
+      "acceptPt": [
+        "Que navegador você usa?",
+        "Qual é o navegador que você usa?",
+        "Qual navegador você está usando?",
+        "Qual navegador você utiliza?"
+      ]
+    },
+    {
+      "en": "I can't see the image.",
+      "pt": "Eu não consigo ver a imagem.",
+      "acceptEn": [
+        "I cannot see the image."
+      ],
+      "acceptPt": [
+        "Não consigo ver a imagem.",
+        "Eu não vejo a imagem.",
+        "Não vejo a imagem.",
+        "Eu não estou vendo a imagem.",
+        "Não estou vendo a imagem."
+      ]
     }
   ],
   "custom": [
@@ -115,6 +352,82 @@
         "screen",
         "chat"
       ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Can you see my screen?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, I can see it.",
+      "options": [
+        "Yes, I can see it.",
+        "Yes, I can hear you.",
+        "No, I am a tester."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a melhor opção",
+      "prompt": "Você quer mostrar o seu código para o time. O que você diz?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Let me share my screen.",
+      "options": [
+        "Let me share my screen.",
+        "Let me take a break.",
+        "Let me mute the call."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que a pessoa quer?",
+      "prompt": "The text is too small.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Que você aumente o texto.",
+      "options": [
+        "Que você aumente o texto.",
+        "Que você feche a janela.",
+        "Que você mande o link."
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Please click ___ the link.",
+      "pt": "Por favor, clique no link.",
+      "answer": "on",
+      "options": [
+        "on",
+        "at",
+        "of"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Can you ___ me the link?",
+      "pt": "Você pode me mandar o link?",
+      "answer": "send",
+      "options": [
+        "send",
+        "wait",
+        "open"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "first slide",
+        "second slide",
+        "___"
+      ],
+      "answer": "third slide",
+      "options": [
+        "third slide",
+        "small window",
+        "next minute"
+      ],
+      "hint": "1º slide → 2º slide → ?"
     }
   ]
 }

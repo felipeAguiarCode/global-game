@@ -3,7 +3,7 @@
 import { CONFIG } from './config.js';
 import { flattenCourse, prioritizedMistakes } from './core/progress.js';
 import { prepareLesson, mergeLessons, generateExercises } from './core/generator.js';
-import { sample } from './core/rng.js';
+import { shuffle } from './core/rng.js';
 
 let course = null;
 let flat = [];
@@ -46,8 +46,11 @@ function lessonsUpTo(lessonId) {
   return ids.slice(Math.max(0, i - 5), i + 1);
 }
 
-/** Exercícios de uma lição ou revisão do learn path. */
-export async function buildNodeSession(nodeId, { hasVoice }) {
+/**
+ * Exercícios de uma lição ou revisão do learn path.
+ * `recent` = chaves das últimas sessões deste nó (o sorteio prefere o que ainda não caiu).
+ */
+export async function buildNodeSession(nodeId, { hasVoice, recent = [] }) {
   const node = getNode(nodeId);
   if (!node) throw new Error(`Nó desconhecido: ${nodeId}`);
   if (node.type === 'lesson') {
@@ -57,7 +60,7 @@ export async function buildNodeSession(nodeId, { hasVoice }) {
       mode: 'lesson',
       title: lesson.title,
       wordKeys: lesson.words.map((w) => w.key),
-      exercises: generateExercises({ pool: lesson, distractors: mergeLessons(context), size: CONFIG.SIZES.lesson, hasVoice, customLimit: 2, matchCount: 1 }),
+      exercises: generateExercises({ pool: lesson, distractors: mergeLessons(context), size: CONFIG.SIZES.lesson, hasVoice, customLimit: 2, matchCount: 1, recent }),
     };
   }
   if (node.type === 'review') {
@@ -68,7 +71,7 @@ export async function buildNodeSession(nodeId, { hasVoice }) {
       mode: 'review',
       title: node.title,
       wordKeys: pool.words.map((w) => w.key),
-      exercises: generateExercises({ pool, size: CONFIG.SIZES.review, hasVoice, customLimit: 3, matchCount: 2 }),
+      exercises: generateExercises({ pool, size: CONFIG.SIZES.review, hasVoice, customLimit: 3, matchCount: 2, recent }),
     };
   }
   throw new Error(`Nó ${nodeId} não é jogável`);
@@ -80,8 +83,11 @@ export function completedLessonIds(state) {
   return flat.filter((n) => n.type === 'lesson' && done.has(n.id)).map((n) => n.lesson);
 }
 
-/** Sessão de prática: prioriza itens errados, completa com conteúdo já visto. */
-export async function buildPracticeSession(state, { hasVoice }) {
+/**
+ * Sessão de prática: prioriza itens errados, completa com conteúdo já visto.
+ * `recent` = chaves das últimas práticas; o complemento puxa primeiro o que não caiu nelas.
+ */
+export async function buildPracticeSession(state, { hasVoice, recent = [] }) {
   const ids = completedLessonIds(state);
   if (!ids.length) return null;
   const all = mergeLessons(await loadLessons(ids));
@@ -89,10 +95,14 @@ export async function buildPracticeSession(state, { hasVoice }) {
   const focus = prioritizedMistakes(state.mistakes, 6).map((k) => byKey.get(k)).filter(Boolean);
   const focusKeys = new Set(focus.map((f) => f.key));
 
-  const recentIds = ids.slice(-4);
-  const recent = all.words.concat(all.sentences).filter((it) => recentIds.includes(it.lessonId) && !focusKeys.has(it.key));
-  const fillWords = sample(recent.filter((it) => it.key.startsWith('w:')), Math.max(2, 6 - focus.length));
-  const fillSentences = sample(recent.filter((it) => it.key.startsWith('s:')), Math.max(2, 4 - Math.floor(focus.length / 2)));
+  const seen = new Map();
+  for (const k of recent) seen.set(k, (seen.get(k) ?? 0) + 1);
+  const freshSample = (items, n) => shuffle(items).sort((a, b) => (seen.get(a.key) ?? 0) - (seen.get(b.key) ?? 0)).slice(0, n);
+
+  const latestIds = ids.slice(-4);
+  const latest = all.words.concat(all.sentences).filter((it) => latestIds.includes(it.lessonId) && !focusKeys.has(it.key));
+  const fillWords = freshSample(latest.filter((it) => it.key.startsWith('w:')), Math.max(2, 6 - focus.length));
+  const fillSentences = freshSample(latest.filter((it) => it.key.startsWith('s:')), Math.max(2, 4 - Math.floor(focus.length / 2)));
 
   const pool = {
     words: [...focus.filter((f) => f.key.startsWith('w:')), ...fillWords],
@@ -105,7 +115,8 @@ export async function buildPracticeSession(state, { hasVoice }) {
     title: 'Prática',
     focusCount: focus.length,
     wordKeys: [],
-    exercises: generateExercises({ pool, distractors: all, size: CONFIG.SIZES.practice, hasVoice, customLimit: 2, matchCount: 1 }),
+    // os erros (foco) entram sempre: não herdam o "já visto" das últimas práticas
+    exercises: generateExercises({ pool, distractors: all, size: CONFIG.SIZES.practice, hasVoice, customLimit: 2, matchCount: 1, recent: recent.filter((k) => !focusKeys.has(k)) }),
   };
 }
 
@@ -120,6 +131,19 @@ export async function loadRushPack() {
     });
   }
   return rushPack;
+}
+
+let bugPack = null;
+
+/** Frases do Bug Hunt (cada uma com uma palavra errada para corrigir). */
+export async function loadBugPack() {
+  if (!bugPack) {
+    bugPack = fetchJSON('data/bug-hunt.json').catch((err) => {
+      bugPack = null;
+      throw err;
+    });
+  }
+  return bugPack;
 }
 
 /**

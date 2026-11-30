@@ -223,6 +223,25 @@ export function monthName(month) {
 
 // ---------- mini-games ----------
 
+// ---------- variedade entre sessões ----------
+
+const SEEN_SESSIONS = 2; // quantas sessões anteriores de cada lição/revisão ficam na memória
+
+/** Chaves dos itens que caíram nas últimas sessões de `poolId` (lição, revisão ou 'practice'). */
+export function recentKeys(poolId, s = getState()) {
+  return (s?.recent?.[poolId] ?? []).flat();
+}
+
+/** Registra os itens de uma sessão recém-gerada para a próxima puxar outros primeiro. */
+export function rememberSeen(poolId, exercises) {
+  const keys = [...new Set(exercises.flatMap((ex) => ex.keys ?? []))];
+  if (!poolId || !keys.length) return;
+  update((s) => {
+    const prev = s.recent?.[poolId] ?? [];
+    s.recent = { ...(s.recent ?? {}), [poolId]: [keys, ...prev].slice(0, SEEN_SESSIONS) };
+  }, { silent: true });
+}
+
 /** Guarda o recorde do Word Rush por dificuldade. Devolve true se foi recorde. */
 export function recordRushScore(level, score) {
   const best = getState().stats.rushBest?.[level] ?? 0;
@@ -235,4 +254,18 @@ export function recordRushScore(level, score) {
 
 export function rushBest(level, s = getState()) {
   return s.stats.rushBest?.[level] ?? 0;
+}
+
+/** Guarda o recorde do Bug Hunt por dificuldade. Devolve true se foi recorde. */
+export function recordBugScore(level, score) {
+  const best = getState().stats.bugBest?.[level] ?? 0;
+  if (score <= best) return false;
+  update((s) => {
+    s.stats.bugBest = { ...(s.stats.bugBest ?? {}), [level]: score };
+  });
+  return true;
+}
+
+export function bugBest(level, s = getState()) {
+  return s.stats.bugBest?.[level] ?? 0;
 }

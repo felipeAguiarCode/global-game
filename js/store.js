@@ -20,6 +20,7 @@ export function createInitialState({ name, avatar, dailyGoal }, now = Date.now()
     streak: createStreak(),
     progress: { completedNodes: [] },
     mistakes: [],
+    recent: {}, // chaves vistas nas últimas sessões de cada lição (variedade entre sessões)
     quests: createQuestState(dayKey(now), monthKey(now), { hasVoice }),
     medals: [],
     stats: { lessons: 0, practices: 0, correct: 0, answered: 0, wordsLearned: [], timeMs: 0 },

@@ -11,7 +11,7 @@ import { sfx } from './sfx.js';
 
 /**
  * Chame ao fim de uma atividade. Decide se mostra o convite (e conta a atividade).
- * @param {'lesson'|'review'|'practice'|'rush'|'chest'|'streak'} trigger
+ * @param {'lesson'|'review'|'practice'|'rush'|'bughunt'|'chest'|'streak'} trigger
  * @param {{streak?: number, record?: boolean, delay?: number}} [ctx]
  */
 export function maybePromo(trigger, ctx = {}) {

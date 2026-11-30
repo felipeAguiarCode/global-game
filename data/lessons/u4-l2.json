@@ -7,7 +7,8 @@
       "pt": "teste",
       "emoji": "🧪",
       "acceptPt": [
-        "testar"
+        "testar",
+        "testes"
       ]
     },
     {
@@ -48,6 +49,49 @@
       "en": "result",
       "pt": "resultado",
       "emoji": "📊"
+    },
+    {
+      "en": "write",
+      "pt": "escrever",
+      "emoji": "✍️",
+      "acceptPt": [
+        "escreva",
+        "escrevo"
+      ]
+    },
+    {
+      "en": "green",
+      "pt": "verde",
+      "emoji": "🟩"
+    },
+    {
+      "en": "red",
+      "pt": "vermelho",
+      "emoji": "🟥",
+      "acceptPt": [
+        "vermelha"
+      ]
+    },
+    {
+      "en": "always",
+      "pt": "sempre",
+      "emoji": "♾️"
+    },
+    {
+      "en": "never",
+      "pt": "nunca",
+      "emoji": "🚫"
+    },
+    {
+      "en": "automatic",
+      "pt": "automático",
+      "emoji": "🤖",
+      "acceptPt": [
+        "automática",
+        "automáticos",
+        "automáticas",
+        "automatizado"
+      ]
     }
   ],
   "sentences": [
@@ -57,7 +101,9 @@
       "acceptPt": [
         "Execute os testes, por favor.",
         "Roda os testes, por favor.",
-        "Rodem os testes, por favor."
+        "Rodem os testes, por favor.",
+        "Por favor, rode os testes.",
+        "Por favor, execute os testes."
       ]
     },
     {
@@ -82,14 +128,18 @@
       "acceptPt": [
         "Pode verificar o resultado?",
         "Você pode conferir o resultado?",
-        "Você pode checar o resultado?"
+        "Você pode checar o resultado?",
+        "Você consegue verificar o resultado?",
+        "Pode conferir o resultado?",
+        "Pode checar o resultado?"
       ]
     },
     {
       "en": "The test is green.",
       "pt": "O teste está verde.",
       "acceptPt": [
-        "O teste passou."
+        "O teste passou.",
+        "O teste está passando."
       ]
     },
     {
@@ -102,6 +152,166 @@
         "Estou escrevendo um teste novo.",
         "Eu estou escrevendo um novo teste.",
         "Estou escrevendo um novo teste."
+      ]
+    },
+    {
+      "en": "This test always fails.",
+      "pt": "Esse teste sempre falha.",
+      "acceptPt": [
+        "Este teste sempre falha.",
+        "Esse teste falha sempre.",
+        "Este teste falha sempre."
+      ]
+    },
+    {
+      "en": "The test is red.",
+      "pt": "O teste está vermelho.",
+      "acceptPt": [
+        "O teste falhou.",
+        "O teste está falhando."
+      ]
+    },
+    {
+      "en": "First, run the tests.",
+      "pt": "Primeiro, rode os testes.",
+      "acceptEn": [
+        "Run the tests first."
+      ],
+      "acceptPt": [
+        "Primeiro, execute os testes.",
+        "Primeiro, roda os testes.",
+        "Primeiro, rodem os testes.",
+        "Rode os testes primeiro.",
+        "Execute os testes primeiro."
+      ]
+    },
+    {
+      "en": "Write a test for this bug.",
+      "pt": "Escreva um teste para esse bug.",
+      "acceptPt": [
+        "Escreva um teste para este bug.",
+        "Escreve um teste para esse bug.",
+        "Escreve um teste para este bug.",
+        "Escreva um teste pra esse bug.",
+        "Escreva um teste para esse erro.",
+        "Escreva um teste para este erro."
+      ]
+    },
+    {
+      "en": "We run the tests every day.",
+      "pt": "Nós rodamos os testes todo dia.",
+      "acceptEn": [
+        "We run tests every day."
+      ],
+      "acceptPt": [
+        "Rodamos os testes todo dia.",
+        "Nós rodamos os testes todos os dias.",
+        "Rodamos os testes todos os dias.",
+        "Nós executamos os testes todo dia.",
+        "Executamos os testes todo dia.",
+        "Nós executamos os testes todos os dias.",
+        "Executamos os testes todos os dias."
+      ]
+    },
+    {
+      "en": "Did the tests pass?",
+      "pt": "Os testes passaram?",
+      "acceptEn": [
+        "Have the tests passed?"
+      ],
+      "acceptPt": [
+        "Passaram os testes?"
+      ]
+    },
+    {
+      "en": "What is the next step?",
+      "pt": "Qual é o próximo passo?",
+      "acceptPt": [
+        "Qual o próximo passo?",
+        "Qual é a próxima etapa?",
+        "Qual a próxima etapa?"
+      ]
+    },
+    {
+      "en": "The result is wrong.",
+      "pt": "O resultado está errado.",
+      "acceptPt": [
+        "O resultado está incorreto."
+      ]
+    },
+    {
+      "en": "I will check the tests.",
+      "pt": "Eu vou verificar os testes.",
+      "acceptPt": [
+        "Vou verificar os testes.",
+        "Eu vou conferir os testes.",
+        "Vou conferir os testes.",
+        "Eu vou checar os testes.",
+        "Vou checar os testes."
+      ]
+    },
+    {
+      "en": "Now all tests are green.",
+      "pt": "Agora todos os testes estão verdes.",
+      "acceptEn": [
+        "All tests are green now.",
+        "Now all the tests are green."
+      ],
+      "acceptPt": [
+        "Todos os testes estão verdes agora.",
+        "Agora todos os testes passam.",
+        "Agora todos os testes passaram.",
+        "Agora todos os testes estão passando."
+      ]
+    },
+    {
+      "en": "Why does this test fail?",
+      "pt": "Por que esse teste falha?",
+      "acceptEn": [
+        "Why is this test failing?"
+      ],
+      "acceptPt": [
+        "Por que este teste falha?",
+        "Por que esse teste está falhando?",
+        "Por que este teste está falhando?",
+        "Por que esse teste falhou?",
+        "Por que este teste falhou?"
+      ]
+    },
+    {
+      "en": "Run it again.",
+      "pt": "Rode de novo.",
+      "acceptEn": [
+        "Run again."
+      ],
+      "acceptPt": [
+        "Rode novamente.",
+        "Rode outra vez.",
+        "Roda de novo.",
+        "Roda novamente.",
+        "Roda outra vez.",
+        "Execute de novo.",
+        "Execute novamente.",
+        "Rode isso de novo."
+      ]
+    },
+    {
+      "en": "This test never passes.",
+      "pt": "Esse teste nunca passa.",
+      "acceptPt": [
+        "Este teste nunca passa."
+      ]
+    },
+    {
+      "en": "Our tests are automatic.",
+      "pt": "Nossos testes são automáticos.",
+      "acceptEn": [
+        "Our tests are automated."
+      ],
+      "acceptPt": [
+        "Os nossos testes são automáticos.",
+        "Nossos testes são automatizados.",
+        "Os nossos testes são automatizados."
       ]
     }
   ],
@@ -131,6 +341,82 @@
         "camera"
       ],
       "hint": "escrever o teste → rodar → ?"
+    },
+    {
+      "type": "fill",
+      "en": "This test always ___.",
+      "pt": "Esse teste sempre falha.",
+      "answer": "fails",
+      "options": [
+        "fails",
+        "green",
+        "result"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "___ the tests, please.",
+      "pt": "Rode os testes, por favor.",
+      "answer": "Run",
+      "options": [
+        "Run",
+        "Green",
+        "Always"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Did the tests pass?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, all tests are green.",
+      "options": [
+        "Yes, all tests are green.",
+        "Yes, I am a tester.",
+        "No, I like coffee."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "The test is red.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "O teste falhou.",
+      "options": [
+        "O teste falhou.",
+        "O teste passou.",
+        "O teste é novo."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a frase certa",
+      "prompt": "Um teste está falhando. O que você diz ao time?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "One test fails.",
+      "options": [
+        "One test fails.",
+        "All tests pass.",
+        "The test is green."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "red",
+        "___",
+        "refactor"
+      ],
+      "answer": "green",
+      "options": [
+        "green",
+        "blue",
+        "lunch"
+      ],
+      "hint": "ciclo do TDD: falha → passa → refatora"
     }
   ]
 }

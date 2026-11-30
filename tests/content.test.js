@@ -48,9 +48,23 @@ test('itens escritos à mão têm a resposta entre as opções', () => {
   for (const l of Object.values(lessons)) {
     for (const c of l.custom) {
       assert.ok(c.options.includes(c.answer), `${l.id}: ${c.answer}`);
+      assert.equal(new Set(c.options.map((o) => o.toLowerCase())).size, c.options.length, `${l.id}: opções repetidas (${c.answer})`);
       if (c.type === 'fill') assert.equal(c.en.split('___').length, 2, `${l.id}: lacuna única`);
       if (c.type === 'sequence') assert.equal(c.items.filter((x) => x === '___').length, 1);
+      if (c.type === 'mc') assert.ok(c.prompt && c.instruction && ['en', 'pt'].includes(c.promptLang) && ['en', 'pt'].includes(c.optionLang), `${l.id}: mc incompleto (${c.answer})`);
     }
+  }
+});
+
+test('cada lição tem um leque grande de itens para sortear', () => {
+  for (const l of Object.values(lessons)) {
+    assert.ok(l.words.length >= 11, `${l.id}: só ${l.words.length} palavras`);
+    assert.ok(l.sentences.length >= 14, `${l.id}: só ${l.sentences.length} frases`);
+    assert.ok(l.custom.length >= 7, `${l.id}: só ${l.custom.length} itens escritos à mão`);
+    assert.ok(l.custom.filter((c) => c.type === 'mc').length >= 2, `${l.id}: poucas situações (mc)`);
+    const emojis = l.words.map((w) => w.emoji).filter(Boolean);
+    assert.equal(new Set(emojis).size, emojis.length, `${l.id}: emoji repetido`);
+    assert.equal(new Set(l.sentences.map((s) => s.en.toLowerCase())).size, l.sentences.length, `${l.id}: frase repetida`);
   }
 });
 
@@ -93,7 +107,7 @@ test('termos iguais nos dois idiomas não viram pares nem múltipla escolha de p
 
 test('pacote do Word Rush: grande, sem repetidas e sem termos iguais nos dois idiomas', () => {
   const pack = read('data/rush-words.json');
-  assert.ok(pack.words.length >= 150, `só ${pack.words.length} palavras`);
+  assert.ok(pack.words.length >= 400, `só ${pack.words.length} palavras`);
   const seen = new Set();
   for (const w of pack.words) {
     assert.ok(pack.categories[w.cat], `tema desconhecido: ${w.cat}`);
@@ -102,5 +116,5 @@ test('pacote do Word Rush: grande, sem repetidas e sem termos iguais nos dois id
     assert.ok(!seen.has(w.en.toLowerCase()), `repetida: ${w.en}`);
     seen.add(w.en.toLowerCase());
   }
-  for (const cat of Object.keys(pack.categories)) assert.ok(pack.words.filter((w) => w.cat === cat).length >= 30, cat);
+  for (const cat of Object.keys(pack.categories)) assert.ok(pack.words.filter((w) => w.cat === cat).length >= 100, cat);
 });

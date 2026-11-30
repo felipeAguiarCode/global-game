@@ -87,7 +87,7 @@ export function renderNav() {
 }
 
 export function setActiveNav(routeName) {
-  const active = routeName === 'practiceSession' || routeName === 'rush' ? 'practice' : routeName;
+  const active = ['practiceSession', 'rush', 'bughunt'].includes(routeName) ? 'practice' : routeName;
   document.querySelectorAll('.nav-link').forEach((a) => {
     const on = a.dataset.route === active;
     a.classList.toggle('is-active', on);

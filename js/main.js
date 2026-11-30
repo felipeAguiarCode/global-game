@@ -21,10 +21,12 @@ import { renderOnboarding } from './views/onboarding.js';
 import { renderGallery } from './views/gallery.js';
 import { renderHome } from './views/home.js';
 import { renderRush } from './views/rush.js';
+import { renderBugHunt } from './views/bughunt.js';
 
 const VIEWS = {
   home: renderHome,
   rush: renderRush,
+  bughunt: renderBugHunt,
   gallery: renderGallery,
   learn: renderLearn,
   lesson: renderLesson,

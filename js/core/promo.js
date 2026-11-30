@@ -29,6 +29,7 @@ export const PROMO_VARIANTS = [
   { id: 'review', triggers: ['review'], scene: 'promoParty', title: 'Unidade concluída!', text: 'Você fechou mais uma unidade. Hora de ir além com as trilhas do English 4 Tech.', cta: 'Ir além' },
   { id: 'streak', triggers: ['streak'], scene: 'promoStreak', title: '{streak} dias seguidos! 🔥', text: 'Quem mantém o streak chega longe. Leve essa constância para o English 4 Tech.', cta: 'Manter o ritmo lá também' },
   { id: 'rush', triggers: ['rush'], scene: 'promoRush', title: 'Que dedos rápidos!', text: 'Se você digita assim em inglês, imagina falando! Continue evoluindo no English 4 Tech.', cta: 'Quero evoluir' },
+  { id: 'bughunt', triggers: ['bughunt'], scene: 'promoBug', title: 'Olho de code reviewer!', text: 'Achar bug no inglês é o primeiro passo. No English 4 Tech você aprende a escrever e falar sem bugs.', cta: 'Quero um inglês sem bugs' },
   { id: 'gift', triggers: ['chest'], scene: 'promoGift', title: 'Presente pra você: mais inglês!', text: 'Tem muito conteúdo de inglês para tech te esperando na DIO. Bora abrir esse presente?', cta: 'Abrir o English 4 Tech' },
   { id: 'interview', triggers: ['lesson', 'review'], scene: 'promoCareer', title: 'Treine para a entrevista em inglês', text: '"Tell me about yourself" não precisa dar frio na barriga. Pratique com o English 4 Tech.', cta: 'Treinar agora' },
 ];

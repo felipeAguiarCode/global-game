@@ -13,7 +13,7 @@ export function prepareLesson(json) {
   const id = json.id;
   return {
     ...json,
-    words: (json.words ?? []).map((w) => ({ ...w, key: `w:${normalize(w.en)}`, lessonId: id })),
+    words: (json.words ?? []).map((w) => ({ ...w, key: `w:${normalize(w.en, { numbers: false })}`, lessonId: id })),
     sentences: (json.sentences ?? []).map((s, i) => ({ ...s, key: `s:${id}:${i}`, lessonId: id })),
     custom: (json.custom ?? []).map((c, i) => ({ ...c, key: `c:${id}:${i}`, lessonId: id })),
   };
@@ -241,7 +241,7 @@ function buildCustom(c, rng) {
     return {
       ...base, type: 'mc', instruction: c.instruction ?? 'Escolha a resposta correta',
       prompt: c.prompt, promptLang: c.promptLang ?? 'pt', optionLang: c.optionLang ?? 'en',
-      solution: c.answer, speak: null,
+      solution: c.answer, speak: c.promptLang === 'en' ? c.prompt : null,
     };
   }
   return null;
@@ -268,11 +268,13 @@ function order(list, rng) {
  * @param {boolean} [o.hasVoice]                     habilita exercícios de escuta
  * @param {number} [o.customLimit]                   máx. de itens escritos à mão
  * @param {number} [o.matchCount]                    quantos exercícios de pares
+ * @param {string[]} [o.recent]                      chaves vistas nas últimas sessões (com repetição):
+ *                                                   ficam para depois dos itens ainda não vistos
  */
-export function generateExercises({ pool, distractors, size, rng = Math.random, hasVoice = false, customLimit = 2, matchCount = 1 }) {
+export function generateExercises({ pool, distractors, size, rng = Math.random, hasVoice = false, customLimit = 2, matchCount = 1, recent = [] }) {
   // Termos iguais nos dois idiomas (commit, deploy, bug…) não servem para
   // exercícios de palavra solta ("commit ↔ commit"); continuam nas frases.
-  const isLoan = (w) => normalize(w.en) === normalize(w.pt);
+  const isLoan = (w) => normalize(w.en, { numbers: false }) === normalize(w.pt, { numbers: false });
   const P = { words: (pool.words ?? []).filter((w) => !isLoan(w)), sentences: pool.sentences ?? [], custom: pool.custom ?? [] };
   const vocab = dedupe([...(pool.words ?? []), ...(distractors?.words ?? [])]);
   const D = {
@@ -280,15 +282,20 @@ export function generateExercises({ pool, distractors, size, rng = Math.random, 
     vocab, // todas as palavras (lacuna e blocos distratores podem usar os termos iguais)
     sentences: dedupe([...P.sentences, ...(distractors?.sentences ?? [])]),
   };
+  // `usage` decide quem entra: começa com o que caiu nas últimas sessões, então
+  // cada sessão puxa primeiro o que ainda não apareceu (empates são sorteados).
   const usage = new Map();
+  const bump = (k) => usage.set(k, (usage.get(k) ?? 0) + 1);
+  recent.forEach(bump);
   const out = [];
   const push = (ex) => {
     if (!ex) return;
     out.push(ex);
-    ex.keys.forEach((k) => usage.set(k, (usage.get(k) ?? 0) + 1));
+    ex.keys.forEach(bump);
   };
+  const freshFirst = (items) => shuffle(items, rng).sort((a, b) => (usage.get(a.key) ?? 0) - (usage.get(b.key) ?? 0));
 
-  for (const c of sample(P.custom, Math.min(customLimit, size), rng)) push(buildCustom(c, rng));
+  for (const c of freshFirst(P.custom).slice(0, Math.min(customLimit, size))) push(buildCustom(c, rng));
   for (let m = 0; m < matchCount && out.length < size; m++) push(buildMatch(P, D, rng, usage));
 
   const leastUsed = (items) => {

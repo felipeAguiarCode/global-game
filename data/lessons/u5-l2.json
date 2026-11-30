@@ -45,6 +45,52 @@
       "acceptPt": [
         "disponível"
       ]
+    },
+    {
+      "en": "night",
+      "pt": "noite",
+      "emoji": "🌃",
+      "acceptEn": [
+        "evening"
+      ]
+    },
+    {
+      "en": "noon",
+      "pt": "meio-dia",
+      "emoji": "🕛",
+      "acceptEn": [
+        "midday"
+      ]
+    },
+    {
+      "en": "busy",
+      "pt": "ocupado",
+      "emoji": "🐝",
+      "acceptPt": [
+        "ocupada"
+      ]
+    },
+    {
+      "en": "time zone",
+      "pt": "fuso horário",
+      "emoji": "🌍",
+      "acceptEn": [
+        "timezone"
+      ],
+      "acceptPt": [
+        "fuso"
+      ]
+    },
+    {
+      "en": "on time",
+      "pt": "no horário",
+      "emoji": "⏱️",
+      "acceptPt": [
+        "na hora",
+        "no prazo",
+        "a tempo",
+        "pontual"
+      ]
     }
   ],
   "sentences": [
@@ -52,7 +98,17 @@
       "en": "The daily is at ten.",
       "pt": "A daily é às dez.",
       "acceptPt": [
-        "A reunião diária é às dez."
+        "A reunião diária é às dez.",
+        "A daily é às 10.",
+        "A daily é às 10h.",
+        "A daily é às dez horas.",
+        "A reunião diária é às 10.",
+        "A reunião diária é às 10h.",
+        "A reunião diária é às dez horas."
+      ],
+      "acceptEn": [
+        "The daily is at 10.",
+        "The daily is at ten o'clock."
       ]
     },
     {
@@ -82,7 +138,8 @@
       "pt": "Eu começo a trabalhar cedo.",
       "acceptPt": [
         "Começo a trabalhar cedo.",
-        "Eu começo cedo."
+        "Eu começo cedo.",
+        "Começo cedo."
       ]
     },
     {
@@ -102,7 +159,224 @@
       ],
       "acceptPt": [
         "Estou livre agora.",
-        "Estou disponível agora."
+        "Estou disponível agora.",
+        "Eu estou disponível agora.",
+        "Agora estou livre.",
+        "Agora eu estou livre."
+      ]
+    },
+    {
+      "en": "The meeting is at noon.",
+      "pt": "A reunião é ao meio-dia.",
+      "acceptEn": [
+        "The meeting is at twelve.",
+        "The meeting is at 12.",
+        "The meeting's at noon."
+      ],
+      "acceptPt": [
+        "A reunião é meio-dia.",
+        "A reunião é às doze.",
+        "A reunião é às 12.",
+        "A reunião é às 12h.",
+        "A reunião vai ser ao meio-dia.",
+        "A reunião vai ser meio-dia.",
+        "A reunião vai ser às doze.",
+        "A reunião vai ser às 12.",
+        "A reunião vai ser às 12h.",
+        "A reunião será ao meio-dia.",
+        "A reunião será meio-dia.",
+        "A reunião será às doze.",
+        "A reunião será às 12.",
+        "A reunião será às 12h."
+      ]
+    },
+    {
+      "en": "I'm busy now.",
+      "pt": "Eu estou ocupado agora.",
+      "acceptEn": [
+        "I'm busy right now."
+      ],
+      "acceptPt": [
+        "Eu estou ocupada agora.",
+        "Estou ocupado agora.",
+        "Estou ocupada agora.",
+        "Agora eu estou ocupado.",
+        "Agora eu estou ocupada.",
+        "Agora estou ocupado.",
+        "Agora estou ocupada."
+      ]
+    },
+    {
+      "en": "What is your time zone?",
+      "pt": "Qual é o seu fuso horário?",
+      "acceptEn": [
+        "What's your timezone?"
+      ],
+      "acceptPt": [
+        "Qual é o seu fuso?",
+        "Qual é seu fuso horário?",
+        "Qual é seu fuso?",
+        "Qual o seu fuso horário?",
+        "Qual o seu fuso?",
+        "Qual seu fuso horário?",
+        "Qual seu fuso?"
+      ]
+    },
+    {
+      "en": "The daily starts on time.",
+      "pt": "A daily começa no horário.",
+      "acceptPt": [
+        "A daily começa na hora.",
+        "A daily começa na hora certa.",
+        "A daily começa pontualmente.",
+        "A daily começa em ponto.",
+        "A reunião diária começa no horário.",
+        "A reunião diária começa na hora.",
+        "A reunião diária começa na hora certa.",
+        "A reunião diária começa pontualmente.",
+        "A reunião diária começa em ponto."
+      ]
+    },
+    {
+      "en": "Have a good night!",
+      "pt": "Tenha uma boa noite!",
+      "acceptEn": [
+        "Good night!",
+        "Have a nice night!"
+      ],
+      "acceptPt": [
+        "Uma boa noite!",
+        "Boa noite!",
+        "Tenha uma ótima noite!"
+      ]
+    },
+    {
+      "en": "Are you free at three?",
+      "pt": "Você está livre às três?",
+      "acceptEn": [
+        "Are you free at 3?",
+        "Are you free at 3 pm?",
+        "Are you free at 3pm?",
+        "Are you free at three pm?",
+        "Are you free at three o'clock?",
+        "Are you available at three?",
+        "Are you available at 3?"
+      ],
+      "acceptPt": [
+        "Você está livre às 3?",
+        "Você está livre às três horas?",
+        "Você está livre às 3h?",
+        "Você está livre às 15h?",
+        "Você está livre às quinze?",
+        "Você está disponível às três?",
+        "Você está disponível às 3?",
+        "Você está disponível às três horas?",
+        "Você está disponível às 3h?",
+        "Você está disponível às 15h?",
+        "Você está disponível às quinze?",
+        "Está livre às três?",
+        "Está livre às 3?",
+        "Está livre às três horas?",
+        "Está livre às 3h?",
+        "Está livre às 15h?",
+        "Está livre às quinze?",
+        "Está disponível às três?",
+        "Está disponível às 3?",
+        "Está disponível às três horas?",
+        "Está disponível às 3h?",
+        "Está disponível às 15h?",
+        "Está disponível às quinze?"
+      ]
+    },
+    {
+      "en": "It's night in Europe now.",
+      "pt": "Agora é noite na Europa.",
+      "acceptEn": [
+        "It's nighttime in Europe now.",
+        "Now it's night in Europe."
+      ],
+      "acceptPt": [
+        "É noite na Europa agora.",
+        "Agora está de noite na Europa.",
+        "Está de noite na Europa agora.",
+        "Na Europa agora é noite.",
+        "Agora na Europa é noite.",
+        "Agora é de noite na Europa."
+      ]
+    },
+    {
+      "en": "See you in the morning!",
+      "pt": "Te vejo de manhã!",
+      "acceptPt": [
+        "Nos vemos de manhã!",
+        "Te vejo pela manhã!",
+        "Nos vemos pela manhã!",
+        "Até de manhã!",
+        "Até amanhã de manhã!",
+        "Vejo você de manhã!",
+        "Te vejo amanhã de manhã!",
+        "Nos vemos amanhã de manhã!"
+      ]
+    },
+    {
+      "en": "Am I late?",
+      "pt": "Eu estou atrasado?",
+      "acceptPt": [
+        "Eu estou atrasada?",
+        "Estou atrasado?",
+        "Estou atrasada?",
+        "Eu cheguei atrasado?",
+        "Eu cheguei atrasada?",
+        "Cheguei atrasado?",
+        "Cheguei atrasada?"
+      ]
+    },
+    {
+      "en": "The call is early in the morning.",
+      "pt": "A call é de manhã cedo.",
+      "acceptEn": [
+        "The call is in the early morning."
+      ],
+      "acceptPt": [
+        "A call é cedo de manhã.",
+        "A call é bem cedo de manhã.",
+        "A call é de manhã bem cedo.",
+        "A call é cedo pela manhã.",
+        "A call é pela manhã cedo.",
+        "A chamada é de manhã cedo.",
+        "A chamada é cedo de manhã.",
+        "A chamada é bem cedo de manhã.",
+        "A chamada é de manhã bem cedo.",
+        "A chamada é cedo pela manhã.",
+        "A chamada é pela manhã cedo.",
+        "A ligação é de manhã cedo.",
+        "A ligação é cedo de manhã.",
+        "A ligação é bem cedo de manhã.",
+        "A ligação é de manhã bem cedo.",
+        "A ligação é cedo pela manhã.",
+        "A ligação é pela manhã cedo."
+      ]
+    },
+    {
+      "en": "It's ten in the morning.",
+      "pt": "São dez da manhã.",
+      "acceptEn": [
+        "It's 10 in the morning.",
+        "It's 10 am.",
+        "It's ten am.",
+        "It's 10am.",
+        "It's ten o'clock in the morning."
+      ],
+      "acceptPt": [
+        "São 10 da manhã.",
+        "São dez horas da manhã.",
+        "São 10h da manhã.",
+        "São 10 horas da manhã.",
+        "Agora são dez da manhã.",
+        "Agora são 10 da manhã.",
+        "Agora são dez horas da manhã.",
+        "Agora são 10h da manhã.",
+        "Agora são 10 horas da manhã."
       ]
     }
   ],
@@ -131,6 +405,96 @@
         "late",
         "early",
         "free"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I can't talk now. I'm ___.",
+      "pt": "Não posso falar agora. Estou ocupado.",
+      "answer": "busy",
+      "options": [
+        "busy",
+        "free",
+        "early"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Lunch is at ___.",
+      "pt": "O almoço é ao meio-dia.",
+      "answer": "noon",
+      "options": [
+        "noon",
+        "night",
+        "late"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "morning",
+        "___",
+        "afternoon",
+        "night"
+      ],
+      "answer": "noon",
+      "options": [
+        "noon",
+        "early",
+        "now"
+      ],
+      "hint": "manhã → ? → tarde → noite"
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What time is it?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "It's two o'clock.",
+      "options": [
+        "It's two o'clock.",
+        "It's Tuesday.",
+        "It's two days."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você entrou atrasado na call.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Sorry, I'm a bit late.",
+      "options": [
+        "Sorry, I'm a bit late.",
+        "Sorry, I'm early.",
+        "Have a good night!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Are you free at three?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, three is fine.",
+      "options": [
+        "Yes, three is fine.",
+        "Yes, I'm three.",
+        "Three bugs, please."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual palavra combina?",
+      "prompt": "A diferença de horário entre países",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "time zone",
+      "options": [
+        "time zone",
+        "deadline",
+        "day off"
       ]
     }
   ]

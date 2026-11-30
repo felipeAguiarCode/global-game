@@ -52,6 +52,60 @@
       "acceptPt": [
         "online"
       ]
+    },
+    {
+      "en": "down",
+      "pt": "fora do ar",
+      "emoji": "📴",
+      "acceptEn": [
+        "offline"
+      ],
+      "acceptPt": [
+        "caído",
+        "caída",
+        "offline"
+      ]
+    },
+    {
+      "en": "customer",
+      "pt": "cliente",
+      "emoji": "🧑‍💼",
+      "acceptEn": [
+        "client"
+      ],
+      "acceptPt": [
+        "clientes"
+      ]
+    },
+    {
+      "en": "safe",
+      "pt": "seguro",
+      "emoji": "🛡️",
+      "acceptPt": [
+        "segura"
+      ]
+    },
+    {
+      "en": "restart",
+      "pt": "reiniciar",
+      "emoji": "🔄",
+      "acceptPt": [
+        "reinicie",
+        "reinicia"
+      ]
+    },
+    {
+      "en": "stable",
+      "pt": "estável",
+      "emoji": "⚖️"
+    },
+    {
+      "en": "alert",
+      "pt": "alerta",
+      "emoji": "🔔",
+      "acceptPt": [
+        "aviso"
+      ]
     }
   ],
   "sentences": [
@@ -61,7 +115,11 @@
       "acceptPt": [
         "Fazemos deploy na sexta.",
         "Nós fazemos o deploy na sexta-feira.",
-        "Fazemos o deploy na sexta."
+        "Fazemos o deploy na sexta.",
+        "Nós fazemos o deploy na sexta.",
+        "Nós fazemos deploy na sexta-feira.",
+        "Fazemos deploy na sexta-feira.",
+        "Fazemos o deploy na sexta-feira."
       ]
     },
     {
@@ -76,7 +134,9 @@
       "pt": "A nova versão está no ar.",
       "acceptPt": [
         "A nova versão está online.",
-        "O novo release está no ar."
+        "O novo release está no ar.",
+        "O novo release está online.",
+        "A nova release está no ar."
       ]
     },
     {
@@ -101,6 +161,151 @@
       "acceptPt": [
         "Deploy concluído!",
         "Deploy pronto!"
+      ]
+    },
+    {
+      "en": "The site is down!",
+      "pt": "O site está fora do ar!",
+      "acceptEn": [
+        "The website is down!"
+      ],
+      "acceptPt": [
+        "O site caiu!",
+        "O site está caído!",
+        "O site está offline!"
+      ]
+    },
+    {
+      "en": "Is it safe to deploy now?",
+      "pt": "É seguro fazer deploy agora?",
+      "acceptPt": [
+        "É seguro fazer o deploy agora?",
+        "Agora é seguro fazer deploy?",
+        "Agora é seguro fazer o deploy?",
+        "É seguro dar deploy agora?"
+      ]
+    },
+    {
+      "en": "Our app runs in the cloud.",
+      "pt": "Nosso aplicativo roda na nuvem.",
+      "acceptPt": [
+        "O nosso aplicativo roda na nuvem.",
+        "Nosso app roda na nuvem.",
+        "O nosso app roda na nuvem.",
+        "Nosso aplicativo funciona na nuvem.",
+        "Nosso app funciona na nuvem.",
+        "Nosso aplicativo está na nuvem.",
+        "Nosso app está na nuvem."
+      ]
+    },
+    {
+      "en": "The customers are happy.",
+      "pt": "Os clientes estão felizes.",
+      "acceptEn": [
+        "The clients are happy."
+      ],
+      "acceptPt": [
+        "Os clientes estão contentes.",
+        "Os clientes estão satisfeitos."
+      ]
+    },
+    {
+      "en": "This version is stable.",
+      "pt": "Essa versão está estável.",
+      "acceptEn": [
+        "This release is stable."
+      ],
+      "acceptPt": [
+        "Esta versão está estável.",
+        "Essa versão é estável.",
+        "Esta versão é estável."
+      ]
+    },
+    {
+      "en": "I got an alert from the server.",
+      "pt": "Eu recebi um alerta do servidor.",
+      "acceptEn": [
+        "I received an alert from the server."
+      ],
+      "acceptPt": [
+        "Recebi um alerta do servidor.",
+        "Eu recebi um aviso do servidor.",
+        "Recebi um aviso do servidor."
+      ]
+    },
+    {
+      "en": "Do not deploy on Friday!",
+      "pt": "Não faça deploy na sexta!",
+      "acceptEn": [
+        "Do not deploy on Fridays!"
+      ],
+      "acceptPt": [
+        "Não faça deploy na sexta-feira!",
+        "Não faça o deploy na sexta!",
+        "Não faça o deploy na sexta-feira!",
+        "Não faz deploy na sexta!",
+        "Não faz deploy na sexta-feira!"
+      ]
+    },
+    {
+      "en": "The server is back online.",
+      "pt": "O servidor voltou ao ar.",
+      "acceptEn": [
+        "The server is online again."
+      ],
+      "acceptPt": [
+        "O servidor está no ar de novo.",
+        "O servidor está no ar novamente.",
+        "O servidor está online de novo.",
+        "O servidor está online novamente.",
+        "O servidor voltou a ficar online.",
+        "O servidor voltou a funcionar.",
+        "O servidor está de volta.",
+        "O servidor voltou."
+      ]
+    },
+    {
+      "en": "The release is ready for production.",
+      "pt": "A versão está pronta para produção.",
+      "acceptPt": [
+        "A versão está pronta pra produção.",
+        "A versão está pronta para a produção.",
+        "O release está pronto para produção.",
+        "A release está pronta para produção.",
+        "O lançamento está pronto para produção."
+      ]
+    },
+    {
+      "en": "We deploy every day.",
+      "pt": "Nós fazemos deploy todo dia.",
+      "acceptPt": [
+        "Fazemos deploy todo dia.",
+        "Nós fazemos deploy todos os dias.",
+        "Fazemos deploy todos os dias.",
+        "Nós fazemos o deploy todo dia.",
+        "Fazemos o deploy todo dia.",
+        "Nós fazemos o deploy todos os dias.",
+        "Fazemos o deploy todos os dias."
+      ]
+    },
+    {
+      "en": "The deploy is very slow today.",
+      "pt": "O deploy está muito lento hoje.",
+      "acceptPt": [
+        "Hoje o deploy está muito lento.",
+        "O deploy está bem lento hoje."
+      ]
+    },
+    {
+      "en": "Restart the server, please.",
+      "pt": "Reinicie o servidor, por favor.",
+      "acceptEn": [
+        "Please restart the server."
+      ],
+      "acceptPt": [
+        "Reinicia o servidor, por favor.",
+        "Por favor, reinicie o servidor.",
+        "Por favor, reinicia o servidor."
       ]
     }
   ],
@@ -130,6 +335,82 @@
         "mute"
       ],
       "hint": "o caminho até produção"
+    },
+    {
+      "type": "fill",
+      "en": "The site is ___!",
+      "pt": "O site está fora do ar!",
+      "answer": "down",
+      "options": [
+        "down",
+        "cloud",
+        "customer"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Our app runs in the ___.",
+      "pt": "Nosso aplicativo roda na nuvem.",
+      "answer": "cloud",
+      "options": [
+        "cloud",
+        "release",
+        "slow"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "The site is down!",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Oh no! I'm checking the server.",
+      "options": [
+        "Oh no! I'm checking the server.",
+        "Great, see you tomorrow!",
+        "Nice to meet you!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a frase certa",
+      "prompt": "É sexta à tarde e alguém quer fazer deploy. O que o time diz?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Do not deploy on Friday!",
+      "options": [
+        "Do not deploy on Friday!",
+        "Good morning, team!",
+        "The test is red."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "The new release is stable.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "A nova versão está estável.",
+      "options": [
+        "A nova versão está estável.",
+        "A nova versão está lenta.",
+        "A nova versão está fora do ar."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "development",
+        "test",
+        "___"
+      ],
+      "answer": "production",
+      "options": [
+        "production",
+        "lunch",
+        "login"
+      ],
+      "hint": "ambientes: desenvolvimento → teste → ?"
     }
   ]
 }

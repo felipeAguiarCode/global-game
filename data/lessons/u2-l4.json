@@ -42,6 +42,48 @@
       "en": "back",
       "pt": "de volta",
       "emoji": "🔙"
+    },
+    {
+      "en": "tea",
+      "pt": "chá",
+      "emoji": "🍵"
+    },
+    {
+      "en": "snack",
+      "pt": "lanche",
+      "emoji": "🍪",
+      "acceptPt": [
+        "lanchinho",
+        "petisco"
+      ]
+    },
+    {
+      "en": "hungry",
+      "pt": "com fome",
+      "emoji": "🤤",
+      "acceptPt": [
+        "faminto",
+        "faminta"
+      ]
+    },
+    {
+      "en": "vacation",
+      "pt": "férias",
+      "emoji": "🏖️"
+    },
+    {
+      "en": "holiday",
+      "pt": "feriado",
+      "emoji": "🎆"
+    },
+    {
+      "en": "rest",
+      "pt": "descansar",
+      "emoji": "🛋️",
+      "acceptPt": [
+        "descanso",
+        "descanse"
+      ]
     }
   ],
   "sentences": [
@@ -53,7 +95,8 @@
       ],
       "acceptPt": [
         "Vamos dar uma pausa.",
-        "Vamos fazer um intervalo."
+        "Vamos fazer um intervalo.",
+        "Vamos dar um intervalo."
       ]
     },
     {
@@ -77,14 +120,16 @@
       "acceptPt": [
         "Estou de volta!",
         "Eu estou de volta!",
-        "Eu voltei!"
+        "Eu voltei!",
+        "Já voltei!"
       ]
     },
     {
       "en": "How was your weekend?",
       "pt": "Como foi seu fim de semana?",
       "acceptPt": [
-        "Como foi o seu fim de semana?"
+        "Como foi o seu fim de semana?",
+        "Como foi teu fim de semana?"
       ]
     },
     {
@@ -101,7 +146,143 @@
     },
     {
       "en": "Coffee time!",
-      "pt": "Hora do café!"
+      "pt": "Hora do café!",
+      "acceptPt": [
+        "Hora do cafezinho!",
+        "Hora de café!"
+      ]
+    },
+    {
+      "en": "Do you want a coffee?",
+      "pt": "Você quer um café?",
+      "acceptEn": [
+        "Would you like a coffee?"
+      ],
+      "acceptPt": [
+        "Quer um café?",
+        "Você aceita um café?",
+        "Aceita um café?"
+      ]
+    },
+    {
+      "en": "I prefer tea.",
+      "pt": "Eu prefiro chá.",
+      "acceptPt": [
+        "Prefiro chá."
+      ]
+    },
+    {
+      "en": "I am hungry. Let's go to lunch!",
+      "pt": "Estou com fome. Vamos almoçar!",
+      "acceptPt": [
+        "Eu estou com fome. Vamos almoçar!",
+        "Estou com fome. Bora almoçar!",
+        "Eu estou com fome. Bora almoçar!"
+      ]
+    },
+    {
+      "en": "I need a short break.",
+      "pt": "Eu preciso de uma pausa curta.",
+      "acceptPt": [
+        "Preciso de uma pausa curta.",
+        "Eu preciso de uma pequena pausa.",
+        "Preciso de uma pequena pausa.",
+        "Eu preciso de uma pausa rápida.",
+        "Preciso de uma pausa rápida.",
+        "Eu preciso de um intervalo curto.",
+        "Preciso de um intervalo curto."
+      ]
+    },
+    {
+      "en": "I am on vacation next week.",
+      "pt": "Eu estou de férias na semana que vem.",
+      "acceptEn": [
+        "Next week I am on vacation."
+      ],
+      "acceptPt": [
+        "Estou de férias na semana que vem.",
+        "Eu estou de férias na próxima semana.",
+        "Estou de férias na próxima semana.",
+        "Eu vou estar de férias na semana que vem.",
+        "Vou estar de férias na semana que vem.",
+        "Eu vou estar de férias na próxima semana.",
+        "Vou estar de férias na próxima semana.",
+        "Na semana que vem eu estou de férias.",
+        "Na próxima semana eu estou de férias."
+      ]
+    },
+    {
+      "en": "Friday is a holiday.",
+      "pt": "Sexta-feira é feriado.",
+      "acceptPt": [
+        "Sexta é feriado.",
+        "Sexta-feira é um feriado.",
+        "Sexta é um feriado.",
+        "A sexta-feira é feriado."
+      ]
+    },
+    {
+      "en": "Enjoy your weekend!",
+      "pt": "Aproveite o fim de semana!",
+      "acceptEn": [
+        "Enjoy the weekend!"
+      ],
+      "acceptPt": [
+        "Aproveite seu fim de semana!",
+        "Aproveite o seu fim de semana!",
+        "Aproveita o fim de semana!",
+        "Bom fim de semana!"
+      ]
+    },
+    {
+      "en": "I need to rest a little.",
+      "pt": "Eu preciso descansar um pouco.",
+      "acceptPt": [
+        "Preciso descansar um pouco.",
+        "Eu preciso descansar um pouquinho.",
+        "Preciso descansar um pouquinho."
+      ]
+    },
+    {
+      "en": "I am back from lunch.",
+      "pt": "Voltei do almoço.",
+      "acceptPt": [
+        "Eu voltei do almoço.",
+        "Estou de volta do almoço.",
+        "Eu estou de volta do almoço.",
+        "Já voltei do almoço."
+      ]
+    },
+    {
+      "en": "I eat a snack in the afternoon.",
+      "pt": "Eu como um lanche à tarde.",
+      "acceptEn": [
+        "In the afternoon I eat a snack.",
+        "I have a snack in the afternoon."
+      ],
+      "acceptPt": [
+        "Como um lanche à tarde.",
+        "Eu como um lanche de tarde.",
+        "Como um lanche de tarde.",
+        "Eu como um lanchinho à tarde.",
+        "À tarde eu como um lanche.",
+        "De tarde eu como um lanche."
+      ]
+    },
+    {
+      "en": "Drink some water!",
+      "pt": "Beba um pouco de água!",
+      "acceptEn": [
+        "Drink water!"
+      ],
+      "acceptPt": [
+        "Beba água!",
+        "Bebe um pouco de água!",
+        "Bebe água!",
+        "Tome um pouco de água!",
+        "Toma um pouco de água!",
+        "Tome água!"
+      ]
     }
   ],
   "custom": [
@@ -125,6 +306,95 @@
         "back",
         "break",
         "lunch"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Do you want a coffee?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, please!",
+      "options": [
+        "Yes, please!",
+        "Yes, I am a developer.",
+        "I have no blockers."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "How was your weekend?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "It was great, thanks!",
+      "options": [
+        "It was great, thanks!",
+        "I am going to lunch.",
+        "The task is done."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você vai sair para almoçar e avisa o time no chat.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I am going to lunch.",
+      "options": [
+        "I am going to lunch.",
+        "I am back!",
+        "Good morning, everyone!"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I am ___. Let's go to lunch!",
+      "pt": "Estou com fome. Vamos almoçar!",
+      "answer": "hungry",
+      "options": [
+        "hungry",
+        "water",
+        "weekend"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Friday is a ___.",
+      "pt": "Sexta-feira é feriado.",
+      "answer": "holiday",
+      "options": [
+        "holiday",
+        "lunch",
+        "tired"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "Friday",
+        "Saturday",
+        "___"
+      ],
+      "answer": "Sunday",
+      "options": [
+        "Sunday",
+        "Thursday",
+        "Tuesday"
+      ],
+      "hint": "sexta → sábado → ?"
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "I am on vacation.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Estou de férias.",
+      "options": [
+        "Estou de férias.",
+        "Estou de volta.",
+        "Estou com fome."
       ]
     }
   ]

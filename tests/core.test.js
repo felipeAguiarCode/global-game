@@ -124,6 +124,16 @@ test('checkAnswer aceita alternativas, acentos e um erro de digitação', () => 
   assert.equal(checkAnswer('', ['Hello']).correct, false);
 });
 
+test('números por extenso valem o mesmo que em algarismos', () => {
+  assert.equal(checkAnswer('Are you free at 3?', ['Are you free at three?']).correct, true);
+  assert.equal(checkAnswer('look at line ten', ['Look at line 10.']).correct, true);
+  assert.equal(checkAnswer('Leva 2 dias.', ['Leva dois dias.']).correct, true);
+  assert.equal(checkAnswer('leva tres dias', ['Leva três dias.']).correct, true);
+  assert.equal(checkAnswer('Are you free at 4?', ['Are you free at three?']).correct, false);
+  assert.equal(normalize('Eu tenho uma tarefa'), 'eu tenho uma tarefa'); // "uma" é artigo, não vira 1
+  assert.equal(normalize('three', { numbers: false }), 'three');
+});
+
 // ---------- quests ----------
 test('quests do dia são determinísticas e uma por nível', () => {
   const a = pickDailyQuests('2026-11-27');

@@ -40,6 +40,39 @@
       "acceptPt": [
         "final"
       ]
+    },
+    {
+      "en": "until",
+      "pt": "até",
+      "emoji": "⏳"
+    },
+    {
+      "en": "date",
+      "pt": "data",
+      "emoji": "📅"
+    },
+    {
+      "en": "important",
+      "pt": "importante",
+      "emoji": "❗"
+    },
+    {
+      "en": "hurry",
+      "pt": "pressa",
+      "emoji": "🏃",
+      "acceptPt": [
+        "apressar"
+      ]
+    },
+    {
+      "en": "delivery",
+      "pt": "entrega",
+      "emoji": "📦"
+    },
+    {
+      "en": "risk",
+      "pt": "risco",
+      "emoji": "⚠️"
     }
   ],
   "sentences": [
@@ -49,6 +82,9 @@
       "acceptPt": [
         "O prazo é na sexta-feira.",
         "O prazo é sexta."
+      ],
+      "acceptEn": [
+        "The deadline is Friday."
       ]
     },
     {
@@ -87,7 +123,11 @@
       "acceptPt": [
         "Vai estar pronto em breve.",
         "Vai ficar pronto em breve.",
-        "Logo vai ficar pronto."
+        "Logo vai ficar pronto.",
+        "Vai ficar pronta logo.",
+        "Vai estar pronto logo.",
+        "Logo vai estar pronto.",
+        "Em breve vai ficar pronto."
       ]
     },
     {
@@ -96,6 +136,244 @@
       "acceptPt": [
         "Fim do sprint!",
         "Final da sprint!"
+      ]
+    },
+    {
+      "en": "I'm busy until Friday.",
+      "pt": "Eu estou ocupado até sexta.",
+      "acceptPt": [
+        "Eu estou ocupado até sexta-feira.",
+        "Eu estou ocupado até a sexta.",
+        "Eu estou ocupado até a sexta-feira.",
+        "Eu estou ocupada até sexta.",
+        "Eu estou ocupada até sexta-feira.",
+        "Eu estou ocupada até a sexta.",
+        "Eu estou ocupada até a sexta-feira.",
+        "Estou ocupado até sexta.",
+        "Estou ocupado até sexta-feira.",
+        "Estou ocupado até a sexta.",
+        "Estou ocupado até a sexta-feira.",
+        "Estou ocupada até sexta.",
+        "Estou ocupada até sexta-feira.",
+        "Estou ocupada até a sexta.",
+        "Estou ocupada até a sexta-feira."
+      ]
+    },
+    {
+      "en": "We have until Monday.",
+      "pt": "Nós temos até segunda.",
+      "acceptPt": [
+        "Nós temos até segunda-feira.",
+        "Nós temos até a segunda.",
+        "Nós temos até a segunda-feira.",
+        "Temos até segunda.",
+        "Temos até segunda-feira.",
+        "Temos até a segunda.",
+        "Temos até a segunda-feira.",
+        "A gente tem até segunda.",
+        "A gente tem até segunda-feira.",
+        "A gente tem até a segunda.",
+        "A gente tem até a segunda-feira."
+      ]
+    },
+    {
+      "en": "The client needs it on Monday.",
+      "pt": "O cliente precisa disso na segunda.",
+      "acceptEn": [
+        "The customer needs it on Monday.",
+        "The client needs it Monday."
+      ],
+      "acceptPt": [
+        "O cliente precisa disso na segunda-feira.",
+        "O cliente precisa dele na segunda.",
+        "O cliente precisa dele na segunda-feira.",
+        "O cliente precisa dela na segunda.",
+        "O cliente precisa dela na segunda-feira.",
+        "O cliente precisa na segunda.",
+        "O cliente precisa na segunda-feira.",
+        "A cliente precisa disso na segunda.",
+        "A cliente precisa disso na segunda-feira.",
+        "A cliente precisa dele na segunda.",
+        "A cliente precisa dele na segunda-feira.",
+        "A cliente precisa dela na segunda.",
+        "A cliente precisa dela na segunda-feira.",
+        "A cliente precisa na segunda.",
+        "A cliente precisa na segunda-feira."
+      ]
+    },
+    {
+      "en": "This task is important.",
+      "pt": "Esta tarefa é importante.",
+      "acceptPt": [
+        "Essa tarefa é importante."
+      ]
+    },
+    {
+      "en": "What is the sprint goal?",
+      "pt": "Qual é a meta da sprint?",
+      "acceptEn": [
+        "What is the goal of the sprint?"
+      ],
+      "acceptPt": [
+        "Qual é a meta do sprint?",
+        "Qual é o objetivo da sprint?",
+        "Qual é o objetivo do sprint?",
+        "Qual a meta da sprint?",
+        "Qual a meta do sprint?",
+        "Qual o objetivo da sprint?",
+        "Qual o objetivo do sprint?"
+      ]
+    },
+    {
+      "en": "The delivery is next week.",
+      "pt": "A entrega é na semana que vem.",
+      "acceptEn": [
+        "The delivery will be next week."
+      ],
+      "acceptPt": [
+        "A entrega é na próxima semana.",
+        "A entrega é semana que vem.",
+        "A entrega vai ser na semana que vem.",
+        "A entrega vai ser na próxima semana.",
+        "A entrega vai ser semana que vem.",
+        "A entrega será na semana que vem.",
+        "A entrega será na próxima semana.",
+        "A entrega será semana que vem."
+      ]
+    },
+    {
+      "en": "Is there a risk of delay?",
+      "pt": "Tem risco de atraso?",
+      "acceptEn": [
+        "Is there any risk of delay?",
+        "Is there a risk of a delay?"
+      ],
+      "acceptPt": [
+        "Tem um risco de atraso?",
+        "Tem algum risco de atraso?",
+        "Existe risco de atraso?",
+        "Existe um risco de atraso?",
+        "Existe algum risco de atraso?",
+        "Há risco de atraso?",
+        "Há um risco de atraso?",
+        "Há algum risco de atraso?"
+      ]
+    },
+    {
+      "en": "We can deliver on time.",
+      "pt": "Nós conseguimos entregar no prazo.",
+      "acceptEn": [
+        "We can deliver it on time."
+      ],
+      "acceptPt": [
+        "Nós conseguimos entregar a tempo.",
+        "Nós conseguimos entregar dentro do prazo.",
+        "Conseguimos entregar no prazo.",
+        "Conseguimos entregar a tempo.",
+        "Conseguimos entregar dentro do prazo.",
+        "Nós podemos entregar no prazo.",
+        "Nós podemos entregar a tempo.",
+        "Nós podemos entregar dentro do prazo.",
+        "Podemos entregar no prazo.",
+        "Podemos entregar a tempo.",
+        "Podemos entregar dentro do prazo.",
+        "A gente consegue entregar no prazo.",
+        "A gente consegue entregar a tempo.",
+        "A gente consegue entregar dentro do prazo.",
+        "A gente pode entregar no prazo.",
+        "A gente pode entregar a tempo.",
+        "A gente pode entregar dentro do prazo."
+      ]
+    },
+    {
+      "en": "Sorry for the delay.",
+      "pt": "Desculpe pelo atraso.",
+      "acceptEn": [
+        "Sorry about the delay."
+      ],
+      "acceptPt": [
+        "Desculpe o atraso.",
+        "Desculpe pela demora.",
+        "Desculpe a demora.",
+        "Desculpa pelo atraso.",
+        "Desculpa o atraso.",
+        "Desculpa pela demora.",
+        "Desculpa a demora.",
+        "Perdão pelo atraso.",
+        "Perdão o atraso.",
+        "Perdão pela demora.",
+        "Perdão a demora."
+      ]
+    },
+    {
+      "en": "The login bug is our priority.",
+      "pt": "O bug do login é a nossa prioridade.",
+      "acceptEn": [
+        "Our priority is the login bug."
+      ],
+      "acceptPt": [
+        "O bug do login é nossa prioridade.",
+        "O bug de login é a nossa prioridade.",
+        "O bug de login é nossa prioridade.",
+        "O erro do login é a nossa prioridade.",
+        "O erro do login é nossa prioridade.",
+        "O erro de login é a nossa prioridade.",
+        "O erro de login é nossa prioridade."
+      ]
+    },
+    {
+      "en": "What is the delivery date?",
+      "pt": "Qual é a data da entrega?",
+      "acceptEn": [
+        "What is the date of the delivery?",
+        "What is the date of delivery?"
+      ],
+      "acceptPt": [
+        "Qual é a data de entrega?",
+        "Qual a data da entrega?",
+        "Qual a data de entrega?"
+      ]
+    },
+    {
+      "en": "There is no hurry.",
+      "pt": "Não tem pressa.",
+      "acceptEn": [
+        "No hurry.",
+        "There's no rush.",
+        "No rush."
+      ],
+      "acceptPt": [
+        "Não há pressa.",
+        "Sem pressa.",
+        "Não existe pressa."
+      ]
+    },
+    {
+      "en": "Can we move the deadline?",
+      "pt": "Podemos mudar o prazo?",
+      "acceptEn": [
+        "Can we change the deadline?"
+      ],
+      "acceptPt": [
+        "Nós podemos mudar o prazo?",
+        "Nós podemos adiar o prazo?",
+        "Nós podemos alterar o prazo?",
+        "Nós podemos mover o prazo?",
+        "Podemos adiar o prazo?",
+        "Podemos alterar o prazo?",
+        "Podemos mover o prazo?",
+        "A gente pode mudar o prazo?",
+        "A gente pode adiar o prazo?",
+        "A gente pode alterar o prazo?",
+        "A gente pode mover o prazo?",
+        "Dá para mudar o prazo?",
+        "Dá para adiar o prazo?",
+        "Dá para alterar o prazo?",
+        "Dá para mover o prazo?",
+        "Dá pra mudar o prazo?",
+        "Dá pra adiar o prazo?",
+        "Dá pra alterar o prazo?",
+        "Dá pra mover o prazo?"
       ]
     }
   ],
@@ -120,6 +398,91 @@
         "urgent",
         "soon",
         "end"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We have ___ Monday.",
+      "pt": "Nós temos até segunda.",
+      "answer": "until",
+      "options": [
+        "until",
+        "soon",
+        "delay"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Sorry for the ___.",
+      "pt": "Desculpe pelo atraso.",
+      "answer": "delay",
+      "options": [
+        "delay",
+        "goal",
+        "priority"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The ___ is happy with the demo.",
+      "pt": "O cliente está feliz com a demo.",
+      "answer": "client",
+      "options": [
+        "client",
+        "delay",
+        "risk"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "When is the deadline?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "It's on Friday.",
+      "options": [
+        "It's on Friday.",
+        "It's urgent.",
+        "It's the client."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você não vai terminar a tarefa no prazo.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Sorry, I need one more day.",
+      "options": [
+        "Sorry, I need one more day.",
+        "It's done!",
+        "The deadline is easy."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "ASAP",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "O mais rápido possível",
+      "options": [
+        "O mais rápido possível",
+        "Sem pressa",
+        "Na semana que vem"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual palavra combina?",
+      "prompt": "O último dia para entregar uma tarefa",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "deadline",
+      "options": [
+        "deadline",
+        "weekend",
+        "goal"
       ]
     }
   ]

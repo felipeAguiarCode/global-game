@@ -41,6 +41,52 @@
       "en": "almost",
       "pt": "quase",
       "emoji": "🤏"
+    },
+    {
+      "en": "board",
+      "pt": "quadro",
+      "emoji": "📋",
+      "acceptPt": [
+        "painel"
+      ]
+    },
+    {
+      "en": "blocked",
+      "pt": "bloqueado",
+      "emoji": "🛑",
+      "acceptPt": [
+        "bloqueada"
+      ]
+    },
+    {
+      "en": "closed",
+      "pt": "fechado",
+      "emoji": "📁",
+      "acceptPt": [
+        "fechada"
+      ]
+    },
+    {
+      "en": "pending",
+      "pt": "pendente",
+      "emoji": "🕓"
+    },
+    {
+      "en": "quick",
+      "pt": "rápido",
+      "emoji": "⚡",
+      "acceptPt": [
+        "rápida"
+      ]
+    },
+    {
+      "en": "half",
+      "pt": "metade",
+      "emoji": "🌗",
+      "acceptPt": [
+        "meio",
+        "meia"
+      ]
     }
   ],
   "sentences": [
@@ -59,7 +105,8 @@
       "pt": "A tarefa está feita.",
       "acceptPt": [
         "A tarefa está pronta.",
-        "A tarefa está concluída."
+        "A tarefa está concluída.",
+        "A tarefa está terminada."
       ]
     },
     {
@@ -67,7 +114,10 @@
       "pt": "Alguma novidade?",
       "acceptPt": [
         "Alguma atualização?",
-        "Tem novidades?"
+        "Tem novidades?",
+        "Novidades?",
+        "Tem alguma novidade?",
+        "Tem alguma atualização?"
       ]
     },
     {
@@ -94,7 +144,153 @@
       "en": "Good progress today!",
       "pt": "Bom progresso hoje!",
       "acceptPt": [
-        "Bons avanços hoje!"
+        "Bons avanços hoje!",
+        "Bom avanço hoje!",
+        "Bons progressos hoje!"
+      ]
+    },
+    {
+      "en": "Half of the task is done.",
+      "pt": "Metade da tarefa está pronta.",
+      "acceptEn": [
+        "Half the task is done."
+      ],
+      "acceptPt": [
+        "Metade da tarefa está feita.",
+        "Metade da tarefa está concluída.",
+        "A metade da tarefa está pronta.",
+        "A metade da tarefa está feita.",
+        "Metade da tarefa já está pronta."
+      ]
+    },
+    {
+      "en": "Please update the board.",
+      "pt": "Por favor, atualize o quadro.",
+      "acceptEn": [
+        "Update the board, please."
+      ],
+      "acceptPt": [
+        "Atualize o quadro, por favor.",
+        "Por favor, atualiza o quadro.",
+        "Atualiza o quadro, por favor."
+      ]
+    },
+    {
+      "en": "The ticket is still open.",
+      "pt": "O ticket ainda está aberto.",
+      "acceptPt": [
+        "O chamado ainda está aberto.",
+        "O ticket está aberto ainda.",
+        "O card ainda está aberto."
+      ]
+    },
+    {
+      "en": "I closed the ticket.",
+      "pt": "Eu fechei o ticket.",
+      "acceptPt": [
+        "Fechei o ticket.",
+        "Eu fechei o chamado.",
+        "Fechei o chamado."
+      ]
+    },
+    {
+      "en": "I have a comment on your code.",
+      "pt": "Eu tenho um comentário sobre o seu código.",
+      "acceptPt": [
+        "Tenho um comentário sobre o seu código.",
+        "Eu tenho um comentário sobre seu código.",
+        "Tenho um comentário sobre seu código.",
+        "Eu tenho um comentário no seu código.",
+        "Tenho um comentário no seu código.",
+        "Eu tenho um comentário no teu código."
+      ]
+    },
+    {
+      "en": "It is a small change.",
+      "pt": "É uma mudança pequena.",
+      "acceptPt": [
+        "É uma pequena mudança.",
+        "É uma alteração pequena.",
+        "É uma pequena alteração.",
+        "Isso é uma mudança pequena."
+      ]
+    },
+    {
+      "en": "The review is almost done.",
+      "pt": "A revisão está quase pronta.",
+      "acceptPt": [
+        "A revisão está quase feita.",
+        "A revisão está quase terminada.",
+        "A revisão está quase concluída."
+      ]
+    },
+    {
+      "en": "I am still waiting for the review.",
+      "pt": "Eu ainda estou esperando a revisão.",
+      "acceptPt": [
+        "Ainda estou esperando a revisão.",
+        "Eu ainda estou aguardando a revisão.",
+        "Ainda estou aguardando a revisão.",
+        "Eu ainda estou esperando pela revisão.",
+        "Ainda estou esperando pela revisão."
+      ]
+    },
+    {
+      "en": "Any progress on the login page?",
+      "pt": "Algum progresso na página de login?",
+      "acceptPt": [
+        "Algum avanço na página de login?",
+        "Teve algum progresso na página de login?",
+        "Algum progresso com a página de login?"
+      ]
+    },
+    {
+      "en": "Here is a quick update.",
+      "pt": "Aqui vai uma atualização rápida.",
+      "acceptPt": [
+        "Aqui está uma atualização rápida.",
+        "Segue uma atualização rápida.",
+        "Aqui vai uma rápida atualização.",
+        "Aqui está uma rápida atualização."
+      ]
+    },
+    {
+      "en": "What is the status of the task?",
+      "pt": "Qual é o status da tarefa?",
+      "acceptEn": [
+        "What is the task status?"
+      ],
+      "acceptPt": [
+        "Qual o status da tarefa?",
+        "Qual é a situação da tarefa?",
+        "Qual a situação da tarefa?"
+      ]
+    },
+    {
+      "en": "It is a big task.",
+      "pt": "É uma tarefa grande.",
+      "acceptPt": [
+        "É uma grande tarefa.",
+        "Essa é uma tarefa grande.",
+        "Essa é uma grande tarefa."
+      ]
+    },
+    {
+      "en": "Two tasks are still pending.",
+      "pt": "Duas tarefas ainda estão pendentes.",
+      "acceptPt": [
+        "Ainda tem duas tarefas pendentes.",
+        "Ainda há duas tarefas pendentes.",
+        "Duas tarefas estão pendentes ainda."
+      ]
+    },
+    {
+      "en": "My task is blocked.",
+      "pt": "Minha tarefa está bloqueada.",
+      "acceptPt": [
+        "A minha tarefa está bloqueada.",
+        "Minha tarefa está travada.",
+        "A minha tarefa está travada."
       ]
     }
   ],
@@ -123,6 +319,95 @@
         "done",
         "still",
         "review"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I have a ___ on your code.",
+      "pt": "Eu tenho um comentário sobre o seu código.",
+      "answer": "comment",
+      "options": [
+        "comment",
+        "half",
+        "board"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Please update the ___.",
+      "pt": "Por favor, atualize o quadro.",
+      "answer": "board",
+      "options": [
+        "board",
+        "almost",
+        "still"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Is the task done?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Not yet. I am still testing.",
+      "options": [
+        "Not yet. I am still testing.",
+        "I am a tester.",
+        "Thanks, see you!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "I am almost done.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Estou quase terminando.",
+      "options": [
+        "Estou quase terminando.",
+        "Ainda não comecei.",
+        "Já terminei tudo."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Como você diz isso?",
+      "prompt": "Você fez metade da tarefa.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Half of the task is done.",
+      "options": [
+        "Half of the task is done.",
+        "The task is closed.",
+        "I have no task."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "open",
+        "in review",
+        "___"
+      ],
+      "answer": "closed",
+      "options": [
+        "closed",
+        "half",
+        "comment"
+      ],
+      "hint": "aberto → em revisão → ?"
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual palavra combina?",
+      "prompt": "50% de alguma coisa",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "half",
+      "options": [
+        "half",
+        "almost",
+        "update"
       ]
     }
   ]

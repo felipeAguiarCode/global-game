@@ -45,6 +45,55 @@
       "en": "project",
       "pt": "projeto",
       "emoji": "📁"
+    },
+    {
+      "en": "tool",
+      "pt": "ferramenta",
+      "emoji": "🔧"
+    },
+    {
+      "en": "data",
+      "pt": "dados",
+      "emoji": "📊",
+      "acceptPt": [
+        "dado"
+      ]
+    },
+    {
+      "en": "cloud",
+      "pt": "nuvem",
+      "emoji": "☁️"
+    },
+    {
+      "en": "file",
+      "pt": "arquivo",
+      "emoji": "📄"
+    },
+    {
+      "en": "build",
+      "pt": "criar",
+      "emoji": "🏗️",
+      "acceptEn": [
+        "create"
+      ],
+      "acceptPt": [
+        "construir",
+        "desenvolver",
+        "criamos"
+      ]
+    },
+    {
+      "en": "favorite",
+      "pt": "favorito",
+      "emoji": "⭐",
+      "acceptEn": [
+        "favourite"
+      ],
+      "acceptPt": [
+        "favorita",
+        "preferido",
+        "preferida"
+      ]
     }
   ],
   "sentences": [
@@ -61,7 +110,8 @@
       "en": "I like JavaScript.",
       "pt": "Eu gosto de JavaScript.",
       "acceptPt": [
-        "Gosto de JavaScript."
+        "Gosto de JavaScript.",
+        "Eu curto JavaScript."
       ]
     },
     {
@@ -78,7 +128,9 @@
       "en": "We use a database.",
       "pt": "Nós usamos um banco de dados.",
       "acceptPt": [
-        "Usamos um banco de dados."
+        "Usamos um banco de dados.",
+        "Nós usamos banco de dados.",
+        "Usamos banco de dados."
       ]
     },
     {
@@ -93,6 +145,164 @@
       "pt": "O site é rápido.",
       "acceptPt": [
         "O site está rápido."
+      ]
+    },
+    {
+      "en": "My favorite language is Python.",
+      "pt": "Minha linguagem favorita é Python.",
+      "acceptEn": [
+        "My favourite language is Python.",
+        "My favorite programming language is Python."
+      ],
+      "acceptPt": [
+        "A minha linguagem favorita é Python.",
+        "Minha linguagem preferida é Python.",
+        "A minha linguagem preferida é Python."
+      ]
+    },
+    {
+      "en": "The data is in the database.",
+      "pt": "Os dados estão no banco de dados.",
+      "acceptEn": [
+        "The data are in the database."
+      ],
+      "acceptPt": [
+        "Os dados ficam no banco de dados."
+      ]
+    },
+    {
+      "en": "Save the file, please.",
+      "pt": "Salve o arquivo, por favor.",
+      "acceptEn": [
+        "Please save the file."
+      ],
+      "acceptPt": [
+        "Salva o arquivo, por favor.",
+        "Por favor, salve o arquivo.",
+        "Por favor, salva o arquivo."
+      ]
+    },
+    {
+      "en": "Git is my favorite tool.",
+      "pt": "O Git é minha ferramenta favorita.",
+      "acceptEn": [
+        "Git is my favourite tool.",
+        "My favorite tool is Git.",
+        "My favourite tool is Git."
+      ],
+      "acceptPt": [
+        "Git é minha ferramenta favorita.",
+        "O Git é a minha ferramenta favorita.",
+        "Git é a minha ferramenta favorita.",
+        "O Git é minha ferramenta preferida.",
+        "Git é minha ferramenta preferida.",
+        "O Git é a minha ferramenta preferida.",
+        "Git é a minha ferramenta preferida."
+      ]
+    },
+    {
+      "en": "This project uses React.",
+      "pt": "Este projeto usa React.",
+      "acceptPt": [
+        "Esse projeto usa React.",
+        "Este projeto usa o React.",
+        "Esse projeto usa o React.",
+        "Este projeto utiliza React.",
+        "Esse projeto utiliza React."
+      ]
+    },
+    {
+      "en": "I am learning a new language.",
+      "pt": "Eu estou aprendendo uma nova linguagem.",
+      "acceptPt": [
+        "Estou aprendendo uma nova linguagem.",
+        "Eu estou aprendendo uma linguagem nova.",
+        "Estou aprendendo uma linguagem nova.",
+        "Eu estou aprendendo uma nova língua.",
+        "Estou aprendendo uma nova língua.",
+        "Eu estou aprendendo uma língua nova.",
+        "Estou aprendendo uma língua nova."
+      ]
+    },
+    {
+      "en": "Our app is in the cloud.",
+      "pt": "Nosso app está na nuvem.",
+      "acceptEn": [
+        "Our app is on the cloud.",
+        "Our application is in the cloud."
+      ],
+      "acceptPt": [
+        "O nosso app está na nuvem.",
+        "Nosso aplicativo está na nuvem.",
+        "O nosso aplicativo está na nuvem.",
+        "Nossa aplicação está na nuvem.",
+        "A nossa aplicação está na nuvem."
+      ]
+    },
+    {
+      "en": "We build websites.",
+      "pt": "Nós criamos sites.",
+      "acceptEn": [
+        "We create websites.",
+        "We make websites.",
+        "We develop websites.",
+        "We build sites.",
+        "We create sites.",
+        "We make sites."
+      ],
+      "acceptPt": [
+        "Criamos sites.",
+        "Nós fazemos sites.",
+        "Fazemos sites.",
+        "Nós construímos sites.",
+        "Construímos sites.",
+        "Nós desenvolvemos sites.",
+        "Desenvolvemos sites."
+      ]
+    },
+    {
+      "en": "What is your stack?",
+      "pt": "Qual é o seu stack?",
+      "acceptEn": [
+        "What is your tech stack?"
+      ],
+      "acceptPt": [
+        "Qual é a sua stack?",
+        "Qual o seu stack?",
+        "Qual a sua stack?",
+        "Qual é seu stack?",
+        "Qual é sua stack?",
+        "Qual seu stack?",
+        "Qual sua stack?"
+      ]
+    },
+    {
+      "en": "I use Python for data.",
+      "pt": "Eu uso Python para dados.",
+      "acceptPt": [
+        "Uso Python para dados.",
+        "Eu uso Python pra dados.",
+        "Uso Python pra dados."
+      ]
+    },
+    {
+      "en": "Where is the file?",
+      "pt": "Onde está o arquivo?",
+      "acceptPt": [
+        "Cadê o arquivo?",
+        "Onde fica o arquivo?"
+      ]
+    },
+    {
+      "en": "This code is very clean.",
+      "pt": "Este código está muito limpo.",
+      "acceptEn": [
+        "This code is really clean."
+      ],
+      "acceptPt": [
+        "Esse código está muito limpo.",
+        "Este código é muito limpo.",
+        "Esse código é muito limpo."
       ]
     }
   ],
@@ -118,6 +328,93 @@
         "code",
         "website"
       ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What is your favorite language?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "My favorite is Python.",
+      "options": [
+        "My favorite is Python.",
+        "My laptop is new.",
+        "Good morning!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual palavra combina?",
+      "prompt": "Onde o app guarda os dados dos usuários?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "database",
+      "options": [
+        "database",
+        "headphones",
+        "chair"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "I am learning Python.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Estou aprendendo Python.",
+      "options": [
+        "Estou aprendendo Python.",
+        "Eu ensino Python.",
+        "Eu não gosto de Python."
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "My favorite ___ is JavaScript.",
+      "pt": "Minha linguagem favorita é JavaScript.",
+      "answer": "language",
+      "options": [
+        "language",
+        "database",
+        "chair"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Save the ___, please.",
+      "pt": "Salve o arquivo, por favor.",
+      "answer": "file",
+      "options": [
+        "file",
+        "coffee",
+        "team"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We ___ React and Node.",
+      "pt": "Nós usamos React e Node.",
+      "answer": "use",
+      "options": [
+        "use",
+        "are",
+        "is"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "write code",
+        "test",
+        "___"
+      ],
+      "answer": "deploy",
+      "options": [
+        "deploy",
+        "welcome",
+        "chair"
+      ],
+      "hint": "escrever código → testar → ?"
     }
   ]
 }

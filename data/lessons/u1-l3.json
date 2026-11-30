@@ -46,6 +46,59 @@
       "en": "home",
       "pt": "casa",
       "emoji": "🏠"
+    },
+    {
+      "en": "phone",
+      "pt": "celular",
+      "emoji": "📞",
+      "acceptEn": [
+        "cell phone",
+        "cellphone",
+        "mobile",
+        "smartphone"
+      ],
+      "acceptPt": [
+        "telefone"
+      ]
+    },
+    {
+      "en": "quiet",
+      "pt": "silencioso",
+      "emoji": "🤫",
+      "acceptPt": [
+        "silenciosa",
+        "quieto",
+        "quieta",
+        "tranquilo",
+        "tranquila",
+        "calmo",
+        "calma"
+      ]
+    },
+    {
+      "en": "noisy",
+      "pt": "barulhento",
+      "emoji": "🔊",
+      "acceptEn": [
+        "loud"
+      ],
+      "acceptPt": [
+        "barulhenta"
+      ]
+    },
+    {
+      "en": "dog",
+      "pt": "cachorro",
+      "emoji": "🐶",
+      "acceptPt": [
+        "cão",
+        "cachorra"
+      ]
+    },
+    {
+      "en": "connection",
+      "pt": "conexão",
+      "emoji": "📶"
     }
   ],
   "sentences": [
@@ -71,14 +124,18 @@
       "en": "The office is far.",
       "pt": "O escritório é longe.",
       "acceptPt": [
-        "O escritório fica longe."
+        "O escritório fica longe.",
+        "O escritório fica distante.",
+        "O escritório é distante."
       ]
     },
     {
       "en": "I need coffee.",
       "pt": "Eu preciso de café.",
       "acceptPt": [
-        "Preciso de café."
+        "Preciso de café.",
+        "Eu preciso de um café.",
+        "Preciso de um café."
       ]
     },
     {
@@ -86,7 +143,9 @@
       "pt": "A Dede está remota hoje.",
       "acceptPt": [
         "Dede está remota hoje.",
-        "A Dede está em home office hoje."
+        "A Dede está em home office hoje.",
+        "Dede está em home office hoje.",
+        "A Dede está trabalhando remoto hoje."
       ]
     },
     {
@@ -96,6 +155,194 @@
         "Onde estão os meus fones de ouvido?",
         "Onde estão meus fones?",
         "Cadê meus fones?"
+      ]
+    },
+    {
+      "en": "My home is quiet.",
+      "pt": "Minha casa é silenciosa.",
+      "acceptEn": [
+        "My house is quiet.",
+        "My house is silent.",
+        "My home is silent."
+      ],
+      "acceptPt": [
+        "A minha casa é silenciosa.",
+        "Minha casa está silenciosa.",
+        "Minha casa é tranquila.",
+        "A minha casa é tranquila.",
+        "Minha casa está tranquila.",
+        "Minha casa é quieta.",
+        "Minha casa está quieta.",
+        "Minha casa é calma."
+      ]
+    },
+    {
+      "en": "The office is noisy.",
+      "pt": "O escritório é barulhento.",
+      "acceptEn": [
+        "The office is loud."
+      ],
+      "acceptPt": [
+        "O escritório está barulhento."
+      ]
+    },
+    {
+      "en": "My dog is on the call.",
+      "pt": "Meu cachorro está na call.",
+      "acceptEn": [
+        "My dog is in the call."
+      ],
+      "acceptPt": [
+        "O meu cachorro está na call.",
+        "Meu cachorro está na chamada.",
+        "O meu cachorro está na chamada.",
+        "Meu cachorro está na ligação.",
+        "Meu cachorro está na reunião.",
+        "Meu cão está na call."
+      ]
+    },
+    {
+      "en": "My connection is slow.",
+      "pt": "Minha conexão está lenta.",
+      "acceptEn": [
+        "My internet is slow.",
+        "My internet connection is slow."
+      ],
+      "acceptPt": [
+        "A minha conexão está lenta.",
+        "Minha conexão é lenta.",
+        "A minha conexão é lenta.",
+        "Minha internet está lenta.",
+        "A minha internet está lenta."
+      ]
+    },
+    {
+      "en": "I am at home today.",
+      "pt": "Eu estou em casa hoje.",
+      "acceptEn": [
+        "I am home today.",
+        "Today I am at home.",
+        "Today I am home."
+      ],
+      "acceptPt": [
+        "Estou em casa hoje.",
+        "Hoje eu estou em casa.",
+        "Hoje estou em casa."
+      ]
+    },
+    {
+      "en": "I go to the office by bus.",
+      "pt": "Eu vou ao escritório de ônibus.",
+      "acceptEn": [
+        "I take the bus to the office."
+      ],
+      "acceptPt": [
+        "Vou ao escritório de ônibus.",
+        "Eu vou para o escritório de ônibus.",
+        "Vou para o escritório de ônibus.",
+        "Eu vou pro escritório de ônibus.",
+        "Vou pro escritório de ônibus."
+      ]
+    },
+    {
+      "en": "My phone is on the desk.",
+      "pt": "Meu celular está na mesa.",
+      "acceptEn": [
+        "My phone is on the table.",
+        "My cell phone is on the desk.",
+        "My cellphone is on the desk.",
+        "My cell phone is on the table."
+      ],
+      "acceptPt": [
+        "O meu celular está na mesa.",
+        "Meu telefone está na mesa.",
+        "O meu telefone está na mesa.",
+        "Meu celular está em cima da mesa."
+      ]
+    },
+    {
+      "en": "I drink coffee at home.",
+      "pt": "Eu tomo café em casa.",
+      "acceptEn": [
+        "I have coffee at home."
+      ],
+      "acceptPt": [
+        "Tomo café em casa.",
+        "Eu bebo café em casa.",
+        "Bebo café em casa."
+      ]
+    },
+    {
+      "en": "This chair is very comfortable.",
+      "pt": "Esta cadeira é muito confortável.",
+      "acceptEn": [
+        "This chair is really comfortable."
+      ],
+      "acceptPt": [
+        "Essa cadeira é muito confortável.",
+        "Esta cadeira está muito confortável.",
+        "Essa cadeira está muito confortável."
+      ]
+    },
+    {
+      "en": "I use headphones in meetings.",
+      "pt": "Eu uso fones de ouvido nas reuniões.",
+      "acceptEn": [
+        "I use headphones in the meetings.",
+        "I use headphones during meetings.",
+        "I wear headphones in meetings.",
+        "I use headphones at meetings."
+      ],
+      "acceptPt": [
+        "Uso fones de ouvido nas reuniões.",
+        "Eu uso fone de ouvido nas reuniões.",
+        "Uso fone de ouvido nas reuniões.",
+        "Eu uso fones nas reuniões.",
+        "Uso fones nas reuniões.",
+        "Eu uso fones de ouvido em reuniões.",
+        "Uso fones de ouvido em reuniões.",
+        "Eu uso fone de ouvido em reuniões.",
+        "Uso fone de ouvido em reuniões."
+      ]
+    },
+    {
+      "en": "Is your laptop new?",
+      "pt": "Seu notebook é novo?",
+      "acceptEn": [
+        "Is your notebook new?"
+      ],
+      "acceptPt": [
+        "O seu notebook é novo?",
+        "Seu laptop é novo?",
+        "O seu laptop é novo?",
+        "Teu notebook é novo?"
+      ]
+    },
+    {
+      "en": "We are a remote team.",
+      "pt": "Nós somos um time remoto.",
+      "acceptPt": [
+        "Somos um time remoto.",
+        "Nós somos uma equipe remota.",
+        "Somos uma equipe remota."
+      ]
+    },
+    {
+      "en": "I like working from home.",
+      "pt": "Eu gosto de trabalhar de casa.",
+      "acceptEn": [
+        "I like to work from home.",
+        "I like working at home.",
+        "I like to work at home."
+      ],
+      "acceptPt": [
+        "Gosto de trabalhar de casa.",
+        "Eu gosto de trabalhar em casa.",
+        "Gosto de trabalhar em casa.",
+        "Eu gosto de trabalhar de home office.",
+        "Gosto de trabalhar de home office.",
+        "Eu gosto de trabalhar em home office.",
+        "Gosto de trabalhar em home office."
       ]
     }
   ],
@@ -119,6 +366,91 @@
       "options": [
         "coffee",
         "chair",
+        "remote"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Hoje você vai trabalhar de casa. Como avisa o time?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I am remote today.",
+      "options": [
+        "I am remote today.",
+        "I am in the office today.",
+        "I am a tester."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Where do you work?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I work from home.",
+      "options": [
+        "I work from home.",
+        "I need coffee.",
+        "Nice to meet you!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual palavra combina?",
+      "prompt": "Você usa isto para ouvir a reunião sem barulho.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "headphones",
+      "options": [
+        "headphones",
+        "chair",
+        "coffee"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Is your home quiet?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, it is very quiet.",
+      "options": [
+        "Yes, it is very quiet.",
+        "Yes, I am a manager.",
+        "Good morning!"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "My connection is ___.",
+      "pt": "Minha conexão está lenta.",
+      "answer": "slow",
+      "options": [
+        "slow",
+        "quiet",
+        "remote"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The office is ___.",
+      "pt": "O escritório é barulhento.",
+      "answer": "noisy",
+      "options": [
+        "noisy",
+        "coffee",
+        "dog"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "My ___ is on the desk.",
+      "pt": "Meu celular está na mesa.",
+      "answer": "phone",
+      "options": [
+        "phone",
+        "home",
         "remote"
       ]
     }

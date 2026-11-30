@@ -44,6 +44,9 @@
       "en": "sure",
       "pt": "claro",
       "emoji": "👌",
+      "acceptEn": [
+        "of course"
+      ],
       "acceptPt": [
         "com certeza"
       ]
@@ -52,6 +55,64 @@
       "en": "repeat",
       "pt": "repetir",
       "emoji": "🔁"
+    },
+    {
+      "en": "disagree",
+      "pt": "discordar",
+      "emoji": "👎",
+      "acceptPt": [
+        "discordo"
+      ]
+    },
+    {
+      "en": "right",
+      "pt": "certo",
+      "emoji": "🎯",
+      "acceptEn": [
+        "correct"
+      ],
+      "acceptPt": [
+        "certa",
+        "correto",
+        "correta",
+        "direita"
+      ]
+    },
+    {
+      "en": "understand",
+      "pt": "entender",
+      "emoji": "🧠",
+      "acceptPt": [
+        "entendo",
+        "compreender"
+      ]
+    },
+    {
+      "en": "opinion",
+      "pt": "opinião",
+      "emoji": "💭"
+    },
+    {
+      "en": "true",
+      "pt": "verdade",
+      "emoji": "☑️",
+      "acceptPt": [
+        "verdadeiro",
+        "verdadeira"
+      ]
+    },
+    {
+      "en": "suggestion",
+      "pt": "sugestão",
+      "emoji": "🙋"
+    },
+    {
+      "en": "like",
+      "pt": "gostar",
+      "emoji": "❤️",
+      "acceptPt": [
+        "gosto"
+      ]
     }
   ],
   "sentences": [
@@ -66,7 +127,9 @@
       "en": "That is a good idea.",
       "pt": "Essa é uma boa ideia.",
       "acceptEn": [
-        "That's a good idea."
+        "That's a good idea.",
+        "This is a good idea.",
+        "It is a good idea."
       ],
       "acceptPt": [
         "É uma boa ideia.",
@@ -81,7 +144,8 @@
       ],
       "acceptPt": [
         "Acho que é um bug.",
-        "Eu acho que é um erro."
+        "Eu acho que é um erro.",
+        "Acho que é um erro."
       ]
     },
     {
@@ -89,7 +153,8 @@
       "pt": "Você pode repetir, por favor?",
       "acceptPt": [
         "Pode repetir, por favor?",
-        "Você poderia repetir, por favor?"
+        "Você poderia repetir, por favor?",
+        "Você consegue repetir, por favor?"
       ]
     },
     {
@@ -106,6 +171,172 @@
       "acceptPt": [
         "Claro, sem problemas.",
         "Com certeza, sem problema."
+      ]
+    },
+    {
+      "en": "I don't understand.",
+      "pt": "Eu não entendo.",
+      "acceptPt": [
+        "Não entendo.",
+        "Eu não entendi.",
+        "Não entendi.",
+        "Eu não estou entendendo.",
+        "Não estou entendendo.",
+        "Eu não compreendo.",
+        "Não compreendo."
+      ]
+    },
+    {
+      "en": "You are right.",
+      "pt": "Você tem razão.",
+      "acceptPt": [
+        "Tem razão.",
+        "Você está certo.",
+        "Você está certa.",
+        "Você está correto.",
+        "Você está correta."
+      ]
+    },
+    {
+      "en": "Maybe it is the server.",
+      "pt": "Talvez seja o servidor.",
+      "acceptEn": [
+        "Perhaps it is the server."
+      ],
+      "acceptPt": [
+        "Talvez é o servidor.",
+        "Pode ser o servidor."
+      ]
+    },
+    {
+      "en": "Sorry, I disagree.",
+      "pt": "Desculpe, eu discordo.",
+      "acceptEn": [
+        "Sorry, I don't agree."
+      ],
+      "acceptPt": [
+        "Desculpa, eu discordo.",
+        "Desculpe, discordo.",
+        "Desculpa, discordo.",
+        "Desculpe, eu não concordo.",
+        "Desculpa, eu não concordo.",
+        "Desculpe, não concordo.",
+        "Desculpa, não concordo."
+      ]
+    },
+    {
+      "en": "What is your opinion?",
+      "pt": "Qual é a sua opinião?",
+      "acceptPt": [
+        "Qual é sua opinião?",
+        "Qual a sua opinião?",
+        "Qual sua opinião?"
+      ]
+    },
+    {
+      "en": "What do you think?",
+      "pt": "O que você acha?",
+      "acceptPt": [
+        "O que você pensa?",
+        "O que acha?"
+      ]
+    },
+    {
+      "en": "That is a good question!",
+      "pt": "Essa é uma boa pergunta!",
+      "acceptEn": [
+        "This is a good question!",
+        "Good question!"
+      ],
+      "acceptPt": [
+        "É uma boa pergunta!",
+        "Isso é uma boa pergunta!",
+        "Esta é uma boa pergunta!",
+        "Boa pergunta!"
+      ]
+    },
+    {
+      "en": "I don't know the answer.",
+      "pt": "Eu não sei a resposta.",
+      "acceptPt": [
+        "Não sei a resposta."
+      ]
+    },
+    {
+      "en": "I think this is wrong.",
+      "pt": "Eu acho que isso está errado.",
+      "acceptEn": [
+        "I think that is wrong.",
+        "I think it is wrong."
+      ],
+      "acceptPt": [
+        "Acho que isso está errado.",
+        "Eu acho que isto está errado.",
+        "Acho que isto está errado.",
+        "Eu acho que está errado.",
+        "Acho que está errado.",
+        "Eu acho que isso é errado.",
+        "Acho que isso é errado."
+      ]
+    },
+    {
+      "en": "Can you repeat the question?",
+      "pt": "Você pode repetir a pergunta?",
+      "acceptEn": [
+        "Could you repeat the question?"
+      ],
+      "acceptPt": [
+        "Pode repetir a pergunta?",
+        "Você poderia repetir a pergunta?",
+        "Você consegue repetir a pergunta?"
+      ]
+    },
+    {
+      "en": "Sure, I can help.",
+      "pt": "Claro, eu posso ajudar.",
+      "acceptEn": [
+        "Of course, I can help."
+      ],
+      "acceptPt": [
+        "Claro, posso ajudar.",
+        "Com certeza, eu posso ajudar.",
+        "Com certeza, posso ajudar.",
+        "Claro, eu consigo ajudar.",
+        "Claro, consigo ajudar.",
+        "Claro, eu posso te ajudar.",
+        "Claro, posso te ajudar."
+      ]
+    },
+    {
+      "en": "That is true.",
+      "pt": "Isso é verdade.",
+      "acceptEn": [
+        "It is true.",
+        "This is true."
+      ],
+      "acceptPt": [
+        "É verdade.",
+        "Verdade.",
+        "Isto é verdade."
+      ]
+    },
+    {
+      "en": "I have a suggestion.",
+      "pt": "Eu tenho uma sugestão.",
+      "acceptPt": [
+        "Tenho uma sugestão."
+      ]
+    },
+    {
+      "en": "I like this idea.",
+      "pt": "Eu gosto dessa ideia.",
+      "acceptEn": [
+        "I like that idea."
+      ],
+      "acceptPt": [
+        "Gosto dessa ideia.",
+        "Eu gosto desta ideia.",
+        "Gosto desta ideia."
       ]
     }
   ],
@@ -130,6 +361,91 @@
         "idea",
         "sure",
         "repeat"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a melhor opção",
+      "prompt": "Você não entendeu o que a pessoa disse. O que você diz?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Sorry, can you repeat, please?",
+      "options": [
+        "Sorry, can you repeat, please?",
+        "Sure, no problem.",
+        "I agree with you."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What do you think?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I think it is a good idea.",
+      "options": [
+        "I think it is a good idea.",
+        "I am on mute.",
+        "Next slide, please."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Any questions?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, I have a question.",
+      "options": [
+        "Yes, I have a question.",
+        "Yes, it is a good camera.",
+        "Good morning, everyone!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que isso quer dizer?",
+      "prompt": "I disagree.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Eu não concordo.",
+      "options": [
+        "Eu não concordo.",
+        "Eu não entendo.",
+        "Eu tenho uma pergunta."
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I don't ___ the question.",
+      "pt": "Eu não entendo a pergunta.",
+      "answer": "understand",
+      "options": [
+        "understand",
+        "agree",
+        "idea"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "What do you ___?",
+      "pt": "O que você acha?",
+      "answer": "think",
+      "options": [
+        "think",
+        "idea",
+        "sure"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "You are ___. I agree!",
+      "pt": "Você tem razão. Eu concordo!",
+      "answer": "right",
+      "options": [
+        "right",
+        "idea",
+        "question"
       ]
     }
   ]

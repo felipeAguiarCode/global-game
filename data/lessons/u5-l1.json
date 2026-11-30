@@ -5,6 +5,7 @@
     {
       "en": "Monday",
       "pt": "segunda-feira",
+      "emoji": "🌙",
       "acceptPt": [
         "segunda"
       ]
@@ -19,6 +20,7 @@
     {
       "en": "Wednesday",
       "pt": "quarta-feira",
+      "emoji": "🐪",
       "acceptPt": [
         "quarta"
       ]
@@ -26,6 +28,7 @@
     {
       "en": "Thursday",
       "pt": "quinta-feira",
+      "emoji": "⚡",
       "acceptPt": [
         "quinta"
       ]
@@ -50,6 +53,62 @@
       "acceptPt": [
         "demonstração"
       ]
+    },
+    {
+      "en": "Saturday",
+      "pt": "sábado",
+      "emoji": "🪐"
+    },
+    {
+      "en": "Sunday",
+      "pt": "domingo",
+      "emoji": "☀️"
+    },
+    {
+      "en": "weekday",
+      "pt": "dia útil",
+      "emoji": "💼",
+      "acceptPt": [
+        "dia de semana",
+        "dias úteis"
+      ]
+    },
+    {
+      "en": "day off",
+      "pt": "folga",
+      "emoji": "🏖️",
+      "acceptPt": [
+        "dia de folga",
+        "dia livre"
+      ]
+    },
+    {
+      "en": "every",
+      "pt": "todo",
+      "emoji": "🔁",
+      "acceptPt": [
+        "toda",
+        "todos",
+        "todas",
+        "cada"
+      ]
+    },
+    {
+      "en": "planning",
+      "pt": "planejamento",
+      "emoji": "📋",
+      "acceptPt": [
+        "planning",
+        "reunião de planejamento"
+      ]
+    },
+    {
+      "en": "calendar",
+      "pt": "calendário",
+      "emoji": "📆",
+      "acceptPt": [
+        "agenda"
+      ]
     }
   ],
   "sentences": [
@@ -60,6 +119,9 @@
         "A sprint começa na segunda-feira.",
         "O sprint começa na segunda.",
         "O sprint começa na segunda-feira."
+      ],
+      "acceptEn": [
+        "The sprint starts Monday."
       ]
     },
     {
@@ -68,7 +130,9 @@
       "acceptPt": [
         "Temos uma reunião na terça.",
         "Nós temos uma reunião na terça-feira.",
-        "Temos uma reunião na terça-feira."
+        "Temos uma reunião na terça-feira.",
+        "A gente tem uma reunião na terça.",
+        "A gente tem uma reunião na terça-feira."
       ]
     },
     {
@@ -97,7 +161,8 @@
       "pt": "Quinta é dia de demo.",
       "acceptPt": [
         "Quinta-feira é dia de demo.",
-        "Quinta é dia de demonstração."
+        "Quinta é dia de demonstração.",
+        "Quinta-feira é dia de demonstração."
       ]
     },
     {
@@ -105,7 +170,296 @@
       "pt": "Até segunda!",
       "acceptPt": [
         "Até segunda-feira!",
-        "Te vejo na segunda!"
+        "Te vejo na segunda!",
+        "Te vejo na segunda-feira!",
+        "Nos vemos na segunda!",
+        "Nos vemos na segunda-feira!"
+      ],
+      "acceptEn": [
+        "See you Monday!"
+      ]
+    },
+    {
+      "en": "I don't work on Saturday.",
+      "pt": "Eu não trabalho no sábado.",
+      "acceptEn": [
+        "I don't work on Saturdays.",
+        "I don't work Saturdays.",
+        "I don't work Saturday."
+      ],
+      "acceptPt": [
+        "Eu não trabalho aos sábados.",
+        "Eu não trabalho sábado.",
+        "Não trabalho no sábado.",
+        "Não trabalho aos sábados.",
+        "Não trabalho sábado."
+      ]
+    },
+    {
+      "en": "Monday is a holiday.",
+      "pt": "Segunda é feriado.",
+      "acceptPt": [
+        "Segunda é um feriado.",
+        "Segunda-feira é feriado.",
+        "Segunda-feira é um feriado.",
+        "Na segunda é feriado.",
+        "Na segunda é um feriado.",
+        "Na segunda-feira é feriado.",
+        "Na segunda-feira é um feriado.",
+        "Segunda vai ser feriado.",
+        "Segunda-feira vai ser feriado."
+      ]
+    },
+    {
+      "en": "I have a day off on Thursday.",
+      "pt": "Eu tenho folga na quinta.",
+      "acceptEn": [
+        "I have a day off Thursday.",
+        "I have the day off on Thursday.",
+        "I have Thursday off.",
+        "I'm off on Thursday."
+      ],
+      "acceptPt": [
+        "Eu tenho folga na quinta-feira.",
+        "Eu tenho um dia de folga na quinta.",
+        "Eu tenho um dia de folga na quinta-feira.",
+        "Eu tenho dia de folga na quinta.",
+        "Eu tenho dia de folga na quinta-feira.",
+        "Tenho folga na quinta.",
+        "Tenho folga na quinta-feira.",
+        "Tenho um dia de folga na quinta.",
+        "Tenho um dia de folga na quinta-feira.",
+        "Tenho dia de folga na quinta.",
+        "Tenho dia de folga na quinta-feira.",
+        "Eu estou de folga na quinta.",
+        "Eu estou de folga na quinta-feira.",
+        "Estou de folga na quinta.",
+        "Estou de folga na quinta-feira.",
+        "Na quinta eu tenho folga.",
+        "Na quinta tenho folga.",
+        "Na quinta-feira eu tenho folga.",
+        "Na quinta-feira tenho folga."
+      ]
+    },
+    {
+      "en": "Planning is on Monday.",
+      "pt": "A planning é na segunda.",
+      "acceptEn": [
+        "Planning is Monday.",
+        "The planning is on Monday."
+      ],
+      "acceptPt": [
+        "A planning é na segunda-feira.",
+        "A planning é segunda.",
+        "A planning é segunda-feira.",
+        "O planning é na segunda.",
+        "O planning é na segunda-feira.",
+        "O planning é segunda.",
+        "O planning é segunda-feira.",
+        "O planejamento é na segunda.",
+        "O planejamento é na segunda-feira.",
+        "O planejamento é segunda.",
+        "O planejamento é segunda-feira.",
+        "A reunião de planejamento é na segunda.",
+        "A reunião de planejamento é na segunda-feira.",
+        "A reunião de planejamento é segunda.",
+        "A reunião de planejamento é segunda-feira."
+      ]
+    },
+    {
+      "en": "We have a demo every Friday.",
+      "pt": "Nós temos uma demo toda sexta.",
+      "acceptEn": [
+        "We have a demo on Fridays.",
+        "Every Friday we have a demo."
+      ],
+      "acceptPt": [
+        "Nós temos uma demo toda sexta-feira.",
+        "Nós temos uma demo todas as sextas.",
+        "Nós temos uma demo todas as sextas-feiras.",
+        "Nós temos uma demo às sextas.",
+        "Nós temos uma demo às sextas-feiras.",
+        "Nós temos uma demonstração toda sexta.",
+        "Nós temos uma demonstração toda sexta-feira.",
+        "Nós temos uma demonstração todas as sextas.",
+        "Nós temos uma demonstração todas as sextas-feiras.",
+        "Nós temos uma demonstração às sextas.",
+        "Nós temos uma demonstração às sextas-feiras.",
+        "Temos uma demo toda sexta.",
+        "Temos uma demo toda sexta-feira.",
+        "Temos uma demo todas as sextas.",
+        "Temos uma demo todas as sextas-feiras.",
+        "Temos uma demo às sextas.",
+        "Temos uma demo às sextas-feiras.",
+        "Temos uma demonstração toda sexta.",
+        "Temos uma demonstração toda sexta-feira.",
+        "Temos uma demonstração todas as sextas.",
+        "Temos uma demonstração todas as sextas-feiras.",
+        "Temos uma demonstração às sextas.",
+        "Temos uma demonstração às sextas-feiras.",
+        "A gente tem uma demo toda sexta.",
+        "A gente tem uma demo toda sexta-feira.",
+        "A gente tem uma demo todas as sextas.",
+        "A gente tem uma demo todas as sextas-feiras.",
+        "A gente tem uma demo às sextas.",
+        "A gente tem uma demo às sextas-feiras.",
+        "A gente tem uma demonstração toda sexta.",
+        "A gente tem uma demonstração toda sexta-feira.",
+        "A gente tem uma demonstração todas as sextas.",
+        "A gente tem uma demonstração todas as sextas-feiras.",
+        "A gente tem uma demonstração às sextas.",
+        "A gente tem uma demonstração às sextas-feiras.",
+        "Toda sexta nós temos uma demo.",
+        "Toda sexta temos uma demo.",
+        "Toda sexta a gente tem uma demo.",
+        "Toda sexta-feira nós temos uma demo.",
+        "Toda sexta-feira temos uma demo.",
+        "Toda sexta-feira a gente tem uma demo."
+      ]
+    },
+    {
+      "en": "It's on my calendar.",
+      "pt": "Está na minha agenda.",
+      "acceptEn": [
+        "It's in my calendar."
+      ],
+      "acceptPt": [
+        "Está no meu calendário.",
+        "Está na agenda.",
+        "Está no calendário.",
+        "Isso está na minha agenda.",
+        "Isso está no meu calendário.",
+        "Isso está na agenda.",
+        "Isso está no calendário.",
+        "Tá na minha agenda.",
+        "Tá no meu calendário.",
+        "Tá na agenda.",
+        "Tá no calendário."
+      ]
+    },
+    {
+      "en": "Friday is my day off.",
+      "pt": "Sexta é minha folga.",
+      "acceptPt": [
+        "Sexta é a minha folga.",
+        "Sexta é meu dia de folga.",
+        "Sexta é o meu dia de folga.",
+        "Sexta-feira é minha folga.",
+        "Sexta-feira é a minha folga.",
+        "Sexta-feira é meu dia de folga.",
+        "Sexta-feira é o meu dia de folga.",
+        "A sexta é minha folga.",
+        "A sexta é a minha folga.",
+        "A sexta é meu dia de folga.",
+        "A sexta é o meu dia de folga.",
+        "A sexta-feira é minha folga.",
+        "A sexta-feira é a minha folga.",
+        "A sexta-feira é meu dia de folga.",
+        "A sexta-feira é o meu dia de folga."
+      ]
+    },
+    {
+      "en": "Is the meeting on Wednesday or Thursday?",
+      "pt": "A reunião é na quarta ou na quinta?",
+      "acceptEn": [
+        "Is the meeting Wednesday or Thursday?"
+      ],
+      "acceptPt": [
+        "A reunião é na quarta ou na quinta-feira?",
+        "A reunião é na quarta ou quinta?",
+        "A reunião é na quarta ou quinta-feira?",
+        "A reunião é na quarta-feira ou na quinta?",
+        "A reunião é na quarta-feira ou na quinta-feira?",
+        "A reunião é na quarta-feira ou quinta?",
+        "A reunião é na quarta-feira ou quinta-feira?",
+        "A reunião vai ser na quarta ou na quinta?",
+        "A reunião vai ser na quarta ou na quinta-feira?",
+        "A reunião vai ser na quarta ou quinta?",
+        "A reunião vai ser na quarta ou quinta-feira?",
+        "A reunião vai ser na quarta-feira ou na quinta?",
+        "A reunião vai ser na quarta-feira ou na quinta-feira?",
+        "A reunião vai ser na quarta-feira ou quinta?",
+        "A reunião vai ser na quarta-feira ou quinta-feira?"
+      ]
+    },
+    {
+      "en": "Today is Wednesday.",
+      "pt": "Hoje é quarta.",
+      "acceptEn": [
+        "It's Wednesday today."
+      ],
+      "acceptPt": [
+        "Hoje é quarta-feira."
+      ]
+    },
+    {
+      "en": "What day is today?",
+      "pt": "Que dia é hoje?",
+      "acceptEn": [
+        "What day is it today?",
+        "What's the day today?"
+      ],
+      "acceptPt": [
+        "Qual dia é hoje?",
+        "Hoje é que dia?",
+        "Qual é o dia de hoje?"
+      ]
+    },
+    {
+      "en": "Let's do it on Tuesday.",
+      "pt": "Vamos fazer isso na terça.",
+      "acceptEn": [
+        "Let's do it Tuesday.",
+        "Let's do this on Tuesday."
+      ],
+      "acceptPt": [
+        "Vamos fazer isso na terça-feira.",
+        "Vamos fazer na terça.",
+        "Vamos fazer na terça-feira."
+      ]
+    },
+    {
+      "en": "The office is closed on Sunday.",
+      "pt": "O escritório fecha no domingo.",
+      "acceptEn": [
+        "The office is closed on Sundays.",
+        "The office is closed Sunday."
+      ],
+      "acceptPt": [
+        "O escritório fecha aos domingos.",
+        "O escritório fecha domingo.",
+        "O escritório está fechado no domingo.",
+        "O escritório está fechado aos domingos.",
+        "O escritório está fechado domingo.",
+        "O escritório fica fechado no domingo.",
+        "O escritório fica fechado aos domingos.",
+        "O escritório fica fechado domingo.",
+        "O escritório não abre no domingo.",
+        "O escritório não abre aos domingos.",
+        "O escritório não abre domingo."
+      ]
+    },
+    {
+      "en": "I work on weekdays.",
+      "pt": "Eu trabalho em dias úteis.",
+      "acceptEn": [
+        "I work weekdays.",
+        "I work on week days."
+      ],
+      "acceptPt": [
+        "Eu trabalho nos dias úteis.",
+        "Eu trabalho em dias de semana.",
+        "Eu trabalho nos dias de semana.",
+        "Eu trabalho durante a semana.",
+        "Eu trabalho de segunda a sexta.",
+        "Eu trabalho de segunda a sexta-feira.",
+        "Trabalho em dias úteis.",
+        "Trabalho nos dias úteis.",
+        "Trabalho em dias de semana.",
+        "Trabalho nos dias de semana.",
+        "Trabalho durante a semana.",
+        "Trabalho de segunda a sexta.",
+        "Trabalho de segunda a sexta-feira."
       ]
     }
   ],
@@ -136,6 +490,108 @@
         "Friday",
         "Monday",
         "Tuesday"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "Friday",
+        "Saturday",
+        "___"
+      ],
+      "answer": "Sunday",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Thursday"
+      ],
+      "hint": "sexta → sábado → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "___",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "answer": "Monday",
+      "options": [
+        "Monday",
+        "Thursday",
+        "Sunday"
+      ],
+      "hint": "? → terça → quarta"
+    },
+    {
+      "type": "fill",
+      "en": "We don't work on ___.",
+      "pt": "Nós não trabalhamos no domingo.",
+      "answer": "Sunday",
+      "options": [
+        "Sunday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Christmas is a ___.",
+      "pt": "O Natal é um feriado.",
+      "answer": "holiday",
+      "options": [
+        "holiday",
+        "calendar",
+        "planning"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I check my calendar ___ morning.",
+      "pt": "Eu olho minha agenda toda manhã.",
+      "answer": "every",
+      "options": [
+        "every",
+        "off",
+        "holiday"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What day is today?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "It's Monday.",
+      "options": [
+        "It's Monday.",
+        "It's ten o'clock.",
+        "It's a laptop."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer avisar que está de folga no sábado.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I'm off on Saturday.",
+      "options": [
+        "I'm off on Saturday.",
+        "I work on Saturday.",
+        "Saturday is demo day."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual dia é?",
+      "prompt": "O dia depois de sexta-feira",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Saturday",
+      "options": [
+        "Saturday",
+        "Thursday",
+        "Sunday"
       ]
     }
   ]

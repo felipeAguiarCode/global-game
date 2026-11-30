@@ -52,6 +52,56 @@
       "acceptPt": [
         "trabalho"
       ]
+    },
+    {
+      "en": "role",
+      "pt": "função",
+      "emoji": "🎭",
+      "acceptEn": [
+        "position"
+      ],
+      "acceptPt": [
+        "cargo",
+        "papel"
+      ]
+    },
+    {
+      "en": "leader",
+      "pt": "líder",
+      "emoji": "🧭",
+      "acceptEn": [
+        "lead"
+      ]
+    },
+    {
+      "en": "analyst",
+      "pt": "analista",
+      "emoji": "📈"
+    },
+    {
+      "en": "architect",
+      "pt": "arquiteto",
+      "emoji": "🏛️",
+      "acceptPt": [
+        "arquiteta"
+      ]
+    },
+    {
+      "en": "client",
+      "pt": "cliente",
+      "emoji": "🤵",
+      "acceptEn": [
+        "customer"
+      ]
+    },
+    {
+      "en": "job",
+      "pt": "emprego",
+      "emoji": "🧑‍💼",
+      "acceptPt": [
+        "trabalho",
+        "vaga"
+      ]
     }
   ],
   "sentences": [
@@ -91,7 +141,9 @@
       "en": "Dede is a software engineer.",
       "pt": "Dede é engenheira de software.",
       "acceptPt": [
-        "A Dede é engenheira de software."
+        "A Dede é engenheira de software.",
+        "Dede é uma engenheira de software.",
+        "A Dede é uma engenheira de software."
       ]
     },
     {
@@ -111,7 +163,190 @@
       "pt": "O que você faz?",
       "acceptPt": [
         "Você faz o quê?",
-        "Qual é o seu trabalho?"
+        "Qual é o seu trabalho?",
+        "Com o que você trabalha?"
+      ]
+    },
+    {
+      "en": "What is your role?",
+      "pt": "Qual é a sua função?",
+      "acceptEn": [
+        "What is your position?",
+        "What is your job?"
+      ],
+      "acceptPt": [
+        "Qual a sua função?",
+        "Qual é sua função?",
+        "Qual sua função?",
+        "Qual é o seu cargo?",
+        "Qual o seu cargo?",
+        "Qual é seu cargo?",
+        "Qual seu cargo?",
+        "Qual é o seu papel?",
+        "Qual o seu papel?",
+        "Qual é seu papel?"
+      ]
+    },
+    {
+      "en": "She is the team leader.",
+      "pt": "Ela é a líder do time.",
+      "acceptEn": [
+        "She is the team lead.",
+        "She is the leader of the team."
+      ],
+      "acceptPt": [
+        "Ela é líder do time.",
+        "Ela é a líder da equipe.",
+        "Ela é líder da equipe."
+      ]
+    },
+    {
+      "en": "I am a data analyst.",
+      "pt": "Eu sou analista de dados.",
+      "acceptPt": [
+        "Sou analista de dados.",
+        "Eu sou um analista de dados.",
+        "Eu sou uma analista de dados.",
+        "Sou um analista de dados.",
+        "Sou uma analista de dados."
+      ]
+    },
+    {
+      "en": "He is a software architect.",
+      "pt": "Ele é arquiteto de software.",
+      "acceptPt": [
+        "Ele é um arquiteto de software."
+      ]
+    },
+    {
+      "en": "The client is happy.",
+      "pt": "O cliente está feliz.",
+      "acceptEn": [
+        "The customer is happy.",
+        "The client is glad.",
+        "The client is satisfied.",
+        "The customer is satisfied."
+      ],
+      "acceptPt": [
+        "A cliente está feliz.",
+        "O cliente está contente.",
+        "A cliente está contente.",
+        "O cliente está satisfeito.",
+        "A cliente está satisfeita."
+      ]
+    },
+    {
+      "en": "I love my job.",
+      "pt": "Eu amo meu trabalho.",
+      "acceptEn": [
+        "I love my work."
+      ],
+      "acceptPt": [
+        "Amo meu trabalho.",
+        "Eu amo o meu trabalho.",
+        "Amo o meu trabalho.",
+        "Eu adoro meu trabalho.",
+        "Adoro meu trabalho.",
+        "Eu adoro o meu trabalho.",
+        "Adoro o meu trabalho.",
+        "Eu amo meu emprego.",
+        "Amo meu emprego.",
+        "Eu amo o meu emprego.",
+        "Amo o meu emprego.",
+        "Eu adoro meu emprego.",
+        "Adoro meu emprego."
+      ]
+    },
+    {
+      "en": "My boss is very nice.",
+      "pt": "Meu chefe é muito legal.",
+      "acceptEn": [
+        "My boss is very cool.",
+        "My boss is really nice.",
+        "My boss is really cool.",
+        "My boss is very kind."
+      ],
+      "acceptPt": [
+        "O meu chefe é muito legal.",
+        "Minha chefe é muito legal.",
+        "A minha chefe é muito legal.",
+        "Meu chefe é muito bacana.",
+        "Minha chefe é muito bacana.",
+        "Meu chefe é muito simpático.",
+        "Minha chefe é muito simpática.",
+        "Meu chefe é muito gente boa.",
+        "Minha chefe é muito gente boa."
+      ]
+    },
+    {
+      "en": "The tester finds bugs.",
+      "pt": "O testador encontra bugs.",
+      "acceptEn": [
+        "The QA finds bugs.",
+        "The tester finds the bugs."
+      ],
+      "acceptPt": [
+        "A testadora encontra bugs.",
+        "O testador acha bugs.",
+        "A testadora acha bugs.",
+        "O QA encontra bugs.",
+        "O testador encontra erros.",
+        "O testador encontra os bugs."
+      ]
+    },
+    {
+      "en": "Our intern learns fast.",
+      "pt": "Nosso estagiário aprende rápido.",
+      "acceptEn": [
+        "Our intern learns quickly."
+      ],
+      "acceptPt": [
+        "O nosso estagiário aprende rápido.",
+        "Nossa estagiária aprende rápido.",
+        "A nossa estagiária aprende rápido.",
+        "Nosso estagiário aprende depressa.",
+        "Nossa estagiária aprende depressa."
+      ]
+    },
+    {
+      "en": "Who is your manager?",
+      "pt": "Quem é o seu gerente?",
+      "acceptPt": [
+        "Quem é seu gerente?",
+        "Quem é a sua gerente?",
+        "Quem é sua gerente?",
+        "Quem é o teu gerente?",
+        "Quem é a tua gerente?"
+      ]
+    },
+    {
+      "en": "I work as a designer.",
+      "pt": "Eu trabalho como designer.",
+      "acceptEn": [
+        "I am a designer."
+      ],
+      "acceptPt": [
+        "Trabalho como designer.",
+        "Eu sou designer.",
+        "Sou designer."
+      ]
+    },
+    {
+      "en": "We need a new tester.",
+      "pt": "Nós precisamos de um novo testador.",
+      "acceptEn": [
+        "We need a new QA."
+      ],
+      "acceptPt": [
+        "Precisamos de um novo testador.",
+        "Nós precisamos de um testador novo.",
+        "Precisamos de um testador novo.",
+        "Nós precisamos de uma nova testadora.",
+        "Precisamos de uma nova testadora.",
+        "Nós precisamos de uma testadora nova.",
+        "Precisamos de uma testadora nova.",
+        "Precisamos de um novo QA.",
+        "Precisamos de um QA novo."
       ]
     }
   ],
@@ -136,6 +371,78 @@
         "engineer",
         "manager",
         "designer"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What do you do?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I am a software engineer.",
+      "options": [
+        "I am a software engineer.",
+        "I am fine, thanks.",
+        "Nice to meet you!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual palavra combina?",
+      "prompt": "A pessoa que testa o software antes do lançamento.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "tester",
+      "options": [
+        "tester",
+        "designer",
+        "client"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você pergunta?",
+      "prompt": "Você quer saber o cargo de um colega novo. O que você pergunta?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "What is your role?",
+      "options": [
+        "What is your role?",
+        "Where are you?",
+        "How old are you?"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "They ___ interns.",
+      "pt": "Eles são estagiários.",
+      "answer": "are",
+      "options": [
+        "are",
+        "is",
+        "am"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "What is your ___?",
+      "pt": "Qual é a sua função?",
+      "answer": "role",
+      "options": [
+        "role",
+        "coffee",
+        "chair"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I am ___ intern.",
+      "pt": "Eu sou estagiário.",
+      "answer": "an",
+      "options": [
+        "an",
+        "a",
+        "on"
       ]
     }
   ]

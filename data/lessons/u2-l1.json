@@ -47,6 +47,59 @@
       "acceptPt": [
         "reunião diária"
       ]
+    },
+    {
+      "en": "goal",
+      "pt": "meta",
+      "emoji": "🎯",
+      "acceptPt": [
+        "objetivo"
+      ]
+    },
+    {
+      "en": "before",
+      "pt": "antes",
+      "emoji": "⏮️",
+      "acceptPt": [
+        "antes de"
+      ]
+    },
+    {
+      "en": "after",
+      "pt": "depois",
+      "emoji": "⏭️",
+      "acceptPt": [
+        "depois de",
+        "após"
+      ]
+    },
+    {
+      "en": "continue",
+      "pt": "continuar",
+      "emoji": "↪️",
+      "acceptPt": [
+        "continuo",
+        "continua"
+      ]
+    },
+    {
+      "en": "focus",
+      "pt": "foco",
+      "emoji": "🔦",
+      "acceptPt": [
+        "focar"
+      ]
+    },
+    {
+      "en": "documentation",
+      "pt": "documentação",
+      "emoji": "📚",
+      "acceptEn": [
+        "docs"
+      ],
+      "acceptPt": [
+        "docs"
+      ]
     }
   ],
   "sentences": [
@@ -54,26 +107,49 @@
       "en": "Today I am working on the login page.",
       "pt": "Hoje eu estou trabalhando na página de login.",
       "acceptEn": [
-        "Today I'm working on the login page."
+        "Today I'm working on the login page.",
+        "I am working on the login page today."
       ],
       "acceptPt": [
-        "Hoje estou trabalhando na página de login."
+        "Hoje estou trabalhando na página de login.",
+        "Eu estou trabalhando na página de login hoje.",
+        "Estou trabalhando na página de login hoje."
       ]
     },
     {
       "en": "Yesterday I finished my task.",
       "pt": "Ontem eu terminei minha tarefa.",
+      "acceptEn": [
+        "I finished my task yesterday."
+      ],
       "acceptPt": [
         "Ontem terminei minha tarefa.",
-        "Ontem eu terminei a minha tarefa."
+        "Ontem eu terminei a minha tarefa.",
+        "Ontem terminei a minha tarefa.",
+        "Eu terminei minha tarefa ontem.",
+        "Terminei minha tarefa ontem.",
+        "Eu terminei a minha tarefa ontem.",
+        "Ontem eu acabei minha tarefa.",
+        "Ontem acabei minha tarefa."
       ]
     },
     {
       "en": "Tomorrow I start a new task.",
       "pt": "Amanhã eu começo uma nova tarefa.",
+      "acceptEn": [
+        "I start a new task tomorrow.",
+        "Tomorrow I will start a new task."
+      ],
       "acceptPt": [
         "Amanhã começo uma nova tarefa.",
-        "Amanhã eu começo uma tarefa nova."
+        "Amanhã eu começo uma tarefa nova.",
+        "Amanhã começo uma tarefa nova.",
+        "Eu começo uma nova tarefa amanhã.",
+        "Começo uma nova tarefa amanhã.",
+        "Amanhã eu vou começar uma nova tarefa.",
+        "Amanhã vou começar uma nova tarefa.",
+        "Amanhã eu vou começar uma tarefa nova.",
+        "Amanhã vou começar uma tarefa nova."
       ]
     },
     {
@@ -81,7 +157,8 @@
       "pt": "Bom dia, pessoal!",
       "acceptPt": [
         "Bom dia a todos!",
-        "Bom dia, galera!"
+        "Bom dia, galera!",
+        "Bom dia, todo mundo!"
       ]
     },
     {
@@ -99,7 +176,196 @@
       "pt": "Minha tarefa está quase pronta.",
       "acceptPt": [
         "A minha tarefa está quase pronta.",
-        "Minha tarefa está quase terminada."
+        "Minha tarefa está quase terminada.",
+        "Minha tarefa está quase feita.",
+        "A minha tarefa está quase feita.",
+        "Minha tarefa está quase concluída.",
+        "A minha tarefa está quase terminada."
+      ]
+    },
+    {
+      "en": "Yesterday I worked on the API.",
+      "pt": "Ontem eu trabalhei na API.",
+      "acceptEn": [
+        "I worked on the API yesterday."
+      ],
+      "acceptPt": [
+        "Ontem trabalhei na API.",
+        "Eu trabalhei na API ontem.",
+        "Trabalhei na API ontem.",
+        "Ontem eu trabalhei com a API.",
+        "Ontem trabalhei com a API."
+      ]
+    },
+    {
+      "en": "Today I am writing the documentation.",
+      "pt": "Hoje eu estou escrevendo a documentação.",
+      "acceptEn": [
+        "I am writing the documentation today.",
+        "Today I am writing the docs."
+      ],
+      "acceptPt": [
+        "Hoje estou escrevendo a documentação.",
+        "Eu estou escrevendo a documentação hoje.",
+        "Estou escrevendo a documentação hoje.",
+        "Hoje eu escrevo a documentação.",
+        "Hoje escrevo a documentação."
+      ]
+    },
+    {
+      "en": "Tomorrow I will continue the task.",
+      "pt": "Amanhã eu vou continuar a tarefa.",
+      "acceptEn": [
+        "I will continue the task tomorrow.",
+        "Tomorrow I continue the task."
+      ],
+      "acceptPt": [
+        "Amanhã vou continuar a tarefa.",
+        "Amanhã eu continuo a tarefa.",
+        "Amanhã continuo a tarefa.",
+        "Eu vou continuar a tarefa amanhã.",
+        "Vou continuar a tarefa amanhã.",
+        "Eu continuo a tarefa amanhã.",
+        "Continuo a tarefa amanhã."
+      ]
+    },
+    {
+      "en": "My goal today is to finish the tests.",
+      "pt": "Minha meta hoje é terminar os testes.",
+      "acceptEn": [
+        "Today my goal is to finish the tests.",
+        "My goal for today is to finish the tests."
+      ],
+      "acceptPt": [
+        "A minha meta hoje é terminar os testes.",
+        "Hoje minha meta é terminar os testes.",
+        "Hoje a minha meta é terminar os testes.",
+        "Minha meta para hoje é terminar os testes.",
+        "Meu objetivo hoje é terminar os testes.",
+        "O meu objetivo hoje é terminar os testes.",
+        "Hoje meu objetivo é terminar os testes.",
+        "Meu objetivo para hoje é terminar os testes.",
+        "Minha meta hoje é acabar os testes.",
+        "Meu objetivo hoje é acabar os testes."
+      ]
+    },
+    {
+      "en": "Before lunch, I review the code.",
+      "pt": "Antes do almoço, eu reviso o código.",
+      "acceptEn": [
+        "I review the code before lunch."
+      ],
+      "acceptPt": [
+        "Antes do almoço, reviso o código.",
+        "Eu reviso o código antes do almoço.",
+        "Reviso o código antes do almoço.",
+        "Antes do almoço, eu vou revisar o código.",
+        "Antes do almoço, vou revisar o código."
+      ]
+    },
+    {
+      "en": "After the daily, I start a new task.",
+      "pt": "Depois da daily, eu começo uma nova tarefa.",
+      "acceptEn": [
+        "I start a new task after the daily.",
+        "After the daily, I will start a new task."
+      ],
+      "acceptPt": [
+        "Depois da daily, começo uma nova tarefa.",
+        "Depois da daily, eu começo uma tarefa nova.",
+        "Depois da daily, começo uma tarefa nova.",
+        "Após a daily, eu começo uma nova tarefa.",
+        "Após a daily, começo uma nova tarefa.",
+        "Depois da reunião diária, eu começo uma nova tarefa.",
+        "Eu começo uma nova tarefa depois da daily.",
+        "Começo uma nova tarefa depois da daily."
+      ]
+    },
+    {
+      "en": "I finished the documentation yesterday.",
+      "pt": "Eu terminei a documentação ontem.",
+      "acceptEn": [
+        "Yesterday I finished the documentation."
+      ],
+      "acceptPt": [
+        "Terminei a documentação ontem.",
+        "Ontem eu terminei a documentação.",
+        "Ontem terminei a documentação.",
+        "Eu acabei a documentação ontem.",
+        "Acabei a documentação ontem."
+      ]
+    },
+    {
+      "en": "What is your task for today?",
+      "pt": "Qual é a sua tarefa para hoje?",
+      "acceptEn": [
+        "What is your task today?"
+      ],
+      "acceptPt": [
+        "Qual é sua tarefa para hoje?",
+        "Qual a sua tarefa para hoje?",
+        "Qual sua tarefa para hoje?",
+        "Qual é a sua tarefa de hoje?",
+        "Qual a sua tarefa de hoje?",
+        "Qual é a sua tarefa hoje?",
+        "Qual é a sua tarefa pra hoje?",
+        "Qual a sua tarefa pra hoje?"
+      ]
+    },
+    {
+      "en": "I have two tasks today.",
+      "pt": "Eu tenho duas tarefas hoje.",
+      "acceptEn": [
+        "Today I have two tasks."
+      ],
+      "acceptPt": [
+        "Tenho duas tarefas hoje.",
+        "Hoje eu tenho duas tarefas.",
+        "Hoje tenho duas tarefas."
+      ]
+    },
+    {
+      "en": "Let's continue after lunch.",
+      "pt": "Vamos continuar depois do almoço.",
+      "acceptPt": [
+        "Vamos continuar após o almoço.",
+        "Depois do almoço, vamos continuar.",
+        "Continuamos depois do almoço."
+      ]
+    },
+    {
+      "en": "Yesterday was a good day.",
+      "pt": "Ontem foi um bom dia.",
+      "acceptPt": [
+        "Ontem foi um dia bom."
+      ]
+    },
+    {
+      "en": "I write tests every day.",
+      "pt": "Eu escrevo testes todos os dias.",
+      "acceptEn": [
+        "Every day I write tests."
+      ],
+      "acceptPt": [
+        "Escrevo testes todos os dias.",
+        "Eu escrevo testes todo dia.",
+        "Escrevo testes todo dia.",
+        "Todos os dias eu escrevo testes.",
+        "Todo dia eu escrevo testes."
+      ]
+    },
+    {
+      "en": "Today my focus is the login page.",
+      "pt": "Hoje meu foco é a página de login.",
+      "acceptEn": [
+        "My focus today is the login page.",
+        "My focus for today is the login page."
+      ],
+      "acceptPt": [
+        "Hoje o meu foco é a página de login.",
+        "Meu foco hoje é a página de login.",
+        "O meu foco hoje é a página de login.",
+        "Meu foco para hoje é a página de login."
       ]
     }
   ],
@@ -128,6 +394,106 @@
         "Yesterday",
         "Tomorrow",
         "Today"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "start",
+        "___",
+        "finish"
+      ],
+      "answer": "continue",
+      "options": [
+        "continue",
+        "yesterday",
+        "goal"
+      ],
+      "hint": "começar → ? → terminar"
+    },
+    {
+      "type": "fill",
+      "en": "My ___ is to finish the API this week.",
+      "pt": "Minha meta é terminar a API nesta semana.",
+      "answer": "goal",
+      "options": [
+        "goal",
+        "coffee",
+        "yesterday"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I am ___ the documentation.",
+      "pt": "Eu estou escrevendo a documentação.",
+      "answer": "writing",
+      "options": [
+        "writing",
+        "yesterday",
+        "goal"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I start a new task ___ the daily.",
+      "pt": "Eu começo uma nova tarefa depois da daily.",
+      "answer": "after",
+      "options": [
+        "after",
+        "yesterday",
+        "goal"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Na daily, você conta o que fez ontem.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Yesterday I fixed a bug.",
+      "options": [
+        "Yesterday I fixed a bug.",
+        "Tomorrow I start a new task.",
+        "Can you help me?"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What are you doing today?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I am working on the API.",
+      "options": [
+        "I am working on the API.",
+        "I finished it last week.",
+        "Good morning, everyone!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "What is your goal for this week?",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Qual é a sua meta para esta semana?",
+      "options": [
+        "Qual é a sua meta para esta semana?",
+        "O que você fez na semana passada?",
+        "Quando é a próxima daily?"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual palavra combina?",
+      "prompt": "O dia depois de hoje",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "tomorrow",
+      "options": [
+        "tomorrow",
+        "yesterday",
+        "today"
       ]
     }
   ]

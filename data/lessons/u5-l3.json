@@ -42,6 +42,52 @@
       "en": "day",
       "pt": "dia",
       "emoji": "🌞"
+    },
+    {
+      "en": "four",
+      "pt": "quatro",
+      "emoji": "4️⃣"
+    },
+    {
+      "en": "estimate",
+      "pt": "estimativa",
+      "emoji": "📏",
+      "acceptPt": [
+        "estimar"
+      ]
+    },
+    {
+      "en": "point",
+      "pt": "ponto",
+      "emoji": "🃏",
+      "acceptEn": [
+        "points"
+      ],
+      "acceptPt": [
+        "pontos"
+      ]
+    },
+    {
+      "en": "month",
+      "pt": "mês",
+      "emoji": "🗓️"
+    },
+    {
+      "en": "number",
+      "pt": "número",
+      "emoji": "🔢"
+    },
+    {
+      "en": "hundred",
+      "pt": "cem",
+      "emoji": "💯",
+      "acceptEn": [
+        "one hundred",
+        "a hundred"
+      ],
+      "acceptPt": [
+        "cento"
+      ]
     }
   ],
   "sentences": [
@@ -58,6 +104,10 @@
       "pt": "Eu preciso de uma hora.",
       "acceptPt": [
         "Preciso de uma hora."
+      ],
+      "acceptEn": [
+        "I need an hour.",
+        "I need 1 hour."
       ]
     },
     {
@@ -74,7 +124,11 @@
       "acceptPt": [
         "Temos cinco bugs.",
         "Nós temos cinco erros.",
-        "Temos cinco erros."
+        "Temos cinco erros.",
+        "A gente tem cinco bugs."
+      ],
+      "acceptEn": [
+        "We have 5 bugs."
       ]
     },
     {
@@ -82,12 +136,183 @@
       "pt": "A reunião é de dez minutos.",
       "acceptPt": [
         "A reunião dura dez minutos.",
-        "A reunião tem dez minutos."
+        "A reunião tem dez minutos.",
+        "A reunião é de 10 minutos.",
+        "A reunião dura 10 minutos."
+      ],
+      "acceptEn": [
+        "The meeting is 10 minutes."
       ]
     },
     {
       "en": "One more day, please.",
-      "pt": "Mais um dia, por favor."
+      "pt": "Mais um dia, por favor.",
+      "acceptPt": [
+        "Um dia a mais, por favor."
+      ]
+    },
+    {
+      "en": "It takes about three hours.",
+      "pt": "Leva umas três horas.",
+      "acceptEn": [
+        "It takes about 3 hours.",
+        "It takes around three hours.",
+        "It takes around 3 hours."
+      ],
+      "acceptPt": [
+        "Leva cerca de três horas.",
+        "Leva mais ou menos três horas.",
+        "Leva aproximadamente três horas.",
+        "Leva três horas mais ou menos.",
+        "Vai levar umas três horas.",
+        "Vai levar cerca de três horas.",
+        "Vai levar mais ou menos três horas.",
+        "Vai levar aproximadamente três horas.",
+        "Vai levar três horas mais ou menos.",
+        "Demora umas três horas.",
+        "Demora cerca de três horas.",
+        "Demora mais ou menos três horas.",
+        "Demora aproximadamente três horas.",
+        "Demora três horas mais ou menos.",
+        "Vai demorar umas três horas.",
+        "Vai demorar cerca de três horas.",
+        "Vai demorar mais ou menos três horas.",
+        "Vai demorar aproximadamente três horas.",
+        "Vai demorar três horas mais ou menos."
+      ]
+    },
+    {
+      "en": "What is your estimate?",
+      "pt": "Qual é a sua estimativa?",
+      "acceptPt": [
+        "Qual é sua estimativa?",
+        "Qual a sua estimativa?",
+        "Qual sua estimativa?"
+      ]
+    },
+    {
+      "en": "My estimate is three days.",
+      "pt": "Minha estimativa é de três dias.",
+      "acceptEn": [
+        "My estimate is 3 days."
+      ],
+      "acceptPt": [
+        "Minha estimativa é três dias.",
+        "Minha estimativa é de 3 dias.",
+        "A minha estimativa é de três dias.",
+        "A minha estimativa é três dias.",
+        "A minha estimativa é de 3 dias."
+      ]
+    },
+    {
+      "en": "This task is one point.",
+      "pt": "Esta tarefa vale um ponto.",
+      "acceptEn": [
+        "This task is 1 point."
+      ],
+      "acceptPt": [
+        "Esta tarefa tem um ponto.",
+        "Esta tarefa é de um ponto.",
+        "Essa tarefa vale um ponto.",
+        "Essa tarefa tem um ponto.",
+        "Essa tarefa é de um ponto."
+      ]
+    },
+    {
+      "en": "The project takes one month.",
+      "pt": "O projeto leva um mês.",
+      "acceptEn": [
+        "The project takes a month.",
+        "The project takes 1 month."
+      ],
+      "acceptPt": [
+        "O projeto vai levar um mês.",
+        "O projeto demora um mês.",
+        "O projeto vai demorar um mês.",
+        "O projeto dura um mês."
+      ]
+    },
+    {
+      "en": "We have one hundred users.",
+      "pt": "Nós temos cem usuários.",
+      "acceptEn": [
+        "We have 100 users.",
+        "We have a hundred users."
+      ],
+      "acceptPt": [
+        "Nós temos 100 usuários.",
+        "Temos cem usuários.",
+        "Temos 100 usuários.",
+        "A gente tem cem usuários.",
+        "A gente tem 100 usuários."
+      ]
+    },
+    {
+      "en": "We have four tasks today.",
+      "pt": "Nós temos quatro tarefas hoje.",
+      "acceptEn": [
+        "We have 4 tasks today.",
+        "Today we have four tasks."
+      ],
+      "acceptPt": [
+        "Nós temos 4 tarefas hoje.",
+        "Temos quatro tarefas hoje.",
+        "Temos 4 tarefas hoje.",
+        "A gente tem quatro tarefas hoje.",
+        "A gente tem 4 tarefas hoje.",
+        "Hoje nós temos quatro tarefas.",
+        "Hoje nós temos 4 tarefas.",
+        "Hoje temos quatro tarefas.",
+        "Hoje temos 4 tarefas.",
+        "Hoje a gente tem quatro tarefas.",
+        "Hoje a gente tem 4 tarefas."
+      ]
+    },
+    {
+      "en": "Two weeks, maybe three.",
+      "pt": "Duas semanas, talvez três.",
+      "acceptEn": [
+        "Two weeks, or maybe three.",
+        "Two weeks, perhaps three."
+      ],
+      "acceptPt": [
+        "Duas semanas, ou talvez três.",
+        "Duas semanas, talvez 3.",
+        "2 semanas, talvez 3."
+      ]
+    },
+    {
+      "en": "How many days do you need?",
+      "pt": "De quantos dias você precisa?",
+      "acceptPt": [
+        "Quantos dias você precisa?",
+        "Você precisa de quantos dias?",
+        "De quantos dias você vai precisar?",
+        "Quantos dias você vai precisar?"
+      ]
+    },
+    {
+      "en": "What is the task number?",
+      "pt": "Qual é o número da tarefa?",
+      "acceptEn": [
+        "What is the number of the task?"
+      ],
+      "acceptPt": [
+        "Qual o número da tarefa?"
+      ]
+    },
+    {
+      "en": "How many hours does it take?",
+      "pt": "Quantas horas leva?",
+      "acceptPt": [
+        "Quantas horas demora?",
+        "Leva quantas horas?",
+        "Demora quantas horas?",
+        "Quantas horas vai levar?",
+        "Vai levar quantas horas?",
+        "Quantas horas isso leva?",
+        "Quantas horas vai demorar?"
+      ]
     }
   ],
   "custom": [
@@ -121,6 +346,99 @@
         "ten"
       ],
       "hint": "de 2 em 2"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "ten",
+        "___",
+        "thirty",
+        "forty"
+      ],
+      "answer": "twenty",
+      "options": [
+        "twenty",
+        "twelve",
+        "eleven"
+      ],
+      "hint": "de 10 em 10"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "five",
+        "four",
+        "___",
+        "two"
+      ],
+      "answer": "three",
+      "options": [
+        "three",
+        "six",
+        "one"
+      ],
+      "hint": "contagem regressiva"
+    },
+    {
+      "type": "fill",
+      "en": "How ___ days do you need?",
+      "pt": "De quantos dias você precisa?",
+      "answer": "many",
+      "options": [
+        "many",
+        "much",
+        "hour"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "My ___ is two days.",
+      "pt": "Minha estimativa é de dois dias.",
+      "answer": "estimate",
+      "options": [
+        "estimate",
+        "hundred",
+        "maybe"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "How long does it take?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "About two days.",
+      "options": [
+        "About two days.",
+        "Two bugs.",
+        "At ten o'clock."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você não tem certeza da estimativa.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Maybe three days.",
+      "options": [
+        "Maybe three days.",
+        "Exactly three days.",
+        "Three days ago."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Como se diz este número?",
+      "prompt": "15",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "fifteen",
+      "options": [
+        "fifteen",
+        "fifty",
+        "five"
+      ]
     }
   ]
 }

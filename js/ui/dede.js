@@ -257,6 +257,81 @@ export const SCENES = {
   promoStreak: { frames: ['fist', 'flex'], fps: 1.4, motion: 'hop', fx: ['embers', 'rays'], enter: 'drop' },
   promoRush: { frames: ['juggle', 'keyboard'], fps: 1.4, motion: 'typing', fx: ['pixels'], enter: 'twirl' },
   promoGift: { frames: ['gift', 'excited'], fps: 1.3, motion: 'hop', fx: ['confetti', 'stars'], enter: 'drop' },
+  promoBug: { frames: ['review-pen', 'approve'], fps: 1.2, motion: 'nod', fx: ['check', 'sparkles'], enter: 'twirl' },
+
+  // mini-game Bug Hunt (code review de inglês)
+  bugMenu: { frames: ['magnify', 'debug', 'review-pen'], fps: 1.1, motion: 'bob', fx: ['code', 'sparkles'], enter: 'drop' },
+  bugHunt: {
+    random: true,
+    variants: {
+      magnify: { frames: ['magnify', 'lookout'], fps: 0.9, motion: 'drift', fx: ['question'] },
+      flashlight: { frames: ['flashlight', 'kneel-look'], fps: 0.8, motion: 'creep', fx: ['sparkles'] },
+      duck: { frames: ['rubber-duck', 'think'], fps: 0.8, motion: 'sway', fx: ['question'] },
+      binoculars: { frames: ['binoculars', 'lookout'], fps: 0.9, motion: 'drift', fx: ['sparkles'] },
+    },
+  },
+  // achou o bug (falta escolher a correção)
+  bugFound: {
+    random: true,
+    variants: {
+      aha: { frames: ['idea', 'point'], fps: 2, motion: 'hop', fx: ['exclaim'], enter: 'pop' },
+      magnify: { pose: 'magnify', motion: 'bounce', fx: ['exclaim'], enter: 'pop' },
+      debug: { pose: 'debug', motion: 'nod', fx: ['idea'], enter: 'pop' },
+    },
+  },
+  bugFixed: {
+    random: true,
+    variants: {
+      approve: { pose: 'approve', motion: 'hop', fx: ['check', 'sparkles'], enter: 'pop' },
+      tests: { pose: 'tests', motion: 'bounce', fx: ['check'], enter: 'pop' },
+      review: { frames: ['review-pen', 'thumbs-up'], fps: 2, motion: 'nod', fx: ['stars'], enter: 'pop' },
+    },
+  },
+  // tocou na palavra errada ou escolheu a correção errada
+  bugWrong: {
+    random: true,
+    variants: {
+      facepalm: { pose: 'facepalm', motion: 'fold', fx: ['sweat'], enter: 'pop' },
+      conflict: { pose: 'merge-conflict', motion: 'panic', fx: ['cross'], enter: 'pop' },
+      shrug: { pose: 'shrug', motion: 'wiggle', fx: ['question'], enter: 'pop' },
+    },
+  },
+  bugTimeout: {
+    random: true,
+    variants: {
+      sleepy: { pose: 'sleep-keyboard', motion: 'rock', fx: ['zzz'], enter: 'pop' },
+      watch: { pose: 'watch', motion: 'shake', fx: ['exclaim'], enter: 'pop' },
+    },
+  },
+  // a cada 5 frases corrigidas seguidas
+  bugCombo: {
+    random: true,
+    variants: {
+      deploy: { frames: ['deploy', 'party-horn'], fps: 2, motion: 'launch', fx: ['rays', 'confetti'], enter: 'twirl' },
+      flex: { frames: ['flex', 'fist', 'cheer'], fps: 2.5, motion: 'tumble', fx: ['embers', 'stars'], enter: 'twirl' },
+    },
+  },
+  bugDanger: {
+    random: true,
+    variants: {
+      panic: { pose: 'panic-button', motion: 'panic', fx: ['exclaim'], enter: 'pop' },
+      hotfix: { pose: 'hotfix', motion: 'panic', fx: ['fire', 'sweat'], enter: 'pop' },
+    },
+  },
+  bugWin: {
+    random: true,
+    variants: {
+      approve: { frames: ['approve', 'cheer', 'party-horn'], fps: 2, motion: 'jumpspin', fx: ['rays', 'confetti'], enter: 'twirl' },
+      deploy: { frames: ['deploy', 'proud'], fps: 1.6, motion: 'launch', fx: ['stars', 'rays'], enter: 'twirl' },
+    },
+  },
+  bugLose: {
+    random: true,
+    variants: {
+      cry: { frames: ['cry', 'debug'], fps: 0.9, motion: 'shake', fx: ['rain'], enter: 'drop' },
+      coffee: { frames: ['coffee-code', 'sleep-keyboard'], fps: 0.7, motion: 'rock', fx: ['zzz'], enter: 'drop' },
+    },
+  },
 
   // mini-game Word Rush (cada situação sorteia uma reação)
   rushMenu: { frames: ['juggle', 'keyboard', 'gamepad'], fps: 1.1, motion: 'bob', fx: ['pixels', 'sparkles'], enter: 'drop' },

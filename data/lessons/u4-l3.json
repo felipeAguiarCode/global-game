@@ -53,7 +53,61 @@
     {
       "en": "review",
       "pt": "revisão",
-      "emoji": "🔍"
+      "emoji": "🔍",
+      "acceptPt": [
+        "revisar"
+      ]
+    },
+    {
+      "en": "edit",
+      "pt": "editar",
+      "emoji": "✏️",
+      "acceptPt": [
+        "edite",
+        "edito"
+      ]
+    },
+    {
+      "en": "line",
+      "pt": "linha",
+      "emoji": "📏",
+      "acceptPt": [
+        "linhas"
+      ]
+    },
+    {
+      "en": "repository",
+      "pt": "repositório",
+      "emoji": "🗃️",
+      "acceptEn": [
+        "repo"
+      ],
+      "acceptPt": [
+        "repo"
+      ]
+    },
+    {
+      "en": "conflict",
+      "pt": "conflito",
+      "emoji": "⚔️"
+    },
+    {
+      "en": "main",
+      "pt": "principal",
+      "emoji": "🌳"
+    },
+    {
+      "en": "big",
+      "pt": "grande",
+      "emoji": "🐘"
+    },
+    {
+      "en": "history",
+      "pt": "histórico",
+      "emoji": "📜",
+      "acceptPt": [
+        "história"
+      ]
     }
   ],
   "sentences": [
@@ -72,7 +126,13 @@
       "acceptPt": [
         "Por favor, revise o meu pull request.",
         "Por favor, revisa meu pull request.",
-        "Revise meu pull request, por favor."
+        "Revise meu pull request, por favor.",
+        "Por favor, revise meu PR.",
+        "Por favor, revise o meu PR.",
+        "Revise o meu pull request, por favor."
+      ],
+      "acceptEn": [
+        "Please review my PR."
       ]
     },
     {
@@ -100,12 +160,203 @@
       "pt": "Posso fazer o merge?",
       "acceptPt": [
         "Eu posso fazer o merge?",
-        "Posso mesclar?"
+        "Posso mesclar?",
+        "Posso fazer merge?",
+        "Eu posso fazer merge?"
       ]
     },
     {
       "en": "Small commits are better.",
-      "pt": "Commits pequenos são melhores."
+      "pt": "Commits pequenos são melhores.",
+      "acceptPt": [
+        "Pequenos commits são melhores."
+      ]
+    },
+    {
+      "en": "I changed two files.",
+      "pt": "Eu mudei dois arquivos.",
+      "acceptEn": [
+        "I changed 2 files."
+      ],
+      "acceptPt": [
+        "Mudei dois arquivos.",
+        "Eu alterei dois arquivos.",
+        "Alterei dois arquivos.",
+        "Eu mudei 2 arquivos.",
+        "Mudei 2 arquivos."
+      ]
+    },
+    {
+      "en": "There is a conflict in this file.",
+      "pt": "Tem um conflito neste arquivo.",
+      "acceptPt": [
+        "Há um conflito neste arquivo.",
+        "Existe um conflito neste arquivo.",
+        "Tem um conflito nesse arquivo.",
+        "Há um conflito nesse arquivo.",
+        "Existe um conflito nesse arquivo."
+      ]
+    },
+    {
+      "en": "This pull request is too big.",
+      "pt": "Esse pull request está grande demais.",
+      "acceptEn": [
+        "This PR is too big."
+      ],
+      "acceptPt": [
+        "Este pull request está grande demais.",
+        "Esse pull request é grande demais.",
+        "Este pull request é grande demais.",
+        "Esse pull request está muito grande.",
+        "Este pull request está muito grande.",
+        "Esse pull request é muito grande.",
+        "Este pull request é muito grande.",
+        "Esse PR está grande demais.",
+        "Esse PR é grande demais.",
+        "Esse PR está muito grande.",
+        "Esse PR é muito grande."
+      ]
+    },
+    {
+      "en": "Thanks for the comments!",
+      "pt": "Obrigado pelos comentários!",
+      "acceptEn": [
+        "Thank you for the comments!"
+      ],
+      "acceptPt": [
+        "Obrigada pelos comentários!",
+        "Valeu pelos comentários!"
+      ]
+    },
+    {
+      "en": "I left a comment.",
+      "pt": "Eu deixei um comentário.",
+      "acceptPt": [
+        "Deixei um comentário.",
+        "Eu fiz um comentário.",
+        "Fiz um comentário."
+      ]
+    },
+    {
+      "en": "Small changes are easy to review.",
+      "pt": "Mudanças pequenas são fáceis de revisar.",
+      "acceptPt": [
+        "Pequenas mudanças são fáceis de revisar.",
+        "Alterações pequenas são fáceis de revisar.",
+        "Pequenas alterações são fáceis de revisar."
+      ]
+    },
+    {
+      "en": "Never push to the main branch.",
+      "pt": "Nunca faça push na branch principal.",
+      "acceptEn": [
+        "Never push to main."
+      ],
+      "acceptPt": [
+        "Nunca faça push para a branch principal.",
+        "Nunca envie para a branch principal.",
+        "Nunca dê push na branch principal.",
+        "Nunca faça push no branch principal.",
+        "Nunca envie para o branch principal.",
+        "Nunca faça push na main."
+      ]
+    },
+    {
+      "en": "Who can approve my pull request?",
+      "pt": "Quem pode aprovar meu pull request?",
+      "acceptEn": [
+        "Who can approve my PR?"
+      ],
+      "acceptPt": [
+        "Quem pode aprovar o meu pull request?",
+        "Quem consegue aprovar meu pull request?",
+        "Quem consegue aprovar o meu pull request?",
+        "Quem pode aprovar meu PR?",
+        "Quem pode aprovar o meu PR?"
+      ]
+    },
+    {
+      "en": "Can you review it today?",
+      "pt": "Você pode revisar hoje?",
+      "acceptEn": [
+        "Can you review today?"
+      ],
+      "acceptPt": [
+        "Pode revisar hoje?",
+        "Você consegue revisar hoje?",
+        "Consegue revisar hoje?",
+        "Você pode revisar isso hoje?",
+        "Pode revisar isso hoje?",
+        "Você consegue revisar isso hoje?",
+        "Você pode revisá-lo hoje?"
+      ]
+    },
+    {
+      "en": "I fixed the conflict.",
+      "pt": "Eu resolvi o conflito.",
+      "acceptEn": [
+        "I solved the conflict.",
+        "I resolved the conflict."
+      ],
+      "acceptPt": [
+        "Resolvi o conflito.",
+        "Eu corrigi o conflito.",
+        "Corrigi o conflito.",
+        "Eu consertei o conflito.",
+        "Consertei o conflito."
+      ]
+    },
+    {
+      "en": "Can I edit this file?",
+      "pt": "Posso editar este arquivo?",
+      "acceptPt": [
+        "Eu posso editar este arquivo?",
+        "Posso editar esse arquivo?",
+        "Eu posso editar esse arquivo?"
+      ]
+    },
+    {
+      "en": "Look at line ten.",
+      "pt": "Olhe a linha dez.",
+      "acceptEn": [
+        "Look at line 10."
+      ],
+      "acceptPt": [
+        "Olha a linha dez.",
+        "Veja a linha dez.",
+        "Vê a linha dez.",
+        "Olhe a linha 10.",
+        "Olha a linha 10.",
+        "Veja a linha 10."
+      ]
+    },
+    {
+      "en": "Where is the repository?",
+      "pt": "Onde está o repositório?",
+      "acceptEn": [
+        "Where is the repo?"
+      ],
+      "acceptPt": [
+        "Onde fica o repositório?",
+        "Cadê o repositório?",
+        "Onde está o repo?"
+      ]
+    },
+    {
+      "en": "Check the Git history.",
+      "pt": "Veja o histórico do Git.",
+      "acceptEn": [
+        "Look at the Git history."
+      ],
+      "acceptPt": [
+        "Verifique o histórico do Git.",
+        "Confira o histórico do Git.",
+        "Olhe o histórico do Git.",
+        "Olha o histórico do Git.",
+        "Vê o histórico do Git.",
+        "Confere o histórico do Git.",
+        "Verifica o histórico do Git."
+      ]
     }
   ],
   "custom": [
@@ -134,6 +385,82 @@
         "push",
         "merge"
       ]
+    },
+    {
+      "type": "fill",
+      "en": "There is a ___ in this file.",
+      "pt": "Tem um conflito neste arquivo.",
+      "answer": "conflict",
+      "options": [
+        "conflict",
+        "approve",
+        "small"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Thanks for the ___!",
+      "pt": "Obrigado pelos comentários!",
+      "answer": "comments",
+      "options": [
+        "comments",
+        "conflicts",
+        "main"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Can you review my pull request?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Sure, I can review it today.",
+      "options": [
+        "Sure, I can review it today.",
+        "Yes, I am a designer.",
+        "The server is slow."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a frase certa",
+      "prompt": "O Git mostra um conflito no seu merge. O que você diz?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "There is a conflict in this file.",
+      "options": [
+        "There is a conflict in this file.",
+        "The pull request is approved.",
+        "All tests pass."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual palavra combina?",
+      "prompt": "Juntar a sua branch com a branch principal",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "merge",
+      "options": [
+        "merge",
+        "push",
+        "review"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "pull request",
+        "review",
+        "___"
+      ],
+      "answer": "merge",
+      "options": [
+        "merge",
+        "branch",
+        "bug"
+      ],
+      "hint": "abrir o PR → revisão → ?"
     }
   ]
 }

@@ -5,7 +5,11 @@ import { h } from '../ui/dom.js';
 import { dede } from '../ui/dede.js';
 import { navigate } from '../router.js';
 import { RUSH_LEVELS, RUSH_ZONES } from '../core/rush.js';
-import { rushBest } from '../game.js';
+import { rushBest, bugBest } from '../game.js';
+import { BUG_LEVELS } from '../core/bughunt.js';
+
+/** Atividades do English 4 Tech, para quem ainda não tem o que praticar aqui. */
+const PRACTICE_URL = 'https://web.dio.me/english-4-tech/6c3c7a47-c219-43ed-acca-7ec6950ef053/activities/94afee94-5df6-49a1-b346-b4ec0b5e9d36';
 
 /** Cartão do mini-game Word Rush. */
 function rushCard() {
@@ -22,6 +26,23 @@ function rushCard() {
       ),
     ),
     h('button', { class: 'btn', onClick: () => navigate('/practice/rush') }, 'Jogar'),
+  );
+}
+
+/** Cartão do mini-game Bug Hunt. */
+function bugCard() {
+  const best = Math.max(0, ...Object.keys(BUG_LEVELS).map((id) => bugBest(id)));
+  return h('div', { class: 'card game-card' },
+    h('div', { class: 'game-card-dede' }, dede('bugMenu', { enter: false })),
+    h('div', { class: 'game-card-body' },
+      h('div', { class: 'game-card-title' }, h('h2', null, 'Bug Hunt'), h('span', { class: 'e4t-badge' }, 'MINI-GAME')),
+      h('p', null, 'Code review de inglês: cada frase tem uma palavra errada. Ache o bug antes do tempo acabar, escolha a correção e aprenda o porquê.'),
+      h('div', { class: 'chips game-card-chips' },
+        ['Gramática', 'Falsos cognatos', 'Preposições', 'Inglês de dev'].map((t) => h('span', { class: 'chip' }, t)),
+        best ? h('span', { class: 'chip' }, `🏆 ${best} pts`) : null,
+      ),
+    ),
+    h('button', { class: 'btn', onClick: () => navigate('/practice/bugs') }, 'Jogar'),
   );
 }
 
@@ -48,9 +69,10 @@ export function renderPractice(root) {
       )
     : h('div', { class: 'card practice-card' },
         dede('practiceEmpty'),
-        h('h2', null, 'Nada para praticar ainda'),
-        h('p', null, 'Complete sua primeira lição para liberar a prática.'),
-        h('a', { class: 'btn btn-block', href: '#/learn' }, 'Ir para as lições'),
+        h('h2', null, 'Continue praticando no DIO Global'),
+        h('p', null, 'Siga com as atividades do English 4 Tech. A prática daqui libera quando você concluir sua primeira lição.'),
+        h('a', { class: 'btn btn-block', href: PRACTICE_URL, target: '_blank', rel: 'noopener noreferrer', 'aria-label': 'Continue praticando no DIO Global (abre em nova aba)' },
+          'Continue praticando no DIO Global'),
       );
 
   root.replaceChildren(h('div', { class: 'page' },
@@ -59,5 +81,6 @@ export function renderPractice(root) {
     card,
     h('h2', { class: 'section-title' }, 'Mini-games'),
     rushCard(),
+    bugCard(),
   ));
 }

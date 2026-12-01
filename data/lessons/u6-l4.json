@@ -1,0 +1,548 @@
+{
+  "id": "u6-l4",
+  "title": "Lições aprendidas",
+  "words": [
+    {
+      "en": "next time",
+      "pt": "da próxima vez",
+      "emoji": "⏭️",
+      "acceptPt": [
+        "na próxima vez",
+        "próxima vez"
+      ]
+    },
+    {
+      "en": "we should",
+      "pt": "nós deveríamos",
+      "emoji": "👉",
+      "acceptPt": [
+        "deveríamos",
+        "devemos",
+        "a gente devia",
+        "nós devemos"
+      ]
+    },
+    {
+      "en": "learned",
+      "pt": "aprendemos",
+      "emoji": "📚",
+      "acceptPt": [
+        "aprendi",
+        "aprendeu",
+        "aprenderam"
+      ],
+      "acceptEn": [
+        "learnt"
+      ]
+    },
+    {
+      "en": "keep doing",
+      "pt": "continuar fazendo",
+      "emoji": "🔁",
+      "acceptPt": [
+        "continuar",
+        "manter"
+      ]
+    },
+    {
+      "en": "stop doing",
+      "pt": "parar de fazer",
+      "emoji": "🛑",
+      "acceptPt": [
+        "parar"
+      ]
+    },
+    {
+      "en": "start doing",
+      "pt": "começar a fazer",
+      "emoji": "▶️",
+      "acceptPt": [
+        "começar"
+      ]
+    },
+    {
+      "en": "action item",
+      "pt": "item de ação",
+      "emoji": "📝",
+      "acceptPt": [
+        "ação",
+        "ponto de ação"
+      ]
+    },
+    {
+      "en": "improve",
+      "pt": "melhorar",
+      "emoji": "🛠️",
+      "acceptPt": [
+        "aprimorar"
+      ]
+    },
+    {
+      "en": "retro",
+      "pt": "retrospectiva",
+      "emoji": "🔍"
+    },
+    {
+      "en": "team agreement",
+      "pt": "acordo do time",
+      "emoji": "🤝",
+      "acceptPt": [
+        "acordo da equipe",
+        "combinado do time",
+        "acordo de time"
+      ]
+    },
+    {
+      "en": "lesson learned",
+      "pt": "lição aprendida",
+      "emoji": "🎓"
+    },
+    {
+      "en": "remember",
+      "pt": "lembrar",
+      "emoji": "🧠",
+      "acceptPt": [
+        "lembrar-se",
+        "se lembrar"
+      ]
+    },
+    {
+      "en": "try",
+      "pt": "tentar",
+      "emoji": "🎯",
+      "acceptPt": [
+        "experimentar"
+      ]
+    },
+    {
+      "en": "instead",
+      "pt": "em vez disso",
+      "emoji": "🔀",
+      "acceptPt": [
+        "ao invés disso",
+        "no lugar"
+      ]
+    },
+    {
+      "en": "more often",
+      "pt": "com mais frequência",
+      "emoji": "📶",
+      "acceptPt": [
+        "mais vezes",
+        "mais frequentemente"
+      ]
+    },
+    {
+      "en": "less",
+      "pt": "menos",
+      "emoji": "➖"
+    },
+    {
+      "en": "process",
+      "pt": "processo",
+      "emoji": "⚙️"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Next time, we should test earlier.",
+      "pt": "Da próxima vez, nós deveríamos testar mais cedo.",
+      "acceptEn": [
+        "We should test earlier next time."
+      ],
+      "acceptPt": [
+        "Da próxima vez, deveríamos testar mais cedo.",
+        "Na próxima vez, deveríamos testar mais cedo.",
+        "Da próxima vez, devemos testar mais cedo.",
+        "Da próxima vez, a gente devia testar mais cedo.",
+        "Da próxima vez, deveríamos testar antes."
+      ]
+    },
+    {
+      "en": "We learned a lot this sprint.",
+      "pt": "Nós aprendemos muito nesta sprint.",
+      "acceptPt": [
+        "Aprendemos muito nesta sprint.",
+        "Aprendemos muito nessa sprint.",
+        "A gente aprendeu muito nessa sprint."
+      ]
+    },
+    {
+      "en": "Let's keep doing code reviews.",
+      "pt": "Vamos continuar fazendo code reviews.",
+      "acceptPt": [
+        "Vamos continuar fazendo revisões de código.",
+        "Vamos continuar com os code reviews."
+      ]
+    },
+    {
+      "en": "We should stop doing long meetings.",
+      "pt": "Nós deveríamos parar de fazer reuniões longas.",
+      "acceptPt": [
+        "Deveríamos parar de fazer reuniões longas.",
+        "Devemos parar de fazer reuniões longas.",
+        "A gente devia parar de fazer reuniões longas."
+      ]
+    },
+    {
+      "en": "Let's start doing pair programming.",
+      "pt": "Vamos começar a fazer pair programming.",
+      "acceptPt": [
+        "Vamos começar a programar em par.",
+        "Vamos começar a fazer programação em par."
+      ]
+    },
+    {
+      "en": "Who owns this action item?",
+      "pt": "Quem cuida deste item de ação?",
+      "acceptPt": [
+        "Quem é responsável por este item de ação?",
+        "Quem é o dono deste item de ação?",
+        "Quem cuida desse item de ação?"
+      ]
+    },
+    {
+      "en": "We need to improve our tests.",
+      "pt": "Nós precisamos melhorar nossos testes.",
+      "acceptPt": [
+        "Precisamos melhorar nossos testes.",
+        "Precisamos melhorar os nossos testes."
+      ]
+    },
+    {
+      "en": "The retro is on Friday afternoon.",
+      "pt": "A retrospectiva é na sexta à tarde.",
+      "acceptPt": [
+        "A retro é na sexta à tarde.",
+        "A retrospectiva é sexta à tarde.",
+        "A retrospectiva é na sexta-feira à tarde."
+      ]
+    },
+    {
+      "en": "This is our new team agreement.",
+      "pt": "Este é o nosso novo acordo do time.",
+      "acceptPt": [
+        "Esse é o nosso novo acordo do time.",
+        "Este é nosso novo acordo de time.",
+        "Esse é o novo acordo do time."
+      ]
+    },
+    {
+      "en": "That was a good lesson learned.",
+      "pt": "Essa foi uma boa lição aprendida.",
+      "acceptPt": [
+        "Foi uma boa lição aprendida.",
+        "Essa foi uma boa lição."
+      ]
+    },
+    {
+      "en": "Remember to update the board.",
+      "pt": "Lembre de atualizar o quadro.",
+      "acceptPt": [
+        "Lembre-se de atualizar o quadro.",
+        "Lembrem de atualizar o quadro.",
+        "Não esqueça de atualizar o quadro."
+      ]
+    },
+    {
+      "en": "Let's try a shorter daily.",
+      "pt": "Vamos tentar uma daily mais curta.",
+      "acceptPt": [
+        "Vamos experimentar uma daily mais curta."
+      ]
+    },
+    {
+      "en": "Instead of two boards, let's use one.",
+      "pt": "Em vez de dois quadros, vamos usar um.",
+      "acceptPt": [
+        "Ao invés de dois quadros, vamos usar um.",
+        "Em vez de dois quadros, vamos usar só um."
+      ]
+    },
+    {
+      "en": "We should deploy more often.",
+      "pt": "Nós deveríamos fazer deploy com mais frequência.",
+      "acceptPt": [
+        "Deveríamos fazer deploy com mais frequência.",
+        "Devemos fazer deploy com mais frequência.",
+        "Deveríamos fazer deploy mais vezes."
+      ]
+    },
+    {
+      "en": "Let's spend less time in meetings.",
+      "pt": "Vamos passar menos tempo em reuniões.",
+      "acceptPt": [
+        "Vamos gastar menos tempo em reuniões.",
+        "Vamos passar menos tempo nas reuniões."
+      ]
+    },
+    {
+      "en": "Our review process is too slow.",
+      "pt": "Nosso processo de review está lento demais.",
+      "acceptPt": [
+        "O nosso processo de review está lento demais.",
+        "Nosso processo de revisão está lento demais.",
+        "Nosso processo de review está muito lento.",
+        "Nosso processo de revisão está muito lento."
+      ]
+    },
+    {
+      "en": "What did we learn?",
+      "pt": "O que nós aprendemos?",
+      "acceptPt": [
+        "O que aprendemos?",
+        "O que a gente aprendeu?"
+      ]
+    },
+    {
+      "en": "What should we do differently?",
+      "pt": "O que deveríamos fazer diferente?",
+      "acceptPt": [
+        "O que nós deveríamos fazer diferente?",
+        "O que devemos fazer diferente?",
+        "O que deveríamos fazer de forma diferente?"
+      ]
+    },
+    {
+      "en": "We should write smaller tasks.",
+      "pt": "Nós deveríamos escrever tarefas menores.",
+      "acceptPt": [
+        "Deveríamos escrever tarefas menores.",
+        "Devemos escrever tarefas menores.",
+        "Deveríamos criar tarefas menores."
+      ]
+    },
+    {
+      "en": "I will try to ask for help earlier.",
+      "pt": "Vou tentar pedir ajuda mais cedo.",
+      "acceptPt": [
+        "Eu vou tentar pedir ajuda mais cedo.",
+        "Vou tentar pedir ajuda antes."
+      ]
+    },
+    {
+      "en": "Let's keep the daily short.",
+      "pt": "Vamos manter a daily curta.",
+      "acceptPt": [
+        "Vamos deixar a daily curta."
+      ]
+    },
+    {
+      "en": "Each action item needs an owner.",
+      "pt": "Cada item de ação precisa de um responsável.",
+      "acceptPt": [
+        "Cada item de ação precisa de um dono."
+      ]
+    },
+    {
+      "en": "We agreed to review PRs every day.",
+      "pt": "Nós combinamos de revisar PRs todo dia.",
+      "acceptPt": [
+        "Combinamos de revisar PRs todo dia.",
+        "Nós combinamos de revisar PRs todos os dias.",
+        "Combinamos de revisar PRs todos os dias.",
+        "A gente combinou de revisar PRs todo dia."
+      ]
+    },
+    {
+      "en": "Thanks, everyone, for a great sprint.",
+      "pt": "Obrigado a todos por uma ótima sprint.",
+      "acceptPt": [
+        "Obrigada a todos por uma ótima sprint.",
+        "Obrigado, pessoal, pela ótima sprint.",
+        "Obrigada, pessoal, pela ótima sprint.",
+        "Obrigado a todos pela ótima sprint.",
+        "Obrigada a todos pela ótima sprint."
+      ]
+    },
+    {
+      "en": "Next time, I will ask more questions.",
+      "pt": "Da próxima vez, vou fazer mais perguntas.",
+      "acceptEn": [
+        "I will ask more questions next time."
+      ],
+      "acceptPt": [
+        "Na próxima vez, vou fazer mais perguntas.",
+        "Da próxima vez, eu vou fazer mais perguntas.",
+        "Da próxima vez, farei mais perguntas."
+      ]
+    },
+    {
+      "en": "We should improve our communication.",
+      "pt": "Nós deveríamos melhorar nossa comunicação.",
+      "acceptPt": [
+        "Deveríamos melhorar nossa comunicação.",
+        "Devemos melhorar nossa comunicação.",
+        "Deveríamos melhorar a nossa comunicação."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "___ time, we should test earlier.",
+      "pt": "Da próxima vez, nós deveríamos testar mais cedo.",
+      "answer": "Next",
+      "options": [
+        "Next",
+        "Last",
+        "Ago"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We should ___ doing long meetings.",
+      "pt": "Nós deveríamos parar de fazer reuniões longas.",
+      "answer": "stop",
+      "options": [
+        "stop",
+        "stops",
+        "stopped"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We need to ___ our tests.",
+      "pt": "Nós precisamos melhorar nossos testes.",
+      "answer": "improve",
+      "options": [
+        "improve",
+        "improved",
+        "improving"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Each action ___ needs an owner.",
+      "pt": "Cada item de ação precisa de um responsável.",
+      "answer": "item",
+      "options": [
+        "item",
+        "items",
+        "idea"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Let's ___ a shorter daily.",
+      "pt": "Vamos tentar uma daily mais curta.",
+      "answer": "try",
+      "options": [
+        "try",
+        "tried",
+        "trying"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What should we do differently next time?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "We should test earlier.",
+      "options": [
+        "We should test earlier.",
+        "We tested earlier.",
+        "We test earlier yesterday."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Na retro, você sugere continuar com os code reviews.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Let's keep doing code reviews.",
+      "options": [
+        "Let's keep doing code reviews.",
+        "Let's stop doing code reviews.",
+        "We forgot the code reviews."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "action item",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "item de ação",
+      "options": [
+        "item de ação",
+        "reunião longa",
+        "erro inesperado"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What did we learn this sprint?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "We learned to ask for help earlier.",
+      "options": [
+        "We learned to ask for help earlier.",
+        "We will learn next quarter.",
+        "We learn tomorrow."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer agradecer o time no fim da retro.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Thanks, everyone, for a great sprint.",
+      "options": [
+        "Thanks, everyone, for a great sprint.",
+        "Sorry, I forgot the password.",
+        "The deploy failed twice."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "start doing",
+        "keep doing",
+        "___"
+      ],
+      "answer": "stop doing",
+      "options": [
+        "stop doing",
+        "went well",
+        "last week"
+      ],
+      "hint": "começar a fazer → continuar fazendo → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "what went well",
+        "what went wrong",
+        "___"
+      ],
+      "answer": "action items",
+      "options": [
+        "action items",
+        "last night",
+        "two days ago"
+      ],
+      "hint": "o que deu certo → o que deu errado → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "learn",
+        "learned",
+        "try",
+        "___"
+      ],
+      "answer": "tried",
+      "options": [
+        "tried",
+        "tryed",
+        "trying"
+      ],
+      "hint": "aprender → aprendemos, tentar → ?"
+    }
+  ]
+}

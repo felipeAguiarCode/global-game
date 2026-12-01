@@ -1,0 +1,585 @@
+{
+  "id": "u7-l4",
+  "title": "Aprovar ou pedir mudanças",
+  "words": [
+    {
+      "en": "looks good",
+      "pt": "parece bom",
+      "emoji": "👌",
+      "acceptPt": [
+        "está bom",
+        "parece ótimo",
+        "tá bom"
+      ]
+    },
+    {
+      "en": "approved",
+      "pt": "aprovado",
+      "emoji": "✅",
+      "acceptPt": [
+        "aprovada"
+      ]
+    },
+    {
+      "en": "request changes",
+      "pt": "pedir mudanças",
+      "emoji": "🔁",
+      "acceptPt": [
+        "solicitar mudanças",
+        "pedir alterações",
+        "solicitar alterações"
+      ]
+    },
+    {
+      "en": "resolve",
+      "pt": "resolver",
+      "emoji": "☑️",
+      "acceptPt": [
+        "marcar como resolvido"
+      ]
+    },
+    {
+      "en": "almost there",
+      "pt": "quase lá",
+      "emoji": "🏁"
+    },
+    {
+      "en": "ship it",
+      "pt": "pode subir",
+      "emoji": "🚀",
+      "acceptPt": [
+        "manda ver",
+        "pode publicar",
+        "pode mandar",
+        "manda bala"
+      ]
+    },
+    {
+      "en": "nice work",
+      "pt": "bom trabalho",
+      "emoji": "👏",
+      "acceptPt": [
+        "mandou bem",
+        "ótimo trabalho",
+        "belo trabalho"
+      ],
+      "acceptEn": [
+        "nice job",
+        "good job",
+        "great work"
+      ]
+    },
+    {
+      "en": "blocking",
+      "pt": "bloqueante",
+      "emoji": "🧱",
+      "acceptPt": [
+        "impeditivo",
+        "impeditiva"
+      ]
+    },
+    {
+      "en": "thread",
+      "pt": "conversa",
+      "emoji": "🧵",
+      "acceptPt": [
+        "discussão",
+        "tópico"
+      ]
+    },
+    {
+      "en": "reply",
+      "pt": "responder",
+      "emoji": "↩️",
+      "acceptPt": [
+        "resposta"
+      ]
+    },
+    {
+      "en": "one more thing",
+      "pt": "mais uma coisa",
+      "emoji": "☝️",
+      "acceptPt": [
+        "só mais uma coisa"
+      ]
+    },
+    {
+      "en": "outdated",
+      "pt": "desatualizado",
+      "emoji": "🕰️",
+      "acceptPt": [
+        "desatualizada"
+      ]
+    },
+    {
+      "en": "green light",
+      "pt": "sinal verde",
+      "emoji": "🟢",
+      "acceptPt": [
+        "luz verde"
+      ]
+    },
+    {
+      "en": "ready to merge",
+      "pt": "pronto para merge",
+      "emoji": "🤝",
+      "acceptPt": [
+        "pronta para merge",
+        "pronto para o merge",
+        "pronto para mesclar"
+      ]
+    },
+    {
+      "en": "minor",
+      "pt": "menor",
+      "emoji": "🔹",
+      "acceptPt": [
+        "pequeno",
+        "pequena",
+        "leve"
+      ]
+    },
+    {
+      "en": "major",
+      "pt": "grave",
+      "emoji": "🔺",
+      "acceptPt": [
+        "grande",
+        "importante",
+        "sério",
+        "séria"
+      ]
+    },
+    {
+      "en": "unresolved",
+      "pt": "não resolvido",
+      "emoji": "❗",
+      "acceptPt": [
+        "não resolvida",
+        "pendente",
+        "em aberto"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Looks good to me!",
+      "pt": "Parece bom para mim!",
+      "acceptEn": [
+        "LGTM!"
+      ],
+      "acceptPt": [
+        "Parece bom pra mim!",
+        "Pra mim está bom!",
+        "Para mim está ótimo!",
+        "Está bom para mim!"
+      ]
+    },
+    {
+      "en": "I approved your pull request.",
+      "pt": "Eu aprovei seu pull request.",
+      "acceptEn": [
+        "I approved your PR."
+      ],
+      "acceptPt": [
+        "Aprovei seu pull request.",
+        "Eu aprovei o seu pull request.",
+        "Aprovei o seu PR.",
+        "Aprovei seu PR."
+      ]
+    },
+    {
+      "en": "I requested some changes.",
+      "pt": "Eu pedi algumas mudanças.",
+      "acceptPt": [
+        "Pedi algumas mudanças.",
+        "Eu solicitei algumas mudanças.",
+        "Solicitei algumas mudanças.",
+        "Eu pedi algumas alterações.",
+        "Pedi algumas alterações."
+      ]
+    },
+    {
+      "en": "Please address the comments first.",
+      "pt": "Por favor, resolva os comentários primeiro.",
+      "acceptEn": [
+        "Please resolve the comments first."
+      ],
+      "acceptPt": [
+        "Por favor, trate os comentários primeiro.",
+        "Resolva os comentários primeiro, por favor.",
+        "Por favor, resolva primeiro os comentários."
+      ]
+    },
+    {
+      "en": "You are almost there!",
+      "pt": "Você está quase lá!",
+      "acceptPt": [
+        "Está quase lá!",
+        "Quase lá!"
+      ]
+    },
+    {
+      "en": "One more thing: please add a test.",
+      "pt": "Mais uma coisa: por favor, adicione um teste.",
+      "acceptPt": [
+        "Mais uma coisa: adicione um teste, por favor."
+      ]
+    },
+    {
+      "en": "Nice work on this feature!",
+      "pt": "Bom trabalho nesta funcionalidade!",
+      "acceptEn": [
+        "Nice job on this feature!",
+        "Great work on this feature!",
+        "Good work on this feature!"
+      ],
+      "acceptPt": [
+        "Mandou bem nesta funcionalidade!",
+        "Ótimo trabalho nesta funcionalidade!",
+        "Bom trabalho nessa funcionalidade!"
+      ]
+    },
+    {
+      "en": "Ship it!",
+      "pt": "Pode subir!",
+      "acceptPt": [
+        "Manda ver!",
+        "Pode publicar!",
+        "Pode mandar!"
+      ]
+    },
+    {
+      "en": "This comment is not blocking.",
+      "pt": "Este comentário não é bloqueante.",
+      "acceptPt": [
+        "Esse comentário não é bloqueante.",
+        "Este comentário não é impeditivo."
+      ]
+    },
+    {
+      "en": "This is a blocking issue.",
+      "pt": "Este é um problema bloqueante.",
+      "acceptPt": [
+        "Esse é um problema bloqueante.",
+        "É um problema bloqueante."
+      ]
+    },
+    {
+      "en": "I replied to all the comments.",
+      "pt": "Eu respondi todos os comentários.",
+      "acceptPt": [
+        "Respondi todos os comentários.",
+        "Eu respondi a todos os comentários.",
+        "Respondi a todos os comentários."
+      ]
+    },
+    {
+      "en": "Can you resolve this thread?",
+      "pt": "Você pode resolver esta conversa?",
+      "acceptEn": [
+        "Could you resolve this thread?"
+      ],
+      "acceptPt": [
+        "Pode resolver esta conversa?",
+        "Você pode resolver essa conversa?",
+        "Você pode resolver esta discussão?",
+        "Pode resolver essa conversa?"
+      ]
+    },
+    {
+      "en": "Your branch is outdated.",
+      "pt": "Sua branch está desatualizada.",
+      "acceptPt": [
+        "A sua branch está desatualizada."
+      ]
+    },
+    {
+      "en": "Please update your branch with main.",
+      "pt": "Por favor, atualize sua branch com a main.",
+      "acceptPt": [
+        "Atualize sua branch com a main, por favor.",
+        "Por favor, atualize a sua branch com a main."
+      ]
+    },
+    {
+      "en": "It is ready to merge.",
+      "pt": "Está pronto para o merge.",
+      "acceptPt": [
+        "Está pronto para merge.",
+        "Está pronta para o merge.",
+        "Já pode fazer o merge."
+      ]
+    },
+    {
+      "en": "You have the green light.",
+      "pt": "Você tem sinal verde.",
+      "acceptPt": [
+        "Você está com sinal verde.",
+        "Você tem o sinal verde."
+      ]
+    },
+    {
+      "en": "These are only minor issues.",
+      "pt": "São só problemas pequenos.",
+      "acceptEn": [
+        "These are just minor issues."
+      ],
+      "acceptPt": [
+        "São apenas problemas pequenos.",
+        "Esses são só problemas pequenos.",
+        "São só problemas menores.",
+        "Estes são só problemas pequenos."
+      ]
+    },
+    {
+      "en": "There is one major problem.",
+      "pt": "Tem um problema grave.",
+      "acceptEn": [
+        "There is a major problem."
+      ],
+      "acceptPt": [
+        "Há um problema grave.",
+        "Existe um problema grave.",
+        "Tem um problema sério."
+      ]
+    },
+    {
+      "en": "Two comments are still unresolved.",
+      "pt": "Dois comentários ainda não foram resolvidos.",
+      "acceptPt": [
+        "Ainda há dois comentários não resolvidos.",
+        "Dois comentários ainda estão pendentes."
+      ]
+    },
+    {
+      "en": "Thanks, I will fix it now.",
+      "pt": "Obrigado, vou corrigir agora.",
+      "acceptPt": [
+        "Obrigada, vou corrigir agora.",
+        "Valeu, vou corrigir agora.",
+        "Obrigado, eu vou corrigir agora."
+      ]
+    },
+    {
+      "en": "I fixed everything you asked.",
+      "pt": "Eu corrigi tudo que você pediu.",
+      "acceptPt": [
+        "Corrigi tudo que você pediu.",
+        "Eu corrigi tudo o que você pediu.",
+        "Corrigi tudo o que você pediu."
+      ]
+    },
+    {
+      "en": "Can you take another look?",
+      "pt": "Você pode dar outra olhada?",
+      "acceptEn": [
+        "Could you take another look?"
+      ],
+      "acceptPt": [
+        "Pode dar outra olhada?",
+        "Você pode olhar de novo?",
+        "Pode olhar de novo?",
+        "Você pode dar mais uma olhada?"
+      ]
+    },
+    {
+      "en": "Great, I am approving it now.",
+      "pt": "Ótimo, vou aprovar agora.",
+      "acceptEn": [
+        "Great, I will approve it now."
+      ],
+      "acceptPt": [
+        "Ótimo, estou aprovando agora.",
+        "Ótimo, já vou aprovar."
+      ]
+    },
+    {
+      "en": "Please do not merge it yet.",
+      "pt": "Por favor, não faça o merge ainda.",
+      "acceptEn": [
+        "Don't merge it yet, please."
+      ],
+      "acceptPt": [
+        "Não faça o merge ainda, por favor.",
+        "Por favor, ainda não faça o merge."
+      ]
+    },
+    {
+      "en": "The tests passed, so we can merge.",
+      "pt": "Os testes passaram, então podemos fazer o merge.",
+      "acceptPt": [
+        "Os testes passaram, então a gente pode fazer o merge.",
+        "Os testes passaram, então podemos mergear."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "Looks ___ to me!",
+      "pt": "Parece bom para mim!",
+      "answer": "good",
+      "options": [
+        "good",
+        "resolve",
+        "thread"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "You are almost ___!",
+      "pt": "Você está quase lá!",
+      "answer": "there",
+      "options": [
+        "there",
+        "their",
+        "they're"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Can you resolve this ___?",
+      "pt": "Você pode resolver esta conversa?",
+      "answer": "thread",
+      "options": [
+        "thread",
+        "outdated",
+        "minor"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Your branch is ___.",
+      "pt": "Sua branch está desatualizada.",
+      "answer": "outdated",
+      "options": [
+        "outdated",
+        "thread",
+        "reply"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ to all the comments.",
+      "pt": "Eu respondi todos os comentários.",
+      "answer": "replied",
+      "options": [
+        "replied",
+        "resolved",
+        "approved"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "O código está ótimo e você quer aprovar.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Looks good to me!",
+      "options": [
+        "Looks good to me!",
+        "I requested some changes.",
+        "Your branch is outdated."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "LGTM",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Parece bom para mim",
+      "options": [
+        "Parece bom para mim",
+        "Preciso de mais tempo",
+        "Tem um bug grave"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Please address the comments first.",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Sure, I will fix them now.",
+      "options": [
+        "Sure, I will fix them now.",
+        "Nice work on this feature!",
+        "I am on vacation today."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você corrigiu tudo e quer que o revisor olhe de novo.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Can you take another look?",
+      "options": [
+        "Can you take another look?",
+        "Ship it!",
+        "This is a blocking issue."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "Ship it!",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Pode subir!",
+      "options": [
+        "Pode subir!",
+        "Cuidado com o navio!",
+        "Apague tudo!"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "review",
+        "request changes",
+        "fix",
+        "___"
+      ],
+      "answer": "approve",
+      "options": [
+        "approve",
+        "open",
+        "draft"
+      ],
+      "hint": "revisar → pedir mudanças → corrigir → aprovar"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "minor",
+        "___",
+        "blocking"
+      ],
+      "answer": "major",
+      "options": [
+        "major",
+        "approved",
+        "reply"
+      ],
+      "hint": "pequeno → grave → bloqueante"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "comment",
+        "reply",
+        "___"
+      ],
+      "answer": "resolve",
+      "options": [
+        "resolve",
+        "outdated",
+        "green"
+      ],
+      "hint": "comentar → responder → resolver"
+    }
+  ]
+}

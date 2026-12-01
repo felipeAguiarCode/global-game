@@ -1,0 +1,546 @@
+{
+  "id": "u6-l3",
+  "title": "Deu certo, deu errado",
+  "words": [
+    {
+      "en": "went well",
+      "pt": "deu certo",
+      "emoji": "👍",
+      "acceptPt": [
+        "correu bem",
+        "foi bem",
+        "funcionou bem"
+      ]
+    },
+    {
+      "en": "went wrong",
+      "pt": "deu errado",
+      "emoji": "👎",
+      "acceptPt": [
+        "deu ruim",
+        "correu mal",
+        "foi mal"
+      ]
+    },
+    {
+      "en": "failed",
+      "pt": "falhou",
+      "emoji": "🔻",
+      "acceptPt": [
+        "falhei",
+        "falhamos",
+        "falharam"
+      ]
+    },
+    {
+      "en": "improved",
+      "pt": "melhorou",
+      "emoji": "📈",
+      "acceptPt": [
+        "melhorei",
+        "melhoramos",
+        "melhoraram"
+      ]
+    },
+    {
+      "en": "mistake",
+      "pt": "erro",
+      "emoji": "🙈",
+      "acceptPt": [
+        "engano",
+        "equívoco"
+      ],
+      "acceptEn": [
+        "error"
+      ]
+    },
+    {
+      "en": "smooth",
+      "pt": "tranquilo",
+      "emoji": "😌",
+      "acceptPt": [
+        "tranquila",
+        "suave",
+        "sem problemas"
+      ]
+    },
+    {
+      "en": "on schedule",
+      "pt": "no prazo",
+      "emoji": "🗓️",
+      "acceptPt": [
+        "dentro do prazo",
+        "em dia",
+        "no cronograma"
+      ],
+      "acceptEn": [
+        "on time"
+      ]
+    },
+    {
+      "en": "behind schedule",
+      "pt": "atrasado",
+      "emoji": "🐢",
+      "acceptPt": [
+        "atrasada",
+        "fora do prazo",
+        "com atraso"
+      ],
+      "acceptEn": [
+        "late"
+      ]
+    },
+    {
+      "en": "success",
+      "pt": "sucesso",
+      "emoji": "🏆",
+      "acceptPt": [
+        "êxito"
+      ]
+    },
+    {
+      "en": "challenge",
+      "pt": "desafio",
+      "emoji": "🧗"
+    },
+    {
+      "en": "proud",
+      "pt": "orgulhoso",
+      "emoji": "🦚",
+      "acceptPt": [
+        "orgulhosa",
+        "com orgulho"
+      ]
+    },
+    {
+      "en": "disappointed",
+      "pt": "decepcionado",
+      "emoji": "😞",
+      "acceptPt": [
+        "decepcionada",
+        "desapontado",
+        "desapontada"
+      ]
+    },
+    {
+      "en": "missed",
+      "pt": "perdemos",
+      "emoji": "⌛",
+      "acceptPt": [
+        "perdi",
+        "perdeu",
+        "perderam"
+      ],
+      "acceptEn": [
+        "lost"
+      ]
+    },
+    {
+      "en": "unexpected",
+      "pt": "inesperado",
+      "emoji": "😲",
+      "acceptPt": [
+        "inesperada"
+      ]
+    },
+    {
+      "en": "celebrate",
+      "pt": "comemorar",
+      "emoji": "🥳",
+      "acceptPt": [
+        "celebrar"
+      ]
+    },
+    {
+      "en": "frustrating",
+      "pt": "frustrante",
+      "emoji": "😤"
+    },
+    {
+      "en": "highlight",
+      "pt": "destaque",
+      "emoji": "✨",
+      "acceptPt": [
+        "ponto alto"
+      ]
+    },
+    {
+      "en": "luck",
+      "pt": "sorte",
+      "emoji": "🍀"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "The release went well.",
+      "pt": "O lançamento deu certo.",
+      "acceptPt": [
+        "O lançamento foi bem.",
+        "O release deu certo.",
+        "O lançamento correu bem."
+      ]
+    },
+    {
+      "en": "What went well this sprint?",
+      "pt": "O que deu certo nesta sprint?",
+      "acceptPt": [
+        "O que deu certo nessa sprint?",
+        "O que foi bem nesta sprint?",
+        "O que foi bem nessa sprint?"
+      ]
+    },
+    {
+      "en": "What went wrong?",
+      "pt": "O que deu errado?"
+    },
+    {
+      "en": "The deploy failed twice.",
+      "pt": "O deploy falhou duas vezes."
+    },
+    {
+      "en": "Our tests improved a lot.",
+      "pt": "Nossos testes melhoraram muito.",
+      "acceptPt": [
+        "Nossos testes melhoraram bastante.",
+        "Os nossos testes melhoraram muito."
+      ]
+    },
+    {
+      "en": "I made a mistake in the query.",
+      "pt": "Eu cometi um erro na query.",
+      "acceptPt": [
+        "Cometi um erro na query.",
+        "Eu cometi um erro na consulta.",
+        "Cometi um erro na consulta.",
+        "Eu errei na query."
+      ]
+    },
+    {
+      "en": "The migration was smooth.",
+      "pt": "A migração foi tranquila.",
+      "acceptPt": [
+        "A migração foi suave.",
+        "A migração foi sem problemas."
+      ]
+    },
+    {
+      "en": "We finished on schedule.",
+      "pt": "Nós terminamos no prazo.",
+      "acceptPt": [
+        "Terminamos no prazo.",
+        "Nós terminamos dentro do prazo.",
+        "Terminamos dentro do prazo.",
+        "A gente terminou no prazo."
+      ]
+    },
+    {
+      "en": "The project is behind schedule.",
+      "pt": "O projeto está atrasado.",
+      "acceptPt": [
+        "O projeto está com atraso.",
+        "O projeto está fora do prazo."
+      ]
+    },
+    {
+      "en": "The demo was a big success.",
+      "pt": "A demo foi um grande sucesso.",
+      "acceptPt": [
+        "A demo foi um sucesso enorme."
+      ]
+    },
+    {
+      "en": "The new API was a big challenge.",
+      "pt": "A nova API foi um grande desafio.",
+      "acceptPt": [
+        "A API nova foi um grande desafio.",
+        "A nova API foi um desafio enorme."
+      ]
+    },
+    {
+      "en": "I am proud of our team.",
+      "pt": "Eu tenho orgulho do nosso time.",
+      "acceptPt": [
+        "Tenho orgulho do nosso time.",
+        "Eu estou orgulhoso do nosso time.",
+        "Estou orgulhoso do nosso time.",
+        "Estou orgulhosa do nosso time.",
+        "Eu estou orgulhosa do nosso time.",
+        "Tenho orgulho da nossa equipe."
+      ]
+    },
+    {
+      "en": "The client was disappointed with the delay.",
+      "pt": "O cliente ficou decepcionado com o atraso.",
+      "acceptPt": [
+        "O cliente ficou desapontado com o atraso.",
+        "O cliente estava decepcionado com o atraso."
+      ]
+    },
+    {
+      "en": "We missed the deadline by two days.",
+      "pt": "Nós perdemos o prazo por dois dias.",
+      "acceptPt": [
+        "Perdemos o prazo por dois dias.",
+        "A gente perdeu o prazo por dois dias."
+      ]
+    },
+    {
+      "en": "We had an unexpected problem.",
+      "pt": "Nós tivemos um problema inesperado.",
+      "acceptPt": [
+        "Tivemos um problema inesperado.",
+        "A gente teve um problema inesperado."
+      ]
+    },
+    {
+      "en": "Let's celebrate the release!",
+      "pt": "Vamos comemorar o lançamento!",
+      "acceptPt": [
+        "Vamos celebrar o lançamento!",
+        "Bora comemorar o lançamento!"
+      ]
+    },
+    {
+      "en": "The slow tests were frustrating.",
+      "pt": "Os testes lentos foram frustrantes."
+    },
+    {
+      "en": "The highlight of the sprint was the new design.",
+      "pt": "O destaque da sprint foi o novo design.",
+      "acceptPt": [
+        "O ponto alto da sprint foi o novo design.",
+        "O destaque da sprint foi o design novo."
+      ]
+    },
+    {
+      "en": "We were lucky this time.",
+      "pt": "Nós tivemos sorte desta vez.",
+      "acceptPt": [
+        "Tivemos sorte desta vez.",
+        "Tivemos sorte dessa vez.",
+        "Nós tivemos sorte dessa vez.",
+        "A gente teve sorte dessa vez."
+      ]
+    },
+    {
+      "en": "Communication worked well.",
+      "pt": "A comunicação funcionou bem.",
+      "acceptPt": [
+        "A comunicação deu certo."
+      ]
+    },
+    {
+      "en": "The estimates were wrong.",
+      "pt": "As estimativas estavam erradas.",
+      "acceptPt": [
+        "As estimativas foram erradas."
+      ]
+    },
+    {
+      "en": "Nothing went wrong this time.",
+      "pt": "Nada deu errado desta vez.",
+      "acceptPt": [
+        "Nada deu errado dessa vez."
+      ]
+    },
+    {
+      "en": "Everything went well in the demo.",
+      "pt": "Tudo deu certo na demo.",
+      "acceptPt": [
+        "Tudo correu bem na demo.",
+        "Tudo foi bem na demo."
+      ]
+    },
+    {
+      "en": "The new process improved our speed.",
+      "pt": "O novo processo melhorou nossa velocidade.",
+      "acceptPt": [
+        "O processo novo melhorou nossa velocidade.",
+        "O novo processo melhorou a nossa velocidade."
+      ]
+    },
+    {
+      "en": "It was not my fault.",
+      "pt": "Não foi culpa minha.",
+      "acceptPt": [
+        "Não foi minha culpa.",
+        "Não foi por minha culpa."
+      ]
+    },
+    {
+      "en": "The sprint was hard, but we did it.",
+      "pt": "A sprint foi difícil, mas nós conseguimos.",
+      "acceptPt": [
+        "A sprint foi difícil, mas conseguimos.",
+        "A sprint foi dura, mas conseguimos."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "The release went ___.",
+      "pt": "O lançamento deu certo.",
+      "answer": "well",
+      "options": [
+        "well",
+        "good",
+        "best"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We finished on ___.",
+      "pt": "Nós terminamos no prazo.",
+      "answer": "schedule",
+      "options": [
+        "schedule",
+        "success",
+        "mistake"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I made a ___ in the query.",
+      "pt": "Eu cometi um erro na query.",
+      "answer": "mistake",
+      "options": [
+        "mistake",
+        "challenge",
+        "highlight"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The project is ___ schedule.",
+      "pt": "O projeto está atrasado.",
+      "answer": "behind",
+      "options": [
+        "behind",
+        "under",
+        "after"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We ___ the deadline by two days.",
+      "pt": "Nós perdemos o prazo por dois dias.",
+      "answer": "missed",
+      "options": [
+        "missed",
+        "lost",
+        "failed"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What went well this sprint?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "The new tests helped a lot.",
+      "options": [
+        "The new tests helped a lot.",
+        "The deploy failed twice.",
+        "We missed the deadline."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What went wrong?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "We had an unexpected problem with the server.",
+      "options": [
+        "We had an unexpected problem with the server.",
+        "The demo was a big success.",
+        "Everything was smooth."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Na retro, você quer dizer que tem orgulho do time.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I'm proud of our team.",
+      "options": [
+        "I'm proud of our team.",
+        "I'm disappointed with our team.",
+        "I'm behind our team."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "behind schedule",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "atrasado",
+      "options": [
+        "atrasado",
+        "adiantado",
+        "no prazo"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você errou e quer assumir o erro.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Sorry, it was my mistake.",
+      "options": [
+        "Sorry, it was my mistake.",
+        "It was a big success.",
+        "We were lucky."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "unexpected problem",
+        "quick fix",
+        "___"
+      ],
+      "answer": "success",
+      "options": [
+        "success",
+        "mistake",
+        "delay"
+      ],
+      "hint": "problema inesperado → correção rápida → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "failed",
+        "fixed",
+        "___"
+      ],
+      "answer": "improved",
+      "options": [
+        "improved",
+        "broke",
+        "forgot"
+      ],
+      "hint": "falhou → corrigimos → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "behind schedule",
+        "on schedule",
+        "___"
+      ],
+      "answer": "ahead of schedule",
+      "options": [
+        "ahead of schedule",
+        "late",
+        "missed"
+      ],
+      "hint": "atrasado → no prazo → ?"
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "id": "u8-l1",
+  "title": "Algo quebrou",
+  "words": [
+    {
+      "en": "outage",
+      "pt": "queda",
+      "emoji": "🚨",
+      "acceptPt": [
+        "interrupção",
+        "indisponibilidade",
+        "queda do sistema"
+      ]
+    },
+    {
+      "en": "crash",
+      "pt": "travamento",
+      "emoji": "💥",
+      "acceptPt": [
+        "pane",
+        "quebra",
+        "falha"
+      ]
+    },
+    {
+      "en": "incident",
+      "pt": "incidente",
+      "emoji": "🧯",
+      "acceptPt": [
+        "ocorrência"
+      ]
+    },
+    {
+      "en": "emergency",
+      "pt": "emergência",
+      "emoji": "🆘",
+      "acceptPt": [
+        "situação de emergência"
+      ]
+    },
+    {
+      "en": "affected",
+      "pt": "afetado",
+      "emoji": "😟",
+      "acceptPt": [
+        "afetada",
+        "afetados",
+        "afetadas",
+        "impactado",
+        "impactada"
+      ]
+    },
+    {
+      "en": "spike",
+      "pt": "pico",
+      "emoji": "📈",
+      "acceptPt": [
+        "aumento repentino",
+        "picos"
+      ]
+    },
+    {
+      "en": "error rate",
+      "pt": "taxa de erros",
+      "emoji": "📊",
+      "acceptPt": [
+        "taxa de erro"
+      ]
+    },
+    {
+      "en": "on call",
+      "pt": "de plantão",
+      "emoji": "📟",
+      "acceptPt": [
+        "plantão",
+        "de sobreaviso"
+      ],
+      "acceptEn": [
+        "on-call"
+      ]
+    },
+    {
+      "en": "unavailable",
+      "pt": "indisponível",
+      "emoji": "🚫",
+      "acceptPt": [
+        "fora do ar"
+      ]
+    },
+    {
+      "en": "status page",
+      "pt": "página de status",
+      "emoji": "🖥️"
+    },
+    {
+      "en": "nobody",
+      "pt": "ninguém",
+      "emoji": "👻",
+      "acceptEn": [
+        "no one"
+      ]
+    },
+    {
+      "en": "pay",
+      "pt": "pagar",
+      "emoji": "💳"
+    },
+    {
+      "en": "suddenly",
+      "pt": "de repente",
+      "emoji": "⚡",
+      "acceptPt": [
+        "repentinamente"
+      ]
+    },
+    {
+      "en": "traffic",
+      "pt": "tráfego",
+      "emoji": "🚦",
+      "acceptPt": [
+        "trânsito"
+      ]
+    },
+    {
+      "en": "panic",
+      "pt": "pânico",
+      "emoji": "😱",
+      "acceptPt": [
+        "entrar em pânico"
+      ]
+    },
+    {
+      "en": "dashboard",
+      "pt": "painel",
+      "emoji": "🎛️",
+      "acceptPt": [
+        "painel de controle"
+      ]
+    },
+    {
+      "en": "report",
+      "pt": "relatar",
+      "emoji": "📣",
+      "acceptPt": [
+        "reportar",
+        "informar",
+        "relato"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "The site is down.",
+      "pt": "O site está fora do ar.",
+      "acceptEn": [
+        "The website is down."
+      ],
+      "acceptPt": [
+        "O site caiu.",
+        "O site está fora."
+      ]
+    },
+    {
+      "en": "Users can't log in.",
+      "pt": "Os usuários não conseguem entrar.",
+      "acceptPt": [
+        "Os usuários não conseguem fazer login.",
+        "Usuários não conseguem entrar.",
+        "Os usuários não conseguem logar."
+      ]
+    },
+    {
+      "en": "We have an outage in production.",
+      "pt": "Temos uma queda em produção.",
+      "acceptPt": [
+        "Estamos com uma queda em produção.",
+        "Temos uma queda na produção."
+      ]
+    },
+    {
+      "en": "Nobody can pay right now.",
+      "pt": "Ninguém consegue pagar agora.",
+      "acceptEn": [
+        "Nobody can pay now.",
+        "No one can pay right now."
+      ],
+      "acceptPt": [
+        "Ninguém consegue pagar neste momento.",
+        "Ninguém pode pagar agora."
+      ]
+    },
+    {
+      "en": "The app crashed five minutes ago.",
+      "pt": "O app travou cinco minutos atrás.",
+      "acceptPt": [
+        "O app travou há cinco minutos.",
+        "O aplicativo travou há cinco minutos.",
+        "O app caiu há cinco minutos."
+      ]
+    },
+    {
+      "en": "The error rate is very high.",
+      "pt": "A taxa de erros está muito alta.",
+      "acceptPt": [
+        "A taxa de erro está muito alta."
+      ]
+    },
+    {
+      "en": "There is a spike in errors.",
+      "pt": "Há um pico de erros.",
+      "acceptPt": [
+        "Tem um pico de erros.",
+        "Existe um pico de erros."
+      ]
+    },
+    {
+      "en": "Who is on call today?",
+      "pt": "Quem está de plantão hoje?"
+    },
+    {
+      "en": "I am on call this week.",
+      "pt": "Eu estou de plantão esta semana.",
+      "acceptPt": [
+        "Estou de plantão esta semana.",
+        "Eu estou de plantão nesta semana."
+      ]
+    },
+    {
+      "en": "This is an emergency.",
+      "pt": "Isto é uma emergência.",
+      "acceptPt": [
+        "Isso é uma emergência.",
+        "É uma emergência."
+      ]
+    },
+    {
+      "en": "Many customers are affected.",
+      "pt": "Muitos clientes estão afetados.",
+      "acceptPt": [
+        "Muitos clientes foram afetados.",
+        "Muitos clientes estão sendo afetados.",
+        "Vários clientes estão afetados."
+      ]
+    },
+    {
+      "en": "The checkout page is unavailable.",
+      "pt": "A página de pagamento está indisponível.",
+      "acceptEn": [
+        "The checkout page is not available."
+      ],
+      "acceptPt": [
+        "A página de checkout está indisponível.",
+        "A página de pagamento está fora do ar."
+      ]
+    },
+    {
+      "en": "Please check the status page.",
+      "pt": "Por favor, verifique a página de status.",
+      "acceptPt": [
+        "Por favor, confira a página de status.",
+        "Verifique a página de status, por favor."
+      ]
+    },
+    {
+      "en": "The dashboard is all red.",
+      "pt": "O painel está todo vermelho.",
+      "acceptPt": [
+        "O dashboard está todo vermelho.",
+        "O painel está tudo vermelho."
+      ]
+    },
+    {
+      "en": "Suddenly, the server stopped.",
+      "pt": "De repente, o servidor parou.",
+      "acceptEn": [
+        "The server suddenly stopped."
+      ],
+      "acceptPt": [
+        "O servidor parou de repente."
+      ]
+    },
+    {
+      "en": "Traffic is ten times higher than normal.",
+      "pt": "O tráfego está dez vezes maior que o normal.",
+      "acceptPt": [
+        "O tráfego está dez vezes maior do que o normal."
+      ]
+    },
+    {
+      "en": "Don't panic, we can fix it.",
+      "pt": "Não entre em pânico, a gente consegue corrigir.",
+      "acceptPt": [
+        "Não entre em pânico, nós conseguimos corrigir.",
+        "Não entrem em pânico, a gente consegue corrigir.",
+        "Não entre em pânico, conseguimos corrigir isso."
+      ]
+    },
+    {
+      "en": "Several users reported the problem.",
+      "pt": "Vários usuários relataram o problema.",
+      "acceptPt": [
+        "Vários usuários reportaram o problema.",
+        "Muitos usuários relataram o problema."
+      ]
+    },
+    {
+      "en": "We opened an incident.",
+      "pt": "Nós abrimos um incidente.",
+      "acceptPt": [
+        "Abrimos um incidente."
+      ]
+    },
+    {
+      "en": "The login is not working.",
+      "pt": "O login não está funcionando.",
+      "acceptEn": [
+        "Login is not working."
+      ],
+      "acceptPt": [
+        "O login não funciona."
+      ]
+    },
+    {
+      "en": "Is the problem only on mobile?",
+      "pt": "O problema é só no celular?",
+      "acceptPt": [
+        "O problema é só no mobile?",
+        "O problema é apenas no celular?"
+      ]
+    },
+    {
+      "en": "I can't open the website.",
+      "pt": "Eu não consigo abrir o site.",
+      "acceptEn": [
+        "I can't open the site."
+      ],
+      "acceptPt": [
+        "Não consigo abrir o site."
+      ]
+    },
+    {
+      "en": "Everything was fine an hour ago.",
+      "pt": "Estava tudo bem uma hora atrás.",
+      "acceptPt": [
+        "Tudo estava bem há uma hora.",
+        "Estava tudo bem há uma hora."
+      ]
+    },
+    {
+      "en": "We need help now!",
+      "pt": "Precisamos de ajuda agora!",
+      "acceptPt": [
+        "A gente precisa de ajuda agora!",
+        "Nós precisamos de ajuda agora!"
+      ]
+    },
+    {
+      "en": "Payments are failing for everyone.",
+      "pt": "Os pagamentos estão falhando para todo mundo.",
+      "acceptPt": [
+        "Os pagamentos estão falhando para todos.",
+        "Pagamentos estão falhando para todo mundo."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "Nobody can ___ right now.",
+      "pt": "Ninguém consegue pagar agora.",
+      "answer": "pay",
+      "options": [
+        "pay",
+        "outage",
+        "traffic"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Who is on ___ today?",
+      "pt": "Quem está de plantão hoje?",
+      "answer": "call",
+      "options": [
+        "call",
+        "pay",
+        "spike"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "There is a ___ in errors.",
+      "pt": "Há um pico de erros.",
+      "answer": "spike",
+      "options": [
+        "spike",
+        "nobody",
+        "pay"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Many customers are ___.",
+      "pt": "Muitos clientes estão afetados.",
+      "answer": "affected",
+      "options": [
+        "affected",
+        "suddenly",
+        "nobody"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The checkout page is ___.",
+      "pt": "A página de pagamento está indisponível.",
+      "answer": "unavailable",
+      "options": [
+        "unavailable",
+        "nobody",
+        "traffic"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você percebe que ninguém consegue entrar no sistema. O que você avisa ao time?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Users can't log in!",
+      "options": [
+        "Users can't log in!",
+        "The demo was great!",
+        "Let's have lunch."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Is the site down?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, we have an outage.",
+      "options": [
+        "Yes, we have an outage.",
+        "No, I'm on vacation.",
+        "It's my favorite color."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "on call",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "De plantão",
+      "options": [
+        "De plantão",
+        "Em reunião",
+        "De férias"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "O gráfico de erros subiu muito de repente. O que você escreve no chat?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "There is a spike in errors.",
+      "options": [
+        "There is a spike in errors.",
+        "Everything is fine.",
+        "I'm on mute."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Who is on call this week?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I am. I'll check it now.",
+      "options": [
+        "I am. I'll check it now.",
+        "I like pizza.",
+        "It's on Friday at noon."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "alert",
+        "incident",
+        "___"
+      ],
+      "answer": "fix",
+      "options": [
+        "fix",
+        "lunch",
+        "weekend"
+      ],
+      "hint": "alerta → incidente → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "warning",
+        "error",
+        "___"
+      ],
+      "answer": "outage",
+      "options": [
+        "outage",
+        "lunch",
+        "holiday"
+      ],
+      "hint": "aviso → erro → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "normal",
+        "higher",
+        "___"
+      ],
+      "answer": "spike",
+      "options": [
+        "spike",
+        "nobody",
+        "pay"
+      ],
+      "hint": "normal → mais alto → ?"
+    }
+  ]
+}

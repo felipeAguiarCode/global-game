@@ -1,0 +1,523 @@
+{
+  "id": "u8-l4",
+  "title": "Post-mortem",
+  "words": [
+    {
+      "en": "root cause",
+      "pt": "causa raiz",
+      "emoji": "🌱",
+      "acceptPt": [
+        "causa principal"
+      ]
+    },
+    {
+      "en": "prevent",
+      "pt": "evitar",
+      "emoji": "🛡️",
+      "acceptPt": [
+        "prevenir",
+        "impedir"
+      ]
+    },
+    {
+      "en": "monitoring",
+      "pt": "monitoramento",
+      "emoji": "📡"
+    },
+    {
+      "en": "rollback",
+      "pt": "reversão",
+      "emoji": "⏪",
+      "acceptPt": [
+        "voltar a versão"
+      ],
+      "acceptEn": [
+        "roll back"
+      ]
+    },
+    {
+      "en": "blameless",
+      "pt": "sem culpados",
+      "emoji": "🤝",
+      "acceptPt": [
+        "sem culpa",
+        "sem apontar culpados"
+      ]
+    },
+    {
+      "en": "impact",
+      "pt": "impacto",
+      "emoji": "💢"
+    },
+    {
+      "en": "duration",
+      "pt": "duração",
+      "emoji": "⏱️"
+    },
+    {
+      "en": "post-mortem",
+      "pt": "análise pós-incidente",
+      "emoji": "📝",
+      "acceptPt": [
+        "análise do incidente"
+      ],
+      "acceptEn": [
+        "postmortem",
+        "post mortem"
+      ]
+    },
+    {
+      "en": "alarm",
+      "pt": "alarme",
+      "emoji": "⏰"
+    },
+    {
+      "en": "human error",
+      "pt": "erro humano",
+      "emoji": "🙋",
+      "acceptPt": [
+        "falha humana"
+      ]
+    },
+    {
+      "en": "detect",
+      "pt": "detectar",
+      "emoji": "🔎",
+      "acceptPt": [
+        "identificar",
+        "perceber"
+      ]
+    },
+    {
+      "en": "recover",
+      "pt": "recuperar",
+      "emoji": "🩺",
+      "acceptPt": [
+        "se recuperar",
+        "restabelecer"
+      ]
+    },
+    {
+      "en": "downtime",
+      "pt": "tempo de inatividade",
+      "emoji": "📉",
+      "acceptPt": [
+        "tempo fora do ar",
+        "tempo parado"
+      ]
+    },
+    {
+      "en": "fix forward",
+      "pt": "corrigir sem reverter",
+      "emoji": "⏩",
+      "acceptPt": [
+        "corrigir para frente"
+      ]
+    },
+    {
+      "en": "automate",
+      "pt": "automatizar",
+      "emoji": "🤖"
+    },
+    {
+      "en": "caused by",
+      "pt": "causado por",
+      "emoji": "🔗",
+      "acceptPt": [
+        "causada por"
+      ]
+    },
+    {
+      "en": "expired",
+      "pt": "expirado",
+      "emoji": "⌛",
+      "acceptPt": [
+        "expirada",
+        "vencido",
+        "vencida"
+      ]
+    },
+    {
+      "en": "certificate",
+      "pt": "certificado",
+      "emoji": "📜"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "The root cause was an expired certificate.",
+      "pt": "A causa raiz foi um certificado expirado.",
+      "acceptPt": [
+        "A causa raiz foi um certificado vencido."
+      ]
+    },
+    {
+      "en": "It happened because of a bad config.",
+      "pt": "Aconteceu por causa de uma configuração errada.",
+      "acceptEn": [
+        "It happened because of a wrong config.",
+        "It happened because of a bad configuration."
+      ],
+      "acceptPt": [
+        "Isso aconteceu por causa de uma configuração errada.",
+        "Aconteceu por causa de uma configuração ruim."
+      ]
+    },
+    {
+      "en": "The outage lasted forty minutes.",
+      "pt": "A queda durou quarenta minutos.",
+      "acceptPt": [
+        "A queda do sistema durou quarenta minutos."
+      ]
+    },
+    {
+      "en": "We detected the problem at 2 pm.",
+      "pt": "Detectamos o problema às 2 da tarde.",
+      "acceptPt": [
+        "Nós detectamos o problema às 2 da tarde.",
+        "Detectamos o problema às 14h."
+      ]
+    },
+    {
+      "en": "We did a rollback in ten minutes.",
+      "pt": "Fizemos um rollback em dez minutos.",
+      "acceptEn": [
+        "We rolled back in ten minutes."
+      ],
+      "acceptPt": [
+        "Nós fizemos um rollback em dez minutos.",
+        "Fizemos uma reversão em dez minutos."
+      ]
+    },
+    {
+      "en": "Monitoring did not catch the error.",
+      "pt": "O monitoramento não pegou o erro.",
+      "acceptEn": [
+        "The monitoring did not catch the error."
+      ],
+      "acceptPt": [
+        "O monitoramento não detectou o erro.",
+        "O monitoramento não identificou o erro."
+      ]
+    },
+    {
+      "en": "We need a new alarm for this.",
+      "pt": "Precisamos de um novo alarme para isso.",
+      "acceptPt": [
+        "A gente precisa de um novo alarme para isso.",
+        "Precisamos de um alarme novo para isso."
+      ]
+    },
+    {
+      "en": "How can we prevent this next time?",
+      "pt": "Como podemos evitar isso da próxima vez?",
+      "acceptPt": [
+        "Como a gente pode evitar isso da próxima vez?",
+        "Como podemos prevenir isso na próxima vez?"
+      ]
+    },
+    {
+      "en": "The impact was small.",
+      "pt": "O impacto foi pequeno."
+    },
+    {
+      "en": "About ten percent of users were affected.",
+      "pt": "Cerca de dez por cento dos usuários foram afetados.",
+      "acceptEn": [
+        "About 10% of users were affected."
+      ],
+      "acceptPt": [
+        "Uns dez por cento dos usuários foram afetados.",
+        "Cerca de 10% dos usuários foram afetados."
+      ]
+    },
+    {
+      "en": "This is a blameless post-mortem.",
+      "pt": "Este é um post-mortem sem culpados.",
+      "acceptPt": [
+        "Esta é uma análise sem culpados.",
+        "Este é um post-mortem sem culpa."
+      ]
+    },
+    {
+      "en": "It was a human error.",
+      "pt": "Foi um erro humano.",
+      "acceptPt": [
+        "Foi uma falha humana."
+      ]
+    },
+    {
+      "en": "We will automate this step.",
+      "pt": "Vamos automatizar esta etapa.",
+      "acceptEn": [
+        "We'll automate this step."
+      ],
+      "acceptPt": [
+        "Vamos automatizar este passo.",
+        "Nós vamos automatizar esta etapa."
+      ]
+    },
+    {
+      "en": "The downtime was too long.",
+      "pt": "O tempo fora do ar foi longo demais.",
+      "acceptPt": [
+        "O tempo de inatividade foi longo demais.",
+        "O tempo fora do ar foi muito longo."
+      ]
+    },
+    {
+      "en": "The system recovered at three.",
+      "pt": "O sistema se recuperou às três.",
+      "acceptPt": [
+        "O sistema voltou às três."
+      ]
+    },
+    {
+      "en": "The error was caused by a recent change.",
+      "pt": "O erro foi causado por uma mudança recente.",
+      "acceptPt": [
+        "O erro foi causado por uma alteração recente."
+      ]
+    },
+    {
+      "en": "Who wrote the post-mortem?",
+      "pt": "Quem escreveu o post-mortem?",
+      "acceptPt": [
+        "Quem fez o post-mortem?"
+      ]
+    },
+    {
+      "en": "We decided to fix forward.",
+      "pt": "Decidimos corrigir sem reverter.",
+      "acceptPt": [
+        "Nós decidimos corrigir sem reverter.",
+        "Decidimos corrigir para frente."
+      ]
+    },
+    {
+      "en": "The certificate expired on Sunday.",
+      "pt": "O certificado expirou no domingo.",
+      "acceptPt": [
+        "O certificado venceu no domingo."
+      ]
+    },
+    {
+      "en": "Nobody was blamed.",
+      "pt": "Ninguém foi culpado.",
+      "acceptEn": [
+        "No one was blamed."
+      ],
+      "acceptPt": [
+        "Ninguém levou a culpa."
+      ]
+    },
+    {
+      "en": "Let's add an alert for disk space.",
+      "pt": "Vamos adicionar um alerta para espaço em disco.",
+      "acceptPt": [
+        "Vamos criar um alerta para espaço em disco."
+      ]
+    },
+    {
+      "en": "What was the duration of the incident?",
+      "pt": "Qual foi a duração do incidente?",
+      "acceptEn": [
+        "How long did the incident last?"
+      ],
+      "acceptPt": [
+        "Quanto tempo durou o incidente?"
+      ]
+    },
+    {
+      "en": "First we saw the alarm, then we called the team.",
+      "pt": "Primeiro vimos o alarme, depois chamamos o time.",
+      "acceptPt": [
+        "Primeiro nós vimos o alarme, depois chamamos o time.",
+        "Primeiro vimos o alarme, depois ligamos para o time."
+      ]
+    },
+    {
+      "en": "We updated the documentation after the incident.",
+      "pt": "Atualizamos a documentação depois do incidente.",
+      "acceptPt": [
+        "Nós atualizamos a documentação depois do incidente.",
+        "Atualizamos a documentação após o incidente."
+      ]
+    },
+    {
+      "en": "This will not happen again.",
+      "pt": "Isso não vai acontecer de novo.",
+      "acceptPt": [
+        "Isso não vai acontecer novamente.",
+        "Isso não acontecerá de novo."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "The root ___ was an expired certificate.",
+      "pt": "A causa raiz foi um certificado expirado.",
+      "answer": "cause",
+      "options": [
+        "cause",
+        "alarm",
+        "duration"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "How can we ___ this next time?",
+      "pt": "Como podemos evitar isso da próxima vez?",
+      "answer": "prevent",
+      "options": [
+        "prevent",
+        "expired",
+        "certificate"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We did a ___ in ten minutes.",
+      "pt": "Fizemos um rollback em dez minutos.",
+      "answer": "rollback",
+      "options": [
+        "rollback",
+        "blameless",
+        "expired"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The certificate ___ on Sunday.",
+      "pt": "O certificado expirou no domingo.",
+      "answer": "expired",
+      "options": [
+        "expired",
+        "prevent",
+        "blameless"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "This is a ___ post-mortem.",
+      "pt": "Este é um post-mortem sem culpados.",
+      "answer": "blameless",
+      "options": [
+        "blameless",
+        "detect",
+        "recover"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Na reunião de post-mortem, explique que a causa foi um certificado vencido.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "The root cause was an expired certificate.",
+      "options": [
+        "The root cause was an expired certificate.",
+        "The certificate is my favorite.",
+        "We will buy a new laptop."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "How long was the outage?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "It lasted forty minutes.",
+      "options": [
+        "It lasted forty minutes.",
+        "It was a human error.",
+        "It's on the dashboard."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "blameless",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Sem culpados",
+      "options": [
+        "Sem culpados",
+        "Sem alarme",
+        "Sem impacto"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "O time quer evitar que o erro se repita. O que você propõe?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Let's add monitoring and an alarm.",
+      "options": [
+        "Let's add monitoring and an alarm.",
+        "Let's delete the logs.",
+        "Let's blame the intern."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Why did it happen?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "It happened because of a bad config.",
+      "options": [
+        "It happened because of a bad config.",
+        "It happened on Sunday.",
+        "It happened to be fun."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "detect",
+        "___",
+        "recover"
+      ],
+      "answer": "rollback",
+      "options": [
+        "rollback",
+        "blameless",
+        "certificate"
+      ],
+      "hint": "detectar → ? → recuperar"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "incident",
+        "root cause",
+        "___"
+      ],
+      "answer": "prevent",
+      "options": [
+        "prevent",
+        "holiday",
+        "coffee"
+      ],
+      "hint": "incidente → causa raiz → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "alarm",
+        "incident",
+        "___"
+      ],
+      "answer": "post-mortem",
+      "options": [
+        "post-mortem",
+        "lunch",
+        "vacation"
+      ],
+      "hint": "alarme → incidente → ?"
+    }
+  ]
+}

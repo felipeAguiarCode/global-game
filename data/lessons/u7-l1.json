@@ -1,0 +1,571 @@
+{
+  "id": "u7-l1",
+  "title": "Abrindo o PR",
+  "words": [
+    {
+      "en": "reviewer",
+      "pt": "revisor",
+      "emoji": "🧐",
+      "acceptPt": [
+        "revisora"
+      ]
+    },
+    {
+      "en": "description",
+      "pt": "descrição",
+      "emoji": "📝"
+    },
+    {
+      "en": "draft",
+      "pt": "rascunho",
+      "emoji": "📄"
+    },
+    {
+      "en": "change",
+      "pt": "mudança",
+      "emoji": "🔀",
+      "acceptPt": [
+        "alteração",
+        "mudar",
+        "alterar"
+      ]
+    },
+    {
+      "en": "small",
+      "pt": "pequeno",
+      "emoji": "🤏",
+      "acceptPt": [
+        "pequena"
+      ]
+    },
+    {
+      "en": "feature",
+      "pt": "funcionalidade",
+      "emoji": "✨",
+      "acceptPt": [
+        "recurso"
+      ]
+    },
+    {
+      "en": "add",
+      "pt": "adicionar",
+      "emoji": "➕",
+      "acceptPt": [
+        "acrescentar"
+      ]
+    },
+    {
+      "en": "remove",
+      "pt": "remover",
+      "emoji": "➖",
+      "acceptPt": [
+        "tirar",
+        "retirar"
+      ]
+    },
+    {
+      "en": "screenshot",
+      "pt": "captura de tela",
+      "emoji": "📸",
+      "acceptPt": [
+        "print",
+        "print da tela"
+      ]
+    },
+    {
+      "en": "title",
+      "pt": "título",
+      "emoji": "🏷️"
+    },
+    {
+      "en": "ready for review",
+      "pt": "pronto para revisão",
+      "emoji": "✅",
+      "acceptPt": [
+        "pronta para revisão",
+        "pronto para review",
+        "pronta para review"
+      ]
+    },
+    {
+      "en": "comment",
+      "pt": "comentário",
+      "emoji": "💬",
+      "acceptPt": [
+        "comentar"
+      ]
+    },
+    {
+      "en": "mention",
+      "pt": "mencionar",
+      "emoji": "📣",
+      "acceptPt": [
+        "marcar",
+        "citar"
+      ]
+    },
+    {
+      "en": "refactor",
+      "pt": "refatorar",
+      "emoji": "🛠️",
+      "acceptPt": [
+        "refatoração"
+      ]
+    },
+    {
+      "en": "context",
+      "pt": "contexto",
+      "emoji": "🧭"
+    },
+    {
+      "en": "reason",
+      "pt": "motivo",
+      "emoji": "❓",
+      "acceptPt": [
+        "razão"
+      ]
+    },
+    {
+      "en": "step",
+      "pt": "passo",
+      "emoji": "👣",
+      "acceptPt": [
+        "etapa"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Could you review my pull request?",
+      "pt": "Você pode revisar meu pull request?",
+      "acceptEn": [
+        "Can you review my pull request?",
+        "Could you review my PR?",
+        "Can you review my PR?"
+      ],
+      "acceptPt": [
+        "Você poderia revisar meu pull request?",
+        "Pode revisar meu pull request?",
+        "Você pode revisar meu PR?",
+        "Pode revisar meu PR?"
+      ]
+    },
+    {
+      "en": "I opened a new pull request.",
+      "pt": "Eu abri um novo pull request.",
+      "acceptEn": [
+        "I opened a new PR."
+      ],
+      "acceptPt": [
+        "Abri um novo pull request.",
+        "Eu abri um pull request novo.",
+        "Abri um pull request novo.",
+        "Abri um novo PR."
+      ]
+    },
+    {
+      "en": "I changed the login page.",
+      "pt": "Eu mudei a página de login.",
+      "acceptEn": [
+        "I have changed the login page."
+      ],
+      "acceptPt": [
+        "Mudei a página de login.",
+        "Eu alterei a página de login.",
+        "Alterei a página de login."
+      ]
+    },
+    {
+      "en": "I added two new tests.",
+      "pt": "Eu adicionei dois testes novos.",
+      "acceptPt": [
+        "Adicionei dois testes novos.",
+        "Eu adicionei dois novos testes.",
+        "Adicionei dois novos testes."
+      ]
+    },
+    {
+      "en": "I removed the old code.",
+      "pt": "Eu removi o código antigo.",
+      "acceptEn": [
+        "I deleted the old code."
+      ],
+      "acceptPt": [
+        "Removi o código antigo.",
+        "Eu tirei o código antigo.",
+        "Tirei o código antigo.",
+        "Eu apaguei o código antigo.",
+        "Apaguei o código antigo."
+      ]
+    },
+    {
+      "en": "This is a small change.",
+      "pt": "Esta é uma mudança pequena.",
+      "acceptEn": [
+        "It is a small change."
+      ],
+      "acceptPt": [
+        "Essa é uma mudança pequena.",
+        "É uma mudança pequena.",
+        "Esta é uma pequena mudança.",
+        "Essa é uma pequena mudança.",
+        "Esta é uma alteração pequena.",
+        "É uma alteração pequena."
+      ]
+    },
+    {
+      "en": "The PR is still a draft.",
+      "pt": "O PR ainda é um rascunho.",
+      "acceptEn": [
+        "The pull request is still a draft."
+      ],
+      "acceptPt": [
+        "O PR ainda está em rascunho.",
+        "O pull request ainda é um rascunho."
+      ]
+    },
+    {
+      "en": "It is ready for review now.",
+      "pt": "Agora está pronto para revisão.",
+      "acceptEn": [
+        "Now it is ready for review.",
+        "It is now ready for review."
+      ],
+      "acceptPt": [
+        "Está pronto para revisão agora.",
+        "Agora ele está pronto para revisão.",
+        "Agora está pronto para review.",
+        "Agora está pronta para revisão."
+      ]
+    },
+    {
+      "en": "I wrote a short description.",
+      "pt": "Eu escrevi uma descrição curta.",
+      "acceptPt": [
+        "Escrevi uma descrição curta.",
+        "Eu escrevi uma breve descrição.",
+        "Escrevi uma breve descrição."
+      ]
+    },
+    {
+      "en": "Please read the description first.",
+      "pt": "Por favor, leia a descrição primeiro.",
+      "acceptEn": [
+        "Read the description first, please."
+      ],
+      "acceptPt": [
+        "Leia a descrição primeiro, por favor.",
+        "Por favor, leia primeiro a descrição."
+      ]
+    },
+    {
+      "en": "Who is the reviewer?",
+      "pt": "Quem é o revisor?",
+      "acceptPt": [
+        "Quem é a revisora?"
+      ]
+    },
+    {
+      "en": "I added a screenshot of the new page.",
+      "pt": "Eu adicionei uma captura de tela da nova página.",
+      "acceptPt": [
+        "Adicionei uma captura de tela da nova página.",
+        "Eu adicionei um print da nova página.",
+        "Adicionei um print da nova página.",
+        "Adicionei uma captura de tela da página nova."
+      ]
+    },
+    {
+      "en": "This change adds a new feature.",
+      "pt": "Esta mudança adiciona uma nova funcionalidade.",
+      "acceptPt": [
+        "Essa mudança adiciona uma nova funcionalidade.",
+        "Esta alteração adiciona uma nova funcionalidade.",
+        "Esta mudança adiciona uma funcionalidade nova."
+      ]
+    },
+    {
+      "en": "The title of the PR is clear.",
+      "pt": "O título do PR está claro.",
+      "acceptEn": [
+        "The PR title is clear."
+      ],
+      "acceptPt": [
+        "O título do PR é claro."
+      ]
+    },
+    {
+      "en": "I left a comment in the code.",
+      "pt": "Eu deixei um comentário no código.",
+      "acceptPt": [
+        "Deixei um comentário no código."
+      ]
+    },
+    {
+      "en": "Can you mention Ana in the PR?",
+      "pt": "Você pode mencionar a Ana no PR?",
+      "acceptEn": [
+        "Could you mention Ana in the PR?",
+        "Can you tag Ana in the PR?"
+      ],
+      "acceptPt": [
+        "Pode mencionar a Ana no PR?",
+        "Você pode marcar a Ana no PR?",
+        "Pode marcar a Ana no PR?"
+      ]
+    },
+    {
+      "en": "The reason for this change is performance.",
+      "pt": "O motivo desta mudança é desempenho.",
+      "acceptPt": [
+        "O motivo dessa mudança é o desempenho.",
+        "O motivo desta mudança é o desempenho.",
+        "A razão desta mudança é desempenho.",
+        "O motivo desta mudança é a performance."
+      ]
+    },
+    {
+      "en": "Here is some context about the bug.",
+      "pt": "Aqui está um pouco de contexto sobre o bug.",
+      "acceptEn": [
+        "Here's some context about the bug."
+      ],
+      "acceptPt": [
+        "Aqui vai um pouco de contexto sobre o bug.",
+        "Segue um pouco de contexto sobre o bug."
+      ]
+    },
+    {
+      "en": "These are the steps to test it.",
+      "pt": "Estes são os passos para testar.",
+      "acceptPt": [
+        "Esses são os passos para testar.",
+        "Estes são os passos para testar isso.",
+        "Estas são as etapas para testar."
+      ]
+    },
+    {
+      "en": "I refactored the user service.",
+      "pt": "Eu refatorei o serviço de usuários.",
+      "acceptPt": [
+        "Refatorei o serviço de usuários.",
+        "Eu refatorei o serviço de usuário."
+      ]
+    },
+    {
+      "en": "It only changes one file.",
+      "pt": "Só muda um arquivo.",
+      "acceptEn": [
+        "It changes only one file."
+      ],
+      "acceptPt": [
+        "Muda só um arquivo.",
+        "Ele só muda um arquivo.",
+        "Altera só um arquivo.",
+        "Só altera um arquivo."
+      ]
+    },
+    {
+      "en": "The tests are passing on my branch.",
+      "pt": "Os testes estão passando na minha branch.",
+      "acceptPt": [
+        "Os testes passam na minha branch."
+      ]
+    },
+    {
+      "en": "No rush, review it when you can.",
+      "pt": "Sem pressa, revise quando puder.",
+      "acceptPt": [
+        "Sem pressa, revisa quando puder.",
+        "Sem pressa, revise quando você puder."
+      ]
+    },
+    {
+      "en": "I need two reviewers for this PR.",
+      "pt": "Eu preciso de dois revisores para este PR.",
+      "acceptPt": [
+        "Preciso de dois revisores para este PR.",
+        "Eu preciso de dois revisores para esse PR.",
+        "Preciso de dois revisores para esse PR."
+      ]
+    },
+    {
+      "en": "Thanks for reviewing my code!",
+      "pt": "Obrigado por revisar meu código!",
+      "acceptEn": [
+        "Thank you for reviewing my code!"
+      ],
+      "acceptPt": [
+        "Obrigada por revisar meu código!",
+        "Valeu por revisar meu código!"
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "Could you ___ my pull request?",
+      "pt": "Você pode revisar meu pull request?",
+      "answer": "review",
+      "options": [
+        "review",
+        "description",
+        "small"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "This is a ___ change.",
+      "pt": "Esta é uma mudança pequena.",
+      "answer": "small",
+      "options": [
+        "small",
+        "add",
+        "remove"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ two new tests.",
+      "pt": "Eu adicionei dois testes novos.",
+      "answer": "added",
+      "options": [
+        "added",
+        "reviewer",
+        "title"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The PR is still a ___.",
+      "pt": "O PR ainda é um rascunho.",
+      "answer": "draft",
+      "options": [
+        "draft",
+        "added",
+        "small"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Please read the ___ first.",
+      "pt": "Por favor, leia a descrição primeiro.",
+      "answer": "description",
+      "options": [
+        "description",
+        "remove",
+        "small"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você terminou o código e quer que um colega revise.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Could you review my pull request?",
+      "options": [
+        "Could you review my pull request?",
+        "Thanks for reviewing my code!",
+        "I removed the old code."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Is it ready for review?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Not yet, it is still a draft.",
+      "options": [
+        "Not yet, it is still a draft.",
+        "Yes, I am the reviewer.",
+        "It is a small screenshot."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "draft",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "rascunho",
+      "options": [
+        "rascunho",
+        "descrição",
+        "revisor"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "O revisor pergunta por que você fez a mudança.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "The reason is performance.",
+      "options": [
+        "The reason is performance.",
+        "I added a screenshot.",
+        "The title is clear."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Can you add some context?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Sure, I will update the description.",
+      "options": [
+        "Sure, I will update the description.",
+        "No, it is a small feature.",
+        "Yes, I am on mute."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "draft",
+        "___",
+        "approved"
+      ],
+      "answer": "ready for review",
+      "options": [
+        "ready for review",
+        "screenshot",
+        "reason"
+      ],
+      "hint": "rascunho → pronto para revisão → aprovado"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "open the PR",
+        "add a description",
+        "___"
+      ],
+      "answer": "ask for review",
+      "options": [
+        "ask for review",
+        "delete the PR",
+        "small"
+      ],
+      "hint": "abrir o PR → adicionar uma descrição → pedir review"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "write the code",
+        "___",
+        "merge"
+      ],
+      "answer": "review",
+      "options": [
+        "review",
+        "draft",
+        "title"
+      ],
+      "hint": "escrever o código → revisar → fazer merge"
+    }
+  ]
+}

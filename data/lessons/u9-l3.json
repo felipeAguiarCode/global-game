@@ -1,0 +1,570 @@
+{
+  "id": "u9-l3",
+  "title": "Prioridades",
+  "words": [
+    {
+      "en": "must have",
+      "pt": "obrigatório",
+      "emoji": "🔴",
+      "acceptPt": [
+        "essencial",
+        "indispensável"
+      ],
+      "acceptEn": [
+        "must-have"
+      ]
+    },
+    {
+      "en": "nice to have",
+      "pt": "desejável",
+      "emoji": "🟢",
+      "acceptPt": [
+        "bom ter",
+        "seria bom ter",
+        "opcional"
+      ],
+      "acceptEn": [
+        "nice-to-have"
+      ]
+    },
+    {
+      "en": "less urgent",
+      "pt": "menos urgente",
+      "emoji": "🐢"
+    },
+    {
+      "en": "postpone",
+      "pt": "adiar",
+      "emoji": "⏸️",
+      "acceptPt": [
+        "deixar para depois",
+        "deixar pra depois"
+      ],
+      "acceptEn": [
+        "push back"
+      ]
+    },
+    {
+      "en": "trade-off",
+      "pt": "concessão",
+      "emoji": "⚖️",
+      "acceptPt": [
+        "troca",
+        "escolha",
+        "equilíbrio"
+      ],
+      "acceptEn": [
+        "tradeoff"
+      ]
+    },
+    {
+      "en": "value",
+      "pt": "valor",
+      "emoji": "💎"
+    },
+    {
+      "en": "most important",
+      "pt": "mais importante",
+      "emoji": "🥇"
+    },
+    {
+      "en": "order",
+      "pt": "ordem",
+      "emoji": "🔢",
+      "acceptPt": [
+        "sequência"
+      ]
+    },
+    {
+      "en": "prioritize",
+      "pt": "priorizar",
+      "emoji": "📌",
+      "acceptEn": [
+        "prioritise"
+      ]
+    },
+    {
+      "en": "urgency",
+      "pt": "urgência",
+      "emoji": "🚨"
+    },
+    {
+      "en": "cost",
+      "pt": "custo",
+      "emoji": "💰"
+    },
+    {
+      "en": "quick win",
+      "pt": "vitória rápida",
+      "emoji": "🏃",
+      "acceptPt": [
+        "ganho rápido"
+      ]
+    },
+    {
+      "en": "essential",
+      "pt": "essencial",
+      "emoji": "🔑",
+      "acceptPt": [
+        "fundamental",
+        "indispensável"
+      ]
+    },
+    {
+      "en": "low priority",
+      "pt": "baixa prioridade",
+      "emoji": "🎈",
+      "acceptPt": [
+        "prioridade baixa",
+        "pouca prioridade"
+      ]
+    },
+    {
+      "en": "must",
+      "pt": "ter que",
+      "emoji": "🛑",
+      "acceptPt": [
+        "dever",
+        "precisar",
+        "ter de"
+      ]
+    },
+    {
+      "en": "high priority",
+      "pt": "alta prioridade",
+      "emoji": "🔝",
+      "acceptPt": [
+        "prioridade alta",
+        "prioridade máxima"
+      ]
+    },
+    {
+      "en": "first of all",
+      "pt": "antes de tudo",
+      "emoji": "1️⃣",
+      "acceptPt": [
+        "em primeiro lugar",
+        "antes de mais nada",
+        "primeiramente"
+      ]
+    },
+    {
+      "en": "right now",
+      "pt": "agora mesmo",
+      "emoji": "⚡",
+      "acceptPt": [
+        "neste momento",
+        "agora"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "First, we fix the login bug.",
+      "pt": "Primeiro, a gente corrige o bug do login.",
+      "acceptEn": [
+        "First, we will fix the login bug."
+      ],
+      "acceptPt": [
+        "Primeiro, corrigimos o bug do login.",
+        "Primeiro, vamos corrigir o bug do login.",
+        "Primeiro, a gente conserta o bug do login."
+      ]
+    },
+    {
+      "en": "This is a must have for the launch.",
+      "pt": "Isso é obrigatório para o lançamento.",
+      "acceptPt": [
+        "Isso é essencial para o lançamento.",
+        "Isso é obrigatório pro lançamento.",
+        "Isso é indispensável para o lançamento."
+      ]
+    },
+    {
+      "en": "Dark mode is nice to have, not essential.",
+      "pt": "O modo escuro é desejável, não essencial.",
+      "acceptPt": [
+        "O modo escuro é opcional, não essencial.",
+        "Modo escuro é desejável, não essencial."
+      ]
+    },
+    {
+      "en": "Security is more important than speed.",
+      "pt": "Segurança é mais importante que velocidade.",
+      "acceptPt": [
+        "A segurança é mais importante que a velocidade.",
+        "Segurança é mais importante do que velocidade.",
+        "A segurança é mais importante do que a velocidade."
+      ]
+    },
+    {
+      "en": "This bug is less urgent.",
+      "pt": "Este bug é menos urgente.",
+      "acceptPt": [
+        "Esse bug é menos urgente."
+      ]
+    },
+    {
+      "en": "Let's postpone this feature to the next sprint.",
+      "pt": "Vamos adiar esta funcionalidade para a próxima sprint.",
+      "acceptPt": [
+        "Vamos adiar essa funcionalidade para a próxima sprint.",
+        "Vamos deixar essa funcionalidade para a próxima sprint.",
+        "Vamos adiar esta funcionalidade pra próxima sprint.",
+        "Vamos adiar essa feature para a próxima sprint."
+      ]
+    },
+    {
+      "en": "We need to focus on the most important tasks.",
+      "pt": "Precisamos focar nas tarefas mais importantes.",
+      "acceptPt": [
+        "Nós precisamos focar nas tarefas mais importantes.",
+        "A gente precisa focar nas tarefas mais importantes.",
+        "Precisamos nos concentrar nas tarefas mais importantes."
+      ]
+    },
+    {
+      "en": "It is a trade-off between speed and quality.",
+      "pt": "É uma troca entre velocidade e qualidade.",
+      "acceptPt": [
+        "É um equilíbrio entre velocidade e qualidade.",
+        "É uma escolha entre velocidade e qualidade.",
+        "É um trade-off entre velocidade e qualidade."
+      ]
+    },
+    {
+      "en": "What brings more value to the users?",
+      "pt": "O que traz mais valor para os usuários?",
+      "acceptPt": [
+        "O que traz mais valor pros usuários?",
+        "O que gera mais valor para os usuários?"
+      ]
+    },
+    {
+      "en": "This task has a big impact and a low cost.",
+      "pt": "Esta tarefa tem um impacto grande e um custo baixo.",
+      "acceptEn": [
+        "This task has a big impact and low cost.",
+        "This task has high impact and low cost."
+      ],
+      "acceptPt": [
+        "Essa tarefa tem um impacto grande e um custo baixo.",
+        "Esta tarefa tem grande impacto e baixo custo.",
+        "Essa tarefa tem grande impacto e baixo custo."
+      ]
+    },
+    {
+      "en": "That is a quick win.",
+      "pt": "Isso é uma vitória rápida.",
+      "acceptEn": [
+        "This is a quick win."
+      ],
+      "acceptPt": [
+        "Essa é uma vitória rápida.",
+        "Isso é um ganho rápido.",
+        "É uma vitória rápida."
+      ]
+    },
+    {
+      "en": "We must finish the payment page first.",
+      "pt": "Temos que terminar a página de pagamento primeiro.",
+      "acceptEn": [
+        "We have to finish the payment page first.",
+        "First, we must finish the payment page."
+      ],
+      "acceptPt": [
+        "Nós temos que terminar a página de pagamento primeiro.",
+        "Precisamos terminar a página de pagamento primeiro.",
+        "Primeiro temos que terminar a página de pagamento.",
+        "A gente tem que terminar a página de pagamento primeiro."
+      ]
+    },
+    {
+      "en": "Reports are optional for this version.",
+      "pt": "Os relatórios são opcionais nesta versão.",
+      "acceptPt": [
+        "Relatórios são opcionais nesta versão.",
+        "Os relatórios são opcionais para esta versão.",
+        "Os relatórios são opcionais nessa versão."
+      ]
+    },
+    {
+      "en": "Let's fix the bug instead.",
+      "pt": "Vamos corrigir o bug em vez disso.",
+      "acceptPt": [
+        "Em vez disso, vamos corrigir o bug.",
+        "Vamos consertar o bug em vez disso.",
+        "Vamos corrigir o bug no lugar disso."
+      ]
+    },
+    {
+      "en": "First of all, we need to talk to the client.",
+      "pt": "Antes de tudo, precisamos falar com o cliente.",
+      "acceptPt": [
+        "Antes de tudo, a gente precisa falar com o cliente.",
+        "Em primeiro lugar, precisamos falar com o cliente.",
+        "Antes de mais nada, precisamos falar com o cliente.",
+        "Antes de tudo, precisamos conversar com o cliente."
+      ]
+    },
+    {
+      "en": "Right now, the checkout is our priority.",
+      "pt": "Neste momento, o checkout é a nossa prioridade.",
+      "acceptPt": [
+        "No momento, o checkout é a nossa prioridade.",
+        "Agora, o checkout é a nossa prioridade.",
+        "Neste momento, o checkout é nossa prioridade.",
+        "Agora mesmo, o checkout é a nossa prioridade."
+      ]
+    },
+    {
+      "en": "How do we prioritize these tickets?",
+      "pt": "Como a gente prioriza esses tickets?",
+      "acceptEn": [
+        "How should we prioritize these tickets?"
+      ],
+      "acceptPt": [
+        "Como priorizamos esses tickets?",
+        "Como vamos priorizar esses tickets?",
+        "Como priorizar esses tickets?"
+      ]
+    },
+    {
+      "en": "Let's put the tasks in order.",
+      "pt": "Vamos colocar as tarefas em ordem.",
+      "acceptPt": [
+        "Vamos ordenar as tarefas.",
+        "Vamos pôr as tarefas em ordem."
+      ]
+    },
+    {
+      "en": "The login is essential, the chat is not.",
+      "pt": "O login é essencial, o chat não.",
+      "acceptPt": [
+        "O login é essencial, mas o chat não."
+      ]
+    },
+    {
+      "en": "We can do the reports later.",
+      "pt": "Podemos fazer os relatórios depois.",
+      "acceptEn": [
+        "We can do the reports afterwards.",
+        "We can make the reports later."
+      ],
+      "acceptPt": [
+        "Nós podemos fazer os relatórios depois.",
+        "A gente pode fazer os relatórios depois.",
+        "Podemos fazer os relatórios mais tarde."
+      ]
+    },
+    {
+      "en": "What is the most important task this week?",
+      "pt": "Qual é a tarefa mais importante desta semana?",
+      "acceptPt": [
+        "Qual a tarefa mais importante desta semana?",
+        "Qual é a tarefa mais importante dessa semana?",
+        "Qual é a tarefa mais importante esta semana?"
+      ]
+    },
+    {
+      "en": "This is not urgent, so let's do it next week.",
+      "pt": "Isso não é urgente, então vamos fazer semana que vem.",
+      "acceptPt": [
+        "Isso não é urgente, então vamos fazer na semana que vem.",
+        "Não é urgente, então vamos fazer na semana que vem.",
+        "Isso não é urgente, então vamos fazer na próxima semana."
+      ]
+    },
+    {
+      "en": "The cost is high, but the value is higher.",
+      "pt": "O custo é alto, mas o valor é maior.",
+      "acceptPt": [
+        "O custo é alto, mas o valor é ainda maior."
+      ]
+    },
+    {
+      "en": "We have to choose: speed or quality.",
+      "pt": "Temos que escolher: velocidade ou qualidade.",
+      "acceptPt": [
+        "Nós temos que escolher: velocidade ou qualidade.",
+        "Precisamos escolher: velocidade ou qualidade.",
+        "A gente tem que escolher: velocidade ou qualidade."
+      ]
+    },
+    {
+      "en": "This bug is a blocker for the release.",
+      "pt": "Este bug é um bloqueio para o lançamento.",
+      "acceptPt": [
+        "Esse bug é um bloqueio para o lançamento.",
+        "Este bug está bloqueando o lançamento.",
+        "Esse bug está bloqueando o lançamento.",
+        "Este bug bloqueia o lançamento."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "Security is more important ___ speed.",
+      "pt": "Segurança é mais importante que velocidade.",
+      "answer": "than",
+      "options": [
+        "than",
+        "then",
+        "that"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Let's ___ this feature to the next sprint.",
+      "pt": "Vamos adiar esta funcionalidade para a próxima sprint.",
+      "answer": "postpone",
+      "options": [
+        "postpone",
+        "prioritize",
+        "must"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "This bug is less ___.",
+      "pt": "Este bug é menos urgente.",
+      "answer": "urgent",
+      "options": [
+        "urgent",
+        "value",
+        "instead"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "It is a ___ between speed and quality.",
+      "pt": "É uma troca entre velocidade e qualidade.",
+      "answer": "trade-off",
+      "options": [
+        "trade-off",
+        "quick win",
+        "must have"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Let's fix the bug ___.",
+      "pt": "Vamos corrigir o bug em vez disso.",
+      "answer": "instead",
+      "options": [
+        "instead",
+        "optional",
+        "order"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "O cliente quer modo escuro, mas isso não é essencial para o lançamento.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Dark mode is a nice to have.",
+      "options": [
+        "Dark mode is a nice to have.",
+        "Dark mode is a must have.",
+        "Dark mode is broken."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What should we do first?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "First, we fix the login bug.",
+      "options": [
+        "First, we fix the login bug.",
+        "We fixed it yesterday.",
+        "Yes, first."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer propor deixar uma tarefa para a próxima sprint.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Let's postpone this to the next sprint.",
+      "options": [
+        "Let's postpone this to the next sprint.",
+        "Let's do it right now.",
+        "We did it last sprint."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "must have",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Obrigatório",
+      "options": [
+        "Obrigatório",
+        "Opcional",
+        "Proibido"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Is this bug urgent?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "No, it can wait until next week.",
+      "options": [
+        "No, it can wait until next week.",
+        "Yes, it was.",
+        "I like bugs."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer dizer que a tarefa tem muito impacto e pouco custo.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "It has a big impact and a low cost.",
+      "options": [
+        "It has a big impact and a low cost.",
+        "It has a low impact and a high cost.",
+        "It costs nothing and does nothing."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "must have",
+        "___",
+        "optional"
+      ],
+      "answer": "nice to have",
+      "options": [
+        "nice to have",
+        "blocker",
+        "urgent"
+      ],
+      "hint": "obrigatório → ? → opcional"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "first",
+        "then",
+        "___"
+      ],
+      "answer": "finally",
+      "options": [
+        "finally",
+        "before",
+        "first of all"
+      ],
+      "hint": "primeiro → depois → ?"
+    }
+  ]
+}

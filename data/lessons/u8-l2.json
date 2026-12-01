@@ -1,0 +1,519 @@
+{
+  "id": "u8-l2",
+  "title": "Investigando",
+  "words": [
+    {
+      "en": "logs",
+      "pt": "registros",
+      "emoji": "📜",
+      "acceptPt": [
+        "registro"
+      ]
+    },
+    {
+      "en": "cause",
+      "pt": "causa",
+      "emoji": "🎯",
+      "acceptPt": [
+        "motivo"
+      ]
+    },
+    {
+      "en": "clue",
+      "pt": "pista",
+      "emoji": "🔍",
+      "acceptPt": [
+        "indício"
+      ]
+    },
+    {
+      "en": "timeout",
+      "pt": "tempo esgotado",
+      "emoji": "⏳",
+      "acceptPt": [
+        "tempo limite",
+        "tempo excedido"
+      ]
+    },
+    {
+      "en": "memory leak",
+      "pt": "vazamento de memória",
+      "emoji": "💧"
+    },
+    {
+      "en": "investigate",
+      "pt": "investigar",
+      "emoji": "🕵️",
+      "acceptPt": [
+        "apurar"
+      ]
+    },
+    {
+      "en": "seem",
+      "pt": "parecer",
+      "emoji": "🤔",
+      "acceptPt": [
+        "parece"
+      ]
+    },
+    {
+      "en": "since",
+      "pt": "desde",
+      "emoji": "🕙"
+    },
+    {
+      "en": "suspect",
+      "pt": "suspeitar",
+      "emoji": "🤨",
+      "acceptPt": [
+        "desconfiar"
+      ]
+    },
+    {
+      "en": "query",
+      "pt": "consulta",
+      "emoji": "🗄️"
+    },
+    {
+      "en": "disk",
+      "pt": "disco",
+      "emoji": "💽"
+    },
+    {
+      "en": "full",
+      "pt": "cheio",
+      "emoji": "🪣",
+      "acceptPt": [
+        "cheia",
+        "lotado",
+        "lotada"
+      ]
+    },
+    {
+      "en": "reproduce",
+      "pt": "reproduzir",
+      "emoji": "🔁"
+    },
+    {
+      "en": "CPU usage",
+      "pt": "uso de CPU",
+      "emoji": "🌡️",
+      "acceptPt": [
+        "uso da CPU",
+        "consumo de CPU"
+      ]
+    },
+    {
+      "en": "request",
+      "pt": "requisição",
+      "emoji": "📨",
+      "acceptPt": [
+        "solicitação",
+        "pedido"
+      ]
+    },
+    {
+      "en": "theory",
+      "pt": "teoria",
+      "emoji": "🧪",
+      "acceptPt": [
+        "hipótese"
+      ],
+      "acceptEn": [
+        "hypothesis"
+      ]
+    },
+    {
+      "en": "recent change",
+      "pt": "mudança recente",
+      "emoji": "🆕",
+      "acceptPt": [
+        "alteração recente"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I am checking the logs now.",
+      "pt": "Estou verificando os logs agora.",
+      "acceptPt": [
+        "Eu estou verificando os logs agora.",
+        "Estou olhando os logs agora.",
+        "Estou conferindo os logs agora."
+      ]
+    },
+    {
+      "en": "It seems like a database problem.",
+      "pt": "Parece um problema no banco de dados.",
+      "acceptEn": [
+        "It looks like a database problem."
+      ],
+      "acceptPt": [
+        "Parece ser um problema no banco de dados.",
+        "Parece um problema de banco de dados."
+      ]
+    },
+    {
+      "en": "I think the problem is the cache.",
+      "pt": "Acho que o problema é o cache.",
+      "acceptPt": [
+        "Eu acho que o problema é o cache."
+      ]
+    },
+    {
+      "en": "It was working until ten in the morning.",
+      "pt": "Estava funcionando até as dez da manhã.",
+      "acceptEn": [
+        "It was working until 10 am.",
+        "It was working until ten am."
+      ],
+      "acceptPt": [
+        "Funcionava até as dez da manhã.",
+        "Estava funcionando até às dez da manhã."
+      ]
+    },
+    {
+      "en": "The errors started at nine.",
+      "pt": "Os erros começaram às nove.",
+      "acceptPt": [
+        "Os erros começaram as nove."
+      ]
+    },
+    {
+      "en": "We have had timeouts since this morning.",
+      "pt": "Estamos tendo timeouts desde hoje de manhã.",
+      "acceptPt": [
+        "Temos timeouts desde hoje de manhã.",
+        "Estamos com timeouts desde hoje cedo."
+      ]
+    },
+    {
+      "en": "Maybe it is a memory leak.",
+      "pt": "Talvez seja um vazamento de memória.",
+      "acceptPt": [
+        "Pode ser um vazamento de memória."
+      ]
+    },
+    {
+      "en": "The disk is almost full.",
+      "pt": "O disco está quase cheio.",
+      "acceptPt": [
+        "O disco está quase lotado."
+      ]
+    },
+    {
+      "en": "I can't reproduce the error.",
+      "pt": "Não consigo reproduzir o erro.",
+      "acceptEn": [
+        "I can't reproduce the bug."
+      ],
+      "acceptPt": [
+        "Eu não consigo reproduzir o erro."
+      ]
+    },
+    {
+      "en": "CPU usage is very high.",
+      "pt": "O uso de CPU está muito alto.",
+      "acceptEn": [
+        "The CPU usage is very high."
+      ],
+      "acceptPt": [
+        "O uso da CPU está muito alto.",
+        "O consumo de CPU está muito alto."
+      ]
+    },
+    {
+      "en": "The query takes thirty seconds.",
+      "pt": "A consulta leva trinta segundos.",
+      "acceptPt": [
+        "A query leva trinta segundos.",
+        "A consulta demora trinta segundos."
+      ]
+    },
+    {
+      "en": "Every request is failing.",
+      "pt": "Todas as requisições estão falhando.",
+      "acceptEn": [
+        "All requests are failing."
+      ],
+      "acceptPt": [
+        "Toda requisição está falhando.",
+        "Todos os pedidos estão falhando."
+      ]
+    },
+    {
+      "en": "What was the last change?",
+      "pt": "Qual foi a última mudança?",
+      "acceptPt": [
+        "Qual foi a última alteração?"
+      ]
+    },
+    {
+      "en": "There was a recent change in the config.",
+      "pt": "Houve uma mudança recente na configuração.",
+      "acceptEn": [
+        "There was a recent change in the configuration."
+      ],
+      "acceptPt": [
+        "Teve uma mudança recente na configuração.",
+        "Houve uma alteração recente na configuração."
+      ]
+    },
+    {
+      "en": "I suspect the new release.",
+      "pt": "Eu suspeito da nova versão.",
+      "acceptPt": [
+        "Suspeito da nova versão.",
+        "Desconfio da nova versão.",
+        "Eu desconfio da nova versão."
+      ]
+    },
+    {
+      "en": "We are investigating the cause.",
+      "pt": "Estamos investigando a causa.",
+      "acceptPt": [
+        "Nós estamos investigando a causa."
+      ]
+    },
+    {
+      "en": "I found a clue in the logs.",
+      "pt": "Achei uma pista nos logs.",
+      "acceptPt": [
+        "Encontrei uma pista nos logs.",
+        "Eu achei uma pista nos logs.",
+        "Eu encontrei uma pista nos logs."
+      ]
+    },
+    {
+      "en": "The server was running out of memory.",
+      "pt": "O servidor estava ficando sem memória.",
+      "acceptPt": [
+        "O servidor estava sem memória."
+      ]
+    },
+    {
+      "en": "Were you deploying at that time?",
+      "pt": "Você estava fazendo deploy naquela hora?",
+      "acceptPt": [
+        "Você estava fazendo o deploy naquela hora?",
+        "Vocês estavam fazendo deploy naquela hora?"
+      ]
+    },
+    {
+      "en": "Yes, I was deploying a small fix.",
+      "pt": "Sim, eu estava fazendo deploy de uma pequena correção.",
+      "acceptPt": [
+        "Sim, estava fazendo deploy de uma pequena correção.",
+        "Sim, eu estava subindo uma pequena correção."
+      ]
+    },
+    {
+      "en": "It seems the API is slow.",
+      "pt": "Parece que a API está lenta.",
+      "acceptEn": [
+        "It seems that the API is slow."
+      ],
+      "acceptPt": [
+        "Parece que a API está devagar."
+      ]
+    },
+    {
+      "en": "Let me look at the dashboard.",
+      "pt": "Deixa eu olhar o painel.",
+      "acceptEn": [
+        "Let me check the dashboard."
+      ],
+      "acceptPt": [
+        "Deixe-me olhar o painel.",
+        "Vou olhar o painel."
+      ]
+    },
+    {
+      "en": "The database is very slow today.",
+      "pt": "O banco de dados está muito lento hoje."
+    },
+    {
+      "en": "I am testing a theory.",
+      "pt": "Estou testando uma teoria.",
+      "acceptPt": [
+        "Eu estou testando uma teoria.",
+        "Estou testando uma hipótese."
+      ]
+    },
+    {
+      "en": "Can you share the error message?",
+      "pt": "Você pode compartilhar a mensagem de erro?",
+      "acceptPt": [
+        "Pode compartilhar a mensagem de erro?",
+        "Você pode mandar a mensagem de erro?"
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I am checking the ___ now.",
+      "pt": "Estou verificando os logs agora.",
+      "answer": "logs",
+      "options": [
+        "logs",
+        "maybe",
+        "since"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "It ___ like a database problem.",
+      "pt": "Parece um problema no banco de dados.",
+      "answer": "seems",
+      "options": [
+        "seems",
+        "since",
+        "full"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The disk is almost ___.",
+      "pt": "O disco está quase cheio.",
+      "answer": "full",
+      "options": [
+        "full",
+        "since",
+        "clue"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We have had timeouts ___ this morning.",
+      "pt": "Estamos tendo timeouts desde hoje de manhã.",
+      "answer": "since",
+      "options": [
+        "since",
+        "maybe",
+        "full"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I can't ___ the error.",
+      "pt": "Não consigo reproduzir o erro.",
+      "answer": "reproduce",
+      "options": [
+        "reproduce",
+        "clue",
+        "full"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Seu gerente pergunta o que você está fazendo agora. Você está olhando os logs.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I'm checking the logs.",
+      "options": [
+        "I'm checking the logs.",
+        "I checked the menu.",
+        "I'm on vacation."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Do you know the cause?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Not yet, but I found a clue.",
+      "options": [
+        "Not yet, but I found a clue.",
+        "Yes, it's sunny today.",
+        "I don't like coffee."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "memory leak",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Vazamento de memória",
+      "options": [
+        "Vazamento de memória",
+        "Memória cheia de fotos",
+        "Perda de dados do cliente"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "O sistema funcionou bem até as 10h e depois começou a falhar.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "It was working until 10 am.",
+      "options": [
+        "It was working until 10 am.",
+        "It will work after 10 am.",
+        "It works every day at 10 am."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Were you deploying at 9 am?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, I was deploying a fix.",
+      "options": [
+        "Yes, I was deploying a fix.",
+        "Yes, I am a developer.",
+        "No, it's on Monday."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "logs",
+        "clue",
+        "___"
+      ],
+      "answer": "cause",
+      "options": [
+        "cause",
+        "lunch",
+        "holiday"
+      ],
+      "hint": "logs → pista → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "request",
+        "slow response",
+        "___"
+      ],
+      "answer": "timeout",
+      "options": [
+        "timeout",
+        "coffee",
+        "weekend"
+      ],
+      "hint": "requisição → resposta lenta → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "empty",
+        "half",
+        "___"
+      ],
+      "answer": "full",
+      "options": [
+        "full",
+        "since",
+        "clue"
+      ],
+      "hint": "vazio → metade → ?"
+    }
+  ]
+}

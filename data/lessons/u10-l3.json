@@ -1,0 +1,575 @@
+{
+  "id": "u10-l3",
+  "title": "Pontos fortes e desafios",
+  "words": [
+    {
+      "en": "strength",
+      "pt": "ponto forte",
+      "emoji": "💪",
+      "acceptPt": [
+        "força",
+        "qualidade",
+        "ponto positivo"
+      ]
+    },
+    {
+      "en": "weakness",
+      "pt": "ponto fraco",
+      "emoji": "🪫",
+      "acceptPt": [
+        "fraqueza",
+        "defeito",
+        "ponto negativo"
+      ]
+    },
+    {
+      "en": "skill",
+      "pt": "habilidade",
+      "emoji": "🛠️",
+      "acceptPt": [
+        "competência"
+      ]
+    },
+    {
+      "en": "reliable",
+      "pt": "confiável",
+      "emoji": "⚓",
+      "acceptEn": [
+        "dependable",
+        "trustworthy"
+      ]
+    },
+    {
+      "en": "team player",
+      "pt": "colaborativo",
+      "emoji": "🤝",
+      "acceptPt": [
+        "colaborativa",
+        "bom em equipe",
+        "boa em equipe",
+        "pessoa de equipe"
+      ]
+    },
+    {
+      "en": "problem solving",
+      "pt": "resolução de problemas",
+      "emoji": "🧩",
+      "acceptPt": [
+        "resolver problemas"
+      ]
+    },
+    {
+      "en": "detail-oriented",
+      "pt": "detalhista",
+      "emoji": "🔍",
+      "acceptEn": [
+        "attentive to detail"
+      ],
+      "acceptPt": [
+        "atento aos detalhes",
+        "atenta aos detalhes"
+      ]
+    },
+    {
+      "en": "communication",
+      "pt": "comunicação",
+      "emoji": "🗣️"
+    },
+    {
+      "en": "patient",
+      "pt": "paciente",
+      "emoji": "🧘"
+    },
+    {
+      "en": "pressure",
+      "pt": "pressão",
+      "emoji": "⏱️"
+    },
+    {
+      "en": "handle",
+      "pt": "lidar com",
+      "emoji": "✋",
+      "acceptPt": [
+        "lidar",
+        "gerenciar",
+        "administrar"
+      ]
+    },
+    {
+      "en": "criticism",
+      "pt": "crítica",
+      "emoji": "📝",
+      "acceptPt": [
+        "críticas"
+      ]
+    },
+    {
+      "en": "organized",
+      "pt": "organizado",
+      "emoji": "🗄️",
+      "acceptEn": [
+        "organised"
+      ],
+      "acceptPt": [
+        "organizada"
+      ]
+    },
+    {
+      "en": "curious",
+      "pt": "curioso",
+      "emoji": "🤔",
+      "acceptPt": [
+        "curiosa"
+      ]
+    },
+    {
+      "en": "flexible",
+      "pt": "flexível",
+      "emoji": "🤸"
+    },
+    {
+      "en": "public speaking",
+      "pt": "falar em público",
+      "emoji": "🎙️",
+      "acceptPt": [
+        "oratória"
+      ]
+    },
+    {
+      "en": "hard-working",
+      "pt": "esforçado",
+      "emoji": "🐝",
+      "acceptEn": [
+        "hardworking"
+      ],
+      "acceptPt": [
+        "esforçada",
+        "dedicado",
+        "dedicada",
+        "trabalhador",
+        "trabalhadora"
+      ]
+    },
+    {
+      "en": "leadership",
+      "pt": "liderança",
+      "emoji": "👑"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "My biggest strength is communication.",
+      "pt": "Meu maior ponto forte é a comunicação.",
+      "acceptPt": [
+        "O meu maior ponto forte é a comunicação.",
+        "Meu maior ponto forte é comunicação.",
+        "Minha maior qualidade é a comunicação.",
+        "Minha maior força é a comunicação."
+      ]
+    },
+    {
+      "en": "I am good at solving problems.",
+      "pt": "Eu sou bom em resolver problemas.",
+      "acceptPt": [
+        "Sou bom em resolver problemas.",
+        "Eu sou boa em resolver problemas.",
+        "Sou boa em resolver problemas."
+      ]
+    },
+    {
+      "en": "I am a team player.",
+      "pt": "Eu sou uma pessoa colaborativa.",
+      "acceptPt": [
+        "Sou uma pessoa colaborativa.",
+        "Eu sou colaborativo.",
+        "Sou colaborativo.",
+        "Eu sou colaborativa.",
+        "Sou colaborativa.",
+        "Eu trabalho bem em equipe.",
+        "Trabalho bem em equipe."
+      ]
+    },
+    {
+      "en": "I work well under pressure.",
+      "pt": "Eu trabalho bem sob pressão.",
+      "acceptPt": [
+        "Trabalho bem sob pressão."
+      ]
+    },
+    {
+      "en": "My weakness is public speaking.",
+      "pt": "Meu ponto fraco é falar em público.",
+      "acceptPt": [
+        "O meu ponto fraco é falar em público.",
+        "Minha fraqueza é falar em público."
+      ]
+    },
+    {
+      "en": "I am learning to say no.",
+      "pt": "Estou aprendendo a dizer não.",
+      "acceptPt": [
+        "Eu estou aprendendo a dizer não."
+      ]
+    },
+    {
+      "en": "I am very detail-oriented.",
+      "pt": "Eu sou muito detalhista.",
+      "acceptPt": [
+        "Sou muito detalhista."
+      ]
+    },
+    {
+      "en": "Sometimes I spend too much time on details.",
+      "pt": "Às vezes eu passo tempo demais nos detalhes.",
+      "acceptEn": [
+        "I sometimes spend too much time on details."
+      ],
+      "acceptPt": [
+        "Às vezes passo tempo demais nos detalhes.",
+        "Às vezes eu gasto tempo demais com detalhes.",
+        "Às vezes gasto tempo demais com detalhes.",
+        "Às vezes eu passo muito tempo nos detalhes.",
+        "Às vezes passo muito tempo nos detalhes."
+      ]
+    },
+    {
+      "en": "I handle criticism well.",
+      "pt": "Eu lido bem com críticas.",
+      "acceptPt": [
+        "Lido bem com críticas.",
+        "Eu lido bem com crítica.",
+        "Lido bem com crítica."
+      ]
+    },
+    {
+      "en": "I am a patient person.",
+      "pt": "Eu sou uma pessoa paciente.",
+      "acceptPt": [
+        "Sou uma pessoa paciente."
+      ]
+    },
+    {
+      "en": "I like challenges.",
+      "pt": "Eu gosto de desafios.",
+      "acceptPt": [
+        "Gosto de desafios."
+      ]
+    },
+    {
+      "en": "What is your biggest weakness?",
+      "pt": "Qual é o seu maior ponto fraco?",
+      "acceptPt": [
+        "Qual é seu maior ponto fraco?",
+        "Qual o seu maior ponto fraco?",
+        "Qual é a sua maior fraqueza?",
+        "Qual é sua maior fraqueza?"
+      ]
+    },
+    {
+      "en": "What are your strengths?",
+      "pt": "Quais são os seus pontos fortes?",
+      "acceptPt": [
+        "Quais são seus pontos fortes?",
+        "Quais os seus pontos fortes?"
+      ]
+    },
+    {
+      "en": "I am very organized with my tasks.",
+      "pt": "Eu sou muito organizado com as minhas tarefas.",
+      "acceptPt": [
+        "Sou muito organizado com as minhas tarefas.",
+        "Eu sou muito organizada com as minhas tarefas.",
+        "Sou muito organizada com as minhas tarefas.",
+        "Eu sou muito organizado com minhas tarefas.",
+        "Sou muito organizado com minhas tarefas.",
+        "Eu sou muito organizada com minhas tarefas.",
+        "Sou muito organizada com minhas tarefas."
+      ]
+    },
+    {
+      "en": "I always ask questions when I am stuck.",
+      "pt": "Eu sempre faço perguntas quando estou travado.",
+      "acceptPt": [
+        "Sempre faço perguntas quando estou travado.",
+        "Eu sempre faço perguntas quando estou travada.",
+        "Sempre faço perguntas quando estou travada.",
+        "Eu sempre pergunto quando estou travado.",
+        "Sempre pergunto quando estou travado."
+      ]
+    },
+    {
+      "en": "I am curious and I love learning.",
+      "pt": "Eu sou curioso e adoro aprender.",
+      "acceptEn": [
+        "I am curious and I love to learn.",
+        "I am curious and love learning."
+      ],
+      "acceptPt": [
+        "Sou curioso e adoro aprender.",
+        "Eu sou curiosa e adoro aprender.",
+        "Sou curiosa e adoro aprender.",
+        "Eu sou curioso e amo aprender.",
+        "Sou curioso e amo aprender."
+      ]
+    },
+    {
+      "en": "I solved a difficult conflict in my team.",
+      "pt": "Eu resolvi um conflito difícil no meu time.",
+      "acceptPt": [
+        "Resolvi um conflito difícil no meu time.",
+        "Eu resolvi um conflito difícil na minha equipe.",
+        "Resolvi um conflito difícil na minha equipe."
+      ]
+    },
+    {
+      "en": "I am flexible with my schedule.",
+      "pt": "Eu sou flexível com meus horários.",
+      "acceptPt": [
+        "Sou flexível com meus horários.",
+        "Eu sou flexível com os meus horários.",
+        "Sou flexível com os meus horários."
+      ]
+    },
+    {
+      "en": "I want to improve my leadership skills.",
+      "pt": "Eu quero melhorar minhas habilidades de liderança.",
+      "acceptPt": [
+        "Quero melhorar minhas habilidades de liderança.",
+        "Eu quero melhorar as minhas habilidades de liderança.",
+        "Quero melhorar as minhas habilidades de liderança.",
+        "Eu quero desenvolver minhas habilidades de liderança."
+      ]
+    },
+    {
+      "en": "I was shy, but now I present at meetings.",
+      "pt": "Eu era tímido, mas agora apresento nas reuniões.",
+      "acceptPt": [
+        "Eu era tímida, mas agora apresento nas reuniões.",
+        "Era tímido, mas agora apresento nas reuniões.",
+        "Era tímida, mas agora apresento nas reuniões.",
+        "Eu era tímido, mas agora faço apresentações nas reuniões."
+      ]
+    },
+    {
+      "en": "Communication is very important in remote teams.",
+      "pt": "A comunicação é muito importante em times remotos.",
+      "acceptPt": [
+        "Comunicação é muito importante em times remotos.",
+        "A comunicação é muito importante em equipes remotas.",
+        "Comunicação é muito importante em equipes remotas."
+      ]
+    },
+    {
+      "en": "I am hard-working and reliable.",
+      "pt": "Eu sou esforçado e confiável.",
+      "acceptEn": [
+        "I am hardworking and reliable."
+      ],
+      "acceptPt": [
+        "Sou esforçado e confiável.",
+        "Eu sou esforçada e confiável.",
+        "Sou esforçada e confiável.",
+        "Eu sou dedicado e confiável.",
+        "Sou dedicado e confiável.",
+        "Eu sou dedicada e confiável.",
+        "Sou dedicada e confiável."
+      ]
+    },
+    {
+      "en": "Tell me about a challenge you faced.",
+      "pt": "Fale sobre um desafio que você enfrentou.",
+      "acceptPt": [
+        "Me fale sobre um desafio que você enfrentou.",
+        "Conte sobre um desafio que você enfrentou.",
+        "Me conte sobre um desafio que você enfrentou."
+      ]
+    },
+    {
+      "en": "I take notes to stay organized.",
+      "pt": "Eu faço anotações para me manter organizado.",
+      "acceptEn": [
+        "I take notes to stay organised."
+      ],
+      "acceptPt": [
+        "Faço anotações para me manter organizado.",
+        "Eu faço anotações para me manter organizada.",
+        "Faço anotações para me manter organizada.",
+        "Eu anoto tudo para me manter organizado."
+      ]
+    },
+    {
+      "en": "I stay calm when things go wrong.",
+      "pt": "Eu mantenho a calma quando as coisas dão errado.",
+      "acceptPt": [
+        "Mantenho a calma quando as coisas dão errado.",
+        "Eu fico calmo quando as coisas dão errado.",
+        "Fico calmo quando as coisas dão errado.",
+        "Eu fico calma quando as coisas dão errado.",
+        "Fico calma quando as coisas dão errado."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I am good ___ solving problems.",
+      "pt": "Eu sou bom em resolver problemas.",
+      "answer": "at",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I work well ___ pressure.",
+      "pt": "Eu trabalho bem sob pressão.",
+      "answer": "under",
+      "options": [
+        "under",
+        "below",
+        "over"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "My biggest ___ is communication.",
+      "pt": "Meu maior ponto forte é a comunicação.",
+      "answer": "strength",
+      "options": [
+        "strength",
+        "strong",
+        "stronger"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I am learning ___ say no.",
+      "pt": "Estou aprendendo a dizer não.",
+      "answer": "to",
+      "options": [
+        "to",
+        "for",
+        "at"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ criticism well.",
+      "pt": "Eu lido bem com críticas.",
+      "answer": "handle",
+      "options": [
+        "handle",
+        "handles",
+        "handling"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Tell me about a challenge you ___.",
+      "pt": "Fale sobre um desafio que você enfrentou.",
+      "answer": "faced",
+      "options": [
+        "faced",
+        "facing",
+        "faces"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What is your biggest weakness?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Sometimes I spend too much time on details.",
+      "options": [
+        "Sometimes I spend too much time on details.",
+        "I'm available next Monday.",
+        "My salary is good."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer dizer que trabalha bem em equipe.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I'm a team player.",
+      "options": [
+        "I'm a team player.",
+        "I'm a team leader player.",
+        "I play with the team on weekends."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "How do you handle pressure?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I stay calm and make a list of priorities.",
+      "options": [
+        "I stay calm and make a list of priorities.",
+        "I work from home.",
+        "I graduated in 2019."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Perguntam seus pontos fortes. Você quer citar organização.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I'm very organized.",
+      "options": [
+        "I'm very organized.",
+        "I'm very organization.",
+        "I organize very."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Tell me about a challenge you faced.",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "We had a tight deadline, so I organized the tasks.",
+      "options": [
+        "We had a tight deadline, so I organized the tasks.",
+        "I like challenges in my free time.",
+        "Yes, I faced it."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "listen",
+        "understand",
+        "___"
+      ],
+      "answer": "answer",
+      "options": [
+        "answer",
+        "sleep",
+        "forget"
+      ],
+      "hint": "ouvir → entender → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "try",
+        "fail",
+        "___"
+      ],
+      "answer": "learn",
+      "options": [
+        "learn",
+        "sleep",
+        "lunch"
+      ],
+      "hint": "tentar → falhar → ?"
+    }
+  ]
+}

@@ -1,0 +1,584 @@
+{
+  "id": "u10-l1",
+  "title": "Fale sobre você",
+  "words": [
+    {
+      "en": "interview",
+      "pt": "entrevista",
+      "emoji": "🎤"
+    },
+    {
+      "en": "background",
+      "pt": "formação",
+      "emoji": "📜",
+      "acceptPt": [
+        "histórico",
+        "trajetória"
+      ]
+    },
+    {
+      "en": "degree",
+      "pt": "diploma",
+      "emoji": "🎓",
+      "acceptPt": [
+        "graduação",
+        "formação"
+      ]
+    },
+    {
+      "en": "university",
+      "pt": "universidade",
+      "emoji": "🏛️",
+      "acceptPt": [
+        "faculdade"
+      ]
+    },
+    {
+      "en": "computer science",
+      "pt": "ciência da computação",
+      "emoji": "💻"
+    },
+    {
+      "en": "currently",
+      "pt": "atualmente",
+      "emoji": "⏳",
+      "acceptPt": [
+        "no momento",
+        "hoje em dia"
+      ]
+    },
+    {
+      "en": "passionate",
+      "pt": "apaixonado",
+      "emoji": "❤️",
+      "acceptPt": [
+        "apaixonada"
+      ]
+    },
+    {
+      "en": "self-taught",
+      "pt": "autodidata",
+      "emoji": "📚"
+    },
+    {
+      "en": "live",
+      "pt": "morar",
+      "emoji": "🏠",
+      "acceptPt": [
+        "viver",
+        "moro"
+      ]
+    },
+    {
+      "en": "city",
+      "pt": "cidade",
+      "emoji": "🏙️"
+    },
+    {
+      "en": "hometown",
+      "pt": "cidade natal",
+      "emoji": "🏡"
+    },
+    {
+      "en": "relocate",
+      "pt": "mudar de cidade",
+      "emoji": "📦",
+      "acceptPt": [
+        "mudar-se",
+        "se mudar",
+        "mudar de país",
+        "me mudar"
+      ],
+      "acceptEn": [
+        "move"
+      ]
+    },
+    {
+      "en": "graduate",
+      "pt": "formar-se",
+      "emoji": "👩‍🎓",
+      "acceptPt": [
+        "se formar",
+        "formar",
+        "me formei",
+        "graduar-se"
+      ]
+    },
+    {
+      "en": "introduce",
+      "pt": "apresentar",
+      "emoji": "🙋",
+      "acceptPt": [
+        "apresentar-se",
+        "se apresentar"
+      ]
+    },
+    {
+      "en": "field",
+      "pt": "área",
+      "emoji": "🧭",
+      "acceptPt": [
+        "campo"
+      ]
+    },
+    {
+      "en": "free time",
+      "pt": "tempo livre",
+      "emoji": "🎮",
+      "acceptPt": [
+        "horas vagas"
+      ]
+    },
+    {
+      "en": "enjoy",
+      "pt": "curtir",
+      "emoji": "😄",
+      "acceptPt": [
+        "gostar de",
+        "aproveitar"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Tell me about yourself.",
+      "pt": "Fale sobre você.",
+      "acceptPt": [
+        "Me fale sobre você.",
+        "Fale um pouco sobre você.",
+        "Conte sobre você.",
+        "Me conte sobre você."
+      ]
+    },
+    {
+      "en": "I am a backend developer.",
+      "pt": "Eu sou desenvolvedor backend.",
+      "acceptEn": [
+        "I am a back-end developer."
+      ],
+      "acceptPt": [
+        "Sou desenvolvedor backend.",
+        "Eu sou desenvolvedora backend.",
+        "Sou desenvolvedora backend.",
+        "Eu sou desenvolvedor back-end.",
+        "Sou desenvolvedor back-end.",
+        "Eu sou desenvolvedora back-end.",
+        "Sou desenvolvedora back-end."
+      ]
+    },
+    {
+      "en": "I live in São Paulo with my family.",
+      "pt": "Eu moro em São Paulo com a minha família.",
+      "acceptPt": [
+        "Moro em São Paulo com a minha família.",
+        "Eu moro em São Paulo com minha família.",
+        "Moro em São Paulo com minha família."
+      ]
+    },
+    {
+      "en": "I have five years of experience.",
+      "pt": "Eu tenho cinco anos de experiência.",
+      "acceptPt": [
+        "Tenho cinco anos de experiência."
+      ]
+    },
+    {
+      "en": "I currently work at a bank.",
+      "pt": "Atualmente eu trabalho em um banco.",
+      "acceptEn": [
+        "Currently I work at a bank.",
+        "I work at a bank currently.",
+        "Currently, I work at a bank."
+      ],
+      "acceptPt": [
+        "Atualmente trabalho em um banco.",
+        "Eu trabalho em um banco atualmente.",
+        "Trabalho em um banco atualmente.",
+        "Atualmente eu trabalho num banco.",
+        "Atualmente trabalho num banco."
+      ]
+    },
+    {
+      "en": "I have a degree in computer science.",
+      "pt": "Eu sou formado em ciência da computação.",
+      "acceptPt": [
+        "Sou formado em ciência da computação.",
+        "Eu sou formada em ciência da computação.",
+        "Sou formada em ciência da computação.",
+        "Eu tenho diploma em ciência da computação.",
+        "Tenho diploma em ciência da computação.",
+        "Eu tenho graduação em ciência da computação.",
+        "Tenho graduação em ciência da computação."
+      ]
+    },
+    {
+      "en": "I graduated in 2019.",
+      "pt": "Eu me formei em 2019.",
+      "acceptPt": [
+        "Me formei em 2019.",
+        "Formei-me em 2019."
+      ]
+    },
+    {
+      "en": "I am self-taught.",
+      "pt": "Eu sou autodidata.",
+      "acceptPt": [
+        "Sou autodidata."
+      ]
+    },
+    {
+      "en": "I learned to code on YouTube.",
+      "pt": "Eu aprendi a programar no YouTube.",
+      "acceptEn": [
+        "I learned how to code on YouTube.",
+        "I learnt to code on YouTube."
+      ],
+      "acceptPt": [
+        "Aprendi a programar no YouTube.",
+        "Eu aprendi a programar pelo YouTube.",
+        "Aprendi a programar pelo YouTube."
+      ]
+    },
+    {
+      "en": "I am passionate about technology.",
+      "pt": "Eu sou apaixonado por tecnologia.",
+      "acceptPt": [
+        "Sou apaixonado por tecnologia.",
+        "Eu sou apaixonada por tecnologia.",
+        "Sou apaixonada por tecnologia."
+      ]
+    },
+    {
+      "en": "My background is in design.",
+      "pt": "Minha formação é em design.",
+      "acceptPt": [
+        "A minha formação é em design.",
+        "Meu histórico é em design."
+      ]
+    },
+    {
+      "en": "I moved to Curitiba last year.",
+      "pt": "Eu me mudei para Curitiba no ano passado.",
+      "acceptEn": [
+        "Last year I moved to Curitiba.",
+        "Last year, I moved to Curitiba."
+      ],
+      "acceptPt": [
+        "Me mudei para Curitiba no ano passado.",
+        "Eu me mudei para Curitiba ano passado.",
+        "Me mudei para Curitiba ano passado.",
+        "Mudei para Curitiba no ano passado.",
+        "Mudei para Curitiba ano passado."
+      ]
+    },
+    {
+      "en": "My hometown is Recife.",
+      "pt": "Minha cidade natal é Recife.",
+      "acceptPt": [
+        "A minha cidade natal é Recife."
+      ]
+    },
+    {
+      "en": "In my free time, I play guitar.",
+      "pt": "No meu tempo livre, eu toco violão.",
+      "acceptEn": [
+        "I play guitar in my free time."
+      ],
+      "acceptPt": [
+        "No meu tempo livre, toco violão.",
+        "Nas horas vagas, eu toco violão.",
+        "Nas horas vagas, toco violão."
+      ]
+    },
+    {
+      "en": "I enjoy solving problems.",
+      "pt": "Eu gosto de resolver problemas.",
+      "acceptEn": [
+        "I like solving problems.",
+        "I like to solve problems."
+      ],
+      "acceptPt": [
+        "Gosto de resolver problemas.",
+        "Eu curto resolver problemas.",
+        "Curto resolver problemas.",
+        "Eu adoro resolver problemas.",
+        "Adoro resolver problemas."
+      ]
+    },
+    {
+      "en": "My field is data science.",
+      "pt": "Minha área é ciência de dados.",
+      "acceptPt": [
+        "A minha área é ciência de dados."
+      ]
+    },
+    {
+      "en": "Let me introduce myself.",
+      "pt": "Deixe-me apresentar.",
+      "acceptPt": [
+        "Deixa eu me apresentar.",
+        "Deixe eu me apresentar.",
+        "Vou me apresentar.",
+        "Permita-me me apresentar."
+      ]
+    },
+    {
+      "en": "Thank you for the opportunity.",
+      "pt": "Obrigado pela oportunidade.",
+      "acceptEn": [
+        "Thanks for the opportunity."
+      ],
+      "acceptPt": [
+        "Obrigada pela oportunidade.",
+        "Muito obrigado pela oportunidade.",
+        "Muito obrigada pela oportunidade."
+      ]
+    },
+    {
+      "en": "It is nice to meet you.",
+      "pt": "É um prazer conhecer você.",
+      "acceptEn": [
+        "Nice to meet you."
+      ],
+      "acceptPt": [
+        "Prazer em conhecer você.",
+        "É um prazer te conhecer.",
+        "Prazer em te conhecer.",
+        "Prazer em conhecê-lo.",
+        "Prazer em conhecê-la.",
+        "É um prazer conhecê-lo.",
+        "É um prazer conhecê-la."
+      ]
+    },
+    {
+      "en": "I studied at a public university.",
+      "pt": "Eu estudei numa universidade pública.",
+      "acceptPt": [
+        "Estudei numa universidade pública.",
+        "Eu estudei em uma universidade pública.",
+        "Estudei em uma universidade pública.",
+        "Eu estudei numa faculdade pública.",
+        "Estudei numa faculdade pública."
+      ]
+    },
+    {
+      "en": "I work with React and Node.",
+      "pt": "Eu trabalho com React e Node.",
+      "acceptPt": [
+        "Trabalho com React e Node."
+      ]
+    },
+    {
+      "en": "I want to grow in my career.",
+      "pt": "Eu quero crescer na minha carreira.",
+      "acceptPt": [
+        "Quero crescer na minha carreira.",
+        "Eu quero crescer na carreira.",
+        "Quero crescer na carreira."
+      ]
+    },
+    {
+      "en": "I started my career as a tester.",
+      "pt": "Eu comecei minha carreira como testador.",
+      "acceptPt": [
+        "Comecei minha carreira como testador.",
+        "Eu comecei a minha carreira como testador.",
+        "Comecei a minha carreira como testador.",
+        "Eu comecei minha carreira como testadora.",
+        "Comecei minha carreira como testadora.",
+        "Eu comecei minha carreira como tester.",
+        "Comecei minha carreira como tester."
+      ]
+    },
+    {
+      "en": "I speak Portuguese and some English.",
+      "pt": "Eu falo português e um pouco de inglês.",
+      "acceptPt": [
+        "Falo português e um pouco de inglês."
+      ]
+    },
+    {
+      "en": "I am thirty years old.",
+      "pt": "Eu tenho trinta anos.",
+      "acceptEn": [
+        "I am thirty."
+      ],
+      "acceptPt": [
+        "Tenho trinta anos."
+      ]
+    },
+    {
+      "en": "I am looking for a new challenge.",
+      "pt": "Estou procurando um novo desafio.",
+      "acceptPt": [
+        "Eu estou procurando um novo desafio.",
+        "Estou buscando um novo desafio.",
+        "Eu estou buscando um novo desafio.",
+        "Procuro um novo desafio."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I have five years of ___.",
+      "pt": "Eu tenho cinco anos de experiência.",
+      "answer": "experience",
+      "options": [
+        "experience",
+        "hometown",
+        "degree"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I am passionate ___ technology.",
+      "pt": "Eu sou apaixonado por tecnologia.",
+      "answer": "about",
+      "options": [
+        "about",
+        "at",
+        "of"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ in São Paulo with my family.",
+      "pt": "Eu moro em São Paulo com a minha família.",
+      "answer": "live",
+      "options": [
+        "live",
+        "lives",
+        "living"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Tell me about ___.",
+      "pt": "Fale sobre você.",
+      "answer": "yourself",
+      "options": [
+        "yourself",
+        "myself",
+        "your"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ in 2019.",
+      "pt": "Eu me formei em 2019.",
+      "answer": "graduated",
+      "options": [
+        "graduated",
+        "graduation",
+        "graduates"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I am ___; I learned to code alone.",
+      "pt": "Eu sou autodidata; aprendi a programar sozinho.",
+      "answer": "self-taught",
+      "options": [
+        "self-taught",
+        "hometown",
+        "currently"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Tell me about yourself.",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I'm a developer with five years of experience.",
+      "options": [
+        "I'm a developer with five years of experience.",
+        "I'm fine, thank you.",
+        "Yes, I am."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "O entrevistador pergunta onde você mora.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I live in Belo Horizonte.",
+      "options": [
+        "I live in Belo Horizonte.",
+        "I work from 9 to 5.",
+        "I graduated in 2019."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What do you do in your free time?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I play video games and read books.",
+      "options": [
+        "I play video games and read books.",
+        "I'm free on Monday.",
+        "I have five years of experience."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer dizer que aprendeu a programar sozinho.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I'm self-taught.",
+      "options": [
+        "I'm self-taught.",
+        "I'm a hometown.",
+        "I'm currently."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Where did you study?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I studied computer science at USP.",
+      "options": [
+        "I studied computer science at USP.",
+        "I study every day.",
+        "I live near the office."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "study",
+        "graduate",
+        "___"
+      ],
+      "answer": "work",
+      "options": [
+        "work",
+        "born",
+        "enjoy"
+      ],
+      "hint": "estudar → formar-se → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "city",
+        "state",
+        "___"
+      ],
+      "answer": "country",
+      "options": [
+        "country",
+        "street",
+        "house"
+      ],
+      "hint": "cidade → estado → ?"
+    }
+  ]
+}

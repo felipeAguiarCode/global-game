@@ -1,0 +1,574 @@
+{
+  "id": "u9-l4",
+  "title": "Apresentando o roadmap",
+  "words": [
+    {
+      "en": "roadmap",
+      "pt": "roteiro",
+      "emoji": "🗺️",
+      "acceptPt": [
+        "plano de produto",
+        "planejamento",
+        "mapa do produto"
+      ]
+    },
+    {
+      "en": "quarter",
+      "pt": "trimestre",
+      "emoji": "📆"
+    },
+    {
+      "en": "launch",
+      "pt": "lançamento",
+      "emoji": "🚀",
+      "acceptPt": [
+        "lançar"
+      ]
+    },
+    {
+      "en": "milestone",
+      "pt": "marco",
+      "emoji": "🏁",
+      "acceptPt": [
+        "etapa importante"
+      ]
+    },
+    {
+      "en": "by the end",
+      "pt": "até o fim",
+      "emoji": "⌛",
+      "acceptPt": [
+        "até o final"
+      ]
+    },
+    {
+      "en": "phase",
+      "pt": "fase",
+      "emoji": "🌓",
+      "acceptPt": [
+        "etapa"
+      ]
+    },
+    {
+      "en": "target",
+      "pt": "alvo",
+      "emoji": "🎯",
+      "acceptPt": [
+        "meta",
+        "objetivo"
+      ]
+    },
+    {
+      "en": "beta version",
+      "pt": "versão beta",
+      "emoji": "🧪",
+      "acceptPt": [
+        "versão de teste"
+      ]
+    },
+    {
+      "en": "stakeholder",
+      "pt": "parte interessada",
+      "emoji": "🤝",
+      "acceptPt": [
+        "interessado",
+        "interessada",
+        "partes interessadas"
+      ]
+    },
+    {
+      "en": "feedback loop",
+      "pt": "ciclo de feedback",
+      "emoji": "🔁",
+      "acceptPt": [
+        "ciclo de retorno"
+      ]
+    },
+    {
+      "en": "expand",
+      "pt": "expandir",
+      "emoji": "🌍",
+      "acceptPt": [
+        "ampliar",
+        "crescer"
+      ]
+    },
+    {
+      "en": "vision",
+      "pt": "visão",
+      "emoji": "👁️"
+    },
+    {
+      "en": "timeline",
+      "pt": "linha do tempo",
+      "emoji": "📊",
+      "acceptPt": [
+        "cronograma"
+      ]
+    },
+    {
+      "en": "market",
+      "pt": "mercado",
+      "emoji": "🏪"
+    },
+    {
+      "en": "first half",
+      "pt": "primeiro semestre",
+      "emoji": "🌗",
+      "acceptPt": [
+        "primeira metade"
+      ]
+    },
+    {
+      "en": "announce",
+      "pt": "anunciar",
+      "emoji": "📣",
+      "acceptPt": [
+        "divulgar"
+      ]
+    },
+    {
+      "en": "key result",
+      "pt": "resultado-chave",
+      "emoji": "🔑",
+      "acceptPt": [
+        "resultado principal"
+      ]
+    },
+    {
+      "en": "on track",
+      "pt": "no caminho certo",
+      "emoji": "🛤️",
+      "acceptPt": [
+        "dentro do prazo",
+        "nos trilhos"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "This is our roadmap for next year.",
+      "pt": "Este é o nosso roadmap para o ano que vem.",
+      "acceptPt": [
+        "Esse é o nosso roadmap para o ano que vem.",
+        "Este é nosso roadmap para o próximo ano.",
+        "Este é o nosso roteiro para o ano que vem.",
+        "Esse é nosso roadmap para o ano que vem."
+      ]
+    },
+    {
+      "en": "We are going to launch the app in the third quarter.",
+      "pt": "Vamos lançar o app no terceiro trimestre.",
+      "acceptEn": [
+        "We will launch the app in the third quarter.",
+        "We are going to launch the app in Q3."
+      ],
+      "acceptPt": [
+        "A gente vai lançar o app no terceiro trimestre.",
+        "Vamos lançar o aplicativo no terceiro trimestre.",
+        "Nós vamos lançar o app no terceiro trimestre."
+      ]
+    },
+    {
+      "en": "The first milestone is the beta version.",
+      "pt": "O primeiro marco é a versão beta.",
+      "acceptPt": [
+        "O primeiro marco é a versão de teste."
+      ]
+    },
+    {
+      "en": "We will finish the first phase by the end of May.",
+      "pt": "Vamos terminar a primeira fase até o fim de maio.",
+      "acceptEn": [
+        "We are going to finish the first phase by the end of May."
+      ],
+      "acceptPt": [
+        "Vamos terminar a primeira fase até o final de maio.",
+        "A gente vai terminar a primeira fase até o fim de maio.",
+        "Nós vamos terminar a primeira fase até o fim de maio.",
+        "Vamos concluir a primeira fase até o fim de maio."
+      ]
+    },
+    {
+      "en": "Our target is to double the users.",
+      "pt": "Nossa meta é dobrar os usuários.",
+      "acceptEn": [
+        "Our goal is to double the users.",
+        "Our target is to double the number of users."
+      ],
+      "acceptPt": [
+        "Nosso alvo é dobrar os usuários.",
+        "Nosso objetivo é dobrar os usuários.",
+        "Nossa meta é dobrar o número de usuários."
+      ]
+    },
+    {
+      "en": "The stakeholders want to see the roadmap.",
+      "pt": "As partes interessadas querem ver o roadmap.",
+      "acceptPt": [
+        "Os stakeholders querem ver o roadmap.",
+        "As partes interessadas querem ver o roteiro."
+      ]
+    },
+    {
+      "en": "We need a short feedback loop with users.",
+      "pt": "Precisamos de um ciclo de feedback curto com os usuários.",
+      "acceptPt": [
+        "Nós precisamos de um ciclo de feedback curto com os usuários.",
+        "Precisamos de um ciclo curto de feedback com os usuários.",
+        "A gente precisa de um ciclo de feedback curto com os usuários."
+      ]
+    },
+    {
+      "en": "Next year we are going to expand to Mexico.",
+      "pt": "No ano que vem vamos expandir para o México.",
+      "acceptEn": [
+        "We are going to expand to Mexico next year.",
+        "Next year we will expand to Mexico.",
+        "We will expand to Mexico next year."
+      ],
+      "acceptPt": [
+        "Ano que vem vamos expandir para o México.",
+        "Vamos expandir para o México no ano que vem.",
+        "No próximo ano vamos expandir para o México.",
+        "No ano que vem a gente vai expandir para o México."
+      ]
+    },
+    {
+      "en": "Our vision is simple: easy payments for everyone.",
+      "pt": "Nossa visão é simples: pagamentos fáceis para todos.",
+      "acceptPt": [
+        "A nossa visão é simples: pagamentos fáceis para todos.",
+        "Nossa visão é simples: pagamento fácil para todos."
+      ]
+    },
+    {
+      "en": "Let me show you the timeline.",
+      "pt": "Deixa eu mostrar a linha do tempo para vocês.",
+      "acceptPt": [
+        "Vou mostrar a linha do tempo para vocês.",
+        "Deixa eu te mostrar a linha do tempo.",
+        "Vou te mostrar a linha do tempo.",
+        "Deixe-me mostrar a linha do tempo.",
+        "Deixa eu mostrar o cronograma para vocês."
+      ]
+    },
+    {
+      "en": "The market is changing very fast.",
+      "pt": "O mercado está mudando muito rápido.",
+      "acceptPt": [
+        "O mercado está mudando muito depressa."
+      ]
+    },
+    {
+      "en": "In the first half, we will focus on mobile.",
+      "pt": "No primeiro semestre, vamos focar em mobile.",
+      "acceptEn": [
+        "In the first half, we are going to focus on mobile.",
+        "We will focus on mobile in the first half."
+      ],
+      "acceptPt": [
+        "No primeiro semestre, a gente vai focar em mobile.",
+        "No primeiro semestre vamos focar no mobile.",
+        "No primeiro semestre, vamos focar no celular.",
+        "Vamos focar em mobile no primeiro semestre."
+      ]
+    },
+    {
+      "en": "We will announce the new plan next month.",
+      "pt": "Vamos anunciar o novo plano no mês que vem.",
+      "acceptEn": [
+        "We are going to announce the new plan next month."
+      ],
+      "acceptPt": [
+        "Vamos anunciar o plano novo no mês que vem.",
+        "A gente vai anunciar o novo plano no mês que vem.",
+        "Vamos anunciar o novo plano mês que vem.",
+        "No mês que vem vamos anunciar o novo plano."
+      ]
+    },
+    {
+      "en": "Are we on track for the launch?",
+      "pt": "Estamos no caminho certo para o lançamento?",
+      "acceptPt": [
+        "A gente está no caminho certo para o lançamento?",
+        "Estamos dentro do prazo para o lançamento?",
+        "Estamos no caminho certo pro lançamento?"
+      ]
+    },
+    {
+      "en": "Yes, we are on track.",
+      "pt": "Sim, estamos no caminho certo.",
+      "acceptPt": [
+        "Sim, estamos dentro do prazo.",
+        "Sim, a gente está no caminho certo."
+      ]
+    },
+    {
+      "en": "Each quarter has one main goal.",
+      "pt": "Cada trimestre tem um objetivo principal.",
+      "acceptEn": [
+        "Every quarter has one main goal."
+      ],
+      "acceptPt": [
+        "Cada trimestre tem uma meta principal.",
+        "Todo trimestre tem um objetivo principal."
+      ]
+    },
+    {
+      "en": "The key result is more active users.",
+      "pt": "O resultado-chave é ter mais usuários ativos.",
+      "acceptPt": [
+        "O resultado-chave é mais usuários ativos.",
+        "O resultado principal é ter mais usuários ativos."
+      ]
+    },
+    {
+      "en": "The beta version will be ready in June.",
+      "pt": "A versão beta vai ficar pronta em junho.",
+      "acceptEn": [
+        "The beta version is going to be ready in June."
+      ],
+      "acceptPt": [
+        "A versão beta vai estar pronta em junho.",
+        "A versão beta fica pronta em junho."
+      ]
+    },
+    {
+      "en": "This slide shows the three phases of the project.",
+      "pt": "Este slide mostra as três fases do projeto.",
+      "acceptPt": [
+        "Esse slide mostra as três fases do projeto."
+      ]
+    },
+    {
+      "en": "After the launch, we will collect feedback.",
+      "pt": "Depois do lançamento, vamos coletar feedback.",
+      "acceptEn": [
+        "After the launch, we are going to collect feedback.",
+        "We will collect feedback after the launch."
+      ],
+      "acceptPt": [
+        "Depois do lançamento, a gente vai coletar feedback.",
+        "Após o lançamento, vamos coletar feedback.",
+        "Depois do lançamento, vamos coletar opiniões.",
+        "Depois do lançamento vamos recolher feedback."
+      ]
+    },
+    {
+      "en": "What is the next milestone?",
+      "pt": "Qual é o próximo marco?",
+      "acceptPt": [
+        "Qual o próximo marco?"
+      ]
+    },
+    {
+      "en": "The roadmap can change every quarter.",
+      "pt": "O roadmap pode mudar a cada trimestre.",
+      "acceptPt": [
+        "O roadmap pode mudar todo trimestre.",
+        "O roteiro pode mudar a cada trimestre."
+      ]
+    },
+    {
+      "en": "We want to grow in the Brazilian market.",
+      "pt": "Queremos crescer no mercado brasileiro.",
+      "acceptPt": [
+        "Nós queremos crescer no mercado brasileiro.",
+        "A gente quer crescer no mercado brasileiro."
+      ]
+    },
+    {
+      "en": "Any questions about the roadmap?",
+      "pt": "Alguma dúvida sobre o roadmap?",
+      "acceptEn": [
+        "Do you have any questions about the roadmap?",
+        "Are there any questions about the roadmap?"
+      ],
+      "acceptPt": [
+        "Alguma pergunta sobre o roadmap?",
+        "Vocês têm alguma dúvida sobre o roadmap?",
+        "Alguma dúvida sobre o roteiro?"
+      ]
+    },
+    {
+      "en": "By the end of the year, we will have a new website.",
+      "pt": "Até o fim do ano, vamos ter um site novo.",
+      "acceptEn": [
+        "By the end of the year, we are going to have a new website.",
+        "We will have a new website by the end of the year."
+      ],
+      "acceptPt": [
+        "Até o final do ano, vamos ter um site novo.",
+        "Até o fim do ano, teremos um site novo.",
+        "Até o fim do ano, a gente vai ter um site novo.",
+        "Até o fim do ano, vamos ter um novo site."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "We are going to ___ the app in the third quarter.",
+      "pt": "Vamos lançar o app no terceiro trimestre.",
+      "answer": "launch",
+      "options": [
+        "launch",
+        "lunch",
+        "vision"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The first ___ is the beta version.",
+      "pt": "O primeiro marco é a versão beta.",
+      "answer": "milestone",
+      "options": [
+        "milestone",
+        "market",
+        "expand"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We will finish the first phase by the ___ of May.",
+      "pt": "Vamos terminar a primeira fase até o fim de maio.",
+      "answer": "end",
+      "options": [
+        "end",
+        "and",
+        "finish"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Are we on ___ for the launch?",
+      "pt": "Estamos no caminho certo para o lançamento?",
+      "answer": "track",
+      "options": [
+        "track",
+        "trick",
+        "truck"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Our ___ is simple: easy payments for everyone.",
+      "pt": "Nossa visão é simples: pagamentos fáceis para todos.",
+      "answer": "vision",
+      "options": [
+        "vision",
+        "phase",
+        "timeline"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você vai começar a apresentar o roadmap para o time.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Let me show you our roadmap.",
+      "options": [
+        "Let me show you our roadmap.",
+        "Let me fix this bug.",
+        "I showed the roadmap last year."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "When are we going to launch?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "In the third quarter.",
+      "options": [
+        "In the third quarter.",
+        "Yesterday afternoon.",
+        "Because it is important."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Are we on track for the launch?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, everything is going as planned.",
+      "options": [
+        "Yes, everything is going as planned.",
+        "Yes, the train is late.",
+        "No, I don't like launches."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "quarter",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Trimestre",
+      "options": [
+        "Trimestre",
+        "Semana",
+        "Semestre"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer saber qual é o próximo marco do projeto.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "What is the next milestone?",
+      "options": [
+        "What is the next milestone?",
+        "What was the last bug?",
+        "Where is the milestone?"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer anunciar que a versão beta fica pronta em junho.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "The beta version will be ready in June.",
+      "options": [
+        "The beta version will be ready in June.",
+        "The beta version was ready in June.",
+        "The beta version is not important."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "plan",
+        "build",
+        "___"
+      ],
+      "answer": "launch",
+      "options": [
+        "launch",
+        "plan",
+        "yesterday"
+      ],
+      "hint": "planejar → construir → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "this quarter",
+        "next quarter",
+        "___"
+      ],
+      "answer": "next year",
+      "options": [
+        "next year",
+        "last month",
+        "yesterday"
+      ],
+      "hint": "este trimestre → próximo trimestre → ?"
+    }
+  ]
+}

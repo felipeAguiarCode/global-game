@@ -33,15 +33,31 @@ function assertValid(ex, label) {
   }
 }
 
-test('curso: 5 unidades, cada uma com 4 lições, 1 baú e 1 revisão', () => {
-  const units = course.sections[0].units;
-  assert.equal(units.length, 5);
-  for (const u of units) {
-    assert.equal(u.nodes.filter((n) => n.type === 'lesson').length, 4);
-    assert.equal(u.nodes.filter((n) => n.type === 'chest').length, 1);
-    assert.equal(u.nodes.at(-1).type, 'review');
+test('curso: 2 seções de 5 unidades, cada uma com 4 lições, 1 baú e 1 revisão', () => {
+  assert.equal(course.sections.length, 2);
+  for (const section of course.sections) {
+    assert.equal(section.units.length, 5, section.id);
+    section.units.forEach((u, i) => {
+      assert.equal(u.number, i + 1, `${u.id}: número dentro da seção`);
+      assert.equal(u.nodes.filter((n) => n.type === 'lesson').length, 4);
+      assert.equal(u.nodes.filter((n) => n.type === 'chest').length, 1);
+      assert.equal(u.nodes.at(-1).type, 'review');
+    });
   }
   assert.equal(new Set(flat.map((n) => n.id)).size, flat.length);
+  assert.equal(new Set(course.sections.flatMap((s) => s.units.map((u) => u.id))).size, 10);
+});
+
+test('seção 2: palavras novas, sem repetir a seção 1 nem entre as lições', () => {
+  const s1 = new Set(flat.filter((n) => n.type === 'lesson' && n.sectionId === 's1').flatMap((n) => lessons[n.lesson].words.map((w) => w.key)));
+  const seen = new Map();
+  for (const n of flat.filter((x) => x.type === 'lesson' && x.sectionId === 's2')) {
+    for (const w of lessons[n.lesson].words) {
+      assert.ok(!s1.has(w.key), `${n.lesson}: "${w.en}" já está na seção 1`);
+      assert.ok(!seen.has(w.key), `${n.lesson}: "${w.en}" repete ${seen.get(w.key)}`);
+      seen.set(w.key, n.lesson);
+    }
+  }
 });
 
 test('itens escritos à mão têm a resposta entre as opções', () => {
@@ -56,12 +72,14 @@ test('itens escritos à mão têm a resposta entre as opções', () => {
   }
 });
 
-test('cada lição tem um leque grande de itens para sortear', () => {
+test('cada lição tem um leque grande de itens para sortear (maior na seção 2)', () => {
+  const sectionOf = Object.fromEntries(flat.filter((n) => n.type === 'lesson').map((n) => [n.lesson, n.sectionId]));
   for (const l of Object.values(lessons)) {
-    assert.ok(l.words.length >= 11, `${l.id}: só ${l.words.length} palavras`);
-    assert.ok(l.sentences.length >= 14, `${l.id}: só ${l.sentences.length} frases`);
-    assert.ok(l.custom.length >= 7, `${l.id}: só ${l.custom.length} itens escritos à mão`);
-    assert.ok(l.custom.filter((c) => c.type === 'mc').length >= 2, `${l.id}: poucas situações (mc)`);
+    const min = sectionOf[l.id] === 's2' ? { words: 16, sentences: 24, custom: 12, mc: 4 } : { words: 11, sentences: 14, custom: 7, mc: 2 };
+    assert.ok(l.words.length >= min.words, `${l.id}: só ${l.words.length} palavras`);
+    assert.ok(l.sentences.length >= min.sentences, `${l.id}: só ${l.sentences.length} frases`);
+    assert.ok(l.custom.length >= min.custom, `${l.id}: só ${l.custom.length} itens escritos à mão`);
+    assert.ok(l.custom.filter((c) => c.type === 'mc').length >= min.mc, `${l.id}: poucas situações (mc)`);
     const emojis = l.words.map((w) => w.emoji).filter(Boolean);
     assert.equal(new Set(emojis).size, emojis.length, `${l.id}: emoji repetido`);
     assert.equal(new Set(l.sentences.map((s) => s.en.toLowerCase())).size, l.sentences.length, `${l.id}: frase repetida`);

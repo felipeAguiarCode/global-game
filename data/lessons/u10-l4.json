@@ -1,0 +1,513 @@
+{
+  "id": "u10-l4",
+  "title": "Perguntas e proposta",
+  "words": [
+    {
+      "en": "salary",
+      "pt": "salário",
+      "emoji": "💰"
+    },
+    {
+      "en": "benefits",
+      "pt": "benefícios",
+      "emoji": "🎁"
+    },
+    {
+      "en": "hybrid",
+      "pt": "híbrido",
+      "emoji": "🔀",
+      "acceptPt": [
+        "híbrida"
+      ]
+    },
+    {
+      "en": "notice period",
+      "pt": "aviso prévio",
+      "emoji": "📅"
+    },
+    {
+      "en": "contract",
+      "pt": "contrato",
+      "emoji": "📄"
+    },
+    {
+      "en": "offer",
+      "pt": "proposta",
+      "emoji": "📨",
+      "acceptPt": [
+        "oferta"
+      ]
+    },
+    {
+      "en": "health insurance",
+      "pt": "plano de saúde",
+      "emoji": "🏥",
+      "acceptPt": [
+        "convênio",
+        "convênio médico",
+        "seguro saúde"
+      ]
+    },
+    {
+      "en": "growth",
+      "pt": "crescimento",
+      "emoji": "🌱"
+    },
+    {
+      "en": "available",
+      "pt": "disponível",
+      "emoji": "✅"
+    },
+    {
+      "en": "full-time",
+      "pt": "tempo integral",
+      "emoji": "🕘",
+      "acceptEn": [
+        "full time"
+      ],
+      "acceptPt": [
+        "período integral",
+        "integral"
+      ]
+    },
+    {
+      "en": "part-time",
+      "pt": "meio período",
+      "emoji": "🕐",
+      "acceptEn": [
+        "part time"
+      ],
+      "acceptPt": [
+        "meio expediente"
+      ]
+    },
+    {
+      "en": "raise",
+      "pt": "aumento",
+      "emoji": "📈",
+      "acceptEn": [
+        "pay rise"
+      ],
+      "acceptPt": [
+        "aumento de salário",
+        "aumento salarial"
+      ]
+    },
+    {
+      "en": "negotiate",
+      "pt": "negociar",
+      "emoji": "🤝"
+    },
+    {
+      "en": "expectation",
+      "pt": "expectativa",
+      "emoji": "🔮"
+    },
+    {
+      "en": "culture",
+      "pt": "cultura",
+      "emoji": "🎭"
+    },
+    {
+      "en": "next steps",
+      "pt": "próximos passos",
+      "emoji": "👣"
+    },
+    {
+      "en": "accept",
+      "pt": "aceitar",
+      "emoji": "👍"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Do you have any questions for us?",
+      "pt": "Você tem alguma pergunta para nós?",
+      "acceptPt": [
+        "Tem alguma pergunta para nós?",
+        "Você tem alguma dúvida para nós?",
+        "Você tem alguma pergunta para a gente?",
+        "Tem alguma pergunta para a gente?"
+      ]
+    },
+    {
+      "en": "What is the salary range for this position?",
+      "pt": "Qual é a faixa salarial para esta vaga?",
+      "acceptPt": [
+        "Qual a faixa salarial para esta vaga?",
+        "Qual é a faixa salarial desta vaga?",
+        "Qual é a faixa salarial para essa vaga?",
+        "Qual é a faixa salarial para este cargo?"
+      ]
+    },
+    {
+      "en": "Is this position remote or hybrid?",
+      "pt": "Esta vaga é remota ou híbrida?",
+      "acceptPt": [
+        "Essa vaga é remota ou híbrida?",
+        "A vaga é remota ou híbrida?"
+      ]
+    },
+    {
+      "en": "When can you start?",
+      "pt": "Quando você pode começar?",
+      "acceptPt": [
+        "Quando pode começar?",
+        "Quando você consegue começar?"
+      ]
+    },
+    {
+      "en": "I can start in two weeks.",
+      "pt": "Eu posso começar em duas semanas.",
+      "acceptPt": [
+        "Posso começar em duas semanas.",
+        "Eu posso começar daqui a duas semanas.",
+        "Posso começar daqui a duas semanas."
+      ]
+    },
+    {
+      "en": "My notice period is thirty days.",
+      "pt": "Meu aviso prévio é de trinta dias.",
+      "acceptPt": [
+        "O meu aviso prévio é de trinta dias.",
+        "Meu aviso prévio é trinta dias."
+      ]
+    },
+    {
+      "en": "What benefits does the company offer?",
+      "pt": "Quais benefícios a empresa oferece?",
+      "acceptPt": [
+        "Que benefícios a empresa oferece?",
+        "Quais são os benefícios da empresa?"
+      ]
+    },
+    {
+      "en": "Do you offer health insurance?",
+      "pt": "Vocês oferecem plano de saúde?",
+      "acceptPt": [
+        "Vocês oferecem convênio médico?",
+        "Vocês oferecem convênio?",
+        "A empresa oferece plano de saúde?"
+      ]
+    },
+    {
+      "en": "Is it a full-time position?",
+      "pt": "É uma vaga de tempo integral?",
+      "acceptPt": [
+        "É uma vaga em tempo integral?",
+        "É uma vaga de período integral?",
+        "A vaga é de tempo integral?"
+      ]
+    },
+    {
+      "en": "What are the next steps?",
+      "pt": "Quais são os próximos passos?",
+      "acceptPt": [
+        "Quais os próximos passos?"
+      ]
+    },
+    {
+      "en": "What is the company culture like?",
+      "pt": "Como é a cultura da empresa?",
+      "acceptEn": [
+        "How is the company culture?"
+      ]
+    },
+    {
+      "en": "Are there opportunities for growth?",
+      "pt": "Existem oportunidades de crescimento?",
+      "acceptEn": [
+        "Is there room for growth?"
+      ],
+      "acceptPt": [
+        "Há oportunidades de crescimento?",
+        "Tem oportunidades de crescimento?",
+        "Existe oportunidade de crescimento?"
+      ]
+    },
+    {
+      "en": "My salary expectation is ten thousand reais.",
+      "pt": "Minha expectativa salarial é de dez mil reais.",
+      "acceptPt": [
+        "A minha expectativa salarial é de dez mil reais.",
+        "Minha expectativa salarial é dez mil reais.",
+        "Minha pretensão salarial é de dez mil reais."
+      ]
+    },
+    {
+      "en": "I would like to negotiate the salary.",
+      "pt": "Eu gostaria de negociar o salário.",
+      "acceptPt": [
+        "Gostaria de negociar o salário."
+      ]
+    },
+    {
+      "en": "We would like to make you an offer.",
+      "pt": "Nós gostaríamos de te fazer uma proposta.",
+      "acceptEn": [
+        "We'd like to make you an offer."
+      ],
+      "acceptPt": [
+        "Gostaríamos de te fazer uma proposta.",
+        "Nós gostaríamos de fazer uma proposta para você.",
+        "Gostaríamos de fazer uma proposta para você.",
+        "Gostaríamos de lhe fazer uma proposta.",
+        "Nós gostaríamos de lhe fazer uma proposta."
+      ]
+    },
+    {
+      "en": "I accept the offer.",
+      "pt": "Eu aceito a proposta.",
+      "acceptPt": [
+        "Aceito a proposta.",
+        "Eu aceito a oferta.",
+        "Aceito a oferta."
+      ]
+    },
+    {
+      "en": "Can I read the contract first?",
+      "pt": "Posso ler o contrato primeiro?",
+      "acceptPt": [
+        "Eu posso ler o contrato primeiro?",
+        "Posso ler o contrato antes?"
+      ]
+    },
+    {
+      "en": "I am available for a second interview.",
+      "pt": "Estou disponível para uma segunda entrevista.",
+      "acceptPt": [
+        "Eu estou disponível para uma segunda entrevista."
+      ]
+    },
+    {
+      "en": "How many vacation days do I have?",
+      "pt": "Quantos dias de férias eu tenho?",
+      "acceptPt": [
+        "Quantos dias de férias tenho?"
+      ]
+    },
+    {
+      "en": "Does the company pay for courses?",
+      "pt": "A empresa paga cursos?",
+      "acceptPt": [
+        "A empresa paga por cursos?",
+        "A empresa paga os cursos?"
+      ]
+    },
+    {
+      "en": "When will I hear back from you?",
+      "pt": "Quando vou ter um retorno de vocês?",
+      "acceptEn": [
+        "When will I get your feedback?"
+      ],
+      "acceptPt": [
+        "Quando vou ter um retorno?",
+        "Quando eu vou ter um retorno de vocês?",
+        "Quando vocês me dão um retorno?",
+        "Quando terei um retorno de vocês?"
+      ]
+    },
+    {
+      "en": "The contract is for six months.",
+      "pt": "O contrato é de seis meses.",
+      "acceptPt": [
+        "O contrato é por seis meses."
+      ]
+    },
+    {
+      "en": "Is there a salary raise after one year?",
+      "pt": "Tem aumento de salário depois de um ano?",
+      "acceptPt": [
+        "Há aumento de salário depois de um ano?",
+        "Existe aumento de salário depois de um ano?",
+        "Tem aumento salarial depois de um ano?",
+        "Tem aumento de salário após um ano?"
+      ]
+    },
+    {
+      "en": "Thank you for your time.",
+      "pt": "Obrigado pelo seu tempo.",
+      "acceptEn": [
+        "Thanks for your time."
+      ],
+      "acceptPt": [
+        "Obrigada pelo seu tempo.",
+        "Obrigado pelo tempo.",
+        "Obrigada pelo tempo.",
+        "Muito obrigado pelo seu tempo.",
+        "Muito obrigada pelo seu tempo."
+      ]
+    },
+    {
+      "en": "Can I work part-time while I study?",
+      "pt": "Posso trabalhar meio período enquanto estudo?",
+      "acceptPt": [
+        "Eu posso trabalhar meio período enquanto estudo?",
+        "Posso trabalhar meio período enquanto eu estudo?"
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "Do you have any questions ___ us?",
+      "pt": "Você tem alguma pergunta para nós?",
+      "answer": "for",
+      "options": [
+        "for",
+        "on",
+        "at"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "My notice ___ is thirty days.",
+      "pt": "Meu aviso prévio é de trinta dias.",
+      "answer": "period",
+      "options": [
+        "period",
+        "offer",
+        "culture"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "What are the next ___?",
+      "pt": "Quais são os próximos passos?",
+      "answer": "steps",
+      "options": [
+        "steps",
+        "stairs",
+        "walks"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Is this position remote or ___?",
+      "pt": "Esta vaga é remota ou híbrida?",
+      "answer": "hybrid",
+      "options": [
+        "hybrid",
+        "salary",
+        "contract"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I can start ___ two weeks.",
+      "pt": "Eu posso começar em duas semanas.",
+      "answer": "in",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We would like to ___ you an offer.",
+      "pt": "Nós gostaríamos de te fazer uma proposta.",
+      "answer": "make",
+      "options": [
+        "make",
+        "do",
+        "take"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "When can you start?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I can start in two weeks.",
+      "options": [
+        "I can start in two weeks.",
+        "I started in 2019.",
+        "I can start yesterday."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Perguntam se você tem dúvidas. Você quer saber do plano de saúde.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Do you offer health insurance?",
+      "options": [
+        "Do you offer health insurance?",
+        "Do you have health?",
+        "Is health insurance my strength?"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What is your salary expectation?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Around eight thousand reais per month.",
+      "options": [
+        "Around eight thousand reais per month.",
+        "I expect to start on Monday.",
+        "I'm good at negotiating."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você recebeu uma proposta e quer aceitar.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I'm happy to accept the offer.",
+      "options": [
+        "I'm happy to accept the offer.",
+        "I'm happy to except the offer.",
+        "I accept happy the offer."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Do you have any questions for us?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes. What are the next steps?",
+      "options": [
+        "Yes. What are the next steps?",
+        "No, I have any questions.",
+        "Yes, I have questions for me."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "application",
+        "interview",
+        "___"
+      ],
+      "answer": "offer",
+      "options": [
+        "offer",
+        "resume",
+        "school"
+      ],
+      "hint": "candidatura → entrevista → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "weekly",
+        "monthly",
+        "___"
+      ],
+      "answer": "yearly",
+      "options": [
+        "yearly",
+        "daily",
+        "hourly"
+      ],
+      "hint": "semanal → mensal → ?"
+    }
+  ]
+}

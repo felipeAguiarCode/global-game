@@ -1,0 +1,604 @@
+{
+  "id": "u9-l2",
+  "title": "Estimativas e riscos",
+  "words": [
+    {
+      "en": "about",
+      "pt": "cerca de",
+      "emoji": "🤏",
+      "acceptPt": [
+        "mais ou menos",
+        "aproximadamente",
+        "uns",
+        "umas"
+      ],
+      "acceptEn": [
+        "around",
+        "approximately"
+      ]
+    },
+    {
+      "en": "rough estimate",
+      "pt": "estimativa aproximada",
+      "emoji": "🤷",
+      "acceptPt": [
+        "estimativa por alto",
+        "estimativa grosseira"
+      ]
+    },
+    {
+      "en": "might",
+      "pt": "pode ser que",
+      "emoji": "🎲",
+      "acceptPt": [
+        "talvez",
+        "poder"
+      ],
+      "acceptEn": [
+        "may"
+      ]
+    },
+    {
+      "en": "probably",
+      "pt": "provavelmente",
+      "emoji": "🌦️"
+    },
+    {
+      "en": "likely",
+      "pt": "provável",
+      "emoji": "📈",
+      "acceptPt": [
+        "provavelmente"
+      ]
+    },
+    {
+      "en": "depend on",
+      "pt": "depender de",
+      "emoji": "🔗",
+      "acceptPt": [
+        "depende de"
+      ]
+    },
+    {
+      "en": "dependency",
+      "pt": "dependência",
+      "emoji": "🧩"
+    },
+    {
+      "en": "assumption",
+      "pt": "suposição",
+      "emoji": "💭",
+      "acceptPt": [
+        "premissa",
+        "pressuposto",
+        "hipótese"
+      ]
+    },
+    {
+      "en": "buffer",
+      "pt": "margem",
+      "emoji": "🛟",
+      "acceptPt": [
+        "folga",
+        "margem de segurança"
+      ]
+    },
+    {
+      "en": "worst case",
+      "pt": "pior caso",
+      "emoji": "😱",
+      "acceptPt": [
+        "pior cenário",
+        "na pior das hipóteses"
+      ],
+      "acceptEn": [
+        "worst-case scenario"
+      ]
+    },
+    {
+      "en": "best case",
+      "pt": "melhor caso",
+      "emoji": "🌈",
+      "acceptPt": [
+        "melhor cenário",
+        "na melhor das hipóteses"
+      ],
+      "acceptEn": [
+        "best-case scenario"
+      ]
+    },
+    {
+      "en": "uncertain",
+      "pt": "incerto",
+      "emoji": "❓",
+      "acceptPt": [
+        "incerta"
+      ]
+    },
+    {
+      "en": "risky",
+      "pt": "arriscado",
+      "emoji": "⚠️",
+      "acceptPt": [
+        "arriscada"
+      ]
+    },
+    {
+      "en": "take",
+      "pt": "levar",
+      "emoji": "⏳",
+      "acceptPt": [
+        "demorar",
+        "levar tempo"
+      ]
+    },
+    {
+      "en": "effort",
+      "pt": "esforço",
+      "emoji": "🏋️"
+    },
+    {
+      "en": "guess",
+      "pt": "palpite",
+      "emoji": "🎯",
+      "acceptPt": [
+        "chute",
+        "adivinhar",
+        "chutar"
+      ]
+    },
+    {
+      "en": "scope",
+      "pt": "escopo",
+      "emoji": "📐"
+    },
+    {
+      "en": "extra time",
+      "pt": "tempo extra",
+      "emoji": "⏱️",
+      "acceptPt": [
+        "mais tempo"
+      ],
+      "acceptEn": [
+        "more time"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "It will take about two days.",
+      "pt": "Vai levar cerca de dois dias.",
+      "acceptEn": [
+        "It is going to take about two days.",
+        "It will take around two days."
+      ],
+      "acceptPt": [
+        "Vai levar uns dois dias.",
+        "Vai demorar cerca de dois dias.",
+        "Vai levar mais ou menos dois dias.",
+        "Vai demorar uns dois dias.",
+        "Isso vai levar cerca de dois dias.",
+        "Vai levar aproximadamente dois dias."
+      ]
+    },
+    {
+      "en": "How long will it take?",
+      "pt": "Quanto tempo vai levar?",
+      "acceptEn": [
+        "How long is it going to take?"
+      ],
+      "acceptPt": [
+        "Quanto tempo vai demorar?",
+        "Quanto tempo isso vai levar?",
+        "Quanto tempo leva?"
+      ]
+    },
+    {
+      "en": "Maybe we need more time.",
+      "pt": "Talvez a gente precise de mais tempo.",
+      "acceptEn": [
+        "We may need more time.",
+        "Maybe we need extra time."
+      ],
+      "acceptPt": [
+        "Talvez precisemos de mais tempo.",
+        "Talvez nós precisemos de mais tempo.",
+        "Talvez a gente precise de tempo extra."
+      ]
+    },
+    {
+      "en": "It might be more complex than we think.",
+      "pt": "Pode ser mais complexo do que a gente pensa.",
+      "acceptEn": [
+        "It may be more complex than we think."
+      ],
+      "acceptPt": [
+        "Pode ser mais complexo do que pensamos.",
+        "Talvez seja mais complexo do que a gente pensa.",
+        "Pode ser mais complexo do que nós pensamos."
+      ]
+    },
+    {
+      "en": "This task depends on the API team.",
+      "pt": "Esta tarefa depende do time de API.",
+      "acceptPt": [
+        "Essa tarefa depende do time de API.",
+        "Esta tarefa depende do time da API.",
+        "Essa tarefa depende do time da API."
+      ]
+    },
+    {
+      "en": "We have a dependency on another team.",
+      "pt": "Temos uma dependência de outro time.",
+      "acceptPt": [
+        "Nós temos uma dependência de outro time.",
+        "A gente tem uma dependência de outro time.",
+        "Temos uma dependência com outro time."
+      ]
+    },
+    {
+      "en": "In the worst case, we finish on Friday.",
+      "pt": "No pior caso, terminamos na sexta.",
+      "acceptEn": [
+        "In the worst case, we will finish on Friday."
+      ],
+      "acceptPt": [
+        "No pior dos casos, terminamos na sexta.",
+        "No pior cenário, terminamos na sexta.",
+        "Na pior das hipóteses, terminamos na sexta.",
+        "No pior caso, a gente termina na sexta."
+      ]
+    },
+    {
+      "en": "In the best case, it will be ready tomorrow.",
+      "pt": "No melhor caso, vai ficar pronto amanhã.",
+      "acceptEn": [
+        "In the best case, it is going to be ready tomorrow."
+      ],
+      "acceptPt": [
+        "No melhor cenário, vai ficar pronto amanhã.",
+        "Na melhor das hipóteses, vai ficar pronto amanhã.",
+        "No melhor caso, fica pronto amanhã."
+      ]
+    },
+    {
+      "en": "Let's add a buffer of one day.",
+      "pt": "Vamos colocar uma margem de um dia.",
+      "acceptPt": [
+        "Vamos adicionar uma margem de um dia.",
+        "Vamos colocar uma folga de um dia.",
+        "Vamos deixar uma margem de um dia."
+      ]
+    },
+    {
+      "en": "Our assumption is that the API is ready.",
+      "pt": "Nossa suposição é que a API está pronta.",
+      "acceptPt": [
+        "A nossa suposição é que a API está pronta.",
+        "Nossa premissa é que a API está pronta.",
+        "Estamos supondo que a API está pronta."
+      ]
+    },
+    {
+      "en": "The scope is still uncertain.",
+      "pt": "O escopo ainda está incerto.",
+      "acceptPt": [
+        "O escopo ainda é incerto."
+      ]
+    },
+    {
+      "en": "It is probably a small change.",
+      "pt": "Provavelmente é uma mudança pequena.",
+      "acceptEn": [
+        "This is probably a small change."
+      ],
+      "acceptPt": [
+        "Provavelmente é uma pequena mudança.",
+        "É provavelmente uma mudança pequena.",
+        "Provavelmente é uma alteração pequena."
+      ]
+    },
+    {
+      "en": "That is my best guess.",
+      "pt": "Esse é o meu melhor palpite.",
+      "acceptEn": [
+        "This is my best guess."
+      ],
+      "acceptPt": [
+        "Esse é meu melhor palpite.",
+        "Esse é o meu melhor chute.",
+        "Esse é meu melhor chute."
+      ]
+    },
+    {
+      "en": "How much effort does this need?",
+      "pt": "Quanto esforço isso precisa?",
+      "acceptEn": [
+        "How much effort does this take?",
+        "How much effort is this?"
+      ],
+      "acceptPt": [
+        "Quanto esforço isso exige?",
+        "De quanto esforço isso precisa?",
+        "Quanto esforço isso vai precisar?"
+      ]
+    },
+    {
+      "en": "We need extra time for the tests.",
+      "pt": "Precisamos de tempo extra para os testes.",
+      "acceptEn": [
+        "We need more time for the tests.",
+        "We need extra time for testing."
+      ],
+      "acceptPt": [
+        "Nós precisamos de tempo extra para os testes.",
+        "Precisamos de mais tempo para os testes.",
+        "A gente precisa de tempo extra para os testes."
+      ]
+    },
+    {
+      "en": "It is likely that we will be late.",
+      "pt": "É provável que a gente atrase.",
+      "acceptEn": [
+        "We will probably be late.",
+        "We are likely to be late."
+      ],
+      "acceptPt": [
+        "É provável que nos atrasemos.",
+        "Provavelmente vamos atrasar.",
+        "É provável que vamos atrasar.",
+        "É provável que a gente se atrase."
+      ]
+    },
+    {
+      "en": "I can't give you an exact date yet.",
+      "pt": "Ainda não consigo te dar uma data exata.",
+      "acceptPt": [
+        "Não consigo te dar uma data exata ainda.",
+        "Ainda não posso te dar uma data exata.",
+        "Ainda não consigo dar uma data exata."
+      ]
+    },
+    {
+      "en": "The estimate depends on the design.",
+      "pt": "A estimativa depende do design.",
+      "acceptPt": [
+        "A estimativa depende do layout."
+      ]
+    },
+    {
+      "en": "What is the biggest risk?",
+      "pt": "Qual é o maior risco?",
+      "acceptPt": [
+        "Qual o maior risco?"
+      ]
+    },
+    {
+      "en": "This feature is too complex for one sprint.",
+      "pt": "Esta funcionalidade é complexa demais para uma sprint.",
+      "acceptPt": [
+        "Essa funcionalidade é complexa demais para uma sprint.",
+        "Esta funcionalidade é muito complexa para uma sprint.",
+        "Essa feature é complexa demais para uma sprint.",
+        "Essa funcionalidade é complexa demais pra uma sprint."
+      ]
+    },
+    {
+      "en": "If the API is late, we might be late too.",
+      "pt": "Se a API atrasar, a gente pode atrasar também.",
+      "acceptEn": [
+        "If the API is late, we may be late too."
+      ],
+      "acceptPt": [
+        "Se a API atrasar, nós podemos atrasar também.",
+        "Se a API atrasar, podemos atrasar também.",
+        "Se a API atrasar, talvez a gente atrase também."
+      ]
+    },
+    {
+      "en": "Let's reduce the scope to finish on time.",
+      "pt": "Vamos reduzir o escopo para terminar no prazo.",
+      "acceptPt": [
+        "Vamos reduzir o escopo para terminar a tempo.",
+        "Vamos diminuir o escopo para terminar no prazo.",
+        "Vamos reduzir o escopo pra terminar no prazo.",
+        "Vamos reduzir o escopo para terminar no horário."
+      ]
+    },
+    {
+      "en": "Maybe it will take a week.",
+      "pt": "Talvez leve uma semana.",
+      "acceptEn": [
+        "Maybe it is going to take a week.",
+        "It might take a week.",
+        "It may take a week."
+      ],
+      "acceptPt": [
+        "Talvez demore uma semana.",
+        "Pode levar uma semana."
+      ]
+    },
+    {
+      "en": "We are not sure about the estimate.",
+      "pt": "Não temos certeza da estimativa.",
+      "acceptPt": [
+        "Nós não temos certeza da estimativa.",
+        "A gente não tem certeza da estimativa.",
+        "Não temos certeza sobre a estimativa."
+      ]
+    },
+    {
+      "en": "The integration is the main risk.",
+      "pt": "A integração é o principal risco.",
+      "acceptPt": [
+        "A integração é o maior risco.",
+        "O principal risco é a integração."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "It will ___ about two days.",
+      "pt": "Vai levar cerca de dois dias.",
+      "answer": "take",
+      "options": [
+        "take",
+        "make",
+        "maybe"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "This task ___ on the API team.",
+      "pt": "Esta tarefa depende do time de API.",
+      "answer": "depends",
+      "options": [
+        "depends",
+        "takes",
+        "guesses"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "In the ___ case, we finish on Friday.",
+      "pt": "No pior caso, terminamos na sexta.",
+      "answer": "worst",
+      "options": [
+        "worst",
+        "worse",
+        "bad"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "It ___ be more complex than we think.",
+      "pt": "Pode ser mais complexo do que a gente pensa.",
+      "answer": "might",
+      "options": [
+        "might",
+        "maybe",
+        "probably"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "That is my best ___.",
+      "pt": "Esse é o meu melhor palpite.",
+      "answer": "guess",
+      "options": [
+        "guess",
+        "buffer",
+        "scope"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Seu gestor pergunta quanto tempo a tarefa vai levar. Você acha que uns três dias.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "It will take about three days.",
+      "options": [
+        "It will take about three days.",
+        "It took three days.",
+        "It is three o'clock."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "How long will it take?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Probably two weeks.",
+      "options": [
+        "Probably two weeks.",
+        "It is very long.",
+        "Yes, it will."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você não tem certeza da data e não quer prometer nada.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I can't give you an exact date yet.",
+      "options": [
+        "I can't give you an exact date yet.",
+        "It is done.",
+        "The date was yesterday."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "worst case",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Pior caso",
+      "options": [
+        "Pior caso",
+        "Melhor caso",
+        "Caso de teste"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What is the biggest risk?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "The integration with the bank.",
+      "options": [
+        "The integration with the bank.",
+        "Yes, it is big.",
+        "I like risks."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer adicionar um dia de margem no prazo.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Let's add a buffer of one day.",
+      "options": [
+        "Let's add a buffer of one day.",
+        "Let's remove one day.",
+        "The day was good."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "certain",
+        "probably",
+        "___"
+      ],
+      "answer": "maybe",
+      "options": [
+        "maybe",
+        "always",
+        "done"
+      ],
+      "hint": "com certeza → provavelmente → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "one day",
+        "___",
+        "one week"
+      ],
+      "answer": "three days",
+      "options": [
+        "three days",
+        "two weeks",
+        "one month"
+      ],
+      "hint": "um dia → ? → uma semana"
+    }
+  ]
+}

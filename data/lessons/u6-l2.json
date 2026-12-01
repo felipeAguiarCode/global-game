@@ -1,0 +1,601 @@
+{
+  "id": "u6-l2",
+  "title": "Verbos irregulares",
+  "words": [
+    {
+      "en": "went",
+      "pt": "fui",
+      "emoji": "🚶",
+      "acceptPt": [
+        "foi",
+        "fomos",
+        "foram"
+      ]
+    },
+    {
+      "en": "wrote",
+      "pt": "escrevi",
+      "emoji": "✍️",
+      "acceptPt": [
+        "escreveu",
+        "escrevemos",
+        "escreveram"
+      ]
+    },
+    {
+      "en": "made",
+      "pt": "fiz",
+      "emoji": "🛠️",
+      "acceptPt": [
+        "fez",
+        "fizemos",
+        "fizeram",
+        "criei",
+        "criou"
+      ]
+    },
+    {
+      "en": "took",
+      "pt": "levou",
+      "emoji": "⏱️",
+      "acceptPt": [
+        "levei",
+        "levamos",
+        "levaram",
+        "demorou",
+        "peguei",
+        "pegou",
+        "tomei",
+        "tomou"
+      ]
+    },
+    {
+      "en": "broke",
+      "pt": "quebrei",
+      "emoji": "💥",
+      "acceptPt": [
+        "quebrou",
+        "quebramos",
+        "quebraram"
+      ]
+    },
+    {
+      "en": "found",
+      "pt": "encontrei",
+      "emoji": "🔍",
+      "acceptPt": [
+        "encontrou",
+        "encontramos",
+        "achei",
+        "achou",
+        "achamos"
+      ]
+    },
+    {
+      "en": "had",
+      "pt": "tive",
+      "emoji": "🤲",
+      "acceptPt": [
+        "teve",
+        "tivemos",
+        "tiveram"
+      ]
+    },
+    {
+      "en": "got",
+      "pt": "recebi",
+      "emoji": "📩",
+      "acceptPt": [
+        "recebeu",
+        "recebemos",
+        "consegui",
+        "conseguiu",
+        "ganhei",
+        "ganhou"
+      ]
+    },
+    {
+      "en": "thought",
+      "pt": "pensei",
+      "emoji": "💭",
+      "acceptPt": [
+        "pensou",
+        "pensamos",
+        "achei",
+        "achou"
+      ]
+    },
+    {
+      "en": "forgot",
+      "pt": "esqueci",
+      "emoji": "🤦",
+      "acceptPt": [
+        "esqueceu",
+        "esquecemos",
+        "esqueceram"
+      ]
+    },
+    {
+      "en": "spent",
+      "pt": "passei",
+      "emoji": "💸",
+      "acceptPt": [
+        "passou",
+        "passamos",
+        "gastei",
+        "gastou",
+        "gastamos"
+      ]
+    },
+    {
+      "en": "sent",
+      "pt": "enviei",
+      "emoji": "📤",
+      "acceptPt": [
+        "enviou",
+        "enviamos",
+        "mandei",
+        "mandou",
+        "mandamos"
+      ]
+    },
+    {
+      "en": "began",
+      "pt": "comecei",
+      "emoji": "🎬",
+      "acceptPt": [
+        "começou",
+        "começamos",
+        "iniciei",
+        "iniciou"
+      ],
+      "acceptEn": [
+        "started"
+      ]
+    },
+    {
+      "en": "chose",
+      "pt": "escolhi",
+      "emoji": "✅",
+      "acceptPt": [
+        "escolheu",
+        "escolhemos",
+        "escolheram"
+      ]
+    },
+    {
+      "en": "knew",
+      "pt": "sabia",
+      "emoji": "🧠",
+      "acceptPt": [
+        "sabíamos",
+        "sabiam",
+        "soube",
+        "conhecia"
+      ]
+    },
+    {
+      "en": "came",
+      "pt": "vim",
+      "emoji": "🏃",
+      "acceptPt": [
+        "veio",
+        "viemos",
+        "vieram"
+      ]
+    },
+    {
+      "en": "lost",
+      "pt": "perdi",
+      "emoji": "😢",
+      "acceptPt": [
+        "perdeu",
+        "perdemos",
+        "perderam"
+      ],
+      "acceptEn": [
+        "missed"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I went to the office on Monday.",
+      "pt": "Eu fui ao escritório na segunda.",
+      "acceptEn": [
+        "On Monday I went to the office."
+      ],
+      "acceptPt": [
+        "Fui ao escritório na segunda.",
+        "Eu fui para o escritório na segunda.",
+        "Fui para o escritório na segunda.",
+        "Eu fui ao escritório na segunda-feira.",
+        "Fui ao escritório na segunda-feira."
+      ]
+    },
+    {
+      "en": "I wrote the tests for the API.",
+      "pt": "Eu escrevi os testes da API.",
+      "acceptPt": [
+        "Escrevi os testes da API.",
+        "Eu escrevi os testes para a API.",
+        "Escrevi os testes para a API."
+      ]
+    },
+    {
+      "en": "We made a big mistake.",
+      "pt": "Nós cometemos um grande erro.",
+      "acceptPt": [
+        "Cometemos um grande erro.",
+        "Nós cometemos um erro grande.",
+        "Cometemos um erro grande.",
+        "A gente cometeu um grande erro."
+      ]
+    },
+    {
+      "en": "The migration took three days.",
+      "pt": "A migração levou três dias.",
+      "acceptPt": [
+        "A migração demorou três dias."
+      ]
+    },
+    {
+      "en": "Someone broke the build last night.",
+      "pt": "Alguém quebrou o build ontem à noite.",
+      "acceptPt": [
+        "Alguém quebrou o build ontem de noite.",
+        "Alguém quebrou a build ontem à noite."
+      ]
+    },
+    {
+      "en": "I found the bug in the payment code.",
+      "pt": "Eu achei o bug no código de pagamento.",
+      "acceptPt": [
+        "Achei o bug no código de pagamento.",
+        "Eu encontrei o bug no código de pagamento.",
+        "Encontrei o bug no código de pagamento."
+      ]
+    },
+    {
+      "en": "We had a long meeting yesterday.",
+      "pt": "Nós tivemos uma reunião longa ontem.",
+      "acceptEn": [
+        "Yesterday we had a long meeting."
+      ],
+      "acceptPt": [
+        "Tivemos uma reunião longa ontem.",
+        "Nós tivemos uma longa reunião ontem.",
+        "Tivemos uma longa reunião ontem.",
+        "A gente teve uma reunião longa ontem."
+      ]
+    },
+    {
+      "en": "I got a message from the client.",
+      "pt": "Eu recebi uma mensagem do cliente.",
+      "acceptPt": [
+        "Recebi uma mensagem do cliente."
+      ]
+    },
+    {
+      "en": "I thought the task was easy.",
+      "pt": "Eu achei que a tarefa era fácil.",
+      "acceptPt": [
+        "Achei que a tarefa era fácil.",
+        "Eu pensei que a tarefa era fácil.",
+        "Pensei que a tarefa era fácil."
+      ]
+    },
+    {
+      "en": "Sorry, I forgot the password.",
+      "pt": "Desculpe, eu esqueci a senha.",
+      "acceptPt": [
+        "Desculpe, esqueci a senha.",
+        "Desculpa, eu esqueci a senha.",
+        "Desculpa, esqueci a senha."
+      ]
+    },
+    {
+      "en": "We spent two hours on this bug.",
+      "pt": "Nós passamos duas horas neste bug.",
+      "acceptPt": [
+        "Passamos duas horas neste bug.",
+        "Nós gastamos duas horas neste bug.",
+        "Gastamos duas horas neste bug.",
+        "Passamos duas horas nesse bug.",
+        "Gastamos duas horas nesse bug."
+      ]
+    },
+    {
+      "en": "I sent the report to my manager.",
+      "pt": "Eu enviei o relatório para o meu gerente.",
+      "acceptPt": [
+        "Enviei o relatório para o meu gerente.",
+        "Eu mandei o relatório para o meu gerente.",
+        "Mandei o relatório para o meu gerente.",
+        "Eu enviei o relatório para a minha gerente.",
+        "Enviei o relatório para a minha gerente."
+      ]
+    },
+    {
+      "en": "The sprint began on Monday.",
+      "pt": "A sprint começou na segunda.",
+      "acceptPt": [
+        "A sprint começou na segunda-feira."
+      ]
+    },
+    {
+      "en": "We chose React for the new app.",
+      "pt": "Nós escolhemos React para o app novo.",
+      "acceptPt": [
+        "Escolhemos React para o app novo.",
+        "Nós escolhemos o React para o app novo.",
+        "Escolhemos o React para o app novo.",
+        "Escolhemos React para o novo app."
+      ]
+    },
+    {
+      "en": "I knew the answer.",
+      "pt": "Eu sabia a resposta.",
+      "acceptPt": [
+        "Sabia a resposta."
+      ]
+    },
+    {
+      "en": "Lucas came to the office late.",
+      "pt": "O Lucas veio ao escritório tarde.",
+      "acceptPt": [
+        "Lucas veio ao escritório tarde.",
+        "O Lucas chegou tarde ao escritório.",
+        "Lucas chegou tarde ao escritório.",
+        "O Lucas veio tarde ao escritório."
+      ]
+    },
+    {
+      "en": "I lost my notes.",
+      "pt": "Eu perdi minhas anotações.",
+      "acceptPt": [
+        "Perdi minhas anotações.",
+        "Eu perdi as minhas anotações.",
+        "Perdi as minhas anotações.",
+        "Eu perdi minhas notas.",
+        "Perdi minhas notas."
+      ]
+    },
+    {
+      "en": "I didn't go to the meeting.",
+      "pt": "Eu não fui à reunião.",
+      "acceptPt": [
+        "Não fui à reunião.",
+        "Eu não fui na reunião.",
+        "Não fui na reunião.",
+        "Eu não fui para a reunião."
+      ]
+    },
+    {
+      "en": "We didn't find the problem.",
+      "pt": "Nós não encontramos o problema.",
+      "acceptPt": [
+        "Não encontramos o problema.",
+        "Nós não achamos o problema.",
+        "Não achamos o problema.",
+        "A gente não achou o problema."
+      ]
+    },
+    {
+      "en": "She didn't write the documentation.",
+      "pt": "Ela não escreveu a documentação."
+    },
+    {
+      "en": "I didn't have time yesterday.",
+      "pt": "Eu não tive tempo ontem.",
+      "acceptPt": [
+        "Não tive tempo ontem.",
+        "Ontem eu não tive tempo."
+      ]
+    },
+    {
+      "en": "Did you send the email?",
+      "pt": "Você enviou o e-mail?",
+      "acceptPt": [
+        "Você mandou o e-mail?",
+        "Você enviou o email?",
+        "Você mandou o email?"
+      ]
+    },
+    {
+      "en": "Did you break the build?",
+      "pt": "Você quebrou o build?",
+      "acceptPt": [
+        "Você quebrou a build?"
+      ]
+    },
+    {
+      "en": "What did you choose?",
+      "pt": "O que você escolheu?"
+    },
+    {
+      "en": "How long did it take?",
+      "pt": "Quanto tempo levou?",
+      "acceptPt": [
+        "Quanto tempo demorou?"
+      ]
+    },
+    {
+      "en": "Where did you find the error?",
+      "pt": "Onde você encontrou o erro?",
+      "acceptPt": [
+        "Onde você achou o erro?"
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I ___ the tests for the API.",
+      "pt": "Eu escrevi os testes da API.",
+      "answer": "wrote",
+      "options": [
+        "wrote",
+        "writed",
+        "written"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We ___ two hours on this bug.",
+      "pt": "Nós passamos duas horas neste bug.",
+      "answer": "spent",
+      "options": [
+        "spent",
+        "spended",
+        "spending"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I didn't ___ to the meeting.",
+      "pt": "Eu não fui à reunião.",
+      "answer": "go",
+      "options": [
+        "go",
+        "went",
+        "gone"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Did you ___ the email?",
+      "pt": "Você enviou o e-mail?",
+      "answer": "send",
+      "options": [
+        "send",
+        "sent",
+        "sending"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Someone ___ the build last night.",
+      "pt": "Alguém quebrou o build ontem à noite.",
+      "answer": "broke",
+      "options": [
+        "broke",
+        "breaked",
+        "broken"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Escolha a forma correta",
+      "prompt": "find → ?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "found",
+      "options": [
+        "found",
+        "finded",
+        "founded"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Did you finish the task?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "No, I didn't have time.",
+      "options": [
+        "No, I didn't have time.",
+        "No, I don't had time.",
+        "No, I didn't had time."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer contar que esqueceu a senha do servidor.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Sorry, I forgot the server password.",
+      "options": [
+        "Sorry, I forgot the server password.",
+        "Sorry, I forget the server password tomorrow.",
+        "Sorry, I forgetted the server password."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "How long did the migration take?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "It took three days.",
+      "options": [
+        "It took three days.",
+        "It takes three days ago.",
+        "It taked three days."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual frase está correta?",
+      "prompt": "Escolha a frase correta.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "We didn't find the problem.",
+      "options": [
+        "We didn't find the problem.",
+        "We didn't found the problem.",
+        "We don't found the problem."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "go",
+        "went",
+        "write",
+        "___"
+      ],
+      "answer": "wrote",
+      "options": [
+        "wrote",
+        "writed",
+        "writing"
+      ],
+      "hint": "ir → fui, escrever → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "make",
+        "made",
+        "take",
+        "___"
+      ],
+      "answer": "took",
+      "options": [
+        "took",
+        "taked",
+        "taken"
+      ],
+      "hint": "fazer → fiz, levar → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "break",
+        "broke",
+        "think",
+        "___"
+      ],
+      "answer": "thought",
+      "options": [
+        "thought",
+        "thinked",
+        "taught"
+      ],
+      "hint": "quebrar → quebrei, pensar → ?"
+    }
+  ]
+}

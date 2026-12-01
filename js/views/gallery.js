@@ -58,7 +58,7 @@ const SCENE_LABEL = {
 const VARIANT_LABEL = {
   mc: 'múltipla escolha', wordbank: 'montar frase', type: 'digitar', default: 'padrão', emoji: 'emoji', fill: 'lacuna',
   sequence: 'sequência', match: 'pares', listen: 'escuta', u1: 'unidade 1 (primeiro dia)', u2: 'unidade 2 (daily)',
-  u3: 'unidade 3 (reuniões)', u4: 'unidade 4 (código e bugs)', u5: 'unidade 5 (prazos)', think: 'pensando', look: 'olhando',
+  u3: 'unidade 3 (reuniões)', u4: 'unidade 4 (código e bugs)', u5: 'unidade 5 (prazos)', u6: 'unidade 6 (retrospectiva)', u7: 'unidade 7 (code review)', u8: 'unidade 8 (incidentes)', u9: 'unidade 9 (roadmap)', u10: 'unidade 10 (entrevista)', think: 'pensando', look: 'olhando',
   read: 'lendo', magnify: 'lupa', party: 'festa', lemon: 'limão', tangle: 'cabo embolado', run: 'correndo', box: 'carregando caixa', thumbs: 'joinha', laugh: 'rindo', proud: 'orgulhosa', confused: 'confusa', shrug: 'ombros', sad: 'triste', facepalm: 'mão na testa', headache: 'dor de cabeça', no: 'não', fox: '🦊 raposa', panda: '🐼 panda', koala: '🐨 coala',
   frog: '🐸 sapo', tiger: '🐯 tigre', octopus: '🐙 polvo', lion: '🦁 leão', penguin: '🐧 pinguim',
   duck: 'pato de borracha', approve: 'aprovado', conflict: 'conflito de merge', hotfix: 'incêndio em produção',

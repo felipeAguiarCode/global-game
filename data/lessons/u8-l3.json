@@ -1,0 +1,558 @@
+{
+  "id": "u8-l3",
+  "title": "Falando com o cliente",
+  "words": [
+    {
+      "en": "apologize",
+      "pt": "pedir desculpas",
+      "emoji": "🙏",
+      "acceptPt": [
+        "se desculpar",
+        "desculpar-se"
+      ],
+      "acceptEn": [
+        "apologise"
+      ]
+    },
+    {
+      "en": "inconvenience",
+      "pt": "transtorno",
+      "emoji": "😣",
+      "acceptPt": [
+        "inconveniente",
+        "incômodo"
+      ]
+    },
+    {
+      "en": "patience",
+      "pt": "paciência",
+      "emoji": "🧘"
+    },
+    {
+      "en": "ticket",
+      "pt": "chamado",
+      "emoji": "🎫",
+      "acceptPt": [
+        "tíquete"
+      ]
+    },
+    {
+      "en": "support team",
+      "pt": "equipe de suporte",
+      "emoji": "🎧",
+      "acceptPt": [
+        "time de suporte",
+        "suporte"
+      ]
+    },
+    {
+      "en": "refund",
+      "pt": "reembolso",
+      "emoji": "💸",
+      "acceptPt": [
+        "estorno",
+        "devolução do dinheiro"
+      ]
+    },
+    {
+      "en": "resolved",
+      "pt": "resolvido",
+      "emoji": "✅",
+      "acceptPt": [
+        "resolvida",
+        "solucionado",
+        "solucionada"
+      ]
+    },
+    {
+      "en": "sorry",
+      "pt": "desculpe",
+      "emoji": "😔",
+      "acceptPt": [
+        "desculpa",
+        "sinto muito",
+        "perdão"
+      ]
+    },
+    {
+      "en": "escalate",
+      "pt": "escalar",
+      "emoji": "⬆️",
+      "acceptPt": [
+        "encaminhar",
+        "repassar"
+      ]
+    },
+    {
+      "en": "account",
+      "pt": "conta",
+      "emoji": "👤"
+    },
+    {
+      "en": "charge",
+      "pt": "cobrar",
+      "emoji": "🧾",
+      "acceptPt": [
+        "cobrança"
+      ]
+    },
+    {
+      "en": "twice",
+      "pt": "duas vezes",
+      "emoji": "✌️"
+    },
+    {
+      "en": "credit",
+      "pt": "crédito",
+      "emoji": "🪙"
+    },
+    {
+      "en": "frustrated",
+      "pt": "frustrado",
+      "emoji": "😤",
+      "acceptPt": [
+        "frustrada"
+      ]
+    },
+    {
+      "en": "appreciate",
+      "pt": "agradecer",
+      "emoji": "💐",
+      "acceptPt": [
+        "valorizar"
+      ]
+    },
+    {
+      "en": "workaround",
+      "pt": "solução alternativa",
+      "emoji": "🩹",
+      "acceptPt": [
+        "paliativo",
+        "solução temporária",
+        "contorno"
+      ]
+    },
+    {
+      "en": "keep you posted",
+      "pt": "manter informado",
+      "emoji": "📬",
+      "acceptPt": [
+        "manter você informado",
+        "te manter informado",
+        "manter atualizado"
+      ]
+    },
+    {
+      "en": "complaint",
+      "pt": "reclamação",
+      "emoji": "📢",
+      "acceptPt": [
+        "queixa"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "We are sorry for the inconvenience.",
+      "pt": "Pedimos desculpas pelo transtorno.",
+      "acceptEn": [
+        "Sorry for the inconvenience."
+      ],
+      "acceptPt": [
+        "Desculpe pelo transtorno.",
+        "Sentimos muito pelo transtorno.",
+        "Pedimos desculpas pelo inconveniente."
+      ]
+    },
+    {
+      "en": "We are working on it.",
+      "pt": "Estamos trabalhando nisso.",
+      "acceptPt": [
+        "Nós estamos trabalhando nisso.",
+        "Estamos resolvendo isso."
+      ]
+    },
+    {
+      "en": "Thank you for your patience.",
+      "pt": "Obrigado pela sua paciência.",
+      "acceptEn": [
+        "Thanks for your patience."
+      ],
+      "acceptPt": [
+        "Obrigada pela sua paciência.",
+        "Obrigado pela paciência.",
+        "Obrigada pela paciência."
+      ]
+    },
+    {
+      "en": "We will send an update in one hour.",
+      "pt": "Vamos enviar uma atualização em uma hora.",
+      "acceptEn": [
+        "We'll send an update in one hour.",
+        "We will send an update in an hour.",
+        "We'll send an update in an hour."
+      ],
+      "acceptPt": [
+        "Vamos mandar uma atualização em uma hora.",
+        "Enviaremos uma atualização em uma hora.",
+        "Vamos enviar uma atualização daqui a uma hora."
+      ]
+    },
+    {
+      "en": "It is fixed now.",
+      "pt": "Já está corrigido.",
+      "acceptPt": [
+        "Está corrigido agora.",
+        "Agora está corrigido.",
+        "Já foi corrigido."
+      ]
+    },
+    {
+      "en": "I opened a ticket for you.",
+      "pt": "Eu abri um chamado para você.",
+      "acceptPt": [
+        "Abri um chamado para você.",
+        "Eu abri um ticket para você.",
+        "Abri um ticket para você."
+      ]
+    },
+    {
+      "en": "The support team will call you.",
+      "pt": "A equipe de suporte vai te ligar.",
+      "acceptPt": [
+        "A equipe de suporte vai ligar para você.",
+        "O time de suporte vai te ligar.",
+        "O suporte vai te ligar."
+      ]
+    },
+    {
+      "en": "You will get a full refund.",
+      "pt": "Você vai receber um reembolso total.",
+      "acceptPt": [
+        "Você vai ter um reembolso total.",
+        "Você receberá um reembolso total.",
+        "Você vai receber o reembolso total."
+      ]
+    },
+    {
+      "en": "We charged you twice by mistake.",
+      "pt": "Cobramos você duas vezes por engano.",
+      "acceptPt": [
+        "Nós cobramos você duas vezes por engano.",
+        "Te cobramos duas vezes por engano.",
+        "Cobramos duas vezes por engano."
+      ]
+    },
+    {
+      "en": "We will add a credit to your account.",
+      "pt": "Vamos adicionar um crédito na sua conta.",
+      "acceptEn": [
+        "We'll add a credit to your account."
+      ],
+      "acceptPt": [
+        "Vamos colocar um crédito na sua conta.",
+        "Adicionaremos um crédito na sua conta.",
+        "Vamos adicionar um crédito à sua conta."
+      ]
+    },
+    {
+      "en": "I understand that you are frustrated.",
+      "pt": "Eu entendo que você está frustrado.",
+      "acceptEn": [
+        "I understand you are frustrated."
+      ],
+      "acceptPt": [
+        "Entendo que você está frustrado.",
+        "Eu entendo que você está frustrada.",
+        "Entendo que você está frustrada."
+      ]
+    },
+    {
+      "en": "We appreciate your patience.",
+      "pt": "Agradecemos a sua paciência.",
+      "acceptPt": [
+        "Agradecemos sua paciência.",
+        "Nós agradecemos a sua paciência."
+      ]
+    },
+    {
+      "en": "The problem is resolved.",
+      "pt": "O problema está resolvido.",
+      "acceptPt": [
+        "O problema foi resolvido."
+      ]
+    },
+    {
+      "en": "There is a workaround for now.",
+      "pt": "Há uma solução alternativa por enquanto.",
+      "acceptPt": [
+        "Tem uma solução alternativa por enquanto.",
+        "Existe uma solução alternativa por enquanto."
+      ]
+    },
+    {
+      "en": "Please try again in ten minutes.",
+      "pt": "Por favor, tente de novo em dez minutos.",
+      "acceptPt": [
+        "Por favor, tente novamente em dez minutos.",
+        "Tente de novo em dez minutos, por favor."
+      ]
+    },
+    {
+      "en": "We will keep you posted.",
+      "pt": "Vamos manter você informado.",
+      "acceptEn": [
+        "We'll keep you posted."
+      ],
+      "acceptPt": [
+        "Vamos te manter informado.",
+        "Vamos manter você informada.",
+        "Manteremos você informado."
+      ]
+    },
+    {
+      "en": "Sorry, the site is slow today.",
+      "pt": "Desculpe, o site está lento hoje.",
+      "acceptPt": [
+        "Desculpa, o site está lento hoje."
+      ]
+    },
+    {
+      "en": "Can you send me a screenshot?",
+      "pt": "Você pode me mandar um print?",
+      "acceptPt": [
+        "Você pode me mandar uma captura de tela?",
+        "Pode me mandar um print?",
+        "Você pode me enviar um print?"
+      ]
+    },
+    {
+      "en": "I will reply to the customer now.",
+      "pt": "Vou responder o cliente agora.",
+      "acceptPt": [
+        "Vou responder ao cliente agora.",
+        "Eu vou responder o cliente agora."
+      ]
+    },
+    {
+      "en": "The customer sent a complaint.",
+      "pt": "O cliente enviou uma reclamação.",
+      "acceptPt": [
+        "O cliente mandou uma reclamação.",
+        "A cliente enviou uma reclamação."
+      ]
+    },
+    {
+      "en": "We apologize for the delay.",
+      "pt": "Pedimos desculpas pelo atraso.",
+      "acceptPt": [
+        "Desculpe pelo atraso.",
+        "Nos desculpamos pelo atraso."
+      ]
+    },
+    {
+      "en": "Can I have your account email?",
+      "pt": "Você pode me passar o e-mail da sua conta?",
+      "acceptEn": [
+        "Can you give me your account email?"
+      ],
+      "acceptPt": [
+        "Pode me passar o e-mail da sua conta?",
+        "Qual é o e-mail da sua conta?"
+      ]
+    },
+    {
+      "en": "Your data is safe.",
+      "pt": "Seus dados estão seguros.",
+      "acceptPt": [
+        "Os seus dados estão seguros."
+      ]
+    },
+    {
+      "en": "Is there anything else I can do?",
+      "pt": "Posso ajudar em mais alguma coisa?",
+      "acceptEn": [
+        "Is there anything else I can help with?"
+      ],
+      "acceptPt": [
+        "Tem mais alguma coisa que eu possa fazer?",
+        "Há mais alguma coisa que eu possa fazer?"
+      ]
+    },
+    {
+      "en": "Have a nice day!",
+      "pt": "Tenha um bom dia!",
+      "acceptEn": [
+        "Have a good day!"
+      ],
+      "acceptPt": [
+        "Tenha um ótimo dia!"
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "Thank you for your ___.",
+      "pt": "Obrigado pela sua paciência.",
+      "answer": "patience",
+      "options": [
+        "patience",
+        "twice",
+        "frustrated"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We are sorry for the ___.",
+      "pt": "Pedimos desculpas pelo transtorno.",
+      "answer": "inconvenience",
+      "options": [
+        "inconvenience",
+        "twice",
+        "resolved"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We charged you ___ by mistake.",
+      "pt": "Cobramos você duas vezes por engano.",
+      "answer": "twice",
+      "options": [
+        "twice",
+        "patience",
+        "account"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "You will get a full ___.",
+      "pt": "Você vai receber um reembolso total.",
+      "answer": "refund",
+      "options": [
+        "refund",
+        "twice",
+        "frustrated"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The problem is ___.",
+      "pt": "O problema está resolvido.",
+      "answer": "resolved",
+      "options": [
+        "resolved",
+        "patience",
+        "twice"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Um cliente está bravo porque o site caiu. Como você começa a resposta?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "We're sorry for the inconvenience.",
+      "options": [
+        "We're sorry for the inconvenience.",
+        "It's not my problem.",
+        "Great, see you tomorrow!"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "When will it be fixed?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "We're working on it. We'll send an update in one hour.",
+      "options": [
+        "We're working on it. We'll send an update in one hour.",
+        "It was fixed last year.",
+        "I like this feature."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "Thank you for your patience.",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Obrigado pela sua paciência.",
+      "options": [
+        "Obrigado pela sua paciência.",
+        "Obrigado pelo seu pagamento.",
+        "Obrigado pela sua pergunta."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "O cliente foi cobrado duas vezes. O que você oferece?",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "You will get a full refund.",
+      "options": [
+        "You will get a full refund.",
+        "Please pay again.",
+        "Your ticket is closed."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Is the site working now?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, it's fixed now. Thanks for your patience.",
+      "options": [
+        "Yes, it's fixed now. Thanks for your patience.",
+        "Yes, I'm on call next week.",
+        "No, I'm frustrated."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você ainda não tem a solução, mas quer avisar o cliente que vai dar notícias.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "We will keep you posted.",
+      "options": [
+        "We will keep you posted.",
+        "We will never call you.",
+        "We posted a photo."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "ticket",
+        "investigate",
+        "___"
+      ],
+      "answer": "resolved",
+      "options": [
+        "resolved",
+        "lunch",
+        "weekend"
+      ],
+      "hint": "chamado → investigar → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "once",
+        "___",
+        "three times"
+      ],
+      "answer": "twice",
+      "options": [
+        "twice",
+        "refund",
+        "patience"
+      ],
+      "hint": "uma vez → ? → três vezes"
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "id": "u7-l2",
+  "title": "Sugestões educadas",
+  "words": [
+    {
+      "en": "nitpick",
+      "pt": "detalhe",
+      "emoji": "🔍",
+      "acceptPt": [
+        "picuinha",
+        "detalhe pequeno",
+        "preciosismo"
+      ],
+      "acceptEn": [
+        "nit"
+      ]
+    },
+    {
+      "en": "optional",
+      "pt": "opcional",
+      "emoji": "🔘"
+    },
+    {
+      "en": "consider",
+      "pt": "considerar",
+      "emoji": "🤔",
+      "acceptPt": [
+        "pensar em"
+      ]
+    },
+    {
+      "en": "rename",
+      "pt": "renomear",
+      "emoji": "✏️",
+      "acceptPt": [
+        "mudar o nome",
+        "trocar o nome"
+      ]
+    },
+    {
+      "en": "typo",
+      "pt": "erro de digitação",
+      "emoji": "⌨️",
+      "acceptPt": [
+        "erro de grafia"
+      ]
+    },
+    {
+      "en": "suggest",
+      "pt": "sugerir",
+      "emoji": "💡",
+      "acceptPt": [
+        "propor"
+      ]
+    },
+    {
+      "en": "maybe",
+      "pt": "talvez",
+      "emoji": "🤷",
+      "acceptEn": [
+        "perhaps"
+      ]
+    },
+    {
+      "en": "improvement",
+      "pt": "melhoria",
+      "emoji": "🔄",
+      "acceptPt": [
+        "aprimoramento"
+      ]
+    },
+    {
+      "en": "variable",
+      "pt": "variável",
+      "emoji": "🔤"
+    },
+    {
+      "en": "function",
+      "pt": "função",
+      "emoji": "⚙️"
+    },
+    {
+      "en": "unused",
+      "pt": "não usado",
+      "emoji": "🗑️",
+      "acceptPt": [
+        "não usada",
+        "sem uso",
+        "não utilizado",
+        "não utilizada"
+      ]
+    },
+    {
+      "en": "duplicate",
+      "pt": "duplicado",
+      "emoji": "👯",
+      "acceptPt": [
+        "duplicada",
+        "repetido",
+        "repetida",
+        "duplicar"
+      ]
+    },
+    {
+      "en": "split",
+      "pt": "dividir",
+      "emoji": "✂️",
+      "acceptPt": [
+        "separar",
+        "quebrar"
+      ]
+    },
+    {
+      "en": "move",
+      "pt": "mover",
+      "emoji": "🚚",
+      "acceptPt": [
+        "mudar de lugar"
+      ]
+    },
+    {
+      "en": "extract",
+      "pt": "extrair",
+      "emoji": "📤"
+    },
+    {
+      "en": "polite",
+      "pt": "educado",
+      "emoji": "🙏",
+      "acceptPt": [
+        "educada",
+        "gentil"
+      ]
+    },
+    {
+      "en": "constant",
+      "pt": "constante",
+      "emoji": "📌"
+    }
+  ],
+  "sentences": [
+    {
+      "en": "Could you rename this variable?",
+      "pt": "Você pode renomear esta variável?",
+      "acceptEn": [
+        "Can you rename this variable?"
+      ],
+      "acceptPt": [
+        "Você poderia renomear esta variável?",
+        "Pode renomear esta variável?",
+        "Você pode renomear essa variável?",
+        "Pode renomear essa variável?"
+      ]
+    },
+    {
+      "en": "Maybe we should split this function.",
+      "pt": "Talvez a gente deva dividir esta função.",
+      "acceptEn": [
+        "Perhaps we should split this function."
+      ],
+      "acceptPt": [
+        "Talvez devêssemos dividir esta função.",
+        "Talvez a gente deva dividir essa função.",
+        "Talvez devamos dividir esta função.",
+        "Talvez seja melhor dividir esta função."
+      ]
+    },
+    {
+      "en": "What do you think about a constant here?",
+      "pt": "O que você acha de uma constante aqui?",
+      "acceptEn": [
+        "What about a constant here?",
+        "How about a constant here?"
+      ],
+      "acceptPt": [
+        "O que acha de uma constante aqui?",
+        "Que tal uma constante aqui?"
+      ]
+    },
+    {
+      "en": "I suggest a shorter name.",
+      "pt": "Eu sugiro um nome mais curto.",
+      "acceptPt": [
+        "Sugiro um nome mais curto."
+      ]
+    },
+    {
+      "en": "This is just a nitpick.",
+      "pt": "Isso é só um detalhe.",
+      "acceptEn": [
+        "It is just a nitpick.",
+        "This is only a nitpick.",
+        "Just a nitpick."
+      ],
+      "acceptPt": [
+        "É só um detalhe.",
+        "Isso é apenas um detalhe.",
+        "É apenas um detalhe.",
+        "Isso é só uma picuinha."
+      ]
+    },
+    {
+      "en": "This comment is optional.",
+      "pt": "Este comentário é opcional.",
+      "acceptPt": [
+        "Esse comentário é opcional."
+      ]
+    },
+    {
+      "en": "There is a typo in the title.",
+      "pt": "Tem um erro de digitação no título.",
+      "acceptPt": [
+        "Há um erro de digitação no título.",
+        "Existe um erro de digitação no título."
+      ]
+    },
+    {
+      "en": "This variable is unused.",
+      "pt": "Esta variável não é usada.",
+      "acceptEn": [
+        "This variable is not used."
+      ],
+      "acceptPt": [
+        "Essa variável não é usada.",
+        "Esta variável não está sendo usada.",
+        "Essa variável não está sendo usada.",
+        "Esta variável não é utilizada."
+      ]
+    },
+    {
+      "en": "Can we remove the duplicate code?",
+      "pt": "Podemos remover o código duplicado?",
+      "acceptEn": [
+        "Could we remove the duplicate code?",
+        "Can we delete the duplicate code?"
+      ],
+      "acceptPt": [
+        "A gente pode remover o código duplicado?",
+        "Podemos tirar o código duplicado?",
+        "Podemos apagar o código duplicado?"
+      ]
+    },
+    {
+      "en": "Would it be better to use a loop?",
+      "pt": "Seria melhor usar um loop?",
+      "acceptPt": [
+        "Não seria melhor usar um loop?",
+        "Seria melhor usar um laço?"
+      ]
+    },
+    {
+      "en": "Consider moving this to a new file.",
+      "pt": "Considere mover isso para um novo arquivo.",
+      "acceptPt": [
+        "Considere mover isso para um arquivo novo.",
+        "Pense em mover isso para um novo arquivo."
+      ]
+    },
+    {
+      "en": "Please consider adding a test.",
+      "pt": "Por favor, considere adicionar um teste.",
+      "acceptEn": [
+        "Consider adding a test, please."
+      ],
+      "acceptPt": [
+        "Considere adicionar um teste, por favor."
+      ]
+    },
+    {
+      "en": "Instead, you can use a function.",
+      "pt": "Em vez disso, você pode usar uma função.",
+      "acceptEn": [
+        "You can use a function instead."
+      ],
+      "acceptPt": [
+        "Ao invés disso, você pode usar uma função.",
+        "Em vez disso, dá para usar uma função.",
+        "Você pode usar uma função em vez disso."
+      ]
+    },
+    {
+      "en": "We can extract this into a function.",
+      "pt": "Podemos extrair isso para uma função.",
+      "acceptPt": [
+        "A gente pode extrair isso para uma função.",
+        "Podemos extrair isso em uma função."
+      ]
+    },
+    {
+      "en": "Can you move this to the utils folder?",
+      "pt": "Você pode mover isso para a pasta utils?",
+      "acceptEn": [
+        "Could you move this to the utils folder?"
+      ],
+      "acceptPt": [
+        "Pode mover isso para a pasta utils?"
+      ]
+    },
+    {
+      "en": "Just a suggestion, feel free to ignore it.",
+      "pt": "Só uma sugestão, fique à vontade para ignorar.",
+      "acceptEn": [
+        "Just a suggestion, feel free to ignore."
+      ],
+      "acceptPt": [
+        "Apenas uma sugestão, fique à vontade para ignorar.",
+        "Só uma sugestão, pode ignorar."
+      ]
+    },
+    {
+      "en": "It is a good idea, but it is optional.",
+      "pt": "É uma boa ideia, mas é opcional.",
+      "acceptPt": [
+        "Boa ideia, mas é opcional."
+      ]
+    },
+    {
+      "en": "I think this name is not clear.",
+      "pt": "Eu acho que este nome não está claro.",
+      "acceptEn": [
+        "I don't think this name is clear."
+      ],
+      "acceptPt": [
+        "Acho que este nome não está claro.",
+        "Eu acho que esse nome não está claro.",
+        "Acho que esse nome não está claro.",
+        "Acho que este nome não é claro."
+      ]
+    },
+    {
+      "en": "Maybe we can do it in another PR.",
+      "pt": "Talvez a gente possa fazer isso em outro PR.",
+      "acceptPt": [
+        "Talvez possamos fazer isso em outro PR.",
+        "Talvez dê para fazer isso em outro PR."
+      ]
+    },
+    {
+      "en": "What if we split this file?",
+      "pt": "E se a gente dividir este arquivo?",
+      "acceptEn": [
+        "What about splitting this file?",
+        "How about splitting this file?"
+      ],
+      "acceptPt": [
+        "E se dividirmos este arquivo?",
+        "E se a gente dividir esse arquivo?",
+        "E se dividirmos esse arquivo?"
+      ]
+    },
+    {
+      "en": "Please be polite in your comments.",
+      "pt": "Por favor, seja educado nos seus comentários.",
+      "acceptPt": [
+        "Por favor, seja educada nos seus comentários.",
+        "Seja educado nos seus comentários, por favor.",
+        "Por favor, seja gentil nos seus comentários."
+      ]
+    },
+    {
+      "en": "Can you fix the typo, please?",
+      "pt": "Você pode corrigir o erro de digitação, por favor?",
+      "acceptEn": [
+        "Could you fix the typo, please?",
+        "Can you please fix the typo?"
+      ],
+      "acceptPt": [
+        "Pode corrigir o erro de digitação, por favor?",
+        "Você pode corrigir o erro de digitação?"
+      ]
+    },
+    {
+      "en": "I would rename it to userList.",
+      "pt": "Eu renomearia para userList.",
+      "acceptPt": [
+        "Eu mudaria o nome para userList.",
+        "Renomearia para userList."
+      ]
+    },
+    {
+      "en": "This function does too many things.",
+      "pt": "Esta função faz coisas demais.",
+      "acceptPt": [
+        "Essa função faz coisas demais.",
+        "Esta função faz muitas coisas.",
+        "Essa função faz muitas coisas."
+      ]
+    },
+    {
+      "en": "Good point, I will change it.",
+      "pt": "Bom ponto, vou mudar isso.",
+      "acceptEn": [
+        "Good point, I will fix it."
+      ],
+      "acceptPt": [
+        "Bom ponto, eu vou mudar isso.",
+        "Boa observação, vou mudar isso.",
+        "Bom ponto, vou alterar isso."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "Could you ___ this variable?",
+      "pt": "Você pode renomear esta variável?",
+      "answer": "rename",
+      "options": [
+        "rename",
+        "typo",
+        "optional"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "There is a ___ in the title.",
+      "pt": "Tem um erro de digitação no título.",
+      "answer": "typo",
+      "options": [
+        "typo",
+        "rename",
+        "consider"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "This comment is ___.",
+      "pt": "Este comentário é opcional.",
+      "answer": "optional",
+      "options": [
+        "optional",
+        "split",
+        "extract"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "___ we should split this function.",
+      "pt": "Talvez a gente deva dividir esta função.",
+      "answer": "Maybe",
+      "options": [
+        "Maybe",
+        "Rename",
+        "Typo"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ a shorter name.",
+      "pt": "Eu sugiro um nome mais curto.",
+      "answer": "suggest",
+      "options": [
+        "suggest",
+        "unused",
+        "polite"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a forma mais educada?",
+      "prompt": "Você quer que o colega mude o nome de uma variável.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Could you rename this variable, please?",
+      "options": [
+        "Could you rename this variable, please?",
+        "Rename this now.",
+        "This name is terrible."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "nitpick",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Um detalhe pequeno",
+      "options": [
+        "Um detalhe pequeno",
+        "Um erro grave",
+        "Uma nova funcionalidade"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Sua sugestão não é obrigatória.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "This is optional.",
+      "options": [
+        "This is optional.",
+        "This is a typo.",
+        "This is unused."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Maybe we should split this function?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Good idea, I will split it.",
+      "options": [
+        "Good idea, I will split it.",
+        "Yes, there is a typo in my name.",
+        "No, I am on vacation."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você viu um erro de digitação no código do colega.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "There is a small typo here.",
+      "options": [
+        "There is a small typo here.",
+        "Thanks for the new feature!",
+        "Can you mute your microphone?"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "feel free to ignore it",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "pode ignorar se quiser",
+      "options": [
+        "pode ignorar se quiser",
+        "é obrigatório",
+        "está errado"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "must",
+        "should",
+        "___"
+      ],
+      "answer": "optional",
+      "options": [
+        "optional",
+        "rename",
+        "typo"
+      ],
+      "hint": "obrigatório → recomendado → opcional"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "read the code",
+        "___",
+        "suggest a change"
+      ],
+      "answer": "find a problem",
+      "options": [
+        "find a problem",
+        "approve it first",
+        "go home"
+      ],
+      "hint": "ler o código → achar um problema → sugerir uma mudança"
+    }
+  ]
+}

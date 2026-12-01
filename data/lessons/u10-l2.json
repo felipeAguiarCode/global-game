@@ -1,0 +1,562 @@
+{
+  "id": "u10-l2",
+  "title": "Minha experiência",
+  "words": [
+    {
+      "en": "experience",
+      "pt": "experiência",
+      "emoji": "🗂️"
+    },
+    {
+      "en": "previous job",
+      "pt": "emprego anterior",
+      "emoji": "🔙",
+      "acceptPt": [
+        "trabalho anterior",
+        "último emprego"
+      ]
+    },
+    {
+      "en": "achievement",
+      "pt": "conquista",
+      "emoji": "🏆",
+      "acceptPt": [
+        "realização"
+      ]
+    },
+    {
+      "en": "responsible",
+      "pt": "responsável",
+      "emoji": "🫡"
+    },
+    {
+      "en": "lead",
+      "pt": "liderar",
+      "emoji": "🧑‍✈️",
+      "acceptPt": [
+        "conduzir",
+        "coordenar",
+        "comandar"
+      ]
+    },
+    {
+      "en": "create",
+      "pt": "criar",
+      "emoji": "✨"
+    },
+    {
+      "en": "migrate",
+      "pt": "migrar",
+      "emoji": "🚚"
+    },
+    {
+      "en": "optimize",
+      "pt": "otimizar",
+      "emoji": "⚙️",
+      "acceptEn": [
+        "optimise"
+      ]
+    },
+    {
+      "en": "reduce",
+      "pt": "reduzir",
+      "emoji": "📉",
+      "acceptPt": [
+        "diminuir"
+      ]
+    },
+    {
+      "en": "increase",
+      "pt": "aumentar",
+      "emoji": "⬆️"
+    },
+    {
+      "en": "legacy system",
+      "pt": "sistema legado",
+      "emoji": "🦖",
+      "acceptPt": [
+        "sistema antigo"
+      ]
+    },
+    {
+      "en": "mentoring",
+      "pt": "mentoria",
+      "emoji": "🧑‍🏫"
+    },
+    {
+      "en": "year",
+      "pt": "ano",
+      "emoji": "📆"
+    },
+    {
+      "en": "decade",
+      "pt": "década",
+      "emoji": "⏮️"
+    },
+    {
+      "en": "position",
+      "pt": "cargo",
+      "emoji": "💼",
+      "acceptPt": [
+        "posição",
+        "vaga",
+        "função"
+      ]
+    },
+    {
+      "en": "promoted",
+      "pt": "promovido",
+      "emoji": "🎖️",
+      "acceptPt": [
+        "promovida",
+        "fui promovido",
+        "fui promovida"
+      ]
+    },
+    {
+      "en": "tech lead",
+      "pt": "líder técnico",
+      "emoji": "🧭",
+      "acceptPt": [
+        "líder técnica"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I have worked with Python for five years.",
+      "pt": "Eu trabalho com Python há cinco anos.",
+      "acceptEn": [
+        "I have been working with Python for five years."
+      ],
+      "acceptPt": [
+        "Trabalho com Python há cinco anos.",
+        "Faz cinco anos que eu trabalho com Python.",
+        "Faz cinco anos que trabalho com Python.",
+        "Há cinco anos eu trabalho com Python.",
+        "Há cinco anos trabalho com Python."
+      ]
+    },
+    {
+      "en": "I have been a developer since 2018.",
+      "pt": "Eu sou desenvolvedor desde 2018.",
+      "acceptPt": [
+        "Sou desenvolvedor desde 2018.",
+        "Eu sou desenvolvedora desde 2018.",
+        "Sou desenvolvedora desde 2018."
+      ]
+    },
+    {
+      "en": "I have built three mobile apps.",
+      "pt": "Eu já criei três aplicativos mobile.",
+      "acceptEn": [
+        "I have created three mobile apps."
+      ],
+      "acceptPt": [
+        "Já criei três aplicativos mobile.",
+        "Eu já criei três apps mobile.",
+        "Já criei três apps mobile.",
+        "Eu criei três aplicativos mobile.",
+        "Criei três aplicativos mobile.",
+        "Eu construí três apps mobile.",
+        "Construí três apps mobile."
+      ]
+    },
+    {
+      "en": "I led a team of four developers.",
+      "pt": "Eu liderei um time de quatro desenvolvedores.",
+      "acceptPt": [
+        "Liderei um time de quatro desenvolvedores.",
+        "Eu liderei uma equipe de quatro desenvolvedores.",
+        "Liderei uma equipe de quatro desenvolvedores.",
+        "Eu liderei um time de quatro devs.",
+        "Liderei um time de quatro devs."
+      ]
+    },
+    {
+      "en": "I was responsible for the payment system.",
+      "pt": "Eu era responsável pelo sistema de pagamentos.",
+      "acceptPt": [
+        "Era responsável pelo sistema de pagamentos.",
+        "Eu fui responsável pelo sistema de pagamentos.",
+        "Fui responsável pelo sistema de pagamentos.",
+        "Eu era responsável pelo sistema de pagamento.",
+        "Eu fui responsável pelo sistema de pagamento."
+      ]
+    },
+    {
+      "en": "In my previous job, I worked at a bank.",
+      "pt": "No meu emprego anterior, eu trabalhei em um banco.",
+      "acceptEn": [
+        "I worked at a bank in my previous job."
+      ],
+      "acceptPt": [
+        "No meu emprego anterior, trabalhei em um banco.",
+        "No meu emprego anterior, eu trabalhava em um banco.",
+        "No meu trabalho anterior, eu trabalhei em um banco.",
+        "No meu último emprego, eu trabalhei em um banco.",
+        "No meu emprego anterior, trabalhei num banco."
+      ]
+    },
+    {
+      "en": "We migrated the system to the cloud.",
+      "pt": "Nós migramos o sistema para a nuvem.",
+      "acceptPt": [
+        "Migramos o sistema para a nuvem.",
+        "A gente migrou o sistema para a nuvem."
+      ]
+    },
+    {
+      "en": "I reduced the loading time by half.",
+      "pt": "Eu reduzi o tempo de carregamento pela metade.",
+      "acceptEn": [
+        "I cut the loading time in half."
+      ],
+      "acceptPt": [
+        "Reduzi o tempo de carregamento pela metade.",
+        "Eu diminuí o tempo de carregamento pela metade.",
+        "Diminuí o tempo de carregamento pela metade."
+      ]
+    },
+    {
+      "en": "My biggest achievement was the new checkout.",
+      "pt": "Minha maior conquista foi o novo checkout.",
+      "acceptPt": [
+        "A minha maior conquista foi o novo checkout.",
+        "Minha maior realização foi o novo checkout."
+      ]
+    },
+    {
+      "en": "I was promoted to tech lead last year.",
+      "pt": "Eu fui promovido a líder técnico no ano passado.",
+      "acceptEn": [
+        "Last year I was promoted to tech lead.",
+        "Last year, I was promoted to tech lead."
+      ],
+      "acceptPt": [
+        "Fui promovido a líder técnico no ano passado.",
+        "Eu fui promovida a líder técnica no ano passado.",
+        "Fui promovida a líder técnica no ano passado.",
+        "Eu fui promovido a líder técnico ano passado.",
+        "Fui promovido a líder técnico ano passado."
+      ]
+    },
+    {
+      "en": "I have never worked with Java.",
+      "pt": "Eu nunca trabalhei com Java.",
+      "acceptPt": [
+        "Nunca trabalhei com Java."
+      ]
+    },
+    {
+      "en": "Have you ever led a team?",
+      "pt": "Você já liderou um time?",
+      "acceptPt": [
+        "Você já liderou uma equipe?",
+        "Já liderou um time?",
+        "Já liderou uma equipe?"
+      ]
+    },
+    {
+      "en": "I have worked here since March.",
+      "pt": "Eu trabalho aqui desde março.",
+      "acceptPt": [
+        "Trabalho aqui desde março."
+      ]
+    },
+    {
+      "en": "I optimized the database queries.",
+      "pt": "Eu otimizei as consultas do banco de dados.",
+      "acceptEn": [
+        "I optimised the database queries."
+      ],
+      "acceptPt": [
+        "Otimizei as consultas do banco de dados.",
+        "Eu otimizei as queries do banco de dados.",
+        "Otimizei as queries do banco de dados.",
+        "Eu otimizei as consultas do banco.",
+        "Otimizei as consultas do banco."
+      ]
+    },
+    {
+      "en": "We increased sales by twenty percent.",
+      "pt": "Nós aumentamos as vendas em vinte por cento.",
+      "acceptEn": [
+        "We increased sales by 20%.",
+        "We increased the sales by twenty percent."
+      ],
+      "acceptPt": [
+        "Aumentamos as vendas em vinte por cento.",
+        "Nós aumentamos as vendas em 20%.",
+        "Aumentamos as vendas em 20%."
+      ]
+    },
+    {
+      "en": "I worked on a legacy system for two years.",
+      "pt": "Eu trabalhei num sistema legado por dois anos.",
+      "acceptPt": [
+        "Trabalhei num sistema legado por dois anos.",
+        "Eu trabalhei em um sistema legado por dois anos.",
+        "Trabalhei em um sistema legado por dois anos.",
+        "Eu trabalhei num sistema legado durante dois anos.",
+        "Trabalhei num sistema legado durante dois anos."
+      ]
+    },
+    {
+      "en": "I created the company's mobile app.",
+      "pt": "Eu criei o aplicativo mobile da empresa.",
+      "acceptPt": [
+        "Criei o aplicativo mobile da empresa.",
+        "Eu criei o app mobile da empresa.",
+        "Criei o app mobile da empresa."
+      ]
+    },
+    {
+      "en": "I also did mentoring for interns.",
+      "pt": "Eu também fiz mentoria para estagiários.",
+      "acceptEn": [
+        "I also mentored interns.",
+        "I also did mentoring for the interns."
+      ],
+      "acceptPt": [
+        "Também fiz mentoria para estagiários.",
+        "Eu também dei mentoria para estagiários.",
+        "Também dei mentoria para estagiários.",
+        "Eu também fazia mentoria para estagiários."
+      ]
+    },
+    {
+      "en": "My last position was senior developer.",
+      "pt": "Meu último cargo foi desenvolvedor sênior.",
+      "acceptPt": [
+        "O meu último cargo foi desenvolvedor sênior.",
+        "Meu último cargo foi de desenvolvedor sênior.",
+        "Meu último cargo foi desenvolvedora sênior.",
+        "Meu último cargo foi de desenvolvedora sênior."
+      ]
+    },
+    {
+      "en": "I worked as a freelancer for a year.",
+      "pt": "Eu trabalhei como freelancer por um ano.",
+      "acceptPt": [
+        "Trabalhei como freelancer por um ano.",
+        "Eu trabalhei como freela por um ano.",
+        "Trabalhei como freela por um ano.",
+        "Eu trabalhei como autônomo por um ano.",
+        "Trabalhei como autônomo por um ano."
+      ]
+    },
+    {
+      "en": "I joined a startup in 2020.",
+      "pt": "Eu entrei numa startup em 2020.",
+      "acceptPt": [
+        "Entrei numa startup em 2020.",
+        "Eu entrei em uma startup em 2020.",
+        "Entrei em uma startup em 2020."
+      ]
+    },
+    {
+      "en": "I have learned a lot in this job.",
+      "pt": "Eu aprendi muito neste emprego.",
+      "acceptEn": [
+        "I have learnt a lot in this job.",
+        "I have learned a lot at this job."
+      ],
+      "acceptPt": [
+        "Aprendi muito neste emprego.",
+        "Eu aprendi muito nesse emprego.",
+        "Aprendi muito nesse emprego.",
+        "Eu aprendi muito neste trabalho.",
+        "Aprendi muito neste trabalho."
+      ]
+    },
+    {
+      "en": "The project took six months.",
+      "pt": "O projeto levou seis meses.",
+      "acceptPt": [
+        "O projeto durou seis meses."
+      ]
+    },
+    {
+      "en": "I was the only developer on the team.",
+      "pt": "Eu era o único desenvolvedor do time.",
+      "acceptPt": [
+        "Era o único desenvolvedor do time.",
+        "Eu era a única desenvolvedora do time.",
+        "Era a única desenvolvedora do time.",
+        "Eu era o único desenvolvedor da equipe.",
+        "Eu era o único dev do time."
+      ]
+    },
+    {
+      "en": "I have a lot of experience with APIs.",
+      "pt": "Eu tenho muita experiência com APIs.",
+      "acceptPt": [
+        "Tenho muita experiência com APIs."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I have worked with Python ___ five years.",
+      "pt": "Eu trabalho com Python há cinco anos.",
+      "answer": "for",
+      "options": [
+        "for",
+        "since",
+        "ago"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I have been a developer ___ 2018.",
+      "pt": "Eu sou desenvolvedor desde 2018.",
+      "answer": "since",
+      "options": [
+        "since",
+        "for",
+        "during"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I have ___ three mobile apps.",
+      "pt": "Eu já criei três aplicativos mobile.",
+      "answer": "built",
+      "options": [
+        "built",
+        "build",
+        "building"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I was ___ for the payment system.",
+      "pt": "Eu era responsável pelo sistema de pagamentos.",
+      "answer": "responsible",
+      "options": [
+        "responsible",
+        "response",
+        "responsibility"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ a team of four developers.",
+      "pt": "Eu liderei um time de quatro desenvolvedores.",
+      "answer": "led",
+      "options": [
+        "led",
+        "leaded",
+        "leading"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Have you ___ worked with Java?",
+      "pt": "Você já trabalhou com Java?",
+      "answer": "ever",
+      "options": [
+        "ever",
+        "yet",
+        "ago"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "How long have you worked with React?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "For three years.",
+      "options": [
+        "For three years.",
+        "Since three years.",
+        "Three years ago."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer contar que foi promovido no ano passado.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I was promoted last year.",
+      "options": [
+        "I was promoted last year.",
+        "I have been promoted last year.",
+        "I am promoted last year."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What was your biggest achievement?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I reduced our cloud costs by 30%.",
+      "options": [
+        "I reduced our cloud costs by 30%.",
+        "I'm good at teamwork.",
+        "I want a higher salary."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Perguntam se você já liderou um time. Você nunca liderou.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "No, I have never led a team.",
+      "options": [
+        "No, I have never led a team.",
+        "No, I have ever led a team.",
+        "No, I didn't never lead a team."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What did you do in your previous job?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I was responsible for the mobile app.",
+      "options": [
+        "I was responsible for the mobile app.",
+        "I will start next Monday.",
+        "I have two cats."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "intern",
+        "junior",
+        "___"
+      ],
+      "answer": "senior",
+      "options": [
+        "senior",
+        "client",
+        "tester"
+      ],
+      "hint": "estagiário → júnior → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "month",
+        "___",
+        "decade"
+      ],
+      "answer": "year",
+      "options": [
+        "year",
+        "week",
+        "hour"
+      ],
+      "hint": "mês → ? → década"
+    }
+  ]
+}

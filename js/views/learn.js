@@ -39,7 +39,12 @@ export function renderLearn(root) {
     const status = nodeStatuses(flat, s.progress.completedNodes);
     const page = h('div', { class: 'page learn' });
 
-    for (const section of course.sections) {
+    course.sections.forEach((section, si) => {
+      if (si > 0) {
+        const [label, ...rest] = section.title.split('·');
+        page.append(h('div', { class: 'section-divider', role: 'separator' },
+          h('span', null, h('strong', null, label.trim()), rest.length ? ` · ${rest.join('·').trim()}` : '')));
+      }
       section.units.forEach((unit, ui) => {
         const lessons = unit.nodes.filter((n) => n.type === 'lesson');
         const doneCount = unit.nodes.filter((n) => status[n.id] === 'done').length;
@@ -88,11 +93,11 @@ export function renderLearn(root) {
           path,
         ));
       });
-    }
+    });
 
     if (isCourseComplete(flat, s.progress.completedNodes)) {
       page.append(h('div', { class: 'course-end card' }, dede('courseDone'),
-        h('h2', null, 'Você completou a Seção 1!'),
+        h('h2', null, `Você completou a ${course.sections.at(-1).title.split('·')[0].trim()}!`),
         h('p', { class: 'muted' }, 'Novas unidades vêm aí. Enquanto isso, pratique para manter tudo fresco.'),
         h('a', { class: 'btn', href: '#/practice', style: { marginTop: '14px' } }, 'Praticar')));
     }

@@ -1,6 +1,6 @@
 # Global Adventures — inglês com a Teacher Dede
 
-Web app de **English 4 Tech**: inglês A1 para o dia a dia de devs brasileiros (dailies, reuniões, código, bugs, deploys e prazos), no estilo dos apps de idiomas gamificados: caminho de lições, streak, quests, corações, moedas e vários tipos de exercício. A **Teacher Dede, do DIO Global**, acompanha você em cada passo, sempre animada.
+Web app de **English 4 Tech**: inglês A1 e A2 para o dia a dia de devs brasileiros (dailies, reuniões, código, bugs, deploys, prazos, code review, incidentes, roadmap e entrevistas), no estilo dos apps de idiomas gamificados: caminho de lições, streak, quests, corações, moedas e vários tipos de exercício. A **Teacher Dede, do DIO Global**, acompanha você em cada passo, sempre animada.
 
 - **HTML, CSS e JavaScript puros**: sem framework, sem build, sem dependências.
 - **Sem backend**: o progresso fica no `localStorage` do navegador, com backup em arquivo `.json`.
@@ -10,9 +10,9 @@ Web app de **English 4 Tech**: inglês A1 para o dia a dia de devs brasileiros (
 
 | | |
 |---|---|
-| **Learn path** | 1 seção A1 com 5 unidades: Primeiro dia no time, Daily standup, Reuniões e calls, Código/bugs/deploy e Agenda e prazos. Cada unidade tem 4 lições, 1 baú e 1 revisão. Desbloqueio linear. |
+| **Learn path** | 2 seções com 5 unidades cada. **Seção 1 (A1):** Primeiro dia no time, Daily standup, Reuniões e calls, Código/bugs/deploy e Agenda e prazos. **Seção 2 (A2):** Retrospectiva da sprint (passado), Code review (sugestões e comparativos), Incidentes em produção, Planejamento e roadmap (futuro) e Entrevista em inglês (present perfect). Cada unidade tem 4 lições, 1 baú e 1 revisão. Desbloqueio linear: a Seção 2 abre quando a 1 termina. |
 | **Exercícios** | Múltipla escolha (EN↔PT), montar frase com blocos, pares, completar a lacuna, digitar a resposta, sequência lógica, escuta (voz do navegador) e escolher o emoji. |
-| **Lição** | 10 exercícios sorteados de um leque grande por lição (11+ palavras, 14+ frases e 7+ itens escritos à mão, incluindo situações do dia a dia). O sorteio lembra o que caiu nas 2 últimas sessões de cada lição, revisão e prática e puxa primeiro o que ainda não apareceu. Errou, a questão volta no fim. Combo de acertos seguidos, sons e atalhos de teclado. A Dede reage a cada resposta. |
+| **Lição** | 10 exercícios sorteados de um leque grande por lição (11+ palavras, 14+ frases e 7+ itens escritos à mão na Seção 1; 16+, 24+ e 12+ na Seção 2, incluindo situações do dia a dia). O sorteio lembra o que caiu nas 2 últimas sessões de cada lição, revisão e prática e puxa primeiro o que ainda não apareceu. Errou, a questão volta no fim. Combo de acertos seguidos, sons e atalhos de teclado. A Dede reage a cada resposta. |
 | **Streak** | Sobe quando você bate a meta diária de XP (10/20/30/50). Streak freeze protege 1 dia perdido. |
 | **Corações** | 5 corações. Cada erro custa 1, e eles regeneram 1 a cada 15 min. Praticar devolve 1, e a Loja recarrega tudo. |
 | **Quests** | 3 diárias (fácil, média e difícil) que pagam moedas, mais um desafio mensal que dá medalha. |

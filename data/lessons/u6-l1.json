@@ -1,0 +1,613 @@
+{
+  "id": "u6-l1",
+  "title": "O que eu fiz",
+  "words": [
+    {
+      "en": "worked",
+      "pt": "trabalhei",
+      "emoji": "💼",
+      "acceptPt": [
+        "trabalhou",
+        "trabalhamos",
+        "trabalharam"
+      ]
+    },
+    {
+      "en": "fixed",
+      "pt": "corrigi",
+      "emoji": "🔧",
+      "acceptPt": [
+        "corrigiu",
+        "corrigimos",
+        "consertei",
+        "consertou",
+        "consertamos"
+      ]
+    },
+    {
+      "en": "finished",
+      "pt": "terminei",
+      "emoji": "🏁",
+      "acceptPt": [
+        "terminou",
+        "terminamos",
+        "acabei",
+        "acabou",
+        "finalizei"
+      ]
+    },
+    {
+      "en": "started",
+      "pt": "comecei",
+      "emoji": "🚀",
+      "acceptPt": [
+        "começou",
+        "começamos",
+        "iniciei",
+        "iniciou"
+      ],
+      "acceptEn": [
+        "began"
+      ]
+    },
+    {
+      "en": "tested",
+      "pt": "testei",
+      "emoji": "🧪",
+      "acceptPt": [
+        "testou",
+        "testamos",
+        "testaram"
+      ]
+    },
+    {
+      "en": "updated",
+      "pt": "atualizei",
+      "emoji": "🔄",
+      "acceptPt": [
+        "atualizou",
+        "atualizamos",
+        "atualizaram"
+      ]
+    },
+    {
+      "en": "helped",
+      "pt": "ajudei",
+      "emoji": "🤝",
+      "acceptPt": [
+        "ajudou",
+        "ajudamos",
+        "ajudaram"
+      ]
+    },
+    {
+      "en": "asked",
+      "pt": "perguntei",
+      "emoji": "❓",
+      "acceptPt": [
+        "perguntou",
+        "perguntamos",
+        "pedi",
+        "pediu"
+      ]
+    },
+    {
+      "en": "talked",
+      "pt": "conversei",
+      "emoji": "💬",
+      "acceptPt": [
+        "conversou",
+        "conversamos",
+        "falei",
+        "falou",
+        "falamos"
+      ]
+    },
+    {
+      "en": "used",
+      "pt": "usei",
+      "emoji": "🧰",
+      "acceptPt": [
+        "usou",
+        "usamos",
+        "usaram"
+      ]
+    },
+    {
+      "en": "called",
+      "pt": "liguei",
+      "emoji": "📞",
+      "acceptPt": [
+        "ligou",
+        "ligamos",
+        "ligaram"
+      ]
+    },
+    {
+      "en": "last week",
+      "pt": "semana passada",
+      "emoji": "📆",
+      "acceptPt": [
+        "na semana passada"
+      ]
+    },
+    {
+      "en": "last month",
+      "pt": "mês passado",
+      "emoji": "🗓️",
+      "acceptPt": [
+        "no mês passado"
+      ]
+    },
+    {
+      "en": "ago",
+      "pt": "atrás",
+      "emoji": "⏳",
+      "acceptPt": [
+        "há",
+        "faz"
+      ]
+    },
+    {
+      "en": "recently",
+      "pt": "recentemente",
+      "emoji": "🆕",
+      "acceptPt": [
+        "ultimamente"
+      ]
+    },
+    {
+      "en": "last night",
+      "pt": "ontem à noite",
+      "emoji": "🌙",
+      "acceptPt": [
+        "ontem de noite",
+        "noite passada"
+      ]
+    },
+    {
+      "en": "this morning",
+      "pt": "hoje de manhã",
+      "emoji": "🌅",
+      "acceptPt": [
+        "esta manhã",
+        "nesta manhã",
+        "hoje cedo"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "I worked on the login page last week.",
+      "pt": "Eu trabalhei na página de login na semana passada.",
+      "acceptEn": [
+        "Last week I worked on the login page."
+      ],
+      "acceptPt": [
+        "Trabalhei na página de login na semana passada.",
+        "Na semana passada eu trabalhei na página de login.",
+        "Na semana passada trabalhei na página de login."
+      ]
+    },
+    {
+      "en": "I fixed two bugs yesterday.",
+      "pt": "Eu corrigi dois bugs ontem.",
+      "acceptEn": [
+        "Yesterday I fixed two bugs."
+      ],
+      "acceptPt": [
+        "Corrigi dois bugs ontem.",
+        "Ontem eu corrigi dois bugs.",
+        "Ontem corrigi dois bugs.",
+        "Eu consertei dois bugs ontem.",
+        "Consertei dois bugs ontem."
+      ]
+    },
+    {
+      "en": "We finished the sprint on Friday.",
+      "pt": "Nós terminamos a sprint na sexta.",
+      "acceptPt": [
+        "Terminamos a sprint na sexta.",
+        "A gente terminou a sprint na sexta.",
+        "Nós terminamos a sprint na sexta-feira.",
+        "Terminamos a sprint na sexta-feira."
+      ]
+    },
+    {
+      "en": "She started the new feature on Monday.",
+      "pt": "Ela começou a nova feature na segunda.",
+      "acceptPt": [
+        "Ela começou a feature nova na segunda.",
+        "Ela começou a nova funcionalidade na segunda.",
+        "Ela começou a nova feature na segunda-feira."
+      ]
+    },
+    {
+      "en": "I tested the app on my phone.",
+      "pt": "Eu testei o app no meu celular.",
+      "acceptPt": [
+        "Testei o app no meu celular.",
+        "Eu testei o aplicativo no meu celular.",
+        "Testei o aplicativo no meu celular."
+      ]
+    },
+    {
+      "en": "Lucas updated the documentation this morning.",
+      "pt": "O Lucas atualizou a documentação hoje de manhã.",
+      "acceptEn": [
+        "This morning Lucas updated the documentation."
+      ],
+      "acceptPt": [
+        "Lucas atualizou a documentação hoje de manhã.",
+        "O Lucas atualizou a documentação esta manhã.",
+        "Lucas atualizou a documentação esta manhã."
+      ]
+    },
+    {
+      "en": "Ana helped me with the database.",
+      "pt": "A Ana me ajudou com o banco de dados.",
+      "acceptPt": [
+        "Ana me ajudou com o banco de dados."
+      ]
+    },
+    {
+      "en": "I asked a question in the daily.",
+      "pt": "Eu fiz uma pergunta na daily.",
+      "acceptPt": [
+        "Fiz uma pergunta na daily."
+      ]
+    },
+    {
+      "en": "We talked about the deadline.",
+      "pt": "Nós conversamos sobre o prazo.",
+      "acceptPt": [
+        "Conversamos sobre o prazo.",
+        "A gente conversou sobre o prazo.",
+        "Nós falamos sobre o prazo.",
+        "Falamos sobre o prazo."
+      ]
+    },
+    {
+      "en": "I used a new library last month.",
+      "pt": "Eu usei uma biblioteca nova no mês passado.",
+      "acceptEn": [
+        "Last month I used a new library."
+      ],
+      "acceptPt": [
+        "Usei uma biblioteca nova no mês passado.",
+        "Eu usei uma nova biblioteca no mês passado.",
+        "Usei uma nova biblioteca no mês passado.",
+        "No mês passado eu usei uma biblioteca nova."
+      ]
+    },
+    {
+      "en": "The client called me last night.",
+      "pt": "O cliente me ligou ontem à noite.",
+      "acceptEn": [
+        "Last night the client called me."
+      ],
+      "acceptPt": [
+        "O cliente me ligou ontem de noite.",
+        "O cliente me ligou noite passada."
+      ]
+    },
+    {
+      "en": "I started this task two days ago.",
+      "pt": "Eu comecei esta tarefa dois dias atrás.",
+      "acceptPt": [
+        "Comecei esta tarefa dois dias atrás.",
+        "Eu comecei essa tarefa dois dias atrás.",
+        "Comecei essa tarefa dois dias atrás.",
+        "Eu comecei esta tarefa há dois dias.",
+        "Comecei esta tarefa há dois dias.",
+        "Comecei essa tarefa há dois dias."
+      ]
+    },
+    {
+      "en": "Recently, we moved to a new office.",
+      "pt": "Recentemente, nós mudamos para um escritório novo.",
+      "acceptEn": [
+        "We recently moved to a new office.",
+        "We moved to a new office recently."
+      ],
+      "acceptPt": [
+        "Recentemente, mudamos para um escritório novo.",
+        "Recentemente, nós mudamos para um novo escritório.",
+        "Recentemente, mudamos para um novo escritório.",
+        "Nós mudamos para um escritório novo recentemente."
+      ]
+    },
+    {
+      "en": "Last sprint, we worked on the checkout.",
+      "pt": "Na última sprint, nós trabalhamos no checkout.",
+      "acceptEn": [
+        "We worked on the checkout last sprint."
+      ],
+      "acceptPt": [
+        "Na última sprint, trabalhamos no checkout.",
+        "Na sprint passada, nós trabalhamos no checkout.",
+        "Na sprint passada, trabalhamos no checkout."
+      ]
+    },
+    {
+      "en": "I finished my tasks early.",
+      "pt": "Eu terminei minhas tarefas cedo.",
+      "acceptPt": [
+        "Terminei minhas tarefas cedo.",
+        "Eu acabei minhas tarefas cedo.",
+        "Acabei minhas tarefas cedo."
+      ]
+    },
+    {
+      "en": "We tested everything before the demo.",
+      "pt": "Nós testamos tudo antes da demo.",
+      "acceptPt": [
+        "Testamos tudo antes da demo.",
+        "A gente testou tudo antes da demo."
+      ]
+    },
+    {
+      "en": "The designer changed the colors last week.",
+      "pt": "O designer mudou as cores na semana passada.",
+      "acceptEn": [
+        "Last week the designer changed the colors."
+      ],
+      "acceptPt": [
+        "O designer mudou as cores semana passada.",
+        "O designer alterou as cores na semana passada."
+      ]
+    },
+    {
+      "en": "I worked from home on Tuesday.",
+      "pt": "Eu trabalhei de casa na terça.",
+      "acceptPt": [
+        "Trabalhei de casa na terça.",
+        "Eu trabalhei em casa na terça.",
+        "Trabalhei em casa na terça.",
+        "Eu trabalhei de casa na terça-feira.",
+        "Trabalhei de casa na terça-feira."
+      ]
+    },
+    {
+      "en": "Priya fixed the button this morning.",
+      "pt": "A Priya corrigiu o botão hoje de manhã.",
+      "acceptPt": [
+        "Priya corrigiu o botão hoje de manhã.",
+        "A Priya consertou o botão hoje de manhã.",
+        "A Priya corrigiu o botão esta manhã."
+      ]
+    },
+    {
+      "en": "We added tests to the project.",
+      "pt": "Nós adicionamos testes ao projeto.",
+      "acceptPt": [
+        "Adicionamos testes ao projeto.",
+        "Nós adicionamos testes no projeto.",
+        "Adicionamos testes no projeto."
+      ]
+    },
+    {
+      "en": "I called the support team an hour ago.",
+      "pt": "Eu liguei para o time de suporte uma hora atrás.",
+      "acceptPt": [
+        "Liguei para o time de suporte uma hora atrás.",
+        "Eu liguei para o suporte uma hora atrás.",
+        "Eu liguei para o time de suporte há uma hora.",
+        "Liguei para o time de suporte há uma hora.",
+        "Liguei para o suporte há uma hora."
+      ]
+    },
+    {
+      "en": "The team helped the new intern a lot.",
+      "pt": "O time ajudou muito o estagiário novo.",
+      "acceptPt": [
+        "O time ajudou muito o novo estagiário.",
+        "A equipe ajudou muito o estagiário novo.",
+        "O time ajudou bastante o estagiário novo."
+      ]
+    },
+    {
+      "en": "We used the old server until May.",
+      "pt": "Nós usamos o servidor antigo até maio.",
+      "acceptPt": [
+        "Usamos o servidor antigo até maio.",
+        "A gente usou o servidor antigo até maio."
+      ]
+    },
+    {
+      "en": "I asked Ana about the API.",
+      "pt": "Eu perguntei para a Ana sobre a API.",
+      "acceptPt": [
+        "Perguntei para a Ana sobre a API.",
+        "Eu perguntei à Ana sobre a API.",
+        "Perguntei à Ana sobre a API.",
+        "Eu perguntei pra Ana sobre a API.",
+        "Perguntei pra Ana sobre a API."
+      ]
+    },
+    {
+      "en": "What did you do last week?",
+      "pt": "O que você fez na semana passada?",
+      "acceptPt": [
+        "O que você fez semana passada?"
+      ]
+    },
+    {
+      "en": "I updated my status on the board.",
+      "pt": "Eu atualizei meu status no quadro.",
+      "acceptPt": [
+        "Atualizei meu status no quadro.",
+        "Eu atualizei o meu status no quadro.",
+        "Atualizei o meu status no quadro."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "I ___ two bugs yesterday.",
+      "pt": "Eu corrigi dois bugs ontem.",
+      "answer": "fixed",
+      "options": [
+        "fixed",
+        "fix",
+        "fixing"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We ___ the sprint on Friday.",
+      "pt": "Nós terminamos a sprint na sexta.",
+      "answer": "finished",
+      "options": [
+        "finished",
+        "finishing",
+        "finishes"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I started this task two days ___.",
+      "pt": "Eu comecei esta tarefa dois dias atrás.",
+      "answer": "ago",
+      "options": [
+        "ago",
+        "last",
+        "next"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Lucas ___ the documentation this morning.",
+      "pt": "O Lucas atualizou a documentação hoje de manhã.",
+      "answer": "updated",
+      "options": [
+        "updated",
+        "update",
+        "updating"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The client called me last ___.",
+      "pt": "O cliente me ligou ontem à noite.",
+      "answer": "night",
+      "options": [
+        "night",
+        "tomorrow",
+        "today"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What did you do yesterday?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I fixed a bug in the login.",
+      "options": [
+        "I fixed a bug in the login.",
+        "I will fix a bug tomorrow.",
+        "I fix bugs every day."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Na retro, você quer contar que trabalhou no checkout na sprint passada.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Last sprint, I worked on the checkout.",
+      "options": [
+        "Last sprint, I worked on the checkout.",
+        "Next sprint, I will work on the checkout.",
+        "I am working on the checkout now."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "two days ago",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "dois dias atrás",
+      "options": [
+        "dois dias atrás",
+        "daqui a dois dias",
+        "durante dois dias"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual frase está no passado?",
+      "prompt": "Escolha a frase no passado.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "We tested the app.",
+      "options": [
+        "We tested the app.",
+        "We test the app.",
+        "We will test the app."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "When did you start this task?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Two days ago.",
+      "options": [
+        "Two days ago.",
+        "In two days.",
+        "Every two days."
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "started",
+        "worked",
+        "___"
+      ],
+      "answer": "finished",
+      "options": [
+        "finished",
+        "asked",
+        "called"
+      ],
+      "hint": "comecei → trabalhei → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "last month",
+        "last week",
+        "___"
+      ],
+      "answer": "yesterday",
+      "options": [
+        "yesterday",
+        "tomorrow",
+        "next week"
+      ],
+      "hint": "mês passado → semana passada → ?"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "work",
+        "worked",
+        "test",
+        "___"
+      ],
+      "answer": "tested",
+      "options": [
+        "tested",
+        "testing",
+        "tests"
+      ],
+      "hint": "trabalhar → trabalhei, testar → ?"
+    }
+  ]
+}

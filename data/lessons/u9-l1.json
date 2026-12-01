@@ -1,0 +1,625 @@
+{
+  "id": "u9-l1",
+  "title": "Planos",
+  "words": [
+    {
+      "en": "future",
+      "pt": "futuro",
+      "emoji": "🔮"
+    },
+    {
+      "en": "next quarter",
+      "pt": "próximo trimestre",
+      "emoji": "📆",
+      "acceptPt": [
+        "trimestre que vem",
+        "no próximo trimestre"
+      ]
+    },
+    {
+      "en": "next year",
+      "pt": "ano que vem",
+      "emoji": "🎆",
+      "acceptPt": [
+        "próximo ano",
+        "no ano que vem"
+      ]
+    },
+    {
+      "en": "upcoming",
+      "pt": "próximo",
+      "emoji": "🔜",
+      "acceptPt": [
+        "próxima",
+        "que vem",
+        "futuro"
+      ]
+    },
+    {
+      "en": "intend",
+      "pt": "pretender",
+      "emoji": "🎯",
+      "acceptPt": [
+        "ter a intenção",
+        "pretendo"
+      ]
+    },
+    {
+      "en": "schedule",
+      "pt": "agendar",
+      "emoji": "🗓️",
+      "acceptPt": [
+        "marcar"
+      ]
+    },
+    {
+      "en": "organize",
+      "pt": "organizar",
+      "emoji": "🗂️",
+      "acceptEn": [
+        "organise"
+      ]
+    },
+    {
+      "en": "prepare",
+      "pt": "preparar",
+      "emoji": "🧰"
+    },
+    {
+      "en": "decide",
+      "pt": "decidir",
+      "emoji": "🤔"
+    },
+    {
+      "en": "objective",
+      "pt": "objetivo",
+      "emoji": "🏁",
+      "acceptPt": [
+        "meta"
+      ]
+    },
+    {
+      "en": "deliverable",
+      "pt": "entregável",
+      "emoji": "📦",
+      "acceptPt": [
+        "entrega"
+      ]
+    },
+    {
+      "en": "to-do list",
+      "pt": "lista de tarefas",
+      "emoji": "📝",
+      "acceptPt": [
+        "lista de afazeres",
+        "lista de pendências"
+      ],
+      "acceptEn": [
+        "todo list",
+        "task list"
+      ]
+    },
+    {
+      "en": "user story",
+      "pt": "história de usuário",
+      "emoji": "📖",
+      "acceptPt": [
+        "história do usuário"
+      ]
+    },
+    {
+      "en": "kickoff",
+      "pt": "pontapé inicial",
+      "emoji": "⚽",
+      "acceptPt": [
+        "reunião de início",
+        "reunião de abertura",
+        "início"
+      ],
+      "acceptEn": [
+        "kick-off",
+        "kickoff meeting"
+      ]
+    },
+    {
+      "en": "agenda",
+      "pt": "pauta",
+      "emoji": "📋",
+      "acceptPt": [
+        "pauta da reunião"
+      ]
+    },
+    {
+      "en": "invite",
+      "pt": "convite",
+      "emoji": "✉️",
+      "acceptPt": [
+        "convidar"
+      ],
+      "acceptEn": [
+        "invitation"
+      ]
+    },
+    {
+      "en": "feature request",
+      "pt": "pedido de funcionalidade",
+      "emoji": "🙋",
+      "acceptPt": [
+        "solicitação de funcionalidade",
+        "pedido de recurso"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "We are going to start a new project next month.",
+      "pt": "Vamos começar um projeto novo no mês que vem.",
+      "acceptEn": [
+        "We will start a new project next month.",
+        "Next month we are going to start a new project."
+      ],
+      "acceptPt": [
+        "A gente vai começar um projeto novo no mês que vem.",
+        "Vamos começar um novo projeto no mês que vem.",
+        "No mês que vem vamos começar um projeto novo.",
+        "Nós vamos começar um projeto novo no mês que vem.",
+        "Vamos começar um projeto novo mês que vem."
+      ]
+    },
+    {
+      "en": "I will send the agenda tomorrow.",
+      "pt": "Eu vou mandar a pauta amanhã.",
+      "acceptEn": [
+        "I am going to send the agenda tomorrow."
+      ],
+      "acceptPt": [
+        "Vou mandar a pauta amanhã.",
+        "Eu vou enviar a pauta amanhã.",
+        "Vou enviar a pauta amanhã.",
+        "Eu mando a pauta amanhã.",
+        "Mando a pauta amanhã."
+      ]
+    },
+    {
+      "en": "What are you going to do next sprint?",
+      "pt": "O que você vai fazer na próxima sprint?",
+      "acceptEn": [
+        "What will you do next sprint?",
+        "What are you going to do in the next sprint?"
+      ],
+      "acceptPt": [
+        "O que você vai fazer na sprint que vem?",
+        "O que vocês vão fazer na próxima sprint?"
+      ]
+    },
+    {
+      "en": "Let's schedule the kickoff for Monday.",
+      "pt": "Vamos marcar o kickoff para segunda.",
+      "acceptEn": [
+        "Let's schedule the kickoff meeting for Monday."
+      ],
+      "acceptPt": [
+        "Vamos agendar o kickoff para segunda.",
+        "Vamos marcar a reunião de kickoff para segunda.",
+        "Vamos marcar o kickoff pra segunda.",
+        "Vamos marcar o kickoff para segunda-feira."
+      ]
+    },
+    {
+      "en": "We intend to finish the first version in March.",
+      "pt": "Pretendemos terminar a primeira versão em março.",
+      "acceptEn": [
+        "We plan to finish the first version in March."
+      ],
+      "acceptPt": [
+        "Nós pretendemos terminar a primeira versão em março.",
+        "A gente pretende terminar a primeira versão em março.",
+        "Pretendemos acabar a primeira versão em março."
+      ]
+    },
+    {
+      "en": "I am going to write the user stories today.",
+      "pt": "Vou escrever as histórias de usuário hoje.",
+      "acceptEn": [
+        "I will write the user stories today.",
+        "Today I am going to write the user stories."
+      ],
+      "acceptPt": [
+        "Eu vou escrever as histórias de usuário hoje.",
+        "Hoje vou escrever as histórias de usuário.",
+        "Hoje eu vou escrever as histórias de usuário."
+      ]
+    },
+    {
+      "en": "The new feature will be ready next quarter.",
+      "pt": "A nova funcionalidade vai ficar pronta no próximo trimestre.",
+      "acceptEn": [
+        "The new feature is going to be ready next quarter."
+      ],
+      "acceptPt": [
+        "A funcionalidade nova vai ficar pronta no próximo trimestre.",
+        "A nova funcionalidade vai estar pronta no próximo trimestre.",
+        "A nova feature vai ficar pronta no próximo trimestre.",
+        "A nova funcionalidade fica pronta no próximo trimestre."
+      ]
+    },
+    {
+      "en": "Our objective is to have more users next year.",
+      "pt": "Nosso objetivo é ter mais usuários no ano que vem.",
+      "acceptEn": [
+        "Our goal is to have more users next year."
+      ],
+      "acceptPt": [
+        "Nosso objetivo é ter mais usuários ano que vem.",
+        "O nosso objetivo é ter mais usuários no ano que vem.",
+        "Nossa meta é ter mais usuários no ano que vem.",
+        "Nosso objetivo é ter mais usuários no próximo ano."
+      ]
+    },
+    {
+      "en": "I will organize the to-do list after lunch.",
+      "pt": "Vou organizar a lista de tarefas depois do almoço.",
+      "acceptEn": [
+        "I am going to organize the to-do list after lunch.",
+        "After lunch I will organize the to-do list."
+      ],
+      "acceptPt": [
+        "Eu vou organizar a lista de tarefas depois do almoço.",
+        "Depois do almoço vou organizar a lista de tarefas."
+      ]
+    },
+    {
+      "en": "Are you going to join the planning meeting?",
+      "pt": "Você vai participar da reunião de planejamento?",
+      "acceptEn": [
+        "Will you join the planning meeting?",
+        "Are you going to join the planning?"
+      ],
+      "acceptPt": [
+        "Você vai entrar na reunião de planejamento?",
+        "Vocês vão participar da reunião de planejamento?"
+      ]
+    },
+    {
+      "en": "We have to decide the next steps today.",
+      "pt": "Temos que decidir os próximos passos hoje.",
+      "acceptEn": [
+        "We need to decide the next steps today.",
+        "Today we have to decide the next steps."
+      ],
+      "acceptPt": [
+        "Nós temos que decidir os próximos passos hoje.",
+        "Precisamos decidir os próximos passos hoje.",
+        "A gente tem que decidir os próximos passos hoje.",
+        "Temos de decidir os próximos passos hoje."
+      ]
+    },
+    {
+      "en": "I will send you an invite for Thursday.",
+      "pt": "Vou te mandar um convite para quinta.",
+      "acceptEn": [
+        "I am going to send you an invite for Thursday.",
+        "I will send you an invitation for Thursday."
+      ],
+      "acceptPt": [
+        "Eu vou te mandar um convite para quinta.",
+        "Vou te enviar um convite para quinta.",
+        "Vou mandar um convite para quinta.",
+        "Vou te mandar um convite pra quinta."
+      ]
+    },
+    {
+      "en": "We are going to review the feature requests on Friday.",
+      "pt": "Vamos analisar os pedidos de funcionalidade na sexta.",
+      "acceptEn": [
+        "We will review the feature requests on Friday.",
+        "On Friday we are going to review the feature requests."
+      ],
+      "acceptPt": [
+        "A gente vai analisar os pedidos de funcionalidade na sexta.",
+        "Vamos revisar os pedidos de funcionalidade na sexta.",
+        "Na sexta vamos analisar os pedidos de funcionalidade."
+      ]
+    },
+    {
+      "en": "What is the first step?",
+      "pt": "Qual é o primeiro passo?",
+      "acceptPt": [
+        "Qual o primeiro passo?",
+        "Qual é a primeira etapa?"
+      ]
+    },
+    {
+      "en": "The upcoming release has five new features.",
+      "pt": "A próxima versão tem cinco funcionalidades novas.",
+      "acceptEn": [
+        "The next release has five new features."
+      ],
+      "acceptPt": [
+        "A próxima versão tem cinco novas funcionalidades.",
+        "O próximo lançamento tem cinco funcionalidades novas.",
+        "A próxima release tem cinco funcionalidades novas."
+      ]
+    },
+    {
+      "en": "I am going to prepare the slides tonight.",
+      "pt": "Vou preparar os slides hoje à noite.",
+      "acceptEn": [
+        "I will prepare the slides tonight.",
+        "Tonight I am going to prepare the slides."
+      ],
+      "acceptPt": [
+        "Eu vou preparar os slides hoje à noite.",
+        "Hoje à noite vou preparar os slides.",
+        "Vou preparar os slides hoje de noite."
+      ]
+    },
+    {
+      "en": "Next year we will hire two developers.",
+      "pt": "No ano que vem vamos contratar dois desenvolvedores.",
+      "acceptEn": [
+        "We will hire two developers next year.",
+        "Next year we are going to hire two developers.",
+        "We are going to hire two developers next year."
+      ],
+      "acceptPt": [
+        "Ano que vem vamos contratar dois desenvolvedores.",
+        "Vamos contratar dois desenvolvedores no ano que vem.",
+        "No próximo ano vamos contratar dois desenvolvedores.",
+        "No ano que vem vamos contratar dois devs.",
+        "No ano que vem a gente vai contratar dois desenvolvedores."
+      ]
+    },
+    {
+      "en": "The plan for the future is clear.",
+      "pt": "O plano para o futuro está claro.",
+      "acceptPt": [
+        "O plano pro futuro está claro.",
+        "O plano para o futuro é claro."
+      ]
+    },
+    {
+      "en": "Who is going to write the agenda?",
+      "pt": "Quem vai escrever a pauta?",
+      "acceptEn": [
+        "Who will write the agenda?"
+      ],
+      "acceptPt": [
+        "Quem vai fazer a pauta?"
+      ]
+    },
+    {
+      "en": "I think it will be a busy quarter.",
+      "pt": "Acho que vai ser um trimestre corrido.",
+      "acceptEn": [
+        "I think it is going to be a busy quarter."
+      ],
+      "acceptPt": [
+        "Eu acho que vai ser um trimestre corrido.",
+        "Acho que vai ser um trimestre agitado.",
+        "Acho que vai ser um trimestre cheio."
+      ]
+    },
+    {
+      "en": "We are not going to work on this now.",
+      "pt": "Não vamos trabalhar nisso agora.",
+      "acceptEn": [
+        "We will not work on this now."
+      ],
+      "acceptPt": [
+        "Nós não vamos trabalhar nisso agora.",
+        "A gente não vai trabalhar nisso agora.",
+        "Não vamos mexer nisso agora."
+      ]
+    },
+    {
+      "en": "I will call you after the kickoff.",
+      "pt": "Eu te ligo depois do kickoff.",
+      "acceptEn": [
+        "I am going to call you after the kickoff."
+      ],
+      "acceptPt": [
+        "Te ligo depois do kickoff.",
+        "Vou te ligar depois do kickoff.",
+        "Eu vou te ligar depois do kickoff.",
+        "Ligo para você depois do kickoff."
+      ]
+    },
+    {
+      "en": "Let's add this task to the to-do list.",
+      "pt": "Vamos adicionar esta tarefa à lista de tarefas.",
+      "acceptPt": [
+        "Vamos colocar esta tarefa na lista de tarefas.",
+        "Vamos adicionar essa tarefa à lista de tarefas.",
+        "Vamos colocar essa tarefa na lista de tarefas."
+      ]
+    },
+    {
+      "en": "Each user story needs a clear goal.",
+      "pt": "Cada história de usuário precisa de um objetivo claro.",
+      "acceptEn": [
+        "Every user story needs a clear goal."
+      ],
+      "acceptPt": [
+        "Toda história de usuário precisa de um objetivo claro.",
+        "Cada história de usuário precisa de uma meta clara."
+      ]
+    },
+    {
+      "en": "When are you going to finish the design?",
+      "pt": "Quando você vai terminar o design?",
+      "acceptEn": [
+        "When will you finish the design?"
+      ],
+      "acceptPt": [
+        "Quando você vai acabar o design?",
+        "Quando vocês vão terminar o design?"
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "We are ___ to start a new project.",
+      "pt": "Vamos começar um projeto novo.",
+      "answer": "going",
+      "options": [
+        "going",
+        "will",
+        "plan"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "I ___ send the agenda tomorrow.",
+      "pt": "Eu vou mandar a pauta amanhã.",
+      "answer": "will",
+      "options": [
+        "will",
+        "going",
+        "am"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "Let's ___ the kickoff for Monday.",
+      "pt": "Vamos marcar o kickoff para segunda.",
+      "answer": "schedule",
+      "options": [
+        "schedule",
+        "future",
+        "objective"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "What is the first ___?",
+      "pt": "Qual é o primeiro passo?",
+      "answer": "step",
+      "options": [
+        "step",
+        "decide",
+        "organize"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "We ___ to finish the first version in March.",
+      "pt": "Pretendemos terminar a primeira versão em março.",
+      "answer": "intend",
+      "options": [
+        "intend",
+        "organize",
+        "will"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer dizer que vai mandar a pauta amanhã.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "I will send the agenda tomorrow.",
+      "options": [
+        "I will send the agenda tomorrow.",
+        "I sent the agenda yesterday.",
+        "I am sending the agenda now."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "What are you going to do next sprint?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "I'm going to work on the new login.",
+      "options": [
+        "I'm going to work on the new login.",
+        "I worked on the login last week.",
+        "Yes, I am."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer marcar a reunião de início do projeto para segunda.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Let's schedule the kickoff for Monday.",
+      "options": [
+        "Let's schedule the kickoff for Monday.",
+        "The kickoff was on Monday.",
+        "I don't like Mondays."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "to-do list",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "Lista de tarefas",
+      "options": [
+        "Lista de tarefas",
+        "Tarefa concluída",
+        "Lista de compras"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Will the new feature be ready next quarter?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "Yes, it will.",
+      "options": [
+        "Yes, it will.",
+        "Yes, it was.",
+        "No, it didn't."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você quer saber quem vai escrever a pauta.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Who is going to write the agenda?",
+      "options": [
+        "Who is going to write the agenda?",
+        "Who wrote the agenda?",
+        "Where is the agenda?"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "plan",
+        "___",
+        "finish"
+      ],
+      "answer": "start",
+      "options": [
+        "start",
+        "yesterday",
+        "invite"
+      ],
+      "hint": "planejar → ? → terminar"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "this week",
+        "next week",
+        "___"
+      ],
+      "answer": "in two weeks",
+      "options": [
+        "in two weeks",
+        "last week",
+        "yesterday"
+      ],
+      "hint": "esta semana → semana que vem → ?"
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "id": "u7-l3",
+  "title": "Comparando soluções",
+  "words": [
+    {
+      "en": "better",
+      "pt": "melhor",
+      "emoji": "👍"
+    },
+    {
+      "en": "worse",
+      "pt": "pior",
+      "emoji": "👎"
+    },
+    {
+      "en": "faster",
+      "pt": "mais rápido",
+      "emoji": "⚡",
+      "acceptPt": [
+        "mais rápida"
+      ]
+    },
+    {
+      "en": "slower",
+      "pt": "mais lento",
+      "emoji": "🐢",
+      "acceptPt": [
+        "mais lenta",
+        "mais devagar"
+      ]
+    },
+    {
+      "en": "simpler",
+      "pt": "mais simples",
+      "emoji": "🧩"
+    },
+    {
+      "en": "cleaner",
+      "pt": "mais limpo",
+      "emoji": "🧼",
+      "acceptPt": [
+        "mais limpa"
+      ]
+    },
+    {
+      "en": "easier",
+      "pt": "mais fácil",
+      "emoji": "🍰"
+    },
+    {
+      "en": "harder",
+      "pt": "mais difícil",
+      "emoji": "🧗",
+      "acceptEn": [
+        "more difficult"
+      ]
+    },
+    {
+      "en": "readable",
+      "pt": "legível",
+      "emoji": "👓"
+    },
+    {
+      "en": "the best",
+      "pt": "o melhor",
+      "emoji": "🏆",
+      "acceptPt": [
+        "a melhor"
+      ]
+    },
+    {
+      "en": "the worst",
+      "pt": "o pior",
+      "emoji": "💀",
+      "acceptPt": [
+        "a pior"
+      ]
+    },
+    {
+      "en": "solution",
+      "pt": "solução",
+      "emoji": "🎯"
+    },
+    {
+      "en": "option",
+      "pt": "opção",
+      "emoji": "🔀",
+      "acceptPt": [
+        "alternativa"
+      ]
+    },
+    {
+      "en": "approach",
+      "pt": "abordagem",
+      "emoji": "🛣️",
+      "acceptPt": [
+        "jeito",
+        "forma"
+      ]
+    },
+    {
+      "en": "shorter",
+      "pt": "mais curto",
+      "emoji": "📏",
+      "acceptPt": [
+        "mais curta"
+      ]
+    },
+    {
+      "en": "safer",
+      "pt": "mais seguro",
+      "emoji": "🛡️",
+      "acceptPt": [
+        "mais segura"
+      ]
+    },
+    {
+      "en": "complex",
+      "pt": "complexo",
+      "emoji": "🌀",
+      "acceptPt": [
+        "complexa",
+        "complicado",
+        "complicada"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "en": "This solution is better.",
+      "pt": "Esta solução é melhor.",
+      "acceptPt": [
+        "Essa solução é melhor."
+      ]
+    },
+    {
+      "en": "Your code is cleaner than mine.",
+      "pt": "Seu código está mais limpo que o meu.",
+      "acceptPt": [
+        "Seu código é mais limpo que o meu.",
+        "Seu código está mais limpo do que o meu.",
+        "Seu código é mais limpo do que o meu.",
+        "O seu código está mais limpo que o meu."
+      ]
+    },
+    {
+      "en": "The new query is faster.",
+      "pt": "A nova query é mais rápida.",
+      "acceptPt": [
+        "A query nova é mais rápida.",
+        "A nova consulta é mais rápida.",
+        "A consulta nova é mais rápida."
+      ]
+    },
+    {
+      "en": "The old version was slower.",
+      "pt": "A versão antiga era mais lenta.",
+      "acceptPt": [
+        "A versão antiga estava mais lenta."
+      ]
+    },
+    {
+      "en": "This approach is simpler.",
+      "pt": "Esta abordagem é mais simples.",
+      "acceptPt": [
+        "Essa abordagem é mais simples.",
+        "Esse jeito é mais simples.",
+        "Este jeito é mais simples."
+      ]
+    },
+    {
+      "en": "It is easier to test.",
+      "pt": "É mais fácil de testar.",
+      "acceptPt": [
+        "Isso é mais fácil de testar.",
+        "Fica mais fácil de testar."
+      ]
+    },
+    {
+      "en": "This is the best option.",
+      "pt": "Esta é a melhor opção.",
+      "acceptPt": [
+        "Essa é a melhor opção."
+      ]
+    },
+    {
+      "en": "That was the worst bug of the year.",
+      "pt": "Esse foi o pior bug do ano.",
+      "acceptPt": [
+        "Aquele foi o pior bug do ano.",
+        "Foi o pior bug do ano."
+      ]
+    },
+    {
+      "en": "The second option is worse.",
+      "pt": "A segunda opção é pior."
+    },
+    {
+      "en": "This code is more readable now.",
+      "pt": "Este código está mais legível agora.",
+      "acceptEn": [
+        "Now this code is more readable."
+      ],
+      "acceptPt": [
+        "Esse código está mais legível agora.",
+        "Agora este código está mais legível.",
+        "Agora esse código está mais legível."
+      ]
+    },
+    {
+      "en": "Less code is easier to read.",
+      "pt": "Menos código é mais fácil de ler."
+    },
+    {
+      "en": "The function is shorter now.",
+      "pt": "A função está mais curta agora.",
+      "acceptEn": [
+        "Now the function is shorter."
+      ],
+      "acceptPt": [
+        "Agora a função está mais curta.",
+        "A função ficou mais curta."
+      ]
+    },
+    {
+      "en": "This solution is safer for the users.",
+      "pt": "Esta solução é mais segura para os usuários.",
+      "acceptPt": [
+        "Essa solução é mais segura para os usuários."
+      ]
+    },
+    {
+      "en": "This is too complex for a small change.",
+      "pt": "Isso é complexo demais para uma mudança pequena.",
+      "acceptPt": [
+        "Isso é complexo demais para uma pequena mudança.",
+        "Isso é muito complexo para uma mudança pequena."
+      ]
+    },
+    {
+      "en": "Your idea is better than mine.",
+      "pt": "Sua ideia é melhor que a minha.",
+      "acceptPt": [
+        "Sua ideia é melhor do que a minha.",
+        "A sua ideia é melhor que a minha."
+      ]
+    },
+    {
+      "en": "Both options are good.",
+      "pt": "As duas opções são boas.",
+      "acceptEn": [
+        "Both are good options."
+      ],
+      "acceptPt": [
+        "Ambas as opções são boas.",
+        "As duas são boas opções."
+      ]
+    },
+    {
+      "en": "The new test is as fast as the old one.",
+      "pt": "O teste novo é tão rápido quanto o antigo.",
+      "acceptPt": [
+        "O novo teste é tão rápido quanto o antigo."
+      ]
+    },
+    {
+      "en": "Which solution is faster?",
+      "pt": "Qual solução é mais rápida?"
+    },
+    {
+      "en": "A loop is harder to read here.",
+      "pt": "Um loop é mais difícil de ler aqui.",
+      "acceptPt": [
+        "Aqui um loop é mais difícil de ler.",
+        "Um laço é mais difícil de ler aqui."
+      ]
+    },
+    {
+      "en": "I prefer the simpler approach.",
+      "pt": "Eu prefiro a abordagem mais simples.",
+      "acceptPt": [
+        "Prefiro a abordagem mais simples.",
+        "Eu prefiro o jeito mais simples.",
+        "Prefiro o jeito mais simples."
+      ]
+    },
+    {
+      "en": "This is the cleanest code in the project.",
+      "pt": "Este é o código mais limpo do projeto.",
+      "acceptPt": [
+        "Esse é o código mais limpo do projeto."
+      ]
+    },
+    {
+      "en": "The API is faster than last week.",
+      "pt": "A API está mais rápida que na semana passada.",
+      "acceptPt": [
+        "A API está mais rápida do que na semana passada."
+      ]
+    },
+    {
+      "en": "It works, but it is not the best solution.",
+      "pt": "Funciona, mas não é a melhor solução.",
+      "acceptPt": [
+        "Isso funciona, mas não é a melhor solução."
+      ]
+    },
+    {
+      "en": "The page loads two times faster.",
+      "pt": "A página carrega duas vezes mais rápido.",
+      "acceptEn": [
+        "The page loads twice as fast."
+      ]
+    },
+    {
+      "en": "Simple code is better than clever code.",
+      "pt": "Código simples é melhor que código esperto.",
+      "acceptPt": [
+        "Código simples é melhor do que código esperto.",
+        "Código simples é melhor que código inteligente."
+      ]
+    }
+  ],
+  "custom": [
+    {
+      "type": "fill",
+      "en": "Your code is cleaner ___ mine.",
+      "pt": "Seu código está mais limpo que o meu.",
+      "answer": "than",
+      "options": [
+        "than",
+        "then",
+        "that"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "This is the ___ option.",
+      "pt": "Esta é a melhor opção.",
+      "answer": "best",
+      "options": [
+        "best",
+        "well",
+        "more"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The new test is as fast ___ the old one.",
+      "pt": "O teste novo é tão rápido quanto o antigo.",
+      "answer": "as",
+      "options": [
+        "as",
+        "than",
+        "like"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "The second option is ___.",
+      "pt": "A segunda opção é pior.",
+      "answer": "worse",
+      "options": [
+        "worse",
+        "badder",
+        "more bad"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "This code is more ___ now.",
+      "pt": "Este código está mais legível agora.",
+      "answer": "readable",
+      "options": [
+        "readable",
+        "read",
+        "reading"
+      ]
+    },
+    {
+      "type": "fill",
+      "en": "It is ___ to test.",
+      "pt": "É mais fácil de testar.",
+      "answer": "easier",
+      "options": [
+        "easier",
+        "more easy",
+        "easyer"
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a frase correta?",
+      "prompt": "A versão nova é mais rápida que a antiga.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "The new version is faster than the old one.",
+      "options": [
+        "The new version is faster than the old one.",
+        "The new version is more fast than the old one.",
+        "The new version is fastest than the old one."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a frase correta?",
+      "prompt": "Esta é a melhor solução.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "This is the best solution.",
+      "options": [
+        "This is the best solution.",
+        "This is the goodest solution.",
+        "This is the most good solution."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "Qual é a melhor resposta?",
+      "prompt": "Which option is simpler?",
+      "promptLang": "en",
+      "optionLang": "en",
+      "answer": "The first one is simpler.",
+      "options": [
+        "The first one is simpler.",
+        "The first one is more simpler.",
+        "Yes, it is simple."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que você diz?",
+      "prompt": "Você acha a solução do colega melhor que a sua.",
+      "promptLang": "pt",
+      "optionLang": "en",
+      "answer": "Your solution is better than mine.",
+      "options": [
+        "Your solution is better than mine.",
+        "My solution is the best.",
+        "Your solution is worse than mine."
+      ]
+    },
+    {
+      "type": "mc",
+      "instruction": "O que significa?",
+      "prompt": "readable",
+      "promptLang": "en",
+      "optionLang": "pt",
+      "answer": "legível",
+      "options": [
+        "legível",
+        "rápido",
+        "barato"
+      ]
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "fast",
+        "faster",
+        "___"
+      ],
+      "answer": "the fastest",
+      "options": [
+        "the fastest",
+        "the faster",
+        "more fast"
+      ],
+      "hint": "rápido → mais rápido → o mais rápido"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "good",
+        "better",
+        "___"
+      ],
+      "answer": "the best",
+      "options": [
+        "the best",
+        "the goodest",
+        "more good"
+      ],
+      "hint": "bom → melhor → o melhor"
+    },
+    {
+      "type": "sequence",
+      "items": [
+        "bad",
+        "___",
+        "the worst"
+      ],
+      "answer": "worse",
+      "options": [
+        "worse",
+        "badder",
+        "worst"
+      ],
+      "hint": "ruim → pior → o pior"
+    }
+  ]
+}

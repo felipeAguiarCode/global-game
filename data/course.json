@@ -256,6 +256,262 @@
           ]
         }
       ]
+    },
+    {
+      "id": "s2",
+      "title": "Seção 2 · Inglês no dia a dia de dev (A2)",
+      "units": [
+        {
+          "id": "u6",
+          "title": "Retrospectiva da sprint",
+          "subtitle": "Conte o que aconteceu, o que deu certo e o que melhorar",
+          "color": "#b18cff",
+          "shadow": "#8a63db",
+          "number": 1,
+          "nodes": [
+            {
+              "id": "u6-l1",
+              "type": "lesson",
+              "title": "O que eu fiz",
+              "lesson": "u6-l1"
+            },
+            {
+              "id": "u6-l2",
+              "type": "lesson",
+              "title": "Verbos irregulares",
+              "lesson": "u6-l2"
+            },
+            {
+              "id": "u6-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u6-l3",
+              "type": "lesson",
+              "title": "Deu certo, deu errado",
+              "lesson": "u6-l3"
+            },
+            {
+              "id": "u6-l4",
+              "type": "lesson",
+              "title": "Lições aprendidas",
+              "lesson": "u6-l4"
+            },
+            {
+              "id": "u6-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u6-l1",
+                "u6-l2",
+                "u6-l3",
+                "u6-l4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u7",
+          "title": "Code review",
+          "subtitle": "Peça review, dê sugestões e aprove mudanças",
+          "color": "#b18cff",
+          "shadow": "#8a63db",
+          "number": 2,
+          "nodes": [
+            {
+              "id": "u7-l1",
+              "type": "lesson",
+              "title": "Abrindo o PR",
+              "lesson": "u7-l1"
+            },
+            {
+              "id": "u7-l2",
+              "type": "lesson",
+              "title": "Sugestões educadas",
+              "lesson": "u7-l2"
+            },
+            {
+              "id": "u7-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u7-l3",
+              "type": "lesson",
+              "title": "Comparando soluções",
+              "lesson": "u7-l3"
+            },
+            {
+              "id": "u7-l4",
+              "type": "lesson",
+              "title": "Aprovar ou pedir mudanças",
+              "lesson": "u7-l4"
+            },
+            {
+              "id": "u7-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u7-l1",
+                "u7-l2",
+                "u7-l3",
+                "u7-l4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u8",
+          "title": "Incidentes em produção",
+          "subtitle": "Avise, investigue e explique o que aconteceu",
+          "color": "#b18cff",
+          "shadow": "#8a63db",
+          "number": 3,
+          "nodes": [
+            {
+              "id": "u8-l1",
+              "type": "lesson",
+              "title": "Algo quebrou",
+              "lesson": "u8-l1"
+            },
+            {
+              "id": "u8-l2",
+              "type": "lesson",
+              "title": "Investigando",
+              "lesson": "u8-l2"
+            },
+            {
+              "id": "u8-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u8-l3",
+              "type": "lesson",
+              "title": "Falando com o cliente",
+              "lesson": "u8-l3"
+            },
+            {
+              "id": "u8-l4",
+              "type": "lesson",
+              "title": "Post-mortem",
+              "lesson": "u8-l4"
+            },
+            {
+              "id": "u8-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u8-l1",
+                "u8-l2",
+                "u8-l3",
+                "u8-l4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u9",
+          "title": "Planejamento e roadmap",
+          "subtitle": "Planos, estimativas, riscos e prioridades",
+          "color": "#b18cff",
+          "shadow": "#8a63db",
+          "number": 4,
+          "nodes": [
+            {
+              "id": "u9-l1",
+              "type": "lesson",
+              "title": "Planos",
+              "lesson": "u9-l1"
+            },
+            {
+              "id": "u9-l2",
+              "type": "lesson",
+              "title": "Estimativas e riscos",
+              "lesson": "u9-l2"
+            },
+            {
+              "id": "u9-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u9-l3",
+              "type": "lesson",
+              "title": "Prioridades",
+              "lesson": "u9-l3"
+            },
+            {
+              "id": "u9-l4",
+              "type": "lesson",
+              "title": "Apresentando o roadmap",
+              "lesson": "u9-l4"
+            },
+            {
+              "id": "u9-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u9-l1",
+                "u9-l2",
+                "u9-l3",
+                "u9-l4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "u10",
+          "title": "Entrevista em inglês",
+          "subtitle": "Fale da sua experiência, pontos fortes e proposta",
+          "color": "#b18cff",
+          "shadow": "#8a63db",
+          "number": 5,
+          "nodes": [
+            {
+              "id": "u10-l1",
+              "type": "lesson",
+              "title": "Fale sobre você",
+              "lesson": "u10-l1"
+            },
+            {
+              "id": "u10-l2",
+              "type": "lesson",
+              "title": "Minha experiência",
+              "lesson": "u10-l2"
+            },
+            {
+              "id": "u10-chest",
+              "type": "chest",
+              "title": "Baú"
+            },
+            {
+              "id": "u10-l3",
+              "type": "lesson",
+              "title": "Pontos fortes e desafios",
+              "lesson": "u10-l3"
+            },
+            {
+              "id": "u10-l4",
+              "type": "lesson",
+              "title": "Perguntas e proposta",
+              "lesson": "u10-l4"
+            },
+            {
+              "id": "u10-review",
+              "type": "review",
+              "title": "Revisão da unidade",
+              "lessons": [
+                "u10-l1",
+                "u10-l2",
+                "u10-l3",
+                "u10-l4"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

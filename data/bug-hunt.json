@@ -665,6 +665,1658 @@
       "why": "Borrow = pegar emprestado. Emprestar para alguém é lend: lend me."
     },
     {
+      "id": "g048",
+      "cat": "grammar",
+      "text": "Lucas watch the logs every morning.",
+      "bug": "watch",
+      "fix": "watches",
+      "options": [
+        "watches",
+        "watching",
+        "watchs"
+      ],
+      "pt": "O Lucas acompanha os logs toda manhã.",
+      "why": "Verbo terminado em -ch, -sh, -x ou -o ganha -es com he, she e it: watches, fixes, goes."
+    },
+    {
+      "id": "g049",
+      "cat": "grammar",
+      "text": "Ana fix bugs faster than anyone.",
+      "bug": "fix",
+      "fix": "fixes",
+      "options": [
+        "fixes",
+        "fixing",
+        "fixs"
+      ],
+      "pt": "A Ana corrige bugs mais rápido que todo mundo.",
+      "why": "Com he, she e it, verbo terminado em -x ganha -es: she fixes, it relaxes."
+    },
+    {
+      "id": "g050",
+      "cat": "grammar",
+      "text": "Carlos study English after work.",
+      "bug": "study",
+      "fix": "studies",
+      "options": [
+        "studies",
+        "studys",
+        "studying"
+      ],
+      "pt": "O Carlos estuda inglês depois do trabalho.",
+      "why": "Consoante + y vira -ies com he, she e it: study → studies, try → tries."
+    },
+    {
+      "id": "g051",
+      "cat": "grammar",
+      "text": "My manager go to the office on Tuesdays.",
+      "bug": "go",
+      "fix": "goes",
+      "options": [
+        "goes",
+        "going",
+        "gone"
+      ],
+      "pt": "Meu gerente vai ao escritório às terças.",
+      "why": "Go e do ganham -es com he, she, it ou um nome no singular: he goes, she does."
+    },
+    {
+      "id": "g052",
+      "cat": "grammar",
+      "text": "The app have a dark mode.",
+      "bug": "have",
+      "fix": "has",
+      "options": [
+        "has",
+        "having",
+        "haves"
+      ],
+      "pt": "O app tem modo escuro.",
+      "why": "Com it ou uma coisa no singular, have vira has: the app has, it has."
+    },
+    {
+      "id": "g053",
+      "cat": "grammar",
+      "text": "It rain a lot in São Paulo in summer.",
+      "bug": "rain",
+      "fix": "rains",
+      "options": [
+        "rains",
+        "raining",
+        "rainy"
+      ],
+      "pt": "Chove muito em São Paulo no verão.",
+      "why": "No presente, it pede -s no verbo: it rains, it works, it crashes."
+    },
+    {
+      "id": "g054",
+      "cat": "grammar",
+      "text": "Do she work on the mobile team?",
+      "bug": "Do",
+      "fix": "Does",
+      "options": [
+        "Does",
+        "Is",
+        "Are"
+      ],
+      "pt": "Ela trabalha no time de mobile?",
+      "why": "Com he, she e it, a pergunta no presente começa com does: does she work?"
+    },
+    {
+      "id": "g055",
+      "cat": "grammar",
+      "text": "Does they use React or Vue?",
+      "bug": "Does",
+      "fix": "Do",
+      "options": [
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "pt": "Eles usam React ou Vue?",
+      "why": "Com I, you, we e they, a pergunta usa do: do they use? Does é só para he, she e it."
+    },
+    {
+      "id": "g056",
+      "cat": "grammar",
+      "text": "We doesn't need a new server.",
+      "bug": "doesn't",
+      "fix": "don't",
+      "options": [
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "pt": "Não precisamos de um servidor novo.",
+      "why": "Com I, you, we e they, a negação no presente é don't: we don't need."
+    },
+    {
+      "id": "g057",
+      "cat": "grammar",
+      "text": "What time did the meeting started?",
+      "bug": "started",
+      "fix": "start",
+      "options": [
+        "starts",
+        "start",
+        "starting"
+      ],
+      "pt": "Que horas a reunião começou?",
+      "why": "Depois de did, o verbo fica na forma base, sem -ed: what time did it start?"
+    },
+    {
+      "id": "g058",
+      "cat": "grammar",
+      "text": "I don't understood the error message.",
+      "bug": "understood",
+      "fix": "understand",
+      "options": [
+        "understand",
+        "understands",
+        "understanding"
+      ],
+      "pt": "Não entendo a mensagem de erro.",
+      "why": "Depois de don't, use a forma base do verbo: I don't understand."
+    },
+    {
+      "id": "g059",
+      "cat": "grammar",
+      "text": "My parents is visiting me this week.",
+      "bug": "is",
+      "fix": "are",
+      "options": [
+        "are",
+        "be",
+        "am"
+      ],
+      "pt": "Meus pais estão me visitando esta semana.",
+      "why": "Parents é plural, então use are. Is fica para um só: my mom is."
+    },
+    {
+      "id": "g060",
+      "cat": "grammar",
+      "text": "Ana and Lucas was at the conference.",
+      "bug": "was",
+      "fix": "were",
+      "options": [
+        "were",
+        "is",
+        "be"
+      ],
+      "pt": "A Ana e o Lucas estavam na conferência.",
+      "why": "Duas pessoas = plural (they). No passado, they pede were."
+    },
+    {
+      "id": "g061",
+      "cat": "grammar",
+      "text": "Was you at the office yesterday?",
+      "bug": "Was",
+      "fix": "Were",
+      "options": [
+        "Were",
+        "Are",
+        "Is"
+      ],
+      "pt": "Você estava no escritório ontem?",
+      "why": "You usa were no passado, mesmo falando com uma pessoa só: were you?"
+    },
+    {
+      "id": "g062",
+      "cat": "grammar",
+      "text": "The coffee machine were broken this morning.",
+      "bug": "were",
+      "fix": "was",
+      "options": [
+        "was",
+        "are",
+        "be"
+      ],
+      "pt": "A máquina de café estava quebrada hoje de manhã.",
+      "why": "Uma coisa só (it) usa was no passado: the machine was broken."
+    },
+    {
+      "id": "g063",
+      "cat": "grammar",
+      "text": "Dede is write the documentation now.",
+      "bug": "write",
+      "fix": "writing",
+      "options": [
+        "writing",
+        "wrote",
+        "writes"
+      ],
+      "pt": "A Dede está escrevendo a documentação agora.",
+      "why": "Para o que acontece agora, use is + verbo com -ing: she is writing."
+    },
+    {
+      "id": "g064",
+      "cat": "grammar",
+      "text": "What are you do right now?",
+      "bug": "do",
+      "fix": "doing",
+      "options": [
+        "doing",
+        "does",
+        "did"
+      ],
+      "pt": "O que você está fazendo agora?",
+      "why": "Presente contínuo = am/is/are + verbo com -ing: what are you doing?"
+    },
+    {
+      "id": "g065",
+      "cat": "grammar",
+      "text": "Lucas isn't come to the party tonight.",
+      "bug": "come",
+      "fix": "coming",
+      "options": [
+        "coming",
+        "came",
+        "comes"
+      ],
+      "pt": "O Lucas não vem para a festa hoje à noite.",
+      "why": "Isn't + verbo com -ing fala do agora e de planos: he isn't coming."
+    },
+    {
+      "id": "g066",
+      "cat": "grammar",
+      "text": "We are have lunch right now.",
+      "bug": "have",
+      "fix": "having",
+      "options": [
+        "having",
+        "had",
+        "has"
+      ],
+      "pt": "Estamos almoçando agora.",
+      "why": "Depois de are, use o verbo com -ing para o que acontece agora: we are having lunch."
+    },
+    {
+      "id": "g067",
+      "cat": "grammar",
+      "text": "I writed three tests yesterday.",
+      "bug": "writed",
+      "fix": "wrote",
+      "options": [
+        "wrote",
+        "written",
+        "writes"
+      ],
+      "pt": "Escrevi três testes ontem.",
+      "why": "Write é irregular: o passado é wrote. Written só vem com have."
+    },
+    {
+      "id": "g068",
+      "cat": "grammar",
+      "text": "Someone breaked the build last night.",
+      "bug": "breaked",
+      "fix": "broke",
+      "options": [
+        "broke",
+        "broken",
+        "breaks"
+      ],
+      "pt": "Alguém quebrou o build ontem à noite.",
+      "why": "Break é irregular: o passado é broke. Broken vem com have ou is."
+    },
+    {
+      "id": "g069",
+      "cat": "grammar",
+      "text": "Ana runned the migrations this morning.",
+      "bug": "runned",
+      "fix": "ran",
+      "options": [
+        "ran",
+        "running",
+        "run"
+      ],
+      "pt": "A Ana rodou as migrations hoje de manhã.",
+      "why": "Run é irregular: run, ran, run. O passado simples é ran."
+    },
+    {
+      "id": "g070",
+      "cat": "grammar",
+      "text": "I thinked the bug was in the API.",
+      "bug": "thinked",
+      "fix": "thought",
+      "options": [
+        "thought",
+        "taught",
+        "thinks"
+      ],
+      "pt": "Achei que o bug estava na API.",
+      "why": "Think é irregular: o passado é thought. Taught é o passado de teach."
+    },
+    {
+      "id": "g071",
+      "cat": "grammar",
+      "text": "We choosed Postgres for the new project.",
+      "bug": "choosed",
+      "fix": "chose",
+      "options": [
+        "chose",
+        "chosen",
+        "chooses"
+      ],
+      "pt": "Escolhemos o Postgres para o projeto novo.",
+      "why": "Choose é irregular: o passado é chose. Chosen só vem com have."
+    },
+    {
+      "id": "g072",
+      "cat": "grammar",
+      "text": "Julia finded the problem in five minutes.",
+      "bug": "finded",
+      "fix": "found",
+      "options": [
+        "found",
+        "founded",
+        "fined"
+      ],
+      "pt": "A Julia achou o problema em cinco minutos.",
+      "why": "Find é irregular: o passado é found. Founded é o passado de found (fundar)."
+    },
+    {
+      "id": "g073",
+      "cat": "grammar",
+      "text": "I forgeted my password again.",
+      "bug": "forgeted",
+      "fix": "forgot",
+      "options": [
+        "forgot",
+        "forgets",
+        "forgetting"
+      ],
+      "pt": "Esqueci minha senha de novo.",
+      "why": "Forget é irregular: o passado é forgot."
+    },
+    {
+      "id": "g074",
+      "cat": "grammar",
+      "text": "Tom taked the day off on Friday.",
+      "bug": "taked",
+      "fix": "took",
+      "options": [
+        "took",
+        "taken",
+        "taking"
+      ],
+      "pt": "O Tom tirou folga na sexta.",
+      "why": "Take é irregular: o passado é took. Taken só vem com have."
+    },
+    {
+      "id": "g075",
+      "cat": "grammar",
+      "text": "Ana catched a cold last week.",
+      "bug": "catched",
+      "fix": "caught",
+      "options": [
+        "caught",
+        "catches",
+        "catching"
+      ],
+      "pt": "A Ana pegou um resfriado na semana passada.",
+      "why": "Catch é irregular: o passado é caught."
+    },
+    {
+      "id": "g076",
+      "cat": "grammar",
+      "text": "I have wrote the release notes.",
+      "bug": "wrote",
+      "fix": "written",
+      "options": [
+        "written",
+        "writing",
+        "writes"
+      ],
+      "pt": "Escrevi as release notes.",
+      "why": "Present perfect = have + particípio. Write: wrote no passado, written no particípio."
+    },
+    {
+      "id": "g077",
+      "cat": "grammar",
+      "text": "Have you ever saw this error before?",
+      "bug": "saw",
+      "fix": "seen",
+      "options": [
+        "seen",
+        "see",
+        "seeing"
+      ],
+      "pt": "Você já viu este erro antes?",
+      "why": "Depois de have, use o particípio: have you ever seen? Saw é o passado simples."
+    },
+    {
+      "id": "g078",
+      "cat": "grammar",
+      "text": "She has went home already.",
+      "bug": "went",
+      "fix": "gone",
+      "options": [
+        "gone",
+        "go",
+        "going"
+      ],
+      "pt": "Ela já foi para casa.",
+      "why": "Com has, use o particípio de go: has gone. Went é o passado simples."
+    },
+    {
+      "id": "g079",
+      "cat": "grammar",
+      "text": "Dede have finished the slides.",
+      "bug": "have",
+      "fix": "has",
+      "options": [
+        "has",
+        "is",
+        "are"
+      ],
+      "pt": "A Dede terminou os slides.",
+      "why": "Com he, she ou um nome no singular, o present perfect usa has: Dede has finished."
+    },
+    {
+      "id": "g080",
+      "cat": "grammar",
+      "text": "I have did all my tasks today.",
+      "bug": "did",
+      "fix": "done",
+      "options": [
+        "done",
+        "do",
+        "doing"
+      ],
+      "pt": "Fiz todas as minhas tarefas hoje.",
+      "why": "Present perfect pede o particípio: have done. Did é o passado simples."
+    },
+    {
+      "id": "g081",
+      "cat": "grammar",
+      "text": "I will sends the report tomorrow.",
+      "bug": "sends",
+      "fix": "send",
+      "options": [
+        "send",
+        "sent",
+        "sending"
+      ],
+      "pt": "Vou mandar o relatório amanhã.",
+      "why": "Depois de will, o verbo fica na forma base, sem -s: I will send."
+    },
+    {
+      "id": "g082",
+      "cat": "grammar",
+      "text": "You should restarts the server.",
+      "bug": "restarts",
+      "fix": "restart",
+      "options": [
+        "restart",
+        "restarted",
+        "restarting"
+      ],
+      "pt": "Você deveria reiniciar o servidor.",
+      "why": "Depois de should, use a forma base do verbo: you should restart."
+    },
+    {
+      "id": "g083",
+      "cat": "grammar",
+      "text": "We must finishes this before Friday.",
+      "bug": "finishes",
+      "fix": "finish",
+      "options": [
+        "finish",
+        "finished",
+        "finishing"
+      ],
+      "pt": "Precisamos terminar isso antes de sexta.",
+      "why": "Depois de must, o verbo fica na forma base: we must finish."
+    },
+    {
+      "id": "g084",
+      "cat": "grammar",
+      "text": "It might rains this afternoon.",
+      "bug": "rains",
+      "fix": "rain",
+      "options": [
+        "rain",
+        "rained",
+        "raining"
+      ],
+      "pt": "Pode chover hoje à tarde.",
+      "why": "Depois de might, may, can e will, o verbo não leva -s: it might rain."
+    },
+    {
+      "id": "g085",
+      "cat": "grammar",
+      "text": "She cans join the call at three.",
+      "bug": "cans",
+      "fix": "can",
+      "options": [
+        "can",
+        "able",
+        "knows"
+      ],
+      "pt": "Ela pode entrar na chamada às três.",
+      "why": "Can nunca leva -s, nem com he, she e it: she can join."
+    },
+    {
+      "id": "g086",
+      "cat": "grammar",
+      "text": "I'm going to calls the client later.",
+      "bug": "calls",
+      "fix": "call",
+      "options": [
+        "call",
+        "called",
+        "calling"
+      ],
+      "pt": "Vou ligar para o cliente mais tarde.",
+      "why": "Em going to, o verbo vem na forma base: I'm going to call."
+    },
+    {
+      "id": "g087",
+      "cat": "grammar",
+      "text": "We is going to change the database.",
+      "bug": "is",
+      "fix": "are",
+      "options": [
+        "are",
+        "am",
+        "be"
+      ],
+      "pt": "Vamos mudar o banco de dados.",
+      "why": "Em going to, o to be concorda com o sujeito: we are going to."
+    },
+    {
+      "id": "g088",
+      "cat": "grammar",
+      "text": "Are you going to working tomorrow?",
+      "bug": "working",
+      "fix": "work",
+      "options": [
+        "work",
+        "worked",
+        "works"
+      ],
+      "pt": "Você vai trabalhar amanhã?",
+      "why": "Depois de going to, o verbo fica na forma base: going to work."
+    },
+    {
+      "id": "g089",
+      "cat": "grammar",
+      "text": "This bug is worst than the last one.",
+      "bug": "worst",
+      "fix": "worse",
+      "options": [
+        "worse",
+        "bad",
+        "badly"
+      ],
+      "pt": "Este bug é pior que o último.",
+      "why": "Para comparar dois, use worse (pior que). Worst é o pior de todos."
+    },
+    {
+      "id": "g090",
+      "cat": "grammar",
+      "text": "Friday was the worse day of the week.",
+      "bug": "worse",
+      "fix": "worst",
+      "options": [
+        "worst",
+        "worsen",
+        "badder"
+      ],
+      "pt": "Sexta foi o pior dia da semana.",
+      "why": "O pior de um grupo é the worst. Worse compara só duas coisas."
+    },
+    {
+      "id": "g091",
+      "cat": "grammar",
+      "text": "My new monitor is biger than the old one.",
+      "bug": "biger",
+      "fix": "bigger",
+      "options": [
+        "bigger",
+        "big",
+        "biggest"
+      ],
+      "pt": "Meu monitor novo é maior que o antigo.",
+      "why": "Adjetivo curto com consoante-vogal-consoante dobra a última letra: big → bigger."
+    },
+    {
+      "id": "g092",
+      "cat": "grammar",
+      "text": "Denize is the more experienced dev on the team.",
+      "bug": "more",
+      "fix": "most",
+      "options": [
+        "most",
+        "much",
+        "many"
+      ],
+      "pt": "A Denize é a dev mais experiente do time.",
+      "why": "Para o máximo do grupo com adjetivo longo, use the most: the most experienced."
+    },
+    {
+      "id": "g093",
+      "cat": "grammar",
+      "text": "This version is more stable that the old one.",
+      "bug": "that",
+      "fix": "than",
+      "options": [
+        "than",
+        "then",
+        "as"
+      ],
+      "pt": "Esta versão é mais estável que a antiga.",
+      "why": "Depois de comparativo, o 'que' é than: more stable than, faster than."
+    },
+    {
+      "id": "g094",
+      "cat": "grammar",
+      "text": "This task is as hard than the last one.",
+      "bug": "than",
+      "fix": "as",
+      "options": [
+        "as",
+        "like",
+        "so"
+      ],
+      "pt": "Esta tarefa é tão difícil quanto a última.",
+      "why": "Tão... quanto = as... as: as hard as. Than é só para 'mais que'."
+    },
+    {
+      "id": "g095",
+      "cat": "grammar",
+      "text": "Ana is a engineer from Recife.",
+      "bug": "a",
+      "fix": "an",
+      "options": [
+        "an",
+        "many",
+        "much"
+      ],
+      "pt": "A Ana é engenheira de Recife.",
+      "why": "Engineer começa com som de vogal, então use an: an engineer, an intern."
+    },
+    {
+      "id": "g096",
+      "cat": "grammar",
+      "text": "It was an useful meeting.",
+      "bug": "an",
+      "fix": "a",
+      "options": [
+        "a",
+        "much",
+        "many"
+      ],
+      "pt": "Foi uma reunião útil.",
+      "why": "Useful começa com som de 'iu', que conta como consoante: a useful, a user."
+    },
+    {
+      "id": "g097",
+      "cat": "grammar",
+      "text": "It's a MVP, not the final product.",
+      "bug": "a",
+      "fix": "an",
+      "options": [
+        "an",
+        "many",
+        "much"
+      ],
+      "pt": "É um MVP, não o produto final.",
+      "why": "MVP se lê 'em-vi-pi', com som de vogal no início: an MVP, an SQL query."
+    },
+    {
+      "id": "g098",
+      "cat": "grammar",
+      "text": "Can you open a issue on GitHub?",
+      "bug": "a",
+      "fix": "an",
+      "options": [
+        "an",
+        "much",
+        "many"
+      ],
+      "pt": "Você pode abrir uma issue no GitHub?",
+      "why": "Issue começa com som de vogal: an issue, an error, an idea."
+    },
+    {
+      "id": "g099",
+      "cat": "grammar",
+      "text": "Can you send the file to I?",
+      "bug": "I",
+      "fix": "me",
+      "options": [
+        "me",
+        "my",
+        "myself"
+      ],
+      "pt": "Você pode mandar o arquivo para mim?",
+      "why": "Depois de verbo ou preposição, use o pronome objeto: to me, for me, with me."
+    },
+    {
+      "id": "g100",
+      "cat": "grammar",
+      "text": "Please tell he about the meeting.",
+      "bug": "he",
+      "fix": "him",
+      "options": [
+        "him",
+        "his",
+        "he's"
+      ],
+      "pt": "Por favor, conte a ele sobre a reunião.",
+      "why": "Depois do verbo, he vira him: tell him, call him, ask him."
+    },
+    {
+      "id": "g101",
+      "cat": "grammar",
+      "text": "This charger isn't my; it's Ana's.",
+      "bug": "my",
+      "fix": "mine",
+      "options": [
+        "mine",
+        "me",
+        "I"
+      ],
+      "pt": "Este carregador não é meu; é da Ana.",
+      "why": "Sem substantivo depois, 'meu' é mine: it's mine. My pede algo depois: my charger."
+    },
+    {
+      "id": "g102",
+      "cat": "grammar",
+      "text": "Is this mug your or Ana's?",
+      "bug": "your",
+      "fix": "yours",
+      "options": [
+        "yours",
+        "you",
+        "yourself"
+      ],
+      "pt": "Esta caneca é sua ou da Ana?",
+      "why": "Sem substantivo depois, 'seu' é yours: is it yours? Your pede algo depois: your mug."
+    },
+    {
+      "id": "g103",
+      "cat": "grammar",
+      "text": "The interns are great; I like they a lot.",
+      "bug": "they",
+      "fix": "them",
+      "options": [
+        "them",
+        "their",
+        "theirs"
+      ],
+      "pt": "Os estagiários são ótimos; gosto muito deles.",
+      "why": "Depois do verbo, they vira them: I like them, I help them."
+    },
+    {
+      "id": "g104",
+      "cat": "grammar",
+      "text": "Marcos lost him keys.",
+      "bug": "him",
+      "fix": "his",
+      "options": [
+        "his",
+        "he",
+        "he's"
+      ],
+      "pt": "O Marcos perdeu as chaves dele.",
+      "why": "Antes de substantivo, 'dele' é his: his keys. Him é objeto: call him."
+    },
+    {
+      "id": "g105",
+      "cat": "grammar",
+      "text": "I taught me how to code.",
+      "bug": "me",
+      "fix": "myself",
+      "options": [
+        "myself",
+        "mine",
+        "my"
+      ],
+      "pt": "Aprendi a programar sozinho.",
+      "why": "Quando a ação volta para quem faz, use o reflexivo: I taught myself."
+    },
+    {
+      "id": "g106",
+      "cat": "grammar",
+      "text": "These bug only happens on Android.",
+      "bug": "These",
+      "fix": "This",
+      "options": [
+        "This",
+        "Those",
+        "They"
+      ],
+      "pt": "Este bug só acontece no Android.",
+      "why": "These é plural. Com um item só, use this: this bug, this file."
+    },
+    {
+      "id": "g107",
+      "cat": "grammar",
+      "text": "This files are too big for email.",
+      "bug": "This",
+      "fix": "These",
+      "options": [
+        "These",
+        "That",
+        "It"
+      ],
+      "pt": "Estes arquivos são grandes demais para e-mail.",
+      "why": "This é para um item só. Com plural, use these: these files."
+    },
+    {
+      "id": "g108",
+      "cat": "grammar",
+      "text": "Who are that people in the meeting room?",
+      "bug": "that",
+      "fix": "those",
+      "options": [
+        "those",
+        "this",
+        "it"
+      ],
+      "pt": "Quem são aquelas pessoas na sala de reunião?",
+      "why": "People é plural, então 'aquelas' é those. That é só para singular."
+    },
+    {
+      "id": "g109",
+      "cat": "grammar",
+      "text": "Can you hand me those cable?",
+      "bug": "those",
+      "fix": "that",
+      "options": [
+        "that",
+        "these",
+        "them"
+      ],
+      "pt": "Você pode me passar aquele cabo?",
+      "why": "Cable está no singular: that cable. Those é para plural: those cables."
+    },
+    {
+      "id": "g110",
+      "cat": "grammar",
+      "text": "Every developers needs a good keyboard.",
+      "bug": "developers",
+      "fix": "developer",
+      "options": [
+        "developer",
+        "develop",
+        "develops"
+      ],
+      "pt": "Todo desenvolvedor precisa de um bom teclado.",
+      "why": "Depois de every, o substantivo fica no singular: every developer, every day."
+    },
+    {
+      "id": "g111",
+      "cat": "grammar",
+      "text": "Each team have its own Slack channel.",
+      "bug": "have",
+      "fix": "has",
+      "options": [
+        "has",
+        "having",
+        "haves"
+      ],
+      "pt": "Cada time tem seu próprio canal no Slack.",
+      "why": "Each pede verbo no singular: each team has, each test runs."
+    },
+    {
+      "id": "g112",
+      "cat": "grammar",
+      "text": "We deploy every days.",
+      "bug": "days",
+      "fix": "day",
+      "options": [
+        "day",
+        "daily",
+        "dayly"
+      ],
+      "pt": "Fazemos deploy todo dia.",
+      "why": "Every vem com substantivo no singular: every day, every week."
+    },
+    {
+      "id": "g113",
+      "cat": "grammar",
+      "text": "She is one of the best designer in Brazil.",
+      "bug": "designer",
+      "fix": "designers",
+      "options": [
+        "designers",
+        "design",
+        "designing"
+      ],
+      "pt": "Ela é uma das melhores designers do Brasil.",
+      "why": "One of the + plural: one of the best designers."
+    },
+    {
+      "id": "g114",
+      "cat": "grammar",
+      "text": "This is one of the hardest bug I've seen.",
+      "bug": "bug",
+      "fix": "bugs",
+      "options": [
+        "bugs",
+        "buggy",
+        "bugged"
+      ],
+      "pt": "Este é um dos bugs mais difíceis que já vi.",
+      "why": "Depois de one of the, o substantivo vai para o plural: one of the hardest bugs."
+    },
+    {
+      "id": "g115",
+      "cat": "grammar",
+      "text": "There are three womans on our team.",
+      "bug": "womans",
+      "fix": "women",
+      "options": [
+        "women",
+        "woman",
+        "womens"
+      ],
+      "pt": "Há três mulheres no nosso time.",
+      "why": "Woman é irregular: o plural é women, sem -s."
+    },
+    {
+      "id": "g116",
+      "cat": "grammar",
+      "text": "Two mans from IT fixed the printer.",
+      "bug": "mans",
+      "fix": "men",
+      "options": [
+        "men",
+        "man",
+        "mens"
+      ],
+      "pt": "Dois homens da TI consertaram a impressora.",
+      "why": "Man é irregular: o plural é men, sem -s."
+    },
+    {
+      "id": "g117",
+      "cat": "grammar",
+      "text": "My foots hurt after the hackathon.",
+      "bug": "foots",
+      "fix": "feet",
+      "options": [
+        "feet",
+        "feets",
+        "footer"
+      ],
+      "pt": "Meus pés doem depois do hackathon.",
+      "why": "Foot é irregular: o plural é feet, sem -s."
+    },
+    {
+      "id": "g118",
+      "cat": "grammar",
+      "text": "I brush my tooths after lunch.",
+      "bug": "tooths",
+      "fix": "teeth",
+      "options": [
+        "teeth",
+        "teeths",
+        "toothy"
+      ],
+      "pt": "Escovo os dentes depois do almoço.",
+      "why": "Tooth é irregular: o plural é teeth, sem -s."
+    },
+    {
+      "id": "g119",
+      "cat": "grammar",
+      "text": "We have very few time before the demo.",
+      "bug": "few",
+      "fix": "little",
+      "options": [
+        "little",
+        "many",
+        "lot"
+      ],
+      "pt": "Temos muito pouco tempo antes da demo.",
+      "why": "Few é para contáveis (few bugs). Time é incontável: very little time."
+    },
+    {
+      "id": "g120",
+      "cat": "grammar",
+      "text": "There is too many traffic today.",
+      "bug": "many",
+      "fix": "much",
+      "options": [
+        "much",
+        "lot",
+        "few"
+      ],
+      "pt": "Tem trânsito demais hoje.",
+      "why": "Traffic é incontável: too much traffic. Many é para contáveis."
+    },
+    {
+      "id": "g121",
+      "cat": "grammar",
+      "text": "I have a little friends in Canada.",
+      "bug": "little",
+      "fix": "few",
+      "options": [
+        "few",
+        "lot",
+        "much"
+      ],
+      "pt": "Tenho alguns amigos no Canadá.",
+      "why": "Com contáveis no plural, use a few: a few friends. A little é para incontáveis."
+    },
+    {
+      "id": "g122",
+      "cat": "grammar",
+      "text": "How much tickets are still open?",
+      "bug": "much",
+      "fix": "many",
+      "options": [
+        "many",
+        "long",
+        "more"
+      ],
+      "pt": "Quantos tickets ainda estão abertos?",
+      "why": "Tickets são contáveis: how many tickets. How much é para incontáveis."
+    },
+    {
+      "id": "g123",
+      "cat": "grammar",
+      "text": "I don't have some time today.",
+      "bug": "some",
+      "fix": "any",
+      "options": [
+        "any",
+        "many",
+        "none"
+      ],
+      "pt": "Não tenho tempo nenhum hoje.",
+      "why": "Em frases negativas, use any: I don't have any time."
+    },
+    {
+      "id": "g124",
+      "cat": "grammar",
+      "text": "How is your manager's name?",
+      "bug": "How",
+      "fix": "What",
+      "options": [
+        "What",
+        "Who",
+        "Which"
+      ],
+      "pt": "Qual é o nome do seu gerente?",
+      "why": "Para perguntar nome, use what: what is your name? How quer dizer 'como'."
+    },
+    {
+      "id": "g125",
+      "cat": "grammar",
+      "text": "What old is the new intern?",
+      "bug": "What",
+      "fix": "How",
+      "options": [
+        "How",
+        "Which",
+        "Who"
+      ],
+      "pt": "Quantos anos tem o estagiário novo?",
+      "why": "Para perguntar idade, use how old: how old is he?"
+    },
+    {
+      "id": "g126",
+      "cat": "grammar",
+      "text": "Where time does the pharmacy close?",
+      "bug": "Where",
+      "fix": "What",
+      "options": [
+        "What",
+        "When",
+        "How"
+      ],
+      "pt": "Que horas a farmácia fecha?",
+      "why": "Que horas = what time: what time does it close?"
+    },
+    {
+      "id": "g127",
+      "cat": "grammar",
+      "text": "Who headphones are these?",
+      "bug": "Who",
+      "fix": "Whose",
+      "options": [
+        "Whose",
+        "Whom",
+        "Where"
+      ],
+      "pt": "De quem são estes fones?",
+      "why": "Para perguntar o dono, use whose: whose headphones are these?"
+    },
+    {
+      "id": "g128",
+      "cat": "grammar",
+      "text": "Why much does the license cost?",
+      "bug": "Why",
+      "fix": "How",
+      "options": [
+        "How",
+        "What",
+        "Which"
+      ],
+      "pt": "Quanto custa a licença?",
+      "why": "Quanto custa = how much does it cost? Why quer dizer 'por quê'."
+    },
+    {
+      "id": "g129",
+      "cat": "grammar",
+      "text": "Ana enjoys teach new developers.",
+      "bug": "teach",
+      "fix": "teaching",
+      "options": [
+        "teaching",
+        "taught",
+        "teaches"
+      ],
+      "pt": "A Ana gosta de ensinar devs novos.",
+      "why": "Depois de enjoy, o verbo vem com -ing: enjoy teaching, enjoy coding."
+    },
+    {
+      "id": "g130",
+      "cat": "grammar",
+      "text": "Did you finish read the docs?",
+      "bug": "read",
+      "fix": "reading",
+      "options": [
+        "reading",
+        "reads",
+        "reader"
+      ],
+      "pt": "Você terminou de ler a documentação?",
+      "why": "Depois de finish, o verbo vem com -ing: finish reading, finish writing."
+    },
+    {
+      "id": "g131",
+      "cat": "grammar",
+      "text": "Avoid push code on Friday night.",
+      "bug": "push",
+      "fix": "pushing",
+      "options": [
+        "pushing",
+        "pushed",
+        "pushes"
+      ],
+      "pt": "Evite subir código na sexta à noite.",
+      "why": "Depois de avoid, o verbo vem com -ing: avoid pushing, avoid using."
+    },
+    {
+      "id": "g132",
+      "cat": "grammar",
+      "text": "I suggest use Docker for this.",
+      "bug": "use",
+      "fix": "using",
+      "options": [
+        "using",
+        "used",
+        "uses"
+      ],
+      "pt": "Sugiro usar Docker para isso.",
+      "why": "Depois de suggest, o verbo vem com -ing: I suggest using."
+    },
+    {
+      "id": "g133",
+      "cat": "grammar",
+      "text": "Keep try; you're almost there.",
+      "bug": "try",
+      "fix": "trying",
+      "options": [
+        "trying",
+        "tried",
+        "tries"
+      ],
+      "pt": "Continue tentando; você está quase lá.",
+      "why": "Keep + verbo com -ing = continuar fazendo: keep trying, keep going."
+    },
+    {
+      "id": "g134",
+      "cat": "grammar",
+      "text": "I'm tired of fix the same bug.",
+      "bug": "fix",
+      "fix": "fixing",
+      "options": [
+        "fixing",
+        "fixed",
+        "fixes"
+      ],
+      "pt": "Estou cansado de corrigir o mesmo bug.",
+      "why": "Depois de preposição (of, at, for), o verbo vem com -ing: tired of fixing."
+    },
+    {
+      "id": "g135",
+      "cat": "grammar",
+      "text": "Please drive careful; it's raining.",
+      "bug": "careful",
+      "fix": "carefully",
+      "options": [
+        "carefully",
+        "carefulness",
+        "care"
+      ],
+      "pt": "Por favor, dirija com cuidado; está chovendo.",
+      "why": "Para dizer como se faz algo, use o advérbio: drive carefully."
+    },
+    {
+      "id": "g136",
+      "cat": "grammar",
+      "text": "He answered the question very quick.",
+      "bug": "quick",
+      "fix": "quickly",
+      "options": [
+        "quickly",
+        "quickness",
+        "quicken"
+      ],
+      "pt": "Ele respondeu à pergunta bem rápido.",
+      "why": "Advérbio descreve o verbo: answered quickly. Quick é adjetivo: a quick answer."
+    },
+    {
+      "id": "g137",
+      "cat": "grammar",
+      "text": "You can easy install it with npm.",
+      "bug": "easy",
+      "fix": "easily",
+      "options": [
+        "easily",
+        "easier",
+        "ease"
+      ],
+      "pt": "Você pode instalar isso facilmente com npm.",
+      "why": "Para descrever o verbo, use o advérbio: easily install. Easy é adjetivo."
+    },
+    {
+      "id": "g138",
+      "cat": "grammar",
+      "text": "She types very fastly.",
+      "bug": "fastly",
+      "fix": "fast",
+      "options": [
+        "fast",
+        "fasten",
+        "fastest"
+      ],
+      "pt": "Ela digita muito rápido.",
+      "why": "Fast já é advérbio: she types fast. Fastly não existe."
+    },
+    {
+      "id": "g139",
+      "cat": "grammar",
+      "text": "Your code looks cleanly.",
+      "bug": "cleanly",
+      "fix": "clean",
+      "options": [
+        "clean",
+        "cleanness",
+        "cleans"
+      ],
+      "pt": "Seu código parece limpo.",
+      "why": "Depois de look, seem e be, use adjetivo: looks clean. Cleanly é advérbio."
+    },
+    {
+      "id": "g140",
+      "cat": "grammar",
+      "text": "I'm very exciting about the new job.",
+      "bug": "exciting",
+      "fix": "excited",
+      "options": [
+        "excited",
+        "excite",
+        "excitement"
+      ],
+      "pt": "Estou muito animado com o emprego novo.",
+      "why": "Quem sente usa -ed: I'm excited. Exciting é o que causa: an exciting job."
+    },
+    {
+      "id": "g141",
+      "cat": "grammar",
+      "text": "This error message is confused.",
+      "bug": "confused",
+      "fix": "confusing",
+      "options": [
+        "confusing",
+        "confuse",
+        "confusion"
+      ],
+      "pt": "Esta mensagem de erro é confusa.",
+      "why": "O que causa a confusão usa -ing: confusing. Confused é quem fica confuso."
+    },
+    {
+      "id": "g142",
+      "cat": "grammar",
+      "text": "It was a very tired week.",
+      "bug": "tired",
+      "fix": "tiring",
+      "options": [
+        "tiring",
+        "tire",
+        "tires"
+      ],
+      "pt": "Foi uma semana muito cansativa.",
+      "why": "Tiring = cansativo (o que cansa). Tired = cansado (quem sente)."
+    },
+    {
+      "id": "g143",
+      "cat": "grammar",
+      "text": "The demo was amazed!",
+      "bug": "amazed",
+      "fix": "amazing",
+      "options": [
+        "amazing",
+        "amaze",
+        "amazes"
+      ],
+      "pt": "A demo foi incrível!",
+      "why": "Amazing descreve o que impressiona. Amazed é quem ficou impressionado."
+    },
+    {
+      "id": "g144",
+      "cat": "grammar",
+      "text": "If you finish early, you can went home.",
+      "bug": "went",
+      "fix": "go",
+      "options": [
+        "go",
+        "goes",
+        "gone"
+      ],
+      "pt": "Se você terminar cedo, pode ir para casa.",
+      "why": "Depois de can, o verbo fica na forma base: you can go."
+    },
+    {
+      "id": "g145",
+      "cat": "grammar",
+      "text": "If the server crash, call me.",
+      "bug": "crash",
+      "fix": "crashes",
+      "options": [
+        "crashes",
+        "crashing",
+        "crasher"
+      ],
+      "pt": "Se o servidor cair, me liga.",
+      "why": "Depois de if, use o presente: if the server crashes. It pede -s."
+    },
+    {
+      "id": "g146",
+      "cat": "grammar",
+      "text": "If I had more time, I will learn Rust.",
+      "bug": "will",
+      "fix": "would",
+      "options": [
+        "would",
+        "shall",
+        "am"
+      ],
+      "pt": "Se eu tivesse mais tempo, aprenderia Rust.",
+      "why": "Com if + passado (if I had), a outra parte usa would: I would learn."
+    },
+    {
+      "id": "g147",
+      "cat": "grammar",
+      "text": "I have 28 years old.",
+      "bug": "have",
+      "fix": "am",
+      "options": [
+        "am",
+        "is",
+        "be"
+      ],
+      "pt": "Tenho 28 anos.",
+      "why": "Em inglês, idade usa to be, não have: I am 28 years old."
+    },
+    {
+      "id": "g148",
+      "cat": "grammar",
+      "text": "I need to make my homework tonight.",
+      "bug": "make",
+      "fix": "do",
+      "options": [
+        "do",
+        "take",
+        "give"
+      ],
+      "pt": "Preciso fazer minha lição de casa hoje à noite.",
+      "why": "Homework usa do: do homework, do the dishes. Make é criar: make a cake."
+    },
+    {
+      "id": "g149",
+      "cat": "grammar",
+      "text": "Can we do a quick break?",
+      "bug": "do",
+      "fix": "take",
+      "options": [
+        "take",
+        "give",
+        "put"
+      ],
+      "pt": "Podemos fazer uma pausa rápida?",
+      "why": "Pausa usa take: take a break. Também: take a look, take notes."
+    },
+    {
+      "id": "g150",
+      "cat": "grammar",
+      "text": "She does a lot of noise when she types.",
+      "bug": "does",
+      "fix": "makes",
+      "options": [
+        "makes",
+        "takes",
+        "gives"
+      ],
+      "pt": "Ela faz muito barulho quando digita.",
+      "why": "Barulho usa make: make noise. Também: make a mistake, make money."
+    },
+    {
+      "id": "g151",
+      "cat": "grammar",
+      "text": "Lucas said me the server was down.",
+      "bug": "said",
+      "fix": "told",
+      "options": [
+        "told",
+        "talked",
+        "spoke"
+      ],
+      "pt": "O Lucas me disse que o servidor estava fora do ar.",
+      "why": "Com a pessoa logo depois, use tell: told me. Say não pede a pessoa: he said that."
+    },
+    {
+      "id": "g152",
+      "cat": "grammar",
+      "text": "I can't listen you; your mic is off.",
+      "bug": "listen",
+      "fix": "hear",
+      "options": [
+        "hear",
+        "hearing",
+        "ear"
+      ],
+      "pt": "Não consigo te ouvir; seu microfone está desligado.",
+      "why": "Hear = ouvir (o som chegar). Listen = escutar com atenção e pede to: listen to me."
+    },
+    {
+      "id": "g153",
+      "cat": "grammar",
+      "text": "I like to see series on Netflix.",
+      "bug": "see",
+      "fix": "watch",
+      "options": [
+        "watch",
+        "look",
+        "stare"
+      ],
+      "pt": "Gosto de assistir séries na Netflix.",
+      "why": "Assistir TV, séries e jogos é watch. See é ver; look é olhar."
+    },
+    {
+      "id": "g154",
+      "cat": "grammar",
+      "text": "Rise your hand if you have a question.",
+      "bug": "Rise",
+      "fix": "Raise",
+      "options": [
+        "Raise",
+        "Rose",
+        "Arise"
+      ],
+      "pt": "Levante a mão se tiver uma pergunta.",
+      "why": "Raise = levantar algo (raise your hand). Rise = subir sozinho (prices rise)."
+    },
+    {
+      "id": "g155",
+      "cat": "grammar",
+      "text": "Prices raise every year.",
+      "bug": "raise",
+      "fix": "rise",
+      "options": [
+        "rise",
+        "raises",
+        "rising"
+      ],
+      "pt": "Os preços sobem todo ano.",
+      "why": "Rise = subir sozinho, sem objeto: prices rise. Raise pede objeto: raise prices."
+    },
+    {
+      "id": "g156",
+      "cat": "grammar",
+      "text": "How much do you win as a developer?",
+      "bug": "win",
+      "fix": "earn",
+      "options": [
+        "earn",
+        "won",
+        "winner"
+      ],
+      "pt": "Quanto você ganha como desenvolvedor?",
+      "why": "Ganhar salário é earn. Win é ganhar jogo ou prêmio: win a game."
+    },
+    {
+      "id": "g157",
+      "cat": "grammar",
+      "text": "Ana learned me how to use Figma.",
+      "bug": "learned",
+      "fix": "taught",
+      "options": [
+        "taught",
+        "teached",
+        "thought"
+      ],
+      "pt": "A Ana me ensinou a usar o Figma.",
+      "why": "Learn = aprender. Ensinar alguém é teach, e o passado é taught."
+    },
+    {
+      "id": "g158",
+      "cat": "grammar",
+      "text": "Can you remember me to call the client?",
+      "bug": "remember",
+      "fix": "remind",
+      "options": [
+        "remind",
+        "recall",
+        "record"
+      ],
+      "pt": "Você pode me lembrar de ligar para o cliente?",
+      "why": "Remind = fazer alguém lembrar: remind me. Remember = você mesmo lembrar."
+    },
+    {
+      "id": "g159",
+      "cat": "grammar",
+      "text": "This coffee is very hot to drink.",
+      "bug": "very",
+      "fix": "too",
+      "options": [
+        "too",
+        "much",
+        "many"
+      ],
+      "pt": "Este café está quente demais para beber.",
+      "why": "Too = demais, a ponto de não dar: too hot to drink. Very só intensifica."
+    },
+    {
+      "id": "g160",
+      "cat": "grammar",
+      "text": "I'm too happy with the results.",
+      "bug": "too",
+      "fix": "very",
+      "options": [
+        "very",
+        "much",
+        "lot"
+      ],
+      "pt": "Estou muito feliz com os resultados.",
+      "why": "Too = demais (excesso, algo ruim). Para 'muito' + adjetivo, use very: very happy."
+    },
+    {
+      "id": "g161",
+      "cat": "grammar",
+      "text": "I started this job two years before.",
+      "bug": "before",
+      "fix": "ago",
+      "options": [
+        "ago",
+        "since",
+        "behind"
+      ],
+      "pt": "Comecei neste emprego há dois anos.",
+      "why": "Há + tempo, contando a partir de hoje, é ago: two years ago."
+    },
+    {
+      "id": "g162",
+      "cat": "grammar",
+      "text": "I haven't finished the report already.",
+      "bug": "already",
+      "fix": "yet",
+      "options": [
+        "yet",
+        "ago",
+        "never"
+      ],
+      "pt": "Ainda não terminei o relatório.",
+      "why": "Em negativas, 'ainda não' usa yet no fim: I haven't finished yet. Already é 'já'."
+    },
+    {
+      "id": "g163",
+      "cat": "grammar",
+      "text": "The client has yet paid the invoice.",
+      "bug": "yet",
+      "fix": "already",
+      "options": [
+        "already",
+        "ever",
+        "ago"
+      ],
+      "pt": "O cliente já pagou a fatura.",
+      "why": "Já, em frase afirmativa, é already: has already paid. Yet vai em negativas e perguntas."
+    },
+    {
+      "id": "g164",
+      "cat": "grammar",
+      "text": "The restroom is on the three floor.",
+      "bug": "three",
+      "fix": "third",
+      "options": [
+        "third",
+        "thirty",
+        "three's"
+      ],
+      "pt": "O banheiro fica no terceiro andar.",
+      "why": "Para ordem (terceiro), use o ordinal: first, second, third, fourth."
+    },
+    {
+      "id": "g165",
+      "cat": "grammar",
+      "text": "Today is the twoth day of the sprint.",
+      "bug": "twoth",
+      "fix": "second",
+      "options": [
+        "second",
+        "two",
+        "twice"
+      ],
+      "pt": "Hoje é o segundo dia da sprint.",
+      "why": "Os três primeiros ordinais são irregulares: first, second, third. Não existe twoth."
+    },
+    {
       "id": "f001",
       "cat": "false-friends",
       "text": "Actually, I work at a bank.",
@@ -1239,6 +2891,1658 @@
       "why": "Inscription = texto gravado (numa placa). Inscrição em curso é registration."
     },
     {
+      "id": "f042",
+      "cat": "false-friends",
+      "text": "I have a reunion with the team at 10.",
+      "bug": "reunion",
+      "fix": "meeting",
+      "options": [
+        "meeting",
+        "meaning",
+        "mention"
+      ],
+      "pt": "Tenho uma reunião com o time às 10.",
+      "why": "Reunion = reencontro (de amigos, de turma). Reunião de trabalho é meeting."
+    },
+    {
+      "id": "f043",
+      "cat": "false-friends",
+      "text": "Sorry, I have a doctor's compromise at 3 pm.",
+      "bug": "compromise",
+      "fix": "appointment",
+      "options": [
+        "appointment",
+        "apartment",
+        "announcement"
+      ],
+      "pt": "Desculpe, tenho consulta médica às 3 da tarde.",
+      "why": "Compromise = acordo, meio-termo. Compromisso com hora marcada é appointment."
+    },
+    {
+      "id": "f044",
+      "cat": "false-friends",
+      "text": "What's your cargo at the company?",
+      "bug": "cargo",
+      "fix": "position",
+      "options": [
+        "position",
+        "possession",
+        "portion"
+      ],
+      "pt": "Qual é o seu cargo na empresa?",
+      "why": "Cargo = carga (de navio, de avião). Cargo, a função na empresa, é position (ou role)."
+    },
+    {
+      "id": "f045",
+      "cat": "false-friends",
+      "text": "Please install the actual version; yours is old.",
+      "bug": "actual",
+      "fix": "current",
+      "options": [
+        "current",
+        "curious",
+        "cursive"
+      ],
+      "pt": "Por favor, instale a versão atual; a sua está velha.",
+      "why": "Actual = real, verdadeiro. Para 'atual, de agora', use current."
+    },
+    {
+      "id": "f046",
+      "cat": "false-friends",
+      "text": "Please assign here, at the bottom of the page.",
+      "bug": "assign",
+      "fix": "sign",
+      "options": [
+        "sign",
+        "sing",
+        "signal"
+      ],
+      "pt": "Por favor, assine aqui, no fim da página.",
+      "why": "Assign = atribuir (uma tarefa a alguém). Assinar é sign."
+    },
+    {
+      "id": "f047",
+      "cat": "false-friends",
+      "text": "The new feature was a big deception for the users.",
+      "bug": "deception",
+      "fix": "disappointment",
+      "options": [
+        "disappointment",
+        "appointment",
+        "description"
+      ],
+      "pt": "A nova feature foi uma grande decepção para os usuários.",
+      "why": "Deception = engano, fraude. Decepção é disappointment."
+    },
+    {
+      "id": "f048",
+      "cat": "false-friends",
+      "text": "Your idea is genial! Let's do it.",
+      "bug": "genial",
+      "fix": "brilliant",
+      "options": [
+        "brilliant",
+        "genuine",
+        "generous"
+      ],
+      "pt": "Sua ideia é genial! Vamos fazer.",
+      "why": "Genial = cordial, simpático. Para 'genial, brilhante', use brilliant."
+    },
+    {
+      "id": "f049",
+      "cat": "false-friends",
+      "text": "I speak three idioms: Portuguese, English and Spanish.",
+      "bug": "idioms",
+      "fix": "languages",
+      "options": [
+        "languages",
+        "lessons",
+        "letters"
+      ],
+      "pt": "Falo três idiomas: português, inglês e espanhol.",
+      "why": "Idiom = expressão idiomática (como 'break a leg'). Idioma é language."
+    },
+    {
+      "id": "f050",
+      "cat": "false-friends",
+      "text": "Don't be so ingenious; that email is a scam.",
+      "bug": "ingenious",
+      "fix": "naive",
+      "options": [
+        "naive",
+        "native",
+        "navy"
+      ],
+      "pt": "Não seja tão ingênua; esse e-mail é golpe.",
+      "why": "Ingenious = engenhoso, criativo. Ingênuo é naive."
+    },
+    {
+      "id": "f051",
+      "cat": "false-friends",
+      "text": "She studied at a particular school, not a public one.",
+      "bug": "particular",
+      "fix": "private",
+      "options": [
+        "private",
+        "privacy",
+        "prior"
+      ],
+      "pt": "Ela estudou numa escola particular, não numa pública.",
+      "why": "Particular = específico, detalhista. Escola ou aula particular é private."
+    },
+    {
+      "id": "f052",
+      "cat": "false-friends",
+      "text": "I saw a funny propaganda for the app on YouTube.",
+      "bug": "propaganda",
+      "fix": "ad",
+      "options": [
+        "ad",
+        "add",
+        "odd"
+      ],
+      "pt": "Vi uma propaganda engraçada do app no YouTube.",
+      "why": "Propaganda, em inglês, é propaganda política. Anúncio comercial é ad (advertisement)."
+    },
+    {
+      "id": "f053",
+      "cat": "false-friends",
+      "text": "Can I pay with my credit carton?",
+      "bug": "carton",
+      "fix": "card",
+      "options": [
+        "card",
+        "cart",
+        "cord"
+      ],
+      "pt": "Posso pagar com meu cartão de crédito?",
+      "why": "Carton = caixa de papelão (de leite, de ovos). Cartão é card."
+    },
+    {
+      "id": "f054",
+      "cat": "false-friends",
+      "text": "I need to call my avocado about the contract.",
+      "bug": "avocado",
+      "fix": "lawyer",
+      "options": [
+        "lawyer",
+        "layer",
+        "loyal"
+      ],
+      "pt": "Preciso ligar para o meu advogado sobre o contrato.",
+      "why": "Avocado = abacate! Advogado é lawyer."
+    },
+    {
+      "id": "f055",
+      "cat": "false-friends",
+      "text": "The online course is gratuity for all employees.",
+      "bug": "gratuity",
+      "fix": "free",
+      "options": [
+        "free",
+        "fee",
+        "fry"
+      ],
+      "pt": "O curso online é gratuito para todos os funcionários.",
+      "why": "Gratuity = gorjeta. Gratuito, de graça, é free."
+    },
+    {
+      "id": "f056",
+      "cat": "false-friends",
+      "text": "Please wear a mascara inside the hospital.",
+      "bug": "mascara",
+      "fix": "mask",
+      "options": [
+        "mask",
+        "mascot",
+        "mast"
+      ],
+      "pt": "Por favor, use máscara dentro do hospital.",
+      "why": "Mascara = rímel, a maquiagem dos cílios. Máscara é mask."
+    },
+    {
+      "id": "f057",
+      "cat": "false-friends",
+      "text": "I bought new shoes at a magazine downtown.",
+      "bug": "magazine",
+      "fix": "store",
+      "options": [
+        "store",
+        "story",
+        "storm"
+      ],
+      "pt": "Comprei sapatos novos numa loja no centro.",
+      "why": "Magazine = revista. Loja é store (ou shop)."
+    },
+    {
+      "id": "f058",
+      "cat": "false-friends",
+      "text": "The company has a new politic on remote work.",
+      "bug": "politic",
+      "fix": "policy",
+      "options": [
+        "policy",
+        "police",
+        "polish"
+      ],
+      "pt": "A empresa tem uma nova política de trabalho remoto.",
+      "why": "Regras de uma empresa são policy. Politics é a política de governo e eleições."
+    },
+    {
+      "id": "f059",
+      "cat": "false-friends",
+      "text": "I don't record her name; can you tell me again?",
+      "bug": "record",
+      "fix": "remember",
+      "options": [
+        "remember",
+        "remind",
+        "review"
+      ],
+      "pt": "Não lembro o nome dela; pode me dizer de novo?",
+      "why": "Record = gravar, registrar. Recordar, lembrar, é remember."
+    },
+    {
+      "id": "f060",
+      "cat": "false-friends",
+      "text": "My son takes the scholar bus at 7 am.",
+      "bug": "scholar",
+      "fix": "school",
+      "options": [
+        "school",
+        "skull",
+        "scale"
+      ],
+      "pt": "Meu filho pega o ônibus escolar às 7 da manhã.",
+      "why": "Scholar = estudioso, acadêmico. Ônibus escolar é school bus."
+    },
+    {
+      "id": "f061",
+      "cat": "false-friends",
+      "text": "What a casualty! We live on the same street.",
+      "bug": "casualty",
+      "fix": "coincidence",
+      "options": [
+        "coincidence",
+        "incidence",
+        "confidence"
+      ],
+      "pt": "Que coincidência! Moramos na mesma rua.",
+      "why": "Casualty = vítima de acidente. Casualidade, coincidência, é coincidence."
+    },
+    {
+      "id": "f062",
+      "cat": "false-friends",
+      "text": "I'm wearing a pirate fantasy to the office party.",
+      "bug": "fantasy",
+      "fix": "costume",
+      "options": [
+        "costume",
+        "custom",
+        "costly"
+      ],
+      "pt": "Vou usar uma fantasia de pirata na festa do escritório.",
+      "why": "Fantasy = imaginação, sonho. Fantasia de festa é costume."
+    },
+    {
+      "id": "f063",
+      "cat": "false-friends",
+      "text": "Can I prove the cake you brought?",
+      "bug": "prove",
+      "fix": "taste",
+      "options": [
+        "taste",
+        "tasty",
+        "toast"
+      ],
+      "pt": "Posso provar o bolo que você trouxe?",
+      "why": "Prove = comprovar, demonstrar. Provar comida é taste (ou try)."
+    },
+    {
+      "id": "f064",
+      "cat": "false-friends",
+      "text": "My expedient ends at 6 pm.",
+      "bug": "expedient",
+      "fix": "workday",
+      "options": [
+        "workday",
+        "weekday",
+        "workplace"
+      ],
+      "pt": "Meu expediente termina às 6 da tarde.",
+      "why": "Expedient = conveniente, vantajoso. Expediente, o horário de trabalho, é workday."
+    },
+    {
+      "id": "f065",
+      "cat": "false-friends",
+      "text": "The car location was very expensive.",
+      "bug": "location",
+      "fix": "rental",
+      "options": [
+        "rental",
+        "rented",
+        "mental"
+      ],
+      "pt": "O aluguel do carro foi muito caro.",
+      "why": "Location = localização, lugar. Locação, aluguel, é rental."
+    },
+    {
+      "id": "f066",
+      "cat": "false-friends",
+      "text": "Please close the port; the AC is on.",
+      "bug": "port",
+      "fix": "door",
+      "options": [
+        "door",
+        "dorm",
+        "doom"
+      ],
+      "pt": "Por favor, feche a porta; o ar está ligado.",
+      "why": "Port = porto ou porta de rede (port 8080). Porta da sala é door."
+    },
+    {
+      "id": "f067",
+      "cat": "false-friends",
+      "text": "Don't be preoccupied; the server is back online.",
+      "bug": "preoccupied",
+      "fix": "worried",
+      "options": [
+        "worried",
+        "worry",
+        "wordy"
+      ],
+      "pt": "Não fique preocupada; o servidor voltou.",
+      "why": "Preoccupied = absorto, distraído com algo. Preocupado é worried."
+    },
+    {
+      "id": "f068",
+      "cat": "false-friends",
+      "text": "Put the leftovers in a recipient in the fridge.",
+      "bug": "recipient",
+      "fix": "container",
+      "options": [
+        "container",
+        "contained",
+        "content"
+      ],
+      "pt": "Coloque as sobras num pote na geladeira.",
+      "why": "Recipient = quem recebe (um e-mail, um prêmio). Recipiente, pote, é container."
+    },
+    {
+      "id": "f069",
+      "cat": "false-friends",
+      "text": "I'd like a refrigerant with my pizza, please.",
+      "bug": "refrigerant",
+      "fix": "soda",
+      "options": [
+        "soda",
+        "sofa",
+        "soap"
+      ],
+      "pt": "Eu queria um refrigerante com a pizza, por favor.",
+      "why": "Refrigerant = fluido que resfria geladeira e ar. Refrigerante é soda."
+    },
+    {
+      "id": "f070",
+      "cat": "false-friends",
+      "text": "I need to devolve my laptop to IT on Friday.",
+      "bug": "devolve",
+      "fix": "return",
+      "options": [
+        "return",
+        "retain",
+        "repeat"
+      ],
+      "pt": "Preciso devolver meu notebook para a TI na sexta.",
+      "why": "Devolve = transferir poder, delegar. Devolver algo é return (ou give back)."
+    },
+    {
+      "id": "f071",
+      "cat": "false-friends",
+      "text": "Denize got nervous with me because I broke the build.",
+      "bug": "nervous",
+      "fix": "angry",
+      "options": [
+        "angry",
+        "hungry",
+        "angle"
+      ],
+      "pt": "A Denize ficou brava comigo porque eu quebrei o build.",
+      "why": "Nervous = ansioso, tenso. Nervoso no sentido de bravo é angry: angry with me."
+    },
+    {
+      "id": "f072",
+      "cat": "false-friends",
+      "text": "There's a huge outdoor for our app on the highway.",
+      "bug": "outdoor",
+      "fix": "billboard",
+      "options": [
+        "billboard",
+        "dashboard",
+        "keyboard"
+      ],
+      "pt": "Tem um outdoor enorme do nosso app na rodovia.",
+      "why": "Outdoor = ao ar livre (adjetivo). A placa de propaganda na rua é billboard."
+    },
+    {
+      "id": "f073",
+      "cat": "false-friends",
+      "text": "Let's go to the shopping after work.",
+      "bug": "shopping",
+      "fix": "mall",
+      "options": [
+        "mall",
+        "mail",
+        "small"
+      ],
+      "pt": "Vamos ao shopping depois do trabalho.",
+      "why": "Shopping = o ato de fazer compras (go shopping). O shopping center é mall."
+    },
+    {
+      "id": "f074",
+      "cat": "false-friends",
+      "text": "My personal said I need to rest my knee.",
+      "bug": "personal",
+      "fix": "trainer",
+      "options": [
+        "trainer",
+        "train",
+        "training"
+      ],
+      "pt": "Meu personal disse que preciso descansar o joelho.",
+      "why": "Personal é adjetivo (pessoal). O profissional da academia é personal trainer, ou só trainer."
+    },
+    {
+      "id": "f075",
+      "cat": "false-friends",
+      "text": "The motoboy delivered the package to the office.",
+      "bug": "motoboy",
+      "fix": "courier",
+      "options": [
+        "courier",
+        "curious",
+        "career"
+      ],
+      "pt": "O motoboy entregou o pacote no escritório.",
+      "why": "Motoboy não existe em inglês. Entregador de moto é courier (ou delivery rider)."
+    },
+    {
+      "id": "f076",
+      "cat": "false-friends",
+      "text": "My stage at the bank lasts six months.",
+      "bug": "stage",
+      "fix": "internship",
+      "options": [
+        "internship",
+        "interview",
+        "interface"
+      ],
+      "pt": "Meu estágio no banco dura seis meses.",
+      "why": "Stage = palco ou etapa. Estágio profissional é internship."
+    },
+    {
+      "id": "f077",
+      "cat": "false-friends",
+      "text": "Today is my anniversary: I'm turning 30!",
+      "bug": "anniversary",
+      "fix": "birthday",
+      "options": [
+        "birthday",
+        "birthplace",
+        "holiday"
+      ],
+      "pt": "Hoje é meu aniversário: estou fazendo 30!",
+      "why": "Anniversary = aniversário de casamento ou de empresa. Aniversário de nascimento é birthday."
+    },
+    {
+      "id": "f078",
+      "cat": "false-friends",
+      "text": "Denize is on maternity license until March.",
+      "bug": "license",
+      "fix": "leave",
+      "options": [
+        "leave",
+        "live",
+        "leaf"
+      ],
+      "pt": "A Denize está de licença-maternidade até março.",
+      "why": "License = licença oficial (de motorista, de software). Licença do trabalho é leave."
+    },
+    {
+      "id": "f079",
+      "cat": "false-friends",
+      "text": "My liquid salary is lower than I expected.",
+      "bug": "liquid",
+      "fix": "net",
+      "options": [
+        "net",
+        "nest",
+        "neat"
+      ],
+      "pt": "Meu salário líquido é menor do que eu esperava.",
+      "why": "Liquid = líquido, o estado físico. Salário líquido é net salary; o bruto é gross."
+    },
+    {
+      "id": "f080",
+      "cat": "false-friends",
+      "text": "My formation is in computer science.",
+      "bug": "formation",
+      "fix": "background",
+      "options": [
+        "background",
+        "backyard",
+        "backup"
+      ],
+      "pt": "Minha formação é em ciência da computação.",
+      "why": "Formation = formação de grupo ou de rocha. Formação acadêmica é background."
+    },
+    {
+      "id": "f081",
+      "cat": "false-friends",
+      "text": "I'm doing a graduation in software engineering.",
+      "bug": "graduation",
+      "fix": "degree",
+      "options": [
+        "degree",
+        "decree",
+        "agree"
+      ],
+      "pt": "Estou fazendo graduação em engenharia de software.",
+      "why": "Graduation = formatura, a cerimônia. O curso de graduação é degree."
+    },
+    {
+      "id": "f082",
+      "cat": "false-friends",
+      "text": "I'm cursing computer science at night.",
+      "bug": "cursing",
+      "fix": "studying",
+      "options": [
+        "studying",
+        "studding",
+        "stunning"
+      ],
+      "pt": "Estou cursando ciência da computação à noite.",
+      "why": "Curse = xingar, amaldiçoar! Cursar uma faculdade é study."
+    },
+    {
+      "id": "f083",
+      "cat": "false-friends",
+      "text": "My daughter is six, and her professor is very kind.",
+      "bug": "professor",
+      "fix": "teacher",
+      "options": [
+        "teacher",
+        "teach",
+        "preacher"
+      ],
+      "pt": "Minha filha tem seis anos, e a professora dela é muito gentil.",
+      "why": "Professor é professor de universidade. Professor de escola é teacher."
+    },
+    {
+      "id": "f084",
+      "cat": "false-friends",
+      "text": "I got a good note on the English test.",
+      "bug": "note",
+      "fix": "grade",
+      "options": [
+        "grade",
+        "great",
+        "grape"
+      ],
+      "pt": "Tirei uma nota boa na prova de inglês.",
+      "why": "Note = anotação, bilhete. Nota de prova é grade (ou score)."
+    },
+    {
+      "id": "f085",
+      "cat": "false-friends",
+      "text": "I can't go out tonight; I have a proof tomorrow.",
+      "bug": "proof",
+      "fix": "test",
+      "options": [
+        "test",
+        "text",
+        "taste"
+      ],
+      "pt": "Não posso sair hoje; tenho prova amanhã.",
+      "why": "Proof = prova no sentido de evidência. Prova da escola ou do curso é test (ou exam)."
+    },
+    {
+      "id": "f086",
+      "cat": "false-friends",
+      "text": "I'm convict that this is the right solution.",
+      "bug": "convict",
+      "fix": "convinced",
+      "options": [
+        "convinced",
+        "convicted",
+        "confined"
+      ],
+      "pt": "Estou convencida de que esta é a solução certa.",
+      "why": "Convict = condenado pela justiça. Convicto, convencido, é convinced."
+    },
+    {
+      "id": "f087",
+      "cat": "false-friends",
+      "text": "She wore a beautiful gold collar to the party.",
+      "bug": "collar",
+      "fix": "necklace",
+      "options": [
+        "necklace",
+        "neck",
+        "nickel"
+      ],
+      "pt": "Ela usou um lindo colar de ouro na festa.",
+      "why": "Collar = gola de camisa ou coleira. Colar, a joia, é necklace."
+    },
+    {
+      "id": "f088",
+      "cat": "false-friends",
+      "text": "My cousin is a physician; he studies atoms and energy.",
+      "bug": "physician",
+      "fix": "physicist",
+      "options": [
+        "physicist",
+        "physical",
+        "physics"
+      ],
+      "pt": "Meu primo é físico; ele estuda átomos e energia.",
+      "why": "Physician = médico. Físico, o cientista, é physicist."
+    },
+    {
+      "id": "f089",
+      "cat": "false-friends",
+      "text": "To open the drawer, push the handle toward you.",
+      "bug": "push",
+      "fix": "pull",
+      "options": [
+        "pull",
+        "pool",
+        "poll"
+      ],
+      "pt": "Para abrir a gaveta, puxe a alça na sua direção.",
+      "why": "Push = empurrar. Puxar é pull. Cuidado com as placas nas portas!"
+    },
+    {
+      "id": "f090",
+      "cat": "false-friends",
+      "text": "I'm procuring a new job in data science.",
+      "bug": "procuring",
+      "fix": "seeking",
+      "options": [
+        "seeking",
+        "seeding",
+        "sinking"
+      ],
+      "pt": "Estou procurando um novo emprego em ciência de dados.",
+      "why": "Procure = adquirir, comprar (termo de empresa). Procurar é seek ou look for."
+    },
+    {
+      "id": "f091",
+      "cat": "false-friends",
+      "text": "The mayor problem is the database, not the API.",
+      "bug": "mayor",
+      "fix": "main",
+      "options": [
+        "main",
+        "mine",
+        "mean"
+      ],
+      "pt": "O principal problema é o banco de dados, não a API.",
+      "why": "Mayor = prefeito! Para 'principal, maior', use main (ou major)."
+    },
+    {
+      "id": "f092",
+      "cat": "false-friends",
+      "text": "My password won yesterday; I need a new one.",
+      "bug": "won",
+      "fix": "expired",
+      "options": [
+        "expired",
+        "expected",
+        "expanded"
+      ],
+      "pt": "Minha senha venceu ontem; preciso de uma nova.",
+      "why": "Win = vencer uma disputa. Vencer prazo ou validade é expire."
+    },
+    {
+      "id": "f093",
+      "cat": "false-friends",
+      "text": "What's the data of the next sprint review?",
+      "bug": "data",
+      "fix": "date",
+      "options": [
+        "date",
+        "gate",
+        "dare"
+      ],
+      "pt": "Qual é a data da próxima sprint review?",
+      "why": "Data = dados. Data do calendário é date."
+    },
+    {
+      "id": "f094",
+      "cat": "false-friends",
+      "text": "We have one vague for a QA analyst.",
+      "bug": "vague",
+      "fix": "opening",
+      "options": [
+        "opening",
+        "opener",
+        "opened"
+      ],
+      "pt": "Temos uma vaga para analista de QA.",
+      "why": "Vague = vago, impreciso. Vaga de emprego é opening (ou position)."
+    },
+    {
+      "id": "f095",
+      "cat": "false-friends",
+      "text": "I need to renovate my passport before the trip.",
+      "bug": "renovate",
+      "fix": "renew",
+      "options": [
+        "renew",
+        "review",
+        "remove"
+      ],
+      "pt": "Preciso renovar meu passaporte antes da viagem.",
+      "why": "Renovate = reformar (casa, prédio). Renovar documento ou assinatura é renew."
+    },
+    {
+      "id": "f096",
+      "cat": "false-friends",
+      "text": "I go to the academy after work.",
+      "bug": "academy",
+      "fix": "gym",
+      "options": [
+        "gym",
+        "gem",
+        "jam"
+      ],
+      "pt": "Vou para a academia depois do trabalho.",
+      "why": "Academy = escola especializada (militar, de artes). Academia de ginástica é gym."
+    },
+    {
+      "id": "f097",
+      "cat": "false-friends",
+      "text": "I assisted a great movie last night.",
+      "bug": "assisted",
+      "fix": "watched",
+      "options": [
+        "watched",
+        "washed",
+        "watcher"
+      ],
+      "pt": "Assisti a um filme ótimo ontem à noite.",
+      "why": "Assist = ajudar. Assistir filme, série ou vídeo é watch."
+    },
+    {
+      "id": "f098",
+      "cat": "false-friends",
+      "text": "I filled out a requirement at HR.",
+      "bug": "requirement",
+      "fix": "form",
+      "options": [
+        "form",
+        "from",
+        "farm"
+      ],
+      "pt": "Preenchi um requerimento no RH.",
+      "why": "Requirement = requisito, exigência. Requerimento, o formulário, é form."
+    },
+    {
+      "id": "f099",
+      "cat": "false-friends",
+      "text": "Any novelty about the deploy?",
+      "bug": "novelty",
+      "fix": "news",
+      "options": [
+        "news",
+        "new",
+        "newt"
+      ],
+      "pt": "Alguma novidade sobre o deploy?",
+      "why": "Novelty = algo novo e curioso (um objeto, uma moda). Novidade, notícia, é news."
+    },
+    {
+      "id": "f100",
+      "cat": "false-friends",
+      "text": "The approval process here is very morose.",
+      "bug": "morose",
+      "fix": "slow",
+      "options": [
+        "slow",
+        "slim",
+        "slot"
+      ],
+      "pt": "O processo de aprovação aqui é muito moroso.",
+      "why": "Morose = mal-humorado, sombrio. Moroso, demorado, é slow."
+    },
+    {
+      "id": "f101",
+      "cat": "false-friends",
+      "text": "Please hope a moment; I'm finishing a call.",
+      "bug": "hope",
+      "fix": "wait",
+      "options": [
+        "wait",
+        "weight",
+        "white"
+      ],
+      "pt": "Por favor, espere um momento; estou terminando uma ligação.",
+      "why": "Hope = ter esperança. Esperar, aguardar, é wait."
+    },
+    {
+      "id": "f102",
+      "cat": "false-friends",
+      "text": "Good sort on your interview!",
+      "bug": "sort",
+      "fix": "luck",
+      "options": [
+        "luck",
+        "lock",
+        "lack"
+      ],
+      "pt": "Boa sorte na sua entrevista!",
+      "why": "Sort = tipo, espécie (ou ordenar, em código). Sorte é luck."
+    },
+    {
+      "id": "f103",
+      "cat": "false-friends",
+      "text": "My company valorizes its employees.",
+      "bug": "valorizes",
+      "fix": "values",
+      "options": [
+        "values",
+        "valves",
+        "valleys"
+      ],
+      "pt": "Minha empresa valoriza seus funcionários.",
+      "why": "Valorize quase não se usa em inglês. Valorizar alguém é value: we value you."
+    },
+    {
+      "id": "f104",
+      "cat": "false-friends",
+      "text": "I'm on the night turn this week.",
+      "bug": "turn",
+      "fix": "shift",
+      "options": [
+        "shift",
+        "shirt",
+        "ship"
+      ],
+      "pt": "Estou no turno da noite esta semana.",
+      "why": "Turn = vez, virada. Turno de trabalho é shift."
+    },
+    {
+      "id": "f105",
+      "cat": "false-friends",
+      "text": "The company demitted ten people last month.",
+      "bug": "demitted",
+      "fix": "fired",
+      "options": [
+        "fired",
+        "fried",
+        "tired"
+      ],
+      "pt": "A empresa demitiu dez pessoas no mês passado.",
+      "why": "Demit quase não existe em inglês. Demitir alguém é fire (ou lay off)."
+    },
+    {
+      "id": "f106",
+      "cat": "false-friends",
+      "text": "Can you repass the information to the team?",
+      "bug": "repass",
+      "fix": "forward",
+      "options": [
+        "forward",
+        "toward",
+        "reward"
+      ],
+      "pt": "Você pode repassar a informação para o time?",
+      "why": "Repass não existe em inglês. Repassar uma informação é forward (ou pass on)."
+    },
+    {
+      "id": "f107",
+      "cat": "false-friends",
+      "text": "My ancient boss called me yesterday.",
+      "bug": "ancient",
+      "fix": "former",
+      "options": [
+        "former",
+        "farmer",
+        "formal"
+      ],
+      "pt": "Meu antigo chefe me ligou ontem.",
+      "why": "Ancient = muito antigo, da Antiguidade. Antigo no sentido de 'ex-' é former."
+    },
+    {
+      "id": "f108",
+      "cat": "false-friends",
+      "text": "Good news: the company effected me after the internship!",
+      "bug": "effected",
+      "fix": "hired",
+      "options": [
+        "hired",
+        "hire",
+        "hide"
+      ],
+      "pt": "Boa notícia: a empresa me efetivou depois do estágio!",
+      "why": "Effect = efeito, ou causar algo. Ser efetivado no emprego é ser hired: they hired me."
+    },
+    {
+      "id": "f109",
+      "cat": "false-friends",
+      "text": "She always wears red baton.",
+      "bug": "baton",
+      "fix": "lipstick",
+      "options": [
+        "lipstick",
+        "lipsync",
+        "lipid"
+      ],
+      "pt": "Ela sempre usa batom vermelho.",
+      "why": "Baton = bastão (de maestro, de corrida). Batom é lipstick."
+    },
+    {
+      "id": "f110",
+      "cat": "false-friends",
+      "text": "I bought new tennis for running.",
+      "bug": "tennis",
+      "fix": "sneakers",
+      "options": [
+        "sneakers",
+        "speakers",
+        "stickers"
+      ],
+      "pt": "Comprei tênis novos para correr.",
+      "why": "Tennis é só o esporte. O calçado é sneakers."
+    },
+    {
+      "id": "f111",
+      "cat": "false-friends",
+      "text": "The taxi conductor was very friendly.",
+      "bug": "conductor",
+      "fix": "driver",
+      "options": [
+        "driver",
+        "diver",
+        "drive"
+      ],
+      "pt": "O motorista do táxi foi muito simpático.",
+      "why": "Conductor = maestro ou cobrador. Motorista é driver."
+    },
+    {
+      "id": "f112",
+      "cat": "false-friends",
+      "text": "My savings are in a low-risk application.",
+      "bug": "application",
+      "fix": "investment",
+      "options": [
+        "investment",
+        "invitation",
+        "instrument"
+      ],
+      "pt": "Minhas economias estão numa aplicação de baixo risco.",
+      "why": "Application = inscrição ou programa (app). Aplicação financeira é investment."
+    },
+    {
+      "id": "f113",
+      "cat": "false-friends",
+      "text": "I was intoxicated by bad shrimp at lunch.",
+      "bug": "intoxicated",
+      "fix": "poisoned",
+      "options": [
+        "poisoned",
+        "poised",
+        "pointed"
+      ],
+      "pt": "Fui intoxicada por um camarão estragado no almoço.",
+      "why": "Intoxicated = bêbado! Intoxicado por comida é poisoned (food poisoning)."
+    },
+    {
+      "id": "f114",
+      "cat": "false-friends",
+      "text": "I have a society with my brother.",
+      "bug": "society",
+      "fix": "partnership",
+      "options": [
+        "partnership",
+        "ownership",
+        "membership"
+      ],
+      "pt": "Tenho uma sociedade com meu irmão.",
+      "why": "Society = sociedade, comunidade. Sociedade num negócio é partnership."
+    },
+    {
+      "id": "f115",
+      "cat": "false-friends",
+      "text": "My chef asked me to finish the report today.",
+      "bug": "chef",
+      "fix": "boss",
+      "options": [
+        "boss",
+        "bus",
+        "base"
+      ],
+      "pt": "Meu chefe me pediu para terminar o relatório hoje.",
+      "why": "Chef = cozinheiro-chefe. Chefe no trabalho é boss."
+    },
+    {
+      "id": "f116",
+      "cat": "false-friends",
+      "text": "The doctor gave me a recipe for the medicine.",
+      "bug": "recipe",
+      "fix": "prescription",
+      "options": [
+        "prescription",
+        "description",
+        "subscription"
+      ],
+      "pt": "O médico me deu uma receita para o remédio.",
+      "why": "Recipe = receita de comida. Receita médica é prescription."
+    },
+    {
+      "id": "f117",
+      "cat": "false-friends",
+      "text": "Eventual VPN problems are normal; just reconnect.",
+      "bug": "Eventual",
+      "fix": "Occasional",
+      "options": [
+        "Occasional",
+        "Optional",
+        "Original"
+      ],
+      "pt": "Problemas eventuais na VPN são normais; é só reconectar.",
+      "why": "Eventual = final, que acontece no fim. Eventual, de vez em quando, é occasional."
+    },
+    {
+      "id": "f118",
+      "cat": "false-friends",
+      "text": "Your dog is so gracious!",
+      "bug": "gracious",
+      "fix": "cute",
+      "options": [
+        "cute",
+        "cut",
+        "cure"
+      ],
+      "pt": "Seu cachorro é muito fofo!",
+      "why": "Gracious = gentil, cortês. Gracioso, fofo, é cute."
+    },
+    {
+      "id": "f119",
+      "cat": "false-friends",
+      "text": "She is a notorious expert in AI; everybody admires her.",
+      "bug": "notorious",
+      "fix": "famous",
+      "options": [
+        "famous",
+        "furious",
+        "various"
+      ],
+      "pt": "Ela é uma especialista famosa em IA; todo mundo a admira.",
+      "why": "Notorious = famoso por algo ruim. Notório, conhecido por todos, é famous (ou well-known)."
+    },
+    {
+      "id": "f120",
+      "cat": "false-friends",
+      "text": "He's very miserable; he never pays for lunch.",
+      "bug": "miserable",
+      "fix": "stingy",
+      "options": [
+        "stingy",
+        "stinky",
+        "sticky"
+      ],
+      "pt": "Ele é muito pão-duro; nunca paga o almoço.",
+      "why": "Miserable = muito triste, infeliz. Miserável, pão-duro, é stingy."
+    },
+    {
+      "id": "f121",
+      "cat": "false-friends",
+      "text": "I costume wake up at 6 am.",
+      "bug": "costume",
+      "fix": "usually",
+      "options": [
+        "usually",
+        "useful",
+        "unusual"
+      ],
+      "pt": "Costumo acordar às 6 da manhã.",
+      "why": "Costume = fantasia. Para 'costumar fazer algo', use usually: I usually wake up."
+    },
+    {
+      "id": "f122",
+      "cat": "false-friends",
+      "text": "My neighbors discuss every night; it's so loud.",
+      "bug": "discuss",
+      "fix": "argue",
+      "options": [
+        "argue",
+        "agree",
+        "angle"
+      ],
+      "pt": "Meus vizinhos discutem toda noite; é muito barulho.",
+      "why": "Discuss = conversar sobre um tema, sem briga. Discutir, brigar, é argue."
+    },
+    {
+      "id": "f123",
+      "cat": "false-friends",
+      "text": "He appointed at the error on the screen.",
+      "bug": "appointed",
+      "fix": "pointed",
+      "options": [
+        "pointed",
+        "painted",
+        "printed"
+      ],
+      "pt": "Ele apontou para o erro na tela.",
+      "why": "Appoint = nomear alguém para um cargo. Apontar é point: point at."
+    },
+    {
+      "id": "f124",
+      "cat": "false-friends",
+      "text": "Users reclaimed about the new layout.",
+      "bug": "reclaimed",
+      "fix": "complained",
+      "options": [
+        "complained",
+        "completed",
+        "compiled"
+      ],
+      "pt": "Os usuários reclamaram do layout novo.",
+      "why": "Reclaim = recuperar, pedir de volta. Reclamar, queixar-se, é complain."
+    },
+    {
+      "id": "f125",
+      "cat": "false-friends",
+      "text": "Can we anticipate the meeting to 2 pm?",
+      "bug": "anticipate",
+      "fix": "move",
+      "options": [
+        "move",
+        "mode",
+        "mute"
+      ],
+      "pt": "Podemos antecipar a reunião para as 2 da tarde?",
+      "why": "Anticipate = prever, esperar algo. Mudar horário de evento é move (move up = antecipar)."
+    },
+    {
+      "id": "f126",
+      "cat": "false-friends",
+      "text": "I don't know the answer, so I'll kick.",
+      "bug": "kick",
+      "fix": "guess",
+      "options": [
+        "guess",
+        "guest",
+        "gust"
+      ],
+      "pt": "Não sei a resposta, então vou chutar.",
+      "why": "Kick = chutar com o pé. Chutar uma resposta é guess."
+    },
+    {
+      "id": "f127",
+      "cat": "false-friends",
+      "text": "I need to pass my shirt for the interview.",
+      "bug": "pass",
+      "fix": "iron",
+      "options": [
+        "iron",
+        "icon",
+        "ion"
+      ],
+      "pt": "Preciso passar minha camisa para a entrevista.",
+      "why": "Pass = passar por, ser aprovado. Passar roupa é iron."
+    },
+    {
+      "id": "f128",
+      "cat": "false-friends",
+      "text": "Denize can touch the guitar and the piano very well.",
+      "bug": "touch",
+      "fix": "play",
+      "options": [
+        "play",
+        "pray",
+        "plan"
+      ],
+      "pt": "A Denize toca violão e piano muito bem.",
+      "why": "Touch = tocar com a mão. Tocar instrumento ou música é play."
+    },
+    {
+      "id": "f129",
+      "cat": "false-friends",
+      "text": "Your phone is touching; it's your mom.",
+      "bug": "touching",
+      "fix": "ringing",
+      "options": [
+        "ringing",
+        "bringing",
+        "singing"
+      ],
+      "pt": "Seu celular está tocando; é sua mãe.",
+      "why": "Touch = encostar. Celular ou campainha tocando é ring: the phone is ringing."
+    },
+    {
+      "id": "f130",
+      "cat": "false-friends",
+      "text": "Please don't play trash on the floor.",
+      "bug": "play",
+      "fix": "throw",
+      "options": [
+        "throw",
+        "through",
+        "throat"
+      ],
+      "pt": "Por favor, não jogue lixo no chão.",
+      "why": "Play = brincar, jogar um jogo. Jogar algo fora ou no chão é throw."
+    },
+    {
+      "id": "f131",
+      "cat": "false-friends",
+      "text": "Can you put the table for dinner?",
+      "bug": "put",
+      "fix": "set",
+      "options": [
+        "set",
+        "sit",
+        "sat"
+      ],
+      "pt": "Você pode pôr a mesa para o jantar?",
+      "why": "Put the table = mudar a mesa de lugar. Pôr a mesa para comer é set the table."
+    },
+    {
+      "id": "f132",
+      "cat": "false-friends",
+      "text": "I make 30 next week.",
+      "bug": "make",
+      "fix": "turn",
+      "options": [
+        "turn",
+        "tune",
+        "torn"
+      ],
+      "pt": "Faço 30 anos semana que vem.",
+      "why": "Make = fazer, fabricar. Fazer anos, completar idade, é turn: I turn 30."
+    },
+    {
+      "id": "f133",
+      "cat": "false-friends",
+      "text": "I'm making an online course to learn AWS.",
+      "bug": "making",
+      "fix": "taking",
+      "options": [
+        "taking",
+        "talking",
+        "baking"
+      ],
+      "pt": "Estou fazendo um curso online para aprender AWS.",
+      "why": "Make a course = criar um curso. Para fazer como aluno, use take: take a course."
+    },
+    {
+      "id": "f134",
+      "cat": "false-friends",
+      "text": "I took the flu from my son.",
+      "bug": "took",
+      "fix": "caught",
+      "options": [
+        "caught",
+        "taught",
+        "cut"
+      ],
+      "pt": "Peguei gripe do meu filho.",
+      "why": "Take the flu não existe. Pegar gripe ou resfriado é catch: I caught the flu."
+    },
+    {
+      "id": "f135",
+      "cat": "false-friends",
+      "text": "I want to know Paris next year.",
+      "bug": "know",
+      "fix": "visit",
+      "options": [
+        "visit",
+        "vision",
+        "visa"
+      ],
+      "pt": "Quero conhecer Paris ano que vem.",
+      "why": "Know = saber, conhecer alguém. Conhecer um lugar é visit."
+    },
+    {
+      "id": "f136",
+      "cat": "false-friends",
+      "text": "Let's ask a pizza for the team.",
+      "bug": "ask",
+      "fix": "order",
+      "options": [
+        "order",
+        "older",
+        "odor"
+      ],
+      "pt": "Vamos pedir uma pizza para o time.",
+      "why": "Ask = perguntar ou pedir algo a alguém. Pedir comida no restaurante ou no app é order."
+    },
+    {
+      "id": "f137",
+      "cat": "false-friends",
+      "text": "I stayed sick and missed the demo.",
+      "bug": "stayed",
+      "fix": "got",
+      "options": [
+        "got",
+        "god",
+        "gate"
+      ],
+      "pt": "Fiquei doente e perdi a demo.",
+      "why": "Stay = permanecer. Ficar no sentido de 'tornar-se' é get: get sick, get tired."
+    },
+    {
+      "id": "f138",
+      "cat": "false-friends",
+      "text": "I need a license from my manager to leave early.",
+      "bug": "license",
+      "fix": "permission",
+      "options": [
+        "permission",
+        "mission",
+        "admission"
+      ],
+      "pt": "Preciso de licença do meu gestor para sair mais cedo.",
+      "why": "License = licença oficial, um documento. Licença no sentido de autorização é permission."
+    },
+    {
+      "id": "f139",
+      "cat": "false-friends",
+      "text": "How much do you cobra per hour?",
+      "bug": "cobra",
+      "fix": "charge",
+      "options": [
+        "charge",
+        "change",
+        "chance"
+      ],
+      "pt": "Quanto você cobra por hora?",
+      "why": "Cobra é a cobra, o animal! Cobrar um preço é charge."
+    },
+    {
+      "id": "f140",
+      "cat": "false-friends",
+      "text": "He wore a black smoking to the wedding.",
+      "bug": "smoking",
+      "fix": "tuxedo",
+      "options": [
+        "tuxedo",
+        "torpedo",
+        "tornado"
+      ],
+      "pt": "Ele usou um smoking preto no casamento.",
+      "why": "Smoking = o ato de fumar. O traje de gala é tuxedo."
+    },
+    {
+      "id": "f141",
+      "cat": "false-friends",
+      "text": "Your new jacket is very fashion.",
+      "bug": "fashion",
+      "fix": "fashionable",
+      "options": [
+        "fashionable",
+        "fashioned",
+        "passionate"
+      ],
+      "pt": "Sua jaqueta nova é muito estilosa.",
+      "why": "Fashion é substantivo (moda). Para 'estiloso, na moda', use fashionable (ou stylish)."
+    },
+    {
+      "id": "f142",
+      "cat": "false-friends",
+      "text": "The company has 500 collaborators.",
+      "bug": "collaborators",
+      "fix": "employees",
+      "options": [
+        "employees",
+        "employers",
+        "employments"
+      ],
+      "pt": "A empresa tem 500 colaboradores.",
+      "why": "Collaborator = quem colabora num projeto. Funcionário da empresa é employee."
+    },
+    {
+      "id": "f143",
+      "cat": "false-friends",
+      "text": "What is your function on the team?",
+      "bug": "function",
+      "fix": "role",
+      "options": [
+        "role",
+        "roll",
+        "rule"
+      ],
+      "pt": "Qual é a sua função no time?",
+      "why": "Function = função de código ou de máquina. O papel de uma pessoa no time é role."
+    },
+    {
+      "id": "f144",
+      "cat": "false-friends",
+      "text": "The direction approved the budget.",
+      "bug": "direction",
+      "fix": "board",
+      "options": [
+        "board",
+        "bored",
+        "bird"
+      ],
+      "pt": "A diretoria aprovou o orçamento.",
+      "why": "Direction = direção, sentido. A diretoria da empresa é the board."
+    },
+    {
+      "id": "f145",
+      "cat": "false-friends",
+      "text": "Can we prorogate the deadline?",
+      "bug": "prorogate",
+      "fix": "extend",
+      "options": [
+        "extend",
+        "extent",
+        "expend"
+      ],
+      "pt": "Podemos prorrogar o prazo?",
+      "why": "Prorogate é termo raro de parlamento. Prorrogar um prazo é extend."
+    },
+    {
+      "id": "f146",
+      "cat": "false-friends",
+      "text": "The weather prevision says it will rain today.",
+      "bug": "prevision",
+      "fix": "forecast",
+      "options": [
+        "forecast",
+        "foreclose",
+        "breakfast"
+      ],
+      "pt": "A previsão do tempo diz que vai chover hoje.",
+      "why": "Prevision quase não se usa. Previsão do tempo é forecast."
+    },
+    {
+      "id": "f147",
+      "cat": "false-friends",
+      "text": "My boss doesn't leave me work from home.",
+      "bug": "leave",
+      "fix": "let",
+      "options": [
+        "let",
+        "lend",
+        "lead"
+      ],
+      "pt": "Meu chefe não me deixa trabalhar de casa.",
+      "why": "Leave = sair ou deixar algo num lugar. Deixar, no sentido de permitir, é let."
+    },
+    {
+      "id": "f148",
+      "cat": "false-friends",
+      "text": "This juice has no conservatives.",
+      "bug": "conservatives",
+      "fix": "preservatives",
+      "options": [
+        "preservatives",
+        "presentations",
+        "reservations"
+      ],
+      "pt": "Este suco não tem conservantes.",
+      "why": "Conservative = conservador (na política, no estilo). Conservante de comida é preservative."
+    },
+    {
+      "id": "f149",
+      "cat": "false-friends",
+      "text": "Turn on the lantern on your phone; it's dark.",
+      "bug": "lantern",
+      "fix": "flashlight",
+      "options": [
+        "flashlight",
+        "highlight",
+        "headline"
+      ],
+      "pt": "Liga a lanterna do seu celular; está escuro.",
+      "why": "Lantern = lampião. A lanterna de mão ou do celular é flashlight."
+    },
+    {
+      "id": "f150",
+      "cat": "false-friends",
+      "text": "The remote control needs new piles.",
+      "bug": "piles",
+      "fix": "batteries",
+      "options": [
+        "batteries",
+        "batters",
+        "bakeries"
+      ],
+      "pt": "O controle remoto precisa de pilhas novas.",
+      "why": "Pile = pilha no sentido de monte. Pilha de controle remoto é battery."
+    },
+    {
+      "id": "f151",
+      "cat": "false-friends",
+      "text": "I bought a passage to Recife for Friday.",
+      "bug": "passage",
+      "fix": "ticket",
+      "options": [
+        "ticket",
+        "tickle",
+        "thicket"
+      ],
+      "pt": "Comprei uma passagem para Recife para sexta.",
+      "why": "Passage = corredor ou trecho de texto. Passagem de avião ou ônibus é ticket."
+    },
+    {
+      "id": "f152",
+      "cat": "false-friends",
+      "text": "I read an interesting matter about remote work in the newspaper.",
+      "bug": "matter",
+      "fix": "article",
+      "options": [
+        "article",
+        "particle",
+        "artist"
+      ],
+      "pt": "Li uma matéria interessante sobre trabalho remoto no jornal.",
+      "why": "Matter = assunto, questão. Matéria de jornal ou revista é article."
+    },
+    {
+      "id": "f153",
+      "cat": "false-friends",
+      "text": "My boss gave me a formal advertisement for being late.",
+      "bug": "advertisement",
+      "fix": "warning",
+      "options": [
+        "warning",
+        "warming",
+        "warring"
+      ],
+      "pt": "Meu chefe me deu uma advertência formal por chegar atrasada.",
+      "why": "Advertisement = anúncio, propaganda. Advertência, aviso formal, é warning."
+    },
+    {
+      "id": "f154",
+      "cat": "false-friends",
+      "text": "Make a moisture of flour and eggs.",
+      "bug": "moisture",
+      "fix": "mixture",
+      "options": [
+        "mixture",
+        "mixer",
+        "texture"
+      ],
+      "pt": "Faça uma mistura de farinha e ovos.",
+      "why": "Moisture = umidade. Mistura é mixture (ou mix)."
+    },
+    {
+      "id": "f155",
+      "cat": "false-friends",
+      "text": "I have a lot of service today.",
+      "bug": "service",
+      "fix": "work",
+      "options": [
+        "work",
+        "word",
+        "worm"
+      ],
+      "pt": "Tenho muito serviço hoje.",
+      "why": "Service = atendimento, serviço prestado. Serviço, trabalho a fazer, é work."
+    },
+    {
+      "id": "f156",
+      "cat": "false-friends",
+      "text": "His comment was an injury to the whole team.",
+      "bug": "injury",
+      "fix": "insult",
+      "options": [
+        "insult",
+        "result",
+        "consult"
+      ],
+      "pt": "O comentário dele foi um insulto para o time todo.",
+      "why": "Injury = lesão, machucado. Injúria, ofensa, é insult."
+    },
+    {
+      "id": "f157",
+      "cat": "false-friends",
+      "text": "I'm a big adept of TDD.",
+      "bug": "adept",
+      "fix": "fan",
+      "options": [
+        "fan",
+        "fun",
+        "fin"
+      ],
+      "pt": "Sou super adepta de TDD.",
+      "why": "Adept = habilidoso, perito. Adepto, fã de algo, é fan."
+    },
+    {
+      "id": "f158",
+      "cat": "false-friends",
+      "text": "My manager got very brave and shouted at everyone.",
+      "bug": "brave",
+      "fix": "angry",
+      "options": [
+        "angry",
+        "anger",
+        "angel"
+      ],
+      "pt": "Minha gestora ficou muito brava e gritou com todo mundo.",
+      "why": "Brave = corajoso. Bravo, irritado, é angry."
+    },
+    {
+      "id": "f159",
+      "cat": "false-friends",
+      "text": "Our equip has six developers.",
+      "bug": "equip",
+      "fix": "team",
+      "options": [
+        "team",
+        "tame",
+        "steam"
+      ],
+      "pt": "Nossa equipe tem seis desenvolvedores.",
+      "why": "Equip = equipar (verbo). Equipe é team."
+    },
+    {
       "id": "p001",
       "cat": "prepositions",
       "text": "The meeting is in Monday.",
@@ -1799,6 +5103,1686 @@
       "why": "Adiar para = postpone to: postponed to Monday (ou until Monday)."
     },
     {
+      "id": "p041",
+      "cat": "prepositions",
+      "text": "I usually sleep late in night.",
+      "bug": "in",
+      "fix": "at",
+      "options": [
+        "at",
+        "on",
+        "to"
+      ],
+      "pt": "Costumo dormir tarde da noite.",
+      "why": "À noite = at night, sem artigo. Mas: in the morning, in the afternoon."
+    },
+    {
+      "id": "p042",
+      "cat": "prepositions",
+      "text": "The backup runs on midnight.",
+      "bug": "on",
+      "fix": "at",
+      "options": [
+        "in",
+        "at",
+        "of"
+      ],
+      "pt": "O backup roda à meia-noite.",
+      "why": "Meia-noite e meio-dia usam at: at midnight, at noon."
+    },
+    {
+      "id": "p043",
+      "cat": "prepositions",
+      "text": "I have a call at the afternoon.",
+      "bug": "at",
+      "fix": "in",
+      "options": [
+        "on",
+        "to",
+        "in"
+      ],
+      "pt": "Tenho uma call à tarde.",
+      "why": "Partes do dia usam in: in the afternoon, in the evening. Exceção: at night."
+    },
+    {
+      "id": "p044",
+      "cat": "prepositions",
+      "text": "We take vacations on summer.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "in",
+        "at",
+        "to"
+      ],
+      "pt": "A gente tira férias no verão.",
+      "why": "Estações do ano usam in: in summer, in winter."
+    },
+    {
+      "id": "p045",
+      "cat": "prepositions",
+      "text": "The release is in May 5th.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "on",
+        "to"
+      ],
+      "pt": "O lançamento é no dia 5 de maio.",
+      "why": "Data com dia usa on: on May 5th. Só o mês usa in: in May."
+    },
+    {
+      "id": "p046",
+      "cat": "prepositions",
+      "text": "The team gave me a cake in my birthday.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "to",
+        "of",
+        "on"
+      ],
+      "pt": "O time me deu um bolo no meu aniversário.",
+      "why": "Dias especiais usam on: on my birthday, on Christmas Day."
+    },
+    {
+      "id": "p047",
+      "cat": "prepositions",
+      "text": "I'm busy in the moment; can I call you back?",
+      "bug": "in",
+      "fix": "at",
+      "options": [
+        "at",
+        "on",
+        "to"
+      ],
+      "pt": "Estou ocupada no momento; posso te ligar depois?",
+      "why": "No momento, agora = at the moment: I'm busy at the moment."
+    },
+    {
+      "id": "p048",
+      "cat": "prepositions",
+      "text": "I'll be back at ten minutes.",
+      "bug": "at",
+      "fix": "in",
+      "options": [
+        "on",
+        "in",
+        "to"
+      ],
+      "pt": "Volto em dez minutos.",
+      "why": "Daqui a (no futuro) = in: in ten minutes, in two days."
+    },
+    {
+      "id": "p049",
+      "cat": "prepositions",
+      "text": "Denize always arrives at time.",
+      "bug": "at",
+      "fix": "on",
+      "options": [
+        "by",
+        "of",
+        "on"
+      ],
+      "pt": "A Denize sempre chega no horário.",
+      "why": "No horário, pontual = on time. In time é 'a tempo'."
+    },
+    {
+      "id": "p050",
+      "cat": "prepositions",
+      "text": "The meeting lasted by noon.",
+      "bug": "by",
+      "fix": "until",
+      "options": [
+        "until",
+        "since",
+        "in"
+      ],
+      "pt": "A reunião durou até o meio-dia.",
+      "why": "Até (algo que dura) = until: lasted until noon. By é prazo final."
+    },
+    {
+      "id": "p051",
+      "cat": "prepositions",
+      "text": "I've lived in Curitiba for 2020.",
+      "bug": "for",
+      "fix": "since",
+      "options": [
+        "ago",
+        "since",
+        "at"
+      ],
+      "pt": "Moro em Curitiba desde 2020.",
+      "why": "Since marca o início: since 2020. For marca a duração: for five years."
+    },
+    {
+      "id": "p052",
+      "cat": "prepositions",
+      "text": "Please don't eat while the meeting.",
+      "bug": "while",
+      "fix": "during",
+      "options": [
+        "since",
+        "among",
+        "during"
+      ],
+      "pt": "Por favor, não comam durante a reunião.",
+      "why": "During + substantivo: during the meeting. While vem com frase: while I talk."
+    },
+    {
+      "id": "p053",
+      "cat": "prepositions",
+      "text": "I go to the gym three times for week.",
+      "bug": "for",
+      "fix": "per",
+      "options": [
+        "per",
+        "by",
+        "in"
+      ],
+      "pt": "Vou à academia três vezes por semana.",
+      "why": "Por semana = per week (ou a week): twice per week."
+    },
+    {
+      "id": "p054",
+      "cat": "prepositions",
+      "text": "We'll talk in Monday morning.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "on",
+        "to"
+      ],
+      "pt": "A gente conversa na segunda de manhã.",
+      "why": "Dia + parte do dia usa on: on Monday morning, on Friday night."
+    },
+    {
+      "id": "p055",
+      "cat": "prepositions",
+      "text": "I'm waiting in the bus stop.",
+      "bug": "in",
+      "fix": "at",
+      "options": [
+        "on",
+        "to",
+        "at"
+      ],
+      "pt": "Estou esperando no ponto de ônibus.",
+      "why": "Ponto específico usa at: at the bus stop, at the door."
+    },
+    {
+      "id": "p056",
+      "cat": "prepositions",
+      "text": "Denize is in work right now.",
+      "bug": "in",
+      "fix": "at",
+      "options": [
+        "at",
+        "on",
+        "to"
+      ],
+      "pt": "A Denize está no trabalho agora.",
+      "why": "No trabalho = at work, sem artigo. Igual: at home, at school."
+    },
+    {
+      "id": "p057",
+      "cat": "prepositions",
+      "text": "I left my charger on the car.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "at",
+        "in",
+        "to"
+      ],
+      "pt": "Esqueci meu carregador no carro.",
+      "why": "Carro e táxi usam in: in the car. Ônibus, trem e avião usam on."
+    },
+    {
+      "id": "p058",
+      "cat": "prepositions",
+      "text": "I answer emails in the bus.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "to",
+        "on"
+      ],
+      "pt": "Respondo e-mails no ônibus.",
+      "why": "Ônibus, trem e avião usam on: on the bus, on the plane."
+    },
+    {
+      "id": "p059",
+      "cat": "prepositions",
+      "text": "I read the documentation on bed.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "in",
+        "at",
+        "to"
+      ],
+      "pt": "Li a documentação na cama.",
+      "why": "Na cama, deitado = in bed, sem artigo."
+    },
+    {
+      "id": "p060",
+      "cat": "prepositions",
+      "text": "There is a whiteboard in the wall.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "of",
+        "on",
+        "to"
+      ],
+      "pt": "Tem um quadro branco na parede.",
+      "why": "Coisa presa numa superfície usa on: on the wall, on the door."
+    },
+    {
+      "id": "p061",
+      "cat": "prepositions",
+      "text": "I found the price in the website.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "to",
+        "on"
+      ],
+      "pt": "Achei o preço no site.",
+      "why": "Sites, apps e redes usam on: on the website, on Instagram."
+    },
+    {
+      "id": "p062",
+      "cat": "prepositions",
+      "text": "The example is in page 5.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "on",
+        "by",
+        "to"
+      ],
+      "pt": "O exemplo está na página 5.",
+      "why": "Página usa on: on page 5, on the next page."
+    },
+    {
+      "id": "p063",
+      "cat": "prepositions",
+      "text": "Who is the woman on the picture?",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "at",
+        "in",
+        "to"
+      ],
+      "pt": "Quem é a mulher na foto?",
+      "why": "Dentro de foto ou imagem = in: in the picture, in the photo."
+    },
+    {
+      "id": "p064",
+      "cat": "prepositions",
+      "text": "The settings icon is in the left.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "by",
+        "of",
+        "on"
+      ],
+      "pt": "O ícone de configurações fica à esquerda.",
+      "why": "À esquerda, à direita = on the left, on the right."
+    },
+    {
+      "id": "p065",
+      "cat": "prepositions",
+      "text": "Your name is in the top of the page.",
+      "bug": "in",
+      "fix": "at",
+      "options": [
+        "at",
+        "by",
+        "to"
+      ],
+      "pt": "Seu nome está no topo da página.",
+      "why": "No topo, embaixo (posição) = at the top, at the bottom."
+    },
+    {
+      "id": "p066",
+      "cat": "prepositions",
+      "text": "Sit next of me in the meeting.",
+      "bug": "of",
+      "fix": "to",
+      "options": [
+        "by",
+        "to",
+        "with"
+      ],
+      "pt": "Senta do meu lado na reunião.",
+      "why": "Ao lado de = next to, sempre com to."
+    },
+    {
+      "id": "p067",
+      "cat": "prepositions",
+      "text": "The printer is among the two desks.",
+      "bug": "among",
+      "fix": "between",
+      "options": [
+        "through",
+        "across",
+        "between"
+      ],
+      "pt": "A impressora fica entre as duas mesas.",
+      "why": "Entre duas coisas = between. Among é no meio de um grupo."
+    },
+    {
+      "id": "p068",
+      "cat": "prepositions",
+      "text": "The bank is through the street.",
+      "bug": "through",
+      "fix": "across",
+      "options": [
+        "across",
+        "into",
+        "between"
+      ],
+      "pt": "O banco fica do outro lado da rua.",
+      "why": "Do outro lado de = across: across the street."
+    },
+    {
+      "id": "p069",
+      "cat": "prepositions",
+      "text": "I saw the news in TV.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "on",
+        "by"
+      ],
+      "pt": "Vi a notícia na TV.",
+      "why": "Na TV, no rádio = on TV, on the radio."
+    },
+    {
+      "id": "p070",
+      "cat": "prepositions",
+      "text": "The setup steps are on chapter 3.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "at",
+        "by",
+        "in"
+      ],
+      "pt": "Os passos de configuração estão no capítulo 3.",
+      "why": "Capítulo, livro e documento usam in: in chapter 3. Página usa on."
+    },
+    {
+      "id": "p071",
+      "cat": "prepositions",
+      "text": "Let's turn this idea in a product.",
+      "bug": "in",
+      "fix": "into",
+      "options": [
+        "into",
+        "on",
+        "at"
+      ],
+      "pt": "Vamos transformar essa ideia em um produto.",
+      "why": "Transformar em = turn into: turn an idea into a product."
+    },
+    {
+      "id": "p072",
+      "cat": "prepositions",
+      "text": "Get out from the car, we're here.",
+      "bug": "from",
+      "fix": "of",
+      "options": [
+        "by",
+        "of",
+        "at"
+      ],
+      "pt": "Sai do carro, chegamos.",
+      "why": "Sair de = get out of: get out of the car."
+    },
+    {
+      "id": "p073",
+      "cat": "prepositions",
+      "text": "Get on the car, it's raining.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "at",
+        "of",
+        "in"
+      ],
+      "pt": "Entra no carro, está chovendo.",
+      "why": "Entrar em carro ou táxi = get in. Em ônibus ou trem = get on."
+    },
+    {
+      "id": "p074",
+      "cat": "prepositions",
+      "text": "Get out the bus at the next stop.",
+      "bug": "out",
+      "fix": "off",
+      "options": [
+        "off",
+        "from",
+        "of"
+      ],
+      "pt": "Desce do ônibus no próximo ponto.",
+      "why": "Descer de ônibus ou trem = get off. De carro ou táxi = get out of."
+    },
+    {
+      "id": "p075",
+      "cat": "prepositions",
+      "text": "I walk to the office for the park.",
+      "bug": "for",
+      "fix": "through",
+      "options": [
+        "between",
+        "through",
+        "into"
+      ],
+      "pt": "Vou a pé para o escritório pelo parque.",
+      "why": "Por dentro de, atravessando = through: through the park."
+    },
+    {
+      "id": "p076",
+      "cat": "prepositions",
+      "text": "Our new designer is of Chile.",
+      "bug": "of",
+      "fix": "from",
+      "options": [
+        "by",
+        "at",
+        "from"
+      ],
+      "pt": "Nossa nova designer é do Chile.",
+      "why": "Ser de (origem) = be from: I'm from Brazil."
+    },
+    {
+      "id": "p077",
+      "cat": "prepositions",
+      "text": "Go straight until the bank and turn left.",
+      "bug": "until",
+      "fix": "to",
+      "options": [
+        "to",
+        "since",
+        "during"
+      ],
+      "pt": "Siga reto até o banco e vire à esquerda.",
+      "why": "Até um lugar = to. Until é só para tempo: until 6 pm."
+    },
+    {
+      "id": "p078",
+      "cat": "prepositions",
+      "text": "Listen at me, please.",
+      "bug": "at",
+      "fix": "to",
+      "options": [
+        "on",
+        "to",
+        "in"
+      ],
+      "pt": "Me escuta, por favor.",
+      "why": "Escutar = listen to: listen to me, listen to music."
+    },
+    {
+      "id": "p079",
+      "cat": "prepositions",
+      "text": "Look to this error message.",
+      "bug": "to",
+      "fix": "at",
+      "options": [
+        "on",
+        "by",
+        "at"
+      ],
+      "pt": "Olha esta mensagem de erro.",
+      "why": "Olhar para algo = look at: look at the screen."
+    },
+    {
+      "id": "p080",
+      "cat": "prepositions",
+      "text": "I'm looking to my keys.",
+      "bug": "to",
+      "fix": "for",
+      "options": [
+        "for",
+        "on",
+        "about"
+      ],
+      "pt": "Estou procurando minhas chaves.",
+      "why": "Procurar = look for: look for a job. Look at é olhar para."
+    },
+    {
+      "id": "p081",
+      "cat": "prepositions",
+      "text": "Don't be afraid to ask of help.",
+      "bug": "of",
+      "fix": "for",
+      "options": [
+        "on",
+        "for",
+        "at"
+      ],
+      "pt": "Não tenha medo de pedir ajuda.",
+      "why": "Pedir algo = ask for: ask for help, ask for a raise."
+    },
+    {
+      "id": "p082",
+      "cat": "prepositions",
+      "text": "This laptop belongs at the company.",
+      "bug": "at",
+      "fix": "to",
+      "options": [
+        "of",
+        "for",
+        "to"
+      ],
+      "pt": "Este notebook pertence à empresa.",
+      "why": "Pertencer a = belong to: it belongs to me."
+    },
+    {
+      "id": "p083",
+      "cat": "prepositions",
+      "text": "Denize applied of a new position.",
+      "bug": "of",
+      "fix": "for",
+      "options": [
+        "for",
+        "at",
+        "with"
+      ],
+      "pt": "A Denize se candidatou a uma nova vaga.",
+      "why": "Candidatar-se a uma vaga = apply for: apply for a job."
+    },
+    {
+      "id": "p084",
+      "cat": "prepositions",
+      "text": "I don't care of the color; just make it work.",
+      "bug": "of",
+      "fix": "about",
+      "options": [
+        "with",
+        "about",
+        "at"
+      ],
+      "pt": "Não ligo para a cor; só faz funcionar.",
+      "why": "Ligar para, se importar com = care about: I care about you."
+    },
+    {
+      "id": "p085",
+      "cat": "prepositions",
+      "text": "Don't worry with the tests; I'll fix them.",
+      "bug": "with",
+      "fix": "about",
+      "options": [
+        "of",
+        "in",
+        "about"
+      ],
+      "pt": "Não se preocupe com os testes; eu conserto.",
+      "why": "Preocupar-se com = worry about. Nunca worry with."
+    },
+    {
+      "id": "p086",
+      "cat": "prepositions",
+      "text": "Everybody laughed of my joke.",
+      "bug": "of",
+      "fix": "at",
+      "options": [
+        "at",
+        "on",
+        "to"
+      ],
+      "pt": "Todo mundo riu da minha piada.",
+      "why": "Rir de = laugh at: laugh at a joke."
+    },
+    {
+      "id": "p087",
+      "cat": "prepositions",
+      "text": "I agree to you.",
+      "bug": "to",
+      "fix": "with",
+      "options": [
+        "of",
+        "with",
+        "at"
+      ],
+      "pt": "Concordo com você.",
+      "why": "Concordar com alguém = agree with: I agree with you."
+    },
+    {
+      "id": "p088",
+      "cat": "prepositions",
+      "text": "I apologize of the delay.",
+      "bug": "of",
+      "fix": "for",
+      "options": [
+        "at",
+        "with",
+        "for"
+      ],
+      "pt": "Peço desculpas pelo atraso.",
+      "why": "Pedir desculpas por = apologize for: apologize for the delay."
+    },
+    {
+      "id": "p089",
+      "cat": "prepositions",
+      "text": "Denize believes on her team.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "in",
+        "at",
+        "to"
+      ],
+      "pt": "A Denize acredita no time dela.",
+      "why": "Acreditar em = believe in: believe in yourself."
+    },
+    {
+      "id": "p090",
+      "cat": "prepositions",
+      "text": "We can't rely in this API.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "on",
+        "to"
+      ],
+      "pt": "Não dá para confiar nesta API.",
+      "why": "Confiar em, depender de = rely on: rely on the API."
+    },
+    {
+      "id": "p091",
+      "cat": "prepositions",
+      "text": "Denize insisted in paying the bill.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "to",
+        "on"
+      ],
+      "pt": "A Denize insistiu em pagar a conta.",
+      "why": "Insistir em = insist on: she insisted on paying."
+    },
+    {
+      "id": "p092",
+      "cat": "prepositions",
+      "text": "He succeeded on fixing the bug.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "in",
+        "of",
+        "to"
+      ],
+      "pt": "Ele conseguiu corrigir o bug.",
+      "why": "Conseguir, ter sucesso em = succeed in: succeed in fixing it."
+    },
+    {
+      "id": "p093",
+      "cat": "prepositions",
+      "text": "Everybody participated of the hackathon.",
+      "bug": "of",
+      "fix": "in",
+      "options": [
+        "on",
+        "in",
+        "to"
+      ],
+      "pt": "Todo mundo participou do hackathon.",
+      "why": "Participar de = participate in (ou take part in)."
+    },
+    {
+      "id": "p094",
+      "cat": "prepositions",
+      "text": "The client complained with the slow app.",
+      "bug": "with",
+      "fix": "about",
+      "options": [
+        "at",
+        "in",
+        "about"
+      ],
+      "pt": "O cliente reclamou do app lento.",
+      "why": "Reclamar de algo = complain about: complain about the noise."
+    },
+    {
+      "id": "p095",
+      "cat": "prepositions",
+      "text": "Please reply at this email by Friday.",
+      "bug": "at",
+      "fix": "to",
+      "options": [
+        "to",
+        "of",
+        "for"
+      ],
+      "pt": "Por favor, responda a este e-mail até sexta.",
+      "why": "Responder a = reply to: reply to an email, reply to me."
+    },
+    {
+      "id": "p096",
+      "cat": "prepositions",
+      "text": "I signed up in the course yesterday.",
+      "bug": "in",
+      "fix": "for",
+      "options": [
+        "at",
+        "for",
+        "of"
+      ],
+      "pt": "Eu me inscrevi no curso ontem.",
+      "why": "Inscrever-se em = sign up for: sign up for a course."
+    },
+    {
+      "id": "p097",
+      "cat": "prepositions",
+      "text": "I'll deal about this problem tomorrow.",
+      "bug": "about",
+      "fix": "with",
+      "options": [
+        "of",
+        "on",
+        "with"
+      ],
+      "pt": "Vou lidar com esse problema amanhã.",
+      "why": "Lidar com = deal with: deal with a problem."
+    },
+    {
+      "id": "p098",
+      "cat": "prepositions",
+      "text": "We need to get rid from old code.",
+      "bug": "from",
+      "fix": "of",
+      "options": [
+        "of",
+        "with",
+        "off"
+      ],
+      "pt": "Precisamos nos livrar de código antigo.",
+      "why": "Livrar-se de = get rid of: get rid of old files."
+    },
+    {
+      "id": "p099",
+      "cat": "prepositions",
+      "text": "I graduated of USP in 2019.",
+      "bug": "of",
+      "fix": "from",
+      "options": [
+        "by",
+        "from",
+        "with"
+      ],
+      "pt": "Me formei na USP em 2019.",
+      "why": "Formar-se em (escola, faculdade) = graduate from: graduate from college."
+    },
+    {
+      "id": "p100",
+      "cat": "prepositions",
+      "text": "You can count with me.",
+      "bug": "with",
+      "fix": "on",
+      "options": [
+        "at",
+        "to",
+        "on"
+      ],
+      "pt": "Pode contar comigo.",
+      "why": "Contar com alguém = count on: you can count on me."
+    },
+    {
+      "id": "p101",
+      "cat": "prepositions",
+      "text": "We ran out from coffee.",
+      "bug": "from",
+      "fix": "of",
+      "options": [
+        "of",
+        "with",
+        "off"
+      ],
+      "pt": "Ficamos sem café.",
+      "why": "Ficar sem, acabar = run out of: run out of coffee."
+    },
+    {
+      "id": "p102",
+      "cat": "prepositions",
+      "text": "Who will pay to the pizza?",
+      "bug": "to",
+      "fix": "for",
+      "options": [
+        "by",
+        "for",
+        "at"
+      ],
+      "pt": "Quem vai pagar a pizza?",
+      "why": "Pagar por algo = pay for: pay for the pizza."
+    },
+    {
+      "id": "p103",
+      "cat": "prepositions",
+      "text": "Thank you about the help.",
+      "bug": "about",
+      "fix": "for",
+      "options": [
+        "to",
+        "of",
+        "for"
+      ],
+      "pt": "Obrigada pela ajuda.",
+      "why": "Agradecer por algo = thank you for: thanks for the help."
+    },
+    {
+      "id": "p104",
+      "cat": "prepositions",
+      "text": "Denize prefers tea than coffee.",
+      "bug": "than",
+      "fix": "to",
+      "options": [
+        "to",
+        "of",
+        "from"
+      ],
+      "pt": "A Denize prefere chá a café.",
+      "why": "Preferir X a Y = prefer X to Y: prefer tea to coffee."
+    },
+    {
+      "id": "p105",
+      "cat": "prepositions",
+      "text": "I'm afraid from breaking production.",
+      "bug": "from",
+      "fix": "of",
+      "options": [
+        "with",
+        "of",
+        "to"
+      ],
+      "pt": "Tenho medo de quebrar a produção.",
+      "why": "Ter medo de = be afraid of: afraid of the dark."
+    },
+    {
+      "id": "p106",
+      "cat": "prepositions",
+      "text": "I'm so tired about long meetings.",
+      "bug": "about",
+      "fix": "of",
+      "options": [
+        "on",
+        "at",
+        "of"
+      ],
+      "pt": "Estou tão cansada de reuniões longas.",
+      "why": "Cansado de, de saco cheio = tired of: tired of waiting."
+    },
+    {
+      "id": "p107",
+      "cat": "prepositions",
+      "text": "Brazil is famous by its beaches.",
+      "bug": "by",
+      "fix": "for",
+      "options": [
+        "for",
+        "of",
+        "with"
+      ],
+      "pt": "O Brasil é famoso pelas praias.",
+      "why": "Famoso por = famous for: famous for its food."
+    },
+    {
+      "id": "p108",
+      "cat": "prepositions",
+      "text": "Are you aware about the risks?",
+      "bug": "about",
+      "fix": "of",
+      "options": [
+        "in",
+        "of",
+        "to"
+      ],
+      "pt": "Você está ciente dos riscos?",
+      "why": "Ciente de = aware of: aware of the problem."
+    },
+    {
+      "id": "p109",
+      "cat": "prepositions",
+      "text": "Sorry, I'm late in the meeting.",
+      "bug": "in",
+      "fix": "for",
+      "options": [
+        "on",
+        "of",
+        "for"
+      ],
+      "pt": "Desculpe, estou atrasada para a reunião.",
+      "why": "Atrasado para = late for: late for work."
+    },
+    {
+      "id": "p110",
+      "cat": "prepositions",
+      "text": "Are you ready to the interview?",
+      "bug": "to",
+      "fix": "for",
+      "options": [
+        "for",
+        "of",
+        "at"
+      ],
+      "pt": "Você está pronta para a entrevista?",
+      "why": "Pronto para algo = ready for. Com verbo: ready to start."
+    },
+    {
+      "id": "p111",
+      "cat": "prepositions",
+      "text": "Are you familiar to Docker?",
+      "bug": "to",
+      "fix": "with",
+      "options": [
+        "of",
+        "with",
+        "in"
+      ],
+      "pt": "Você conhece bem o Docker?",
+      "why": "Ter familiaridade com = be familiar with: familiar with Git."
+    },
+    {
+      "id": "p112",
+      "cat": "prepositions",
+      "text": "This bug is related with the login.",
+      "bug": "with",
+      "fix": "to",
+      "options": [
+        "of",
+        "from",
+        "to"
+      ],
+      "pt": "Este bug está relacionado ao login.",
+      "why": "Relacionado a = related to: related to the login."
+    },
+    {
+      "id": "p113",
+      "cat": "prepositions",
+      "text": "I live close of the office.",
+      "bug": "of",
+      "fix": "to",
+      "options": [
+        "to",
+        "from",
+        "with"
+      ],
+      "pt": "Moro perto do escritório.",
+      "why": "Perto de = close to (ou near): close to the office."
+    },
+    {
+      "id": "p114",
+      "cat": "prepositions",
+      "text": "My house is far of the station.",
+      "bug": "of",
+      "fix": "from",
+      "options": [
+        "to",
+        "from",
+        "by"
+      ],
+      "pt": "Minha casa fica longe da estação.",
+      "why": "Longe de = far from: far from here."
+    },
+    {
+      "id": "p115",
+      "cat": "prepositions",
+      "text": "Thanks, that's very nice from you.",
+      "bug": "from",
+      "fix": "of",
+      "options": [
+        "by",
+        "with",
+        "of"
+      ],
+      "pt": "Obrigada, que gentileza sua.",
+      "why": "Que gentil da sua parte = nice of you, kind of you."
+    },
+    {
+      "id": "p116",
+      "cat": "prepositions",
+      "text": "The app is based in React.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "on",
+        "at",
+        "of"
+      ],
+      "pt": "O app é baseado em React.",
+      "why": "Baseado em = based on. Based in é para lugar: based in São Paulo."
+    },
+    {
+      "id": "p117",
+      "cat": "prepositions",
+      "text": "This app is compatible to Android.",
+      "bug": "to",
+      "fix": "with",
+      "options": [
+        "of",
+        "with",
+        "at"
+      ],
+      "pt": "Este app é compatível com Android.",
+      "why": "Compatível com = compatible with: compatible with iOS."
+    },
+    {
+      "id": "p118",
+      "cat": "prepositions",
+      "text": "What's the reason of the delay?",
+      "bug": "of",
+      "fix": "for",
+      "options": [
+        "to",
+        "at",
+        "for"
+      ],
+      "pt": "Qual é o motivo do atraso?",
+      "why": "Motivo de = reason for: the reason for the delay."
+    },
+    {
+      "id": "p119",
+      "cat": "prepositions",
+      "text": "I don't know the answer of this question.",
+      "bug": "of",
+      "fix": "to",
+      "options": [
+        "to",
+        "at",
+        "in"
+      ],
+      "pt": "Não sei a resposta para esta pergunta.",
+      "why": "Resposta para = answer to: the answer to the question."
+    },
+    {
+      "id": "p120",
+      "cat": "prepositions",
+      "text": "There's a problem of the printer again.",
+      "bug": "of",
+      "fix": "with",
+      "options": [
+        "to",
+        "with",
+        "from"
+      ],
+      "pt": "Tem um problema com a impressora de novo.",
+      "why": "Problema com = problem with: a problem with the server."
+    },
+    {
+      "id": "p121",
+      "cat": "prepositions",
+      "text": "Denize has experience on React.",
+      "bug": "on",
+      "fix": "with",
+      "options": [
+        "at",
+        "to",
+        "with"
+      ],
+      "pt": "A Denize tem experiência com React.",
+      "why": "Experiência com = experience with (ou in): experience with React."
+    },
+    {
+      "id": "p122",
+      "cat": "prepositions",
+      "text": "Can you give me an example about this?",
+      "bug": "about",
+      "fix": "of",
+      "options": [
+        "of",
+        "to",
+        "at"
+      ],
+      "pt": "Você pode me dar um exemplo disso?",
+      "why": "Exemplo de = example of: an example of good code."
+    },
+    {
+      "id": "p123",
+      "cat": "prepositions",
+      "text": "Communication is the key of success.",
+      "bug": "of",
+      "fix": "to",
+      "options": [
+        "at",
+        "to",
+        "on"
+      ],
+      "pt": "Comunicação é a chave do sucesso.",
+      "why": "A chave para = the key to: the key to success."
+    },
+    {
+      "id": "p124",
+      "cat": "prepositions",
+      "text": "What's the difference among Git and GitHub?",
+      "bug": "among",
+      "fix": "between",
+      "options": [
+        "of",
+        "through",
+        "between"
+      ],
+      "pt": "Qual é a diferença entre Git e GitHub?",
+      "why": "Diferença entre duas coisas = difference between A and B."
+    },
+    {
+      "id": "p125",
+      "cat": "prepositions",
+      "text": "Pay attention in the details.",
+      "bug": "in",
+      "fix": "to",
+      "options": [
+        "to",
+        "on",
+        "at"
+      ],
+      "pt": "Preste atenção aos detalhes.",
+      "why": "Prestar atenção a = pay attention to: pay attention to me."
+    },
+    {
+      "id": "p126",
+      "cat": "prepositions",
+      "text": "How was your trip for Lisbon?",
+      "bug": "for",
+      "fix": "to",
+      "options": [
+        "at",
+        "to",
+        "of"
+      ],
+      "pt": "Como foi sua viagem para Lisboa?",
+      "why": "Viagem para um lugar = trip to: a trip to Lisbon."
+    },
+    {
+      "id": "p127",
+      "cat": "prepositions",
+      "text": "Is there a discount in this course?",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "to",
+        "on"
+      ],
+      "pt": "Tem desconto neste curso?",
+      "why": "Desconto em algo = discount on: a discount on shoes."
+    },
+    {
+      "id": "p128",
+      "cat": "prepositions",
+      "text": "Denize is the woman of glasses.",
+      "bug": "of",
+      "fix": "with",
+      "options": [
+        "with",
+        "by",
+        "at"
+      ],
+      "pt": "A Denize é a mulher de óculos.",
+      "why": "De (que usa ou tem algo) = with: the woman with glasses."
+    },
+    {
+      "id": "p129",
+      "cat": "prepositions",
+      "text": "Denize learned to code with 12.",
+      "bug": "with",
+      "fix": "at",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "pt": "A Denize aprendeu a programar aos 12 anos.",
+      "why": "Idade usa at: at 12, at the age of 30. Nunca with."
+    },
+    {
+      "id": "p130",
+      "cat": "prepositions",
+      "text": "What do you eat in breakfast?",
+      "bug": "in",
+      "fix": "for",
+      "options": [
+        "on",
+        "to",
+        "for"
+      ],
+      "pt": "O que você come no café da manhã?",
+      "why": "Comer algo numa refeição = for: for breakfast, for lunch."
+    },
+    {
+      "id": "p131",
+      "cat": "prepositions",
+      "text": "I'm in a diet.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "on",
+        "at",
+        "by"
+      ],
+      "pt": "Estou de dieta.",
+      "why": "De dieta = on a diet. Também: on vacation, on a break."
+    },
+    {
+      "id": "p132",
+      "cat": "prepositions",
+      "text": "The server room is in fire!",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "on",
+        "by"
+      ],
+      "pt": "A sala dos servidores está pegando fogo!",
+      "why": "Pegando fogo = on fire."
+    },
+    {
+      "id": "p133",
+      "cat": "prepositions",
+      "text": "Sorry, I deleted the file for mistake.",
+      "bug": "for",
+      "fix": "by",
+      "options": [
+        "in",
+        "with",
+        "by"
+      ],
+      "pt": "Desculpe, apaguei o arquivo sem querer.",
+      "why": "Sem querer, por engano = by mistake."
+    },
+    {
+      "id": "p134",
+      "cat": "prepositions",
+      "text": "He broke the build in purpose!",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "on",
+        "at",
+        "by"
+      ],
+      "pt": "Ele quebrou o build de propósito!",
+      "why": "De propósito = on purpose."
+    },
+    {
+      "id": "p135",
+      "cat": "prepositions",
+      "text": "Dark mode is enabled for default.",
+      "bug": "for",
+      "fix": "by",
+      "options": [
+        "in",
+        "by",
+        "at"
+      ],
+      "pt": "O modo escuro vem ativado por padrão.",
+      "why": "Por padrão = by default: enabled by default."
+    },
+    {
+      "id": "p136",
+      "cat": "prepositions",
+      "text": "Please book the room with advance.",
+      "bug": "with",
+      "fix": "in",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "pt": "Por favor, reserve a sala com antecedência.",
+      "why": "Com antecedência = in advance: book in advance."
+    },
+    {
+      "id": "p137",
+      "cat": "prepositions",
+      "text": "In average, we deploy twice a week.",
+      "bug": "In",
+      "fix": "On",
+      "options": [
+        "On",
+        "At",
+        "By"
+      ],
+      "pt": "Em média, fazemos deploy duas vezes por semana.",
+      "why": "Em média = on average: on average, we ship twice a week."
+    },
+    {
+      "id": "p138",
+      "cat": "prepositions",
+      "text": "On general, the team likes the new tool.",
+      "bug": "On",
+      "fix": "In",
+      "options": [
+        "At",
+        "In",
+        "By"
+      ],
+      "pt": "Em geral, o time gosta da ferramenta nova.",
+      "why": "Em geral = in general."
+    },
+    {
+      "id": "p139",
+      "cat": "prepositions",
+      "text": "Who is in charge for the release?",
+      "bug": "for",
+      "fix": "of",
+      "options": [
+        "on",
+        "at",
+        "of"
+      ],
+      "pt": "Quem é o responsável pelo lançamento?",
+      "why": "Responsável por, no comando de = in charge of: in charge of the project."
+    },
+    {
+      "id": "p140",
+      "cat": "prepositions",
+      "text": "These headphones are in sale today.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "on",
+        "at",
+        "by"
+      ],
+      "pt": "Estes fones estão em promoção hoje.",
+      "why": "Em promoção = on sale. For sale é só 'à venda'."
+    },
+    {
+      "id": "p141",
+      "cat": "prepositions",
+      "text": "This laptop is out from stock.",
+      "bug": "from",
+      "fix": "of",
+      "options": [
+        "by",
+        "of",
+        "off"
+      ],
+      "pt": "Este notebook está fora de estoque.",
+      "why": "Fora de = out of: out of stock, out of time."
+    },
+    {
+      "id": "p142",
+      "cat": "prepositions",
+      "text": "Let's meet on person next week.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "at",
+        "by",
+        "in"
+      ],
+      "pt": "Vamos nos ver pessoalmente semana que vem.",
+      "why": "Pessoalmente, ao vivo = in person: meet in person."
+    },
+    {
+      "id": "p143",
+      "cat": "prepositions",
+      "text": "You're in mute; we can't hear you.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "on",
+        "at",
+        "by"
+      ],
+      "pt": "Você está no mudo; não dá para te ouvir.",
+      "why": "No mudo = on mute. Também: on hold, on a call."
+    },
+    {
+      "id": "p144",
+      "cat": "prepositions",
+      "text": "The project is on risk because of the delay.",
+      "bug": "on",
+      "fix": "at",
+      "options": [
+        "by",
+        "at",
+        "to"
+      ],
+      "pt": "O projeto está em risco por causa do atraso.",
+      "why": "Em risco = at risk: at risk of failing."
+    },
+    {
+      "id": "p145",
+      "cat": "prepositions",
+      "text": "In the way, the deploy worked.",
+      "bug": "In",
+      "fix": "By",
+      "options": [
+        "At",
+        "Of",
+        "By"
+      ],
+      "pt": "Aliás, o deploy funcionou.",
+      "why": "Aliás, a propósito = by the way (BTW). In the way é 'atrapalhando'."
+    },
+    {
+      "id": "p146",
+      "cat": "prepositions",
+      "text": "On my opinion, React is better.",
+      "bug": "On",
+      "fix": "In",
+      "options": [
+        "In",
+        "At",
+        "By"
+      ],
+      "pt": "Na minha opinião, React é melhor.",
+      "why": "Na minha opinião = in my opinion."
+    },
+    {
+      "id": "p147",
+      "cat": "prepositions",
+      "text": "We use many tools, by example, Jira.",
+      "bug": "by",
+      "fix": "for",
+      "options": [
+        "in",
+        "for",
+        "at"
+      ],
+      "pt": "Usamos muitas ferramentas, por exemplo, o Jira.",
+      "why": "Por exemplo = for example (ou e.g.)."
+    },
+    {
+      "id": "p148",
+      "cat": "prepositions",
+      "text": "I'm in the way to the office.",
+      "bug": "in",
+      "fix": "on",
+      "options": [
+        "at",
+        "by",
+        "on"
+      ],
+      "pt": "Estou a caminho do escritório.",
+      "why": "A caminho = on the way. In the way é 'atrapalhando'."
+    },
+    {
+      "id": "p149",
+      "cat": "prepositions",
+      "text": "Send me a message at Slack.",
+      "bug": "at",
+      "fix": "on",
+      "options": [
+        "on",
+        "of",
+        "under"
+      ],
+      "pt": "Me manda uma mensagem no Slack.",
+      "why": "Plataformas e apps usam on: on Slack, on Zoom, on GitHub."
+    },
+    {
+      "id": "p150",
+      "cat": "prepositions",
+      "text": "We found a memory leak at production.",
+      "bug": "at",
+      "fix": "in",
+      "options": [
+        "by",
+        "in",
+        "of"
+      ],
+      "pt": "Achamos um vazamento de memória em produção.",
+      "why": "Em produção = in production. Também: in staging."
+    },
+    {
+      "id": "p151",
+      "cat": "prepositions",
+      "text": "The app runs at the new server.",
+      "bug": "at",
+      "fix": "on",
+      "options": [
+        "by",
+        "of",
+        "on"
+      ],
+      "pt": "O app roda no servidor novo.",
+      "why": "Rodar em = run on: runs on the server, on Linux."
+    },
+    {
+      "id": "p152",
+      "cat": "prepositions",
+      "text": "The error happens in runtime.",
+      "bug": "in",
+      "fix": "at",
+      "options": [
+        "at",
+        "on",
+        "by"
+      ],
+      "pt": "O erro acontece em tempo de execução.",
+      "why": "Em tempo de execução = at runtime. Também: at compile time."
+    },
+    {
+      "id": "p153",
+      "cat": "prepositions",
+      "text": "I wrote the script on Python.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "at",
+        "in",
+        "by"
+      ],
+      "pt": "Escrevi o script em Python.",
+      "why": "Linguagem usa in: in Python, in English."
+    },
+    {
+      "id": "p154",
+      "cat": "prepositions",
+      "text": "The tests run on parallel.",
+      "bug": "on",
+      "fix": "in",
+      "options": [
+        "at",
+        "by",
+        "in"
+      ],
+      "pt": "Os testes rodam em paralelo.",
+      "why": "Em paralelo = in parallel: run tests in parallel."
+    },
+    {
+      "id": "p155",
+      "cat": "prepositions",
+      "text": "We rewrote the app of scratch.",
+      "bug": "of",
+      "fix": "from",
+      "options": [
+        "from",
+        "by",
+        "at"
+      ],
+      "pt": "Reescrevemos o app do zero.",
+      "why": "Do zero = from scratch: start from scratch."
+    },
+    {
+      "id": "p156",
+      "cat": "prepositions",
+      "text": "My PR is on review.",
+      "bug": "on",
+      "fix": "under",
+      "options": [
+        "at",
+        "under",
+        "by"
+      ],
+      "pt": "Meu PR está em revisão.",
+      "why": "Em revisão, em análise = under review."
+    },
+    {
+      "id": "p157",
+      "cat": "prepositions",
+      "text": "Merge the hotfix at the release branch.",
+      "bug": "at",
+      "fix": "into",
+      "options": [
+        "of",
+        "by",
+        "into"
+      ],
+      "pt": "Faça o merge do hotfix na branch de release.",
+      "why": "Juntar dentro de outra branch = merge into: merge into main."
+    },
+    {
+      "id": "p158",
+      "cat": "prepositions",
+      "text": "Add the user in the group.",
+      "bug": "in",
+      "fix": "to",
+      "options": [
+        "to",
+        "at",
+        "of"
+      ],
+      "pt": "Adicione o usuário ao grupo.",
+      "why": "Adicionar a = add to: add a user to the group."
+    },
+    {
+      "id": "p159",
+      "cat": "prepositions",
+      "text": "Can I pay in card?",
+      "bug": "in",
+      "fix": "by",
+      "options": [
+        "on",
+        "by",
+        "at"
+      ],
+      "pt": "Posso pagar no cartão?",
+      "why": "Com cartão = by card. Em dinheiro = in cash."
+    },
+    {
+      "id": "p160",
+      "cat": "prepositions",
+      "text": "I go to work by foot.",
+      "bug": "by",
+      "fix": "on",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "pt": "Vou a pé para o trabalho.",
+      "why": "A pé = on foot. Os outros meios usam by: by car, by bus."
+    },
+    {
       "id": "d001",
       "cat": "dev",
       "text": "Can you send me more informations about the bug?",
@@ -2357,6 +7341,1686 @@
       ],
       "pt": "Nosso app tem dois milhões de usuários.",
       "why": "Depois de número, million fica sem -s: two million users."
+    },
+    {
+      "id": "d041",
+      "cat": "dev",
+      "text": "Can you roll the tests again?",
+      "bug": "roll",
+      "fix": "run",
+      "options": [
+        "run",
+        "rule",
+        "ride"
+      ],
+      "pt": "Você pode rodar os testes de novo?",
+      "why": "Rodar testes ou scripts é run: run the tests. Roll é rolar."
+    },
+    {
+      "id": "d042",
+      "cat": "dev",
+      "text": "I need to lower the new version of Node.",
+      "bug": "lower",
+      "fix": "download",
+      "options": [
+        "download",
+        "downward",
+        "lowest"
+      ],
+      "pt": "Preciso baixar a nova versão do Node.",
+      "why": "Baixar arquivo ou programa é download. Lower é abaixar, diminuir."
+    },
+    {
+      "id": "d043",
+      "cat": "dev",
+      "text": "I'll climb the changes to production after lunch.",
+      "bug": "climb",
+      "fix": "deploy",
+      "options": [
+        "deploy",
+        "display",
+        "deny"
+      ],
+      "pt": "Vou subir as alterações para produção depois do almoço.",
+      "why": "Subir código para um ambiente é deploy (ou push). Climb é subir escada ou montanha."
+    },
+    {
+      "id": "d044",
+      "cat": "dev",
+      "text": "Copy the snippet and glue it in the terminal.",
+      "bug": "glue",
+      "fix": "paste",
+      "options": [
+        "paste",
+        "past",
+        "pass"
+      ],
+      "pt": "Copie o trecho e cole no terminal.",
+      "why": "Colar o que foi copiado é paste. Glue é colar com cola de verdade."
+    },
+    {
+      "id": "d045",
+      "cat": "dev",
+      "text": "My laptop stuck again during the call.",
+      "bug": "stuck",
+      "fix": "froze",
+      "options": [
+        "froze",
+        "frozen",
+        "freezer"
+      ],
+      "pt": "Meu notebook travou de novo durante a chamada.",
+      "why": "Computador que trava é freeze (passado: froze). Com stuck, diga got stuck."
+    },
+    {
+      "id": "d046",
+      "cat": "dev",
+      "text": "The server fell at 3 am.",
+      "bug": "fell",
+      "fix": "crashed",
+      "options": [
+        "crashed",
+        "crushed",
+        "crashing"
+      ],
+      "pt": "O servidor caiu às 3 da manhã.",
+      "why": "Servidor que cai é crash (ou go down). Fall é cair fisicamente, no chão."
+    },
+    {
+      "id": "d047",
+      "cat": "dev",
+      "text": "Press F5 to actualize the page.",
+      "bug": "actualize",
+      "fix": "refresh",
+      "options": [
+        "refresh",
+        "refuse",
+        "refill"
+      ],
+      "pt": "Aperte F5 para atualizar a página.",
+      "why": "Atualizar a página é refresh (ou reload). Actualize não tem esse sentido em inglês."
+    },
+    {
+      "id": "d048",
+      "cat": "dev",
+      "text": "Type your user and password to log in.",
+      "bug": "user",
+      "fix": "username",
+      "options": [
+        "username",
+        "using",
+        "useful"
+      ],
+      "pt": "Digite seu usuário e senha para entrar.",
+      "why": "O nome de login é username. User é a pessoa que usa o sistema."
+    },
+    {
+      "id": "d049",
+      "cat": "dev",
+      "text": "Open the settings archive and change the port.",
+      "bug": "archive",
+      "fix": "file",
+      "options": [
+        "file",
+        "fill",
+        "fail"
+      ],
+      "pt": "Abra o arquivo de configurações e mude a porta.",
+      "why": "Arquivo de computador é file. Archive é arquivo morto, histórico."
+    },
+    {
+      "id": "d050",
+      "cat": "dev",
+      "text": "I put the sprint numbers in a plan.",
+      "bug": "plan",
+      "fix": "spreadsheet",
+      "options": [
+        "spreadsheet",
+        "splash",
+        "spread"
+      ],
+      "pt": "Coloquei os números da sprint numa planilha.",
+      "why": "Planilha é spreadsheet. Plan é plano."
+    },
+    {
+      "id": "d051",
+      "cat": "dev",
+      "text": "Add a new line for each client in the spreadsheet.",
+      "bug": "line",
+      "fix": "row",
+      "options": [
+        "row",
+        "raw",
+        "roll"
+      ],
+      "pt": "Adicione uma linha nova para cada cliente na planilha.",
+      "why": "Em planilhas e tabelas, linha é row e coluna é column. Line é linha de texto."
+    },
+    {
+      "id": "d052",
+      "cat": "dev",
+      "text": "Run this query on the production bank.",
+      "bug": "bank",
+      "fix": "database",
+      "options": [
+        "database",
+        "debate",
+        "basis"
+      ],
+      "pt": "Rode esta query no banco de dados de produção.",
+      "why": "Banco de dados é database. Bank é banco de dinheiro."
+    },
+    {
+      "id": "d053",
+      "cat": "dev",
+      "text": "The term for this task is Friday.",
+      "bug": "term",
+      "fix": "deadline",
+      "options": [
+        "deadline",
+        "deadlock",
+        "headline"
+      ],
+      "pt": "O prazo desta tarefa é sexta.",
+      "why": "Prazo é deadline. Term é termo, palavra (ou semestre)."
+    },
+    {
+      "id": "d054",
+      "cat": "dev",
+      "text": "I opened a call with IT about my VPN.",
+      "bug": "call",
+      "fix": "ticket",
+      "options": [
+        "ticket",
+        "tick",
+        "token"
+      ],
+      "pt": "Abri um chamado com a TI sobre minha VPN.",
+      "why": "Chamado de suporte é ticket. Call é ligação ou reunião online."
+    },
+    {
+      "id": "d055",
+      "cat": "dev",
+      "text": "I'm in a meeting now; I'll link you later.",
+      "bug": "link",
+      "fix": "call",
+      "options": [
+        "call",
+        "cell",
+        "cool"
+      ],
+      "pt": "Estou numa reunião agora; te ligo mais tarde.",
+      "why": "Ligar para alguém é call. Link é um link, ou conectar duas coisas."
+    },
+    {
+      "id": "d056",
+      "cat": "dev",
+      "text": "Please send your curriculum to the recruiter.",
+      "bug": "curriculum",
+      "fix": "CV",
+      "options": [
+        "CV",
+        "CD",
+        "PC"
+      ],
+      "pt": "Por favor, mande seu currículo para a recrutadora.",
+      "why": "Currículo profissional é CV (ou résumé). Curriculum é a grade de um curso."
+    },
+    {
+      "id": "d057",
+      "cat": "dev",
+      "text": "Use a hard password with numbers and symbols.",
+      "bug": "hard",
+      "fix": "strong",
+      "options": [
+        "strong",
+        "string",
+        "strange"
+      ],
+      "pt": "Use uma senha forte, com números e símbolos.",
+      "why": "Senha segura é strong password. Hard password soa como senha difícil de lembrar."
+    },
+    {
+      "id": "d058",
+      "cat": "dev",
+      "text": "Squeeze Enter to run the command.",
+      "bug": "Squeeze",
+      "fix": "Press",
+      "options": [
+        "Press",
+        "Print",
+        "Pray"
+      ],
+      "pt": "Aperte Enter para rodar o comando.",
+      "why": "Apertar tecla ou botão é press. Squeeze é apertar espremendo, como uma laranja."
+    },
+    {
+      "id": "d059",
+      "cat": "dev",
+      "text": "I'll catch this ticket today.",
+      "bug": "catch",
+      "fix": "take",
+      "options": [
+        "take",
+        "tick",
+        "talk"
+      ],
+      "pt": "Vou pegar este ticket hoje.",
+      "why": "Pegar uma tarefa para fazer é take (ou pick up). Catch é pegar algo no ar."
+    },
+    {
+      "id": "d060",
+      "cat": "dev",
+      "text": "I comitted the fix yesterday.",
+      "bug": "comitted",
+      "fix": "committed",
+      "options": [
+        "committed",
+        "commuted",
+        "commited"
+      ],
+      "pt": "Fiz o commit da correção ontem.",
+      "why": "Committed tem dois m e dois t: com-mit-ted."
+    },
+    {
+      "id": "d061",
+      "cat": "dev",
+      "text": "I'll engrave the meeting for the team.",
+      "bug": "engrave",
+      "fix": "record",
+      "options": [
+        "record",
+        "recover",
+        "recall"
+      ],
+      "pt": "Vou gravar a reunião para o time.",
+      "why": "Gravar áudio ou vídeo é record. Engrave é gravar em metal ou pedra."
+    },
+    {
+      "id": "d062",
+      "cat": "dev",
+      "text": "Digit your email in the first field.",
+      "bug": "Digit",
+      "fix": "Type",
+      "options": [
+        "Type",
+        "Tape",
+        "Tip"
+      ],
+      "pt": "Digite seu e-mail no primeiro campo.",
+      "why": "Digitar é type. Digit é dígito, um número de 0 a 9."
+    },
+    {
+      "id": "d063",
+      "cat": "dev",
+      "text": "The page is still charging.",
+      "bug": "charging",
+      "fix": "loading",
+      "options": [
+        "loading",
+        "landing",
+        "leading"
+      ],
+      "pt": "A página ainda está carregando.",
+      "why": "Página ou app carregando é loading. Charging é carregar bateria."
+    },
+    {
+      "id": "d064",
+      "cat": "dev",
+      "text": "Test the app on your cellular.",
+      "bug": "cellular",
+      "fix": "phone",
+      "options": [
+        "phone",
+        "photo",
+        "fone"
+      ],
+      "pt": "Teste o app no seu celular.",
+      "why": "Celular é phone (ou cell phone). Cellular é adjetivo: cellular network."
+    },
+    {
+      "id": "d065",
+      "cat": "dev",
+      "text": "The function launches an exception when the input is empty.",
+      "bug": "launches",
+      "fix": "throws",
+      "options": [
+        "throws",
+        "through",
+        "thrown"
+      ],
+      "pt": "A função lança uma exceção quando a entrada está vazia.",
+      "why": "Lançar exceção é throw (ou raise). Launch é lançar produto ou foguete."
+    },
+    {
+      "id": "d066",
+      "cat": "dev",
+      "text": "Can you join my branch into main?",
+      "bug": "join",
+      "fix": "merge",
+      "options": [
+        "merge",
+        "marry",
+        "mark"
+      ],
+      "pt": "Você pode fazer merge da minha branch na main?",
+      "why": "Juntar branches é merge. Join é entrar num grupo ou numa call."
+    },
+    {
+      "id": "d067",
+      "cat": "dev",
+      "text": "Please make a look at my PR.",
+      "bug": "make",
+      "fix": "take",
+      "options": [
+        "take",
+        "talk",
+        "took"
+      ],
+      "pt": "Por favor, dê uma olhada no meu PR.",
+      "why": "Dar uma olhada é take a look. Make a look não existe."
+    },
+    {
+      "id": "d068",
+      "cat": "dev",
+      "text": "Let's turn back the deploy; the checkout is broken.",
+      "bug": "turn",
+      "fix": "roll",
+      "options": [
+        "roll",
+        "role",
+        "rule"
+      ],
+      "pt": "Vamos reverter o deploy; o checkout está quebrado.",
+      "why": "Desfazer um deploy é roll back. Turn back é dar meia-volta."
+    },
+    {
+      "id": "d069",
+      "cat": "dev",
+      "text": "We lost the deadline because of the outage.",
+      "bug": "lost",
+      "fix": "missed",
+      "options": [
+        "missed",
+        "mixed",
+        "messed"
+      ],
+      "pt": "Perdemos o prazo por causa da queda do sistema.",
+      "why": "Perder um prazo é miss the deadline. Lose é perder algo que você tinha."
+    },
+    {
+      "id": "d070",
+      "cat": "dev",
+      "text": "We need to attend the deadline.",
+      "bug": "attend",
+      "fix": "meet",
+      "options": [
+        "meet",
+        "met",
+        "meat"
+      ],
+      "pt": "Precisamos cumprir o prazo.",
+      "why": "Cumprir prazo é meet the deadline. Attend é comparecer a um evento."
+    },
+    {
+      "id": "d071",
+      "cat": "dev",
+      "text": "Can you enter the call now?",
+      "bug": "enter",
+      "fix": "join",
+      "options": [
+        "join",
+        "joy",
+        "joint"
+      ],
+      "pt": "Você pode entrar na call agora?",
+      "why": "Entrar numa call ou reunião é join. Enter é entrar num lugar ou digitar dados."
+    },
+    {
+      "id": "d072",
+      "cat": "dev",
+      "text": "Can you sharing your screen?",
+      "bug": "sharing",
+      "fix": "share",
+      "options": [
+        "share",
+        "shared",
+        "shares"
+      ],
+      "pt": "Você pode compartilhar sua tela?",
+      "why": "Depois de can, o verbo vem na forma base: can you share?"
+    },
+    {
+      "id": "d073",
+      "cat": "dev",
+      "text": "Please close your mic during the demo.",
+      "bug": "close",
+      "fix": "mute",
+      "options": [
+        "mute",
+        "mate",
+        "mud"
+      ],
+      "pt": "Por favor, deixe o microfone no mudo durante a demo.",
+      "why": "Silenciar o microfone é mute. Close é fechar porta, janela ou programa."
+    },
+    {
+      "id": "d074",
+      "cat": "dev",
+      "text": "Can you let a comment on my PR?",
+      "bug": "let",
+      "fix": "leave",
+      "options": [
+        "leave",
+        "live",
+        "love"
+      ],
+      "pt": "Você pode deixar um comentário no meu PR?",
+      "why": "Deixar comentário é leave a comment. Let é deixar no sentido de permitir."
+    },
+    {
+      "id": "d075",
+      "cat": "dev",
+      "text": "Pull the lastest changes before you start.",
+      "bug": "lastest",
+      "fix": "latest",
+      "options": [
+        "latest",
+        "lately",
+        "lasting"
+      ],
+      "pt": "Puxe as alterações mais recentes antes de começar.",
+      "why": "Mais recente é latest. Lastest não existe: é um erro de digitação comum."
+    },
+    {
+      "id": "d076",
+      "cat": "dev",
+      "text": "I gave a deploy on Friday.",
+      "bug": "gave",
+      "fix": "did",
+      "options": [
+        "did",
+        "done",
+        "does"
+      ],
+      "pt": "Fiz um deploy na sexta.",
+      "why": "Dar deploy, em inglês, é do a deploy (ou só deploy). Give a deploy não existe."
+    },
+    {
+      "id": "d077",
+      "cat": "dev",
+      "text": "Their is a typo in the README.",
+      "bug": "Their",
+      "fix": "There",
+      "options": [
+        "There",
+        "They're",
+        "Theirs"
+      ],
+      "pt": "Tem um erro de digitação no README.",
+      "why": "There is = há, existe. Their é possessivo: their code."
+    },
+    {
+      "id": "d078",
+      "cat": "dev",
+      "text": "The interns pushed there code to the wrong branch.",
+      "bug": "there",
+      "fix": "their",
+      "options": [
+        "their",
+        "they're",
+        "theirs"
+      ],
+      "pt": "Os estagiários subiram o código deles na branch errada.",
+      "why": "Their = deles, delas. There = lá, ou there is (há)."
+    },
+    {
+      "id": "d079",
+      "cat": "dev",
+      "text": "Your welcome! Happy to help with the deploy.",
+      "bug": "Your",
+      "fix": "You're",
+      "options": [
+        "You're",
+        "Yours",
+        "You"
+      ],
+      "pt": "De nada! Feliz em ajudar com o deploy.",
+      "why": "You're welcome (de nada) vem de you are. Your é possessivo: your code."
+    },
+    {
+      "id": "d080",
+      "cat": "dev",
+      "text": "Is this you're laptop?",
+      "bug": "you're",
+      "fix": "your",
+      "options": [
+        "your",
+        "yours",
+        "you"
+      ],
+      "pt": "Este notebook é seu?",
+      "why": "Your = seu, sua. You're = you are (você é, você está)."
+    },
+    {
+      "id": "d081",
+      "cat": "dev",
+      "text": "The image is to big for the page.",
+      "bug": "to",
+      "fix": "too",
+      "options": [
+        "too",
+        "two",
+        "toe"
+      ],
+      "pt": "A imagem é grande demais para a página.",
+      "why": "Too = demais: too big. To é preposição: go to work."
+    },
+    {
+      "id": "d082",
+      "cat": "dev",
+      "text": "Who's laptop is on the desk?",
+      "bug": "Who's",
+      "fix": "Whose",
+      "options": [
+        "Whose",
+        "Who",
+        "Whom"
+      ],
+      "pt": "De quem é o notebook que está na mesa?",
+      "why": "Whose = de quem. Who's = who is: who's online?"
+    },
+    {
+      "id": "d083",
+      "cat": "dev",
+      "text": "Were is the log file?",
+      "bug": "Were",
+      "fix": "Where",
+      "options": [
+        "Where",
+        "Wear",
+        "Ware"
+      ],
+      "pt": "Onde está o arquivo de log?",
+      "why": "Where = onde. Were é o passado de are: they were here."
+    },
+    {
+      "id": "d084",
+      "cat": "dev",
+      "text": "Please be quite during the demo.",
+      "bug": "quite",
+      "fix": "quiet",
+      "options": [
+        "quiet",
+        "quit",
+        "quilt"
+      ],
+      "pt": "Por favor, fiquem em silêncio durante a demo.",
+      "why": "Quiet = silencioso, quieto. Quite = bastante: quite fast."
+    },
+    {
+      "id": "d085",
+      "cat": "dev",
+      "text": "Turn of the server before the update.",
+      "bug": "of",
+      "fix": "off",
+      "options": [
+        "off",
+        "out",
+        "up"
+      ],
+      "pt": "Desligue o servidor antes da atualização.",
+      "why": "Turn off (desligar) tem dois f. Of é preposição: the name of the file."
+    },
+    {
+      "id": "d086",
+      "cat": "dev",
+      "text": "This change will effect the checkout page.",
+      "bug": "effect",
+      "fix": "affect",
+      "options": [
+        "affect",
+        "afford",
+        "effort"
+      ],
+      "pt": "Esta alteração vai afetar a página de checkout.",
+      "why": "Affect é o verbo (afetar). Effect é o substantivo (efeito): side effect."
+    },
+    {
+      "id": "d087",
+      "cat": "dev",
+      "text": "The new cache had a big affect on speed.",
+      "bug": "affect",
+      "fix": "effect",
+      "options": [
+        "effect",
+        "effort",
+        "affair"
+      ],
+      "pt": "O novo cache teve um grande efeito na velocidade.",
+      "why": "Effect = efeito (substantivo). Affect é o verbo: it affects speed."
+    },
+    {
+      "id": "d088",
+      "cat": "dev",
+      "text": "The API except only JSON.",
+      "bug": "except",
+      "fix": "accepts",
+      "options": [
+        "accepts",
+        "accept",
+        "access"
+      ],
+      "pt": "A API aceita só JSON.",
+      "why": "Accept = aceitar. Except = exceto: everyone except me."
+    },
+    {
+      "id": "d089",
+      "cat": "dev",
+      "text": "I don't know weather the build passed.",
+      "bug": "weather",
+      "fix": "whether",
+      "options": [
+        "whether",
+        "wetter",
+        "whatever"
+      ],
+      "pt": "Não sei se o build passou.",
+      "why": "Whether = se (sim ou não). Weather = tempo, clima."
+    },
+    {
+      "id": "d090",
+      "cat": "dev",
+      "text": "Can you advice me on this architecture?",
+      "bug": "advice",
+      "fix": "advise",
+      "options": [
+        "advise",
+        "adviser",
+        "advisory"
+      ],
+      "pt": "Você pode me aconselhar sobre esta arquitetura?",
+      "why": "Advise, com s, é o verbo aconselhar. Advice é o substantivo: some advice."
+    },
+    {
+      "id": "d091",
+      "cat": "dev",
+      "text": "The network cable is lose.",
+      "bug": "lose",
+      "fix": "loose",
+      "options": [
+        "loose",
+        "loss",
+        "lease"
+      ],
+      "pt": "O cabo de rede está solto.",
+      "why": "Loose = solto, frouxo. Lose = perder: don't lose it."
+    },
+    {
+      "id": "d092",
+      "cat": "dev",
+      "text": "Run the tests, than open a PR.",
+      "bug": "than",
+      "fix": "then",
+      "options": [
+        "then",
+        "them",
+        "that"
+      ],
+      "pt": "Rode os testes e depois abra um PR.",
+      "why": "Then = então, depois. Than é para comparar: faster than."
+    },
+    {
+      "id": "d093",
+      "cat": "dev",
+      "text": "Take a deep breathe and read the error.",
+      "bug": "breathe",
+      "fix": "breath",
+      "options": [
+        "breath",
+        "bread",
+        "breach"
+      ],
+      "pt": "Respire fundo e leia o erro.",
+      "why": "Breath, sem e, é o fôlego (substantivo). Breathe, com e, é o verbo respirar."
+    },
+    {
+      "id": "d094",
+      "cat": "dev",
+      "text": "Yesterday we choose React for the new app.",
+      "bug": "choose",
+      "fix": "chose",
+      "options": [
+        "chose",
+        "chosen",
+        "chooses"
+      ],
+      "pt": "Ontem escolhemos React para o app novo.",
+      "why": "Choose = escolher. O passado é chose, com um o só."
+    },
+    {
+      "id": "d095",
+      "cat": "dev",
+      "text": "Wich branch should I use?",
+      "bug": "Wich",
+      "fix": "Which",
+      "options": [
+        "Which",
+        "Witch",
+        "Wish"
+      ],
+      "pt": "Qual branch eu devo usar?",
+      "why": "Qual se escreve which, com h depois do w. Witch é bruxa!"
+    },
+    {
+      "id": "d096",
+      "cat": "dev",
+      "text": "Did you recieve my email?",
+      "bug": "recieve",
+      "fix": "receive",
+      "options": [
+        "receive",
+        "recipe",
+        "receipt"
+      ],
+      "pt": "Você recebeu meu e-mail?",
+      "why": "Receive se escreve com ei depois do c: rec-ei-ve."
+    },
+    {
+      "id": "d097",
+      "cat": "dev",
+      "text": "The build will run untill midnight.",
+      "bug": "untill",
+      "fix": "until",
+      "options": [
+        "until",
+        "unit",
+        "untie"
+      ],
+      "pt": "O build vai rodar até meia-noite.",
+      "why": "Until tem um l só. Untill é erro comum."
+    },
+    {
+      "id": "d098",
+      "cat": "dev",
+      "text": "What is the IP adress of the server?",
+      "bug": "adress",
+      "fix": "address",
+      "options": [
+        "address",
+        "addition",
+        "access"
+      ],
+      "pt": "Qual é o endereço IP do servidor?",
+      "why": "Address tem dois d e dois s. Em português, endereço tem um d só."
+    },
+    {
+      "id": "d099",
+      "cat": "dev",
+      "text": "Keep the CSS in a seperate file.",
+      "bug": "seperate",
+      "fix": "separate",
+      "options": [
+        "separate",
+        "several",
+        "desperate"
+      ],
+      "pt": "Mantenha o CSS num arquivo separado.",
+      "why": "Separate tem a no meio: sep-a-rate. Seperate é erro comum."
+    },
+    {
+      "id": "d100",
+      "cat": "dev",
+      "text": "The bug only happens in the test enviroment.",
+      "bug": "enviroment",
+      "fix": "environment",
+      "options": [
+        "environment",
+        "entertainment",
+        "envelope"
+      ],
+      "pt": "O bug só acontece no ambiente de teste.",
+      "why": "Environment tem n antes do m: enviro-n-ment."
+    },
+    {
+      "id": "d101",
+      "cat": "dev",
+      "text": "The deploy was a sucess!",
+      "bug": "sucess",
+      "fix": "success",
+      "options": [
+        "success",
+        "access",
+        "excess"
+      ],
+      "pt": "O deploy foi um sucesso!",
+      "why": "Success tem dois c e dois s: su-cc-e-ss."
+    },
+    {
+      "id": "d102",
+      "cat": "dev",
+      "text": "We definately need more tests.",
+      "bug": "definately",
+      "fix": "definitely",
+      "options": [
+        "definitely",
+        "defiantly",
+        "definite"
+      ],
+      "pt": "Com certeza precisamos de mais testes.",
+      "why": "Definitely vem de definite, com i: defin-i-tely."
+    },
+    {
+      "id": "d103",
+      "cat": "dev",
+      "text": "I need to right the docs for the API.",
+      "bug": "right",
+      "fix": "write",
+      "options": [
+        "write",
+        "white",
+        "wrote"
+      ],
+      "pt": "Preciso escrever a documentação da API.",
+      "why": "Write = escrever. Right = certo, ou direita."
+    },
+    {
+      "id": "d104",
+      "cat": "dev",
+      "text": "The script runs every our.",
+      "bug": "our",
+      "fix": "hour",
+      "options": [
+        "hour",
+        "hear",
+        "here"
+      ],
+      "pt": "O script roda a cada hora.",
+      "why": "Hour = hora (o h é mudo). Our = nosso, nossa."
+    },
+    {
+      "id": "d105",
+      "cat": "dev",
+      "text": "The build is green know.",
+      "bug": "know",
+      "fix": "now",
+      "options": [
+        "now",
+        "new",
+        "no"
+      ],
+      "pt": "O build está verde agora.",
+      "why": "Now = agora. Know = saber, conhecer."
+    },
+    {
+      "id": "d106",
+      "cat": "dev",
+      "text": "The release is next weak.",
+      "bug": "weak",
+      "fix": "week",
+      "options": [
+        "week",
+        "wake",
+        "weekly"
+      ],
+      "pt": "O lançamento é na semana que vem.",
+      "why": "Week = semana. Weak = fraco: a weak password."
+    },
+    {
+      "id": "d107",
+      "cat": "dev",
+      "text": "This peace of code is old.",
+      "bug": "peace",
+      "fix": "piece",
+      "options": [
+        "piece",
+        "pace",
+        "pierce"
+      ],
+      "pt": "Este trecho de código é antigo.",
+      "why": "Piece = pedaço, trecho: a piece of code. Peace = paz."
+    },
+    {
+      "id": "d108",
+      "cat": "dev",
+      "text": "Let's take a brake after the demo.",
+      "bug": "brake",
+      "fix": "break",
+      "options": [
+        "break",
+        "brick",
+        "broke"
+      ],
+      "pt": "Vamos fazer uma pausa depois da demo.",
+      "why": "Break = pausa (e quebrar). Brake = freio de carro."
+    },
+    {
+      "id": "d109",
+      "cat": "dev",
+      "text": "All the tests past this morning.",
+      "bug": "past",
+      "fix": "passed",
+      "options": [
+        "passed",
+        "pasted",
+        "posted"
+      ],
+      "pt": "Todos os testes passaram hoje de manhã.",
+      "why": "Passed é o passado de pass. Past é passado como adjetivo: past week."
+    },
+    {
+      "id": "d110",
+      "cat": "dev",
+      "text": "I have a lot of homeworks for my course.",
+      "bug": "homeworks",
+      "fix": "homework",
+      "options": [
+        "homework",
+        "homeworker",
+        "homepage"
+      ],
+      "pt": "Tenho muita lição de casa do meu curso.",
+      "why": "Homework é incontável: a lot of homework, sem -s."
+    },
+    {
+      "id": "d111",
+      "cat": "dev",
+      "text": "We did some researches on user behavior.",
+      "bug": "researches",
+      "fix": "research",
+      "options": [
+        "research",
+        "researcher",
+        "searched"
+      ],
+      "pt": "Fizemos algumas pesquisas sobre o comportamento dos usuários.",
+      "why": "Research é incontável: some research, sem -s."
+    },
+    {
+      "id": "d112",
+      "cat": "dev",
+      "text": "We made good progresses this sprint.",
+      "bug": "progresses",
+      "fix": "progress",
+      "options": [
+        "progress",
+        "process",
+        "progressive"
+      ],
+      "pt": "Fizemos um bom progresso nesta sprint.",
+      "why": "Progress é incontável: good progress, sem -s."
+    },
+    {
+      "id": "d113",
+      "cat": "dev",
+      "text": "The site gets more traffics on Mondays.",
+      "bug": "traffics",
+      "fix": "traffic",
+      "options": [
+        "traffic",
+        "tragic",
+        "terrific"
+      ],
+      "pt": "O site recebe mais tráfego às segundas.",
+      "why": "Traffic (tráfego) é incontável: more traffic, sem -s."
+    },
+    {
+      "id": "d114",
+      "cat": "dev",
+      "text": "We need more storages for the logs.",
+      "bug": "storages",
+      "fix": "storage",
+      "options": [
+        "storage",
+        "storing",
+        "stored"
+      ],
+      "pt": "Precisamos de mais armazenamento para os logs.",
+      "why": "Storage é incontável: more storage, sem -s."
+    },
+    {
+      "id": "d115",
+      "cat": "dev",
+      "text": "The documentations for this API is great.",
+      "bug": "documentations",
+      "fix": "documentation",
+      "options": [
+        "documentation",
+        "documentary",
+        "documented"
+      ],
+      "pt": "A documentação desta API é ótima.",
+      "why": "Documentation é incontável: sem -s e com verbo no singular."
+    },
+    {
+      "id": "d116",
+      "cat": "dev",
+      "text": "The office has new furnitures.",
+      "bug": "furnitures",
+      "fix": "furniture",
+      "options": [
+        "furniture",
+        "furnished",
+        "future"
+      ],
+      "pt": "O escritório tem móveis novos.",
+      "why": "Furniture (móveis) é incontável: new furniture, sem -s."
+    },
+    {
+      "id": "d117",
+      "cat": "dev",
+      "text": "I brought two luggages for the conference.",
+      "bug": "luggages",
+      "fix": "bags",
+      "options": [
+        "bags",
+        "baggage",
+        "luggage"
+      ],
+      "pt": "Levei duas malas para a conferência.",
+      "why": "Luggage é incontável e não aceita two. Para contar, use bags: two bags."
+    },
+    {
+      "id": "d118",
+      "cat": "dev",
+      "text": "This report has three analysis.",
+      "bug": "analysis",
+      "fix": "analyses",
+      "options": [
+        "analyses",
+        "analyst",
+        "analyze"
+      ],
+      "pt": "Este relatório tem três análises.",
+      "why": "Analysis é singular. No plural, -is vira -es: analyses."
+    },
+    {
+      "id": "d119",
+      "cat": "dev",
+      "text": "What are the criterias for this task?",
+      "bug": "criterias",
+      "fix": "criteria",
+      "options": [
+        "criteria",
+        "criterion",
+        "critics"
+      ],
+      "pt": "Quais são os critérios desta tarefa?",
+      "why": "Criteria já é o plural de criterion. Criterias não existe."
+    },
+    {
+      "id": "d120",
+      "cat": "dev",
+      "text": "Thanks for all the helps with the migration.",
+      "bug": "helps",
+      "fix": "help",
+      "options": [
+        "help",
+        "helper",
+        "helpful"
+      ],
+      "pt": "Obrigado por toda a ajuda com a migração.",
+      "why": "Help (ajuda) é incontável: all the help, sem -s."
+    },
+    {
+      "id": "d121",
+      "cat": "dev",
+      "text": "We have a lot of works this week.",
+      "bug": "works",
+      "fix": "work",
+      "options": [
+        "work",
+        "worker",
+        "working"
+      ],
+      "pt": "Temos muito trabalho esta semana.",
+      "why": "Work (trabalho) é incontável: a lot of work. Works são obras."
+    },
+    {
+      "id": "d122",
+      "cat": "dev",
+      "text": "The tests fails on my machine.",
+      "bug": "fails",
+      "fix": "fail",
+      "options": [
+        "fail",
+        "failure",
+        "failing"
+      ],
+      "pt": "Os testes falham na minha máquina.",
+      "why": "Sujeito no plural (the tests) não leva -s no verbo: the tests fail."
+    },
+    {
+      "id": "d123",
+      "cat": "dev",
+      "text": "The server crash every night at 2 am.",
+      "bug": "crash",
+      "fix": "crashes",
+      "options": [
+        "crashes",
+        "crashing",
+        "crasher"
+      ],
+      "pt": "O servidor cai toda noite às 2 da manhã.",
+      "why": "Sujeito no singular pede -s no presente: the server crashes."
+    },
+    {
+      "id": "d124",
+      "cat": "dev",
+      "text": "The app don't load on Safari.",
+      "bug": "don't",
+      "fix": "doesn't",
+      "options": [
+        "doesn't",
+        "aren't",
+        "isn't"
+      ],
+      "pt": "O app não carrega no Safari.",
+      "why": "Com sujeito no singular (the app = it), a negação é doesn't."
+    },
+    {
+      "id": "d125",
+      "cat": "dev",
+      "text": "The pipeline have three stages.",
+      "bug": "have",
+      "fix": "has",
+      "options": [
+        "has",
+        "having",
+        "is"
+      ],
+      "pt": "O pipeline tem três etapas.",
+      "why": "Pipeline é singular (it), então have vira has."
+    },
+    {
+      "id": "d126",
+      "cat": "dev",
+      "text": "Every endpoint need authentication.",
+      "bug": "need",
+      "fix": "needs",
+      "options": [
+        "needs",
+        "needing",
+        "needy"
+      ],
+      "pt": "Todo endpoint precisa de autenticação.",
+      "why": "Every + substantivo é singular: every endpoint needs."
+    },
+    {
+      "id": "d127",
+      "cat": "dev",
+      "text": "Does the tests run on every commit?",
+      "bug": "Does",
+      "fix": "Do",
+      "options": [
+        "Do",
+        "Is",
+        "Has"
+      ],
+      "pt": "Os testes rodam a cada commit?",
+      "why": "Com sujeito no plural, a pergunta usa do: do the tests run?"
+    },
+    {
+      "id": "d128",
+      "cat": "dev",
+      "text": "Our users is very happy with the update.",
+      "bug": "is",
+      "fix": "are",
+      "options": [
+        "are",
+        "be",
+        "am"
+      ],
+      "pt": "Nossos usuários estão muito felizes com a atualização.",
+      "why": "Users é plural, então o verbo é are."
+    },
+    {
+      "id": "d129",
+      "cat": "dev",
+      "text": "The script delete old logs every week.",
+      "bug": "delete",
+      "fix": "deletes",
+      "options": [
+        "deletes",
+        "deleting",
+        "deletion"
+      ],
+      "pt": "O script apaga os logs antigos toda semana.",
+      "why": "Sujeito no singular (the script) pede -s no presente: it deletes."
+    },
+    {
+      "id": "d130",
+      "cat": "dev",
+      "text": "The logs doesn't show the error.",
+      "bug": "doesn't",
+      "fix": "don't",
+      "options": [
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "pt": "Os logs não mostram o erro.",
+      "why": "Logs é plural, então a negação é don't."
+    },
+    {
+      "id": "d131",
+      "cat": "dev",
+      "text": "The database are down again.",
+      "bug": "are",
+      "fix": "is",
+      "options": [
+        "is",
+        "be",
+        "am"
+      ],
+      "pt": "O banco de dados caiu de novo.",
+      "why": "Database é singular: the database is down."
+    },
+    {
+      "id": "d132",
+      "cat": "dev",
+      "text": "Has the deploy finish?",
+      "bug": "finish",
+      "fix": "finished",
+      "options": [
+        "finished",
+        "finishing",
+        "finishes"
+      ],
+      "pt": "O deploy terminou?",
+      "why": "Depois de has, o verbo vai para o particípio: has finished."
+    },
+    {
+      "id": "d133",
+      "cat": "dev",
+      "text": "The build is fail again.",
+      "bug": "fail",
+      "fix": "failing",
+      "options": [
+        "failing",
+        "fails",
+        "fall"
+      ],
+      "pt": "O build está falhando de novo.",
+      "why": "Para algo acontecendo agora, use is + -ing: the build is failing."
+    },
+    {
+      "id": "d134",
+      "cat": "dev",
+      "text": "The docs was updated yesterday.",
+      "bug": "was",
+      "fix": "were",
+      "options": [
+        "were",
+        "are",
+        "is"
+      ],
+      "pt": "A documentação foi atualizada ontem.",
+      "why": "Docs é plural, então o passado de to be é were."
+    },
+    {
+      "id": "d135",
+      "cat": "dev",
+      "text": "One of the tests are flaky.",
+      "bug": "are",
+      "fix": "is",
+      "options": [
+        "is",
+        "be",
+        "am"
+      ],
+      "pt": "Um dos testes é instável.",
+      "why": "O sujeito é one (um dos testes), então o verbo fica no singular: is."
+    },
+    {
+      "id": "d136",
+      "cat": "dev",
+      "text": "Who want to review my PR?",
+      "bug": "want",
+      "fix": "wants",
+      "options": [
+        "wants",
+        "wanting",
+        "wont"
+      ],
+      "pt": "Quem quer revisar meu PR?",
+      "why": "Who como sujeito pede verbo no singular: who wants?"
+    },
+    {
+      "id": "d137",
+      "cat": "dev",
+      "text": "Never comment passwords to the repo.",
+      "bug": "comment",
+      "fix": "commit",
+      "options": [
+        "commit",
+        "comet",
+        "combat"
+      ],
+      "pt": "Nunca faça commit de senhas no repositório.",
+      "why": "Commit é salvar alterações no Git. Comment é comentário."
+    },
+    {
+      "id": "d138",
+      "cat": "dev",
+      "text": "Can you marge my PR today?",
+      "bug": "marge",
+      "fix": "merge",
+      "options": [
+        "merge",
+        "marry",
+        "march"
+      ],
+      "pt": "Você pode fazer merge do meu PR hoje?",
+      "why": "Juntar código no Git é merge. Marge não é palavra em inglês."
+    },
+    {
+      "id": "d139",
+      "cat": "dev",
+      "text": "I created a new brunch for the login fix.",
+      "bug": "brunch",
+      "fix": "branch",
+      "options": [
+        "branch",
+        "bench",
+        "bunch"
+      ],
+      "pt": "Criei uma branch nova para a correção do login.",
+      "why": "Branch é ramo, galho. Brunch é o café da manhã reforçado!"
+    },
+    {
+      "id": "d140",
+      "cat": "dev",
+      "text": "We display to production every Friday.",
+      "bug": "display",
+      "fix": "deploy",
+      "options": [
+        "deploy",
+        "delay",
+        "employ"
+      ],
+      "pt": "Fazemos deploy em produção toda sexta.",
+      "why": "Deploy é publicar o código. Display é mostrar na tela."
+    },
+    {
+      "id": "d141",
+      "cat": "dev",
+      "text": "This quarry takes ten seconds to run.",
+      "bug": "quarry",
+      "fix": "query",
+      "options": [
+        "query",
+        "quiz",
+        "quarter"
+      ],
+      "pt": "Esta query leva dez segundos para rodar.",
+      "why": "Query é consulta ao banco. Quarry é pedreira!"
+    },
+    {
+      "id": "d142",
+      "cat": "dev",
+      "text": "Clear the cash and try again.",
+      "bug": "cash",
+      "fix": "cache",
+      "options": [
+        "cache",
+        "catch",
+        "case"
+      ],
+      "pt": "Limpe o cache e tente de novo.",
+      "why": "Cache é a memória temporária. Cash é dinheiro vivo."
+    },
+    {
+      "id": "d143",
+      "cat": "dev",
+      "text": "Check the lags to find the error.",
+      "bug": "lags",
+      "fix": "logs",
+      "options": [
+        "logs",
+        "legs",
+        "locks"
+      ],
+      "pt": "Verifique os logs para achar o erro.",
+      "why": "Log é o registro do sistema. Lag é atraso, demora."
+    },
+    {
+      "id": "d144",
+      "cat": "dev",
+      "text": "I found a bag in the login code.",
+      "bug": "bag",
+      "fix": "bug",
+      "options": [
+        "bug",
+        "big",
+        "bog"
+      ],
+      "pt": "Achei um bug no código do login.",
+      "why": "Bug é erro no código. Bag é bolsa, sacola."
+    },
+    {
+      "id": "d145",
+      "cat": "dev",
+      "text": "There are 500 jobs in the cue.",
+      "bug": "cue",
+      "fix": "queue",
+      "options": [
+        "queue",
+        "quest",
+        "queen"
+      ],
+      "pt": "Há 500 jobs na fila.",
+      "why": "Fila (de mensagens ou de pessoas) é queue. Cue é deixa, sinal."
+    },
+    {
+      "id": "d146",
+      "cat": "dev",
+      "text": "The sintax of this language is simple.",
+      "bug": "sintax",
+      "fix": "syntax",
+      "options": [
+        "syntax",
+        "tax",
+        "synthetic"
+      ],
+      "pt": "A sintaxe desta linguagem é simples.",
+      "why": "Sintaxe em inglês é syntax, com y e sem e no fim."
+    },
+    {
+      "id": "d147",
+      "cat": "dev",
+      "text": "I spent the morning trying to debut the API.",
+      "bug": "debut",
+      "fix": "debug",
+      "options": [
+        "debug",
+        "debit",
+        "debate"
+      ],
+      "pt": "Passei a manhã tentando debugar a API.",
+      "why": "Debug = achar e corrigir erros. Debut é estreia."
+    },
+    {
+      "id": "d148",
+      "cat": "dev",
+      "text": "Run the deploy scrip again.",
+      "bug": "scrip",
+      "fix": "script",
+      "options": [
+        "script",
+        "strip",
+        "scrap"
+      ],
+      "pt": "Rode o script de deploy de novo.",
+      "why": "Script tem t no fim. Scrip é outra palavra (um tipo de vale)."
+    },
+    {
+      "id": "d149",
+      "cat": "dev",
+      "text": "The serve restarts every night.",
+      "bug": "serve",
+      "fix": "server",
+      "options": [
+        "server",
+        "served",
+        "servant"
+      ],
+      "pt": "O servidor reinicia toda noite.",
+      "why": "Servidor é server. Serve é o verbo servir."
+    },
+    {
+      "id": "d150",
+      "cat": "dev",
+      "text": "Test it on the stage environment first.",
+      "bug": "stage",
+      "fix": "staging",
+      "options": [
+        "staging",
+        "stagnant",
+        "starting"
+      ],
+      "pt": "Teste no ambiente de staging primeiro.",
+      "why": "O ambiente de teste antes da produção é staging. Stage é palco ou etapa."
+    },
+    {
+      "id": "d151",
+      "cat": "dev",
+      "text": "The new relief is out today.",
+      "bug": "relief",
+      "fix": "release",
+      "options": [
+        "release",
+        "realize",
+        "relapse"
+      ],
+      "pt": "A nova versão saiu hoje.",
+      "why": "Release = lançamento, versão. Relief = alívio."
+    },
+    {
+      "id": "d152",
+      "cat": "dev",
+      "text": "Run npm install to install the packets.",
+      "bug": "packets",
+      "fix": "packages",
+      "options": [
+        "packages",
+        "pockets",
+        "parkings"
+      ],
+      "pt": "Rode npm install para instalar os pacotes.",
+      "why": "Pacote de software é package. Packet é pacote de dados na rede."
+    },
+    {
+      "id": "d153",
+      "cat": "dev",
+      "text": "Add a new colon to the table.",
+      "bug": "colon",
+      "fix": "column",
+      "options": [
+        "column",
+        "colony",
+        "college"
+      ],
+      "pt": "Adicione uma nova coluna na tabela.",
+      "why": "Coluna é column. Colon é o sinal de dois-pontos (:)."
+    },
+    {
+      "id": "d154",
+      "cat": "dev",
+      "text": "The name must be a strong.",
+      "bug": "strong",
+      "fix": "string",
+      "options": [
+        "string",
+        "sting",
+        "spring"
+      ],
+      "pt": "O nome precisa ser uma string.",
+      "why": "String é texto em programação. Strong é forte."
+    },
+    {
+      "id": "d155",
+      "cat": "dev",
+      "text": "This loop never ends; it's an infinity loop.",
+      "bug": "infinity",
+      "fix": "infinite",
+      "options": [
+        "infinite",
+        "infant",
+        "infinitive"
+      ],
+      "pt": "Este loop nunca termina; é um loop infinito.",
+      "why": "Infinite é o adjetivo (infinito). Infinity é o substantivo: o infinito."
+    },
+    {
+      "id": "d156",
+      "cat": "dev",
+      "text": "The function returns a bolean.",
+      "bug": "bolean",
+      "fix": "boolean",
+      "options": [
+        "boolean",
+        "bowling",
+        "balloon"
+      ],
+      "pt": "A função retorna um booleano.",
+      "why": "Boolean se escreve com oo: boo-lean, de George Boole."
+    },
+    {
+      "id": "d157",
+      "cat": "dev",
+      "text": "Use a for lop to read the list.",
+      "bug": "lop",
+      "fix": "loop",
+      "options": [
+        "loop",
+        "look",
+        "lip"
+      ],
+      "pt": "Use um loop for para ler a lista.",
+      "why": "Loop = laço, repetição. Lop é cortar galhos."
+    },
+    {
+      "id": "d158",
+      "cat": "dev",
+      "text": "I need to fix this bug urgent.",
+      "bug": "urgent",
+      "fix": "urgently",
+      "options": [
+        "urgently",
+        "urgency",
+        "emergency"
+      ],
+      "pt": "Preciso corrigir este bug com urgência.",
+      "why": "Para dizer como se faz algo, use advérbio: urgently. Urgent é adjetivo."
+    },
+    {
+      "id": "d159",
+      "cat": "dev",
+      "text": "The new feature is very usefull.",
+      "bug": "usefull",
+      "fix": "useful",
+      "options": [
+        "useful",
+        "used",
+        "user"
+      ],
+      "pt": "A nova feature é muito útil.",
+      "why": "O sufixo -ful tem um l só: useful, helpful, careful."
+    },
+    {
+      "id": "d160",
+      "cat": "dev",
+      "text": "Who is responsable for the deploy?",
+      "bug": "responsable",
+      "fix": "responsible",
+      "options": [
+        "responsible",
+        "response",
+        "responsive"
+      ],
+      "pt": "Quem é o responsável pelo deploy?",
+      "why": "Responsible se escreve com i: respons-i-ble."
     }
   ]
 }

@@ -74,6 +74,6 @@ test('pacote do Bug Hunt: 4 temas grandes e cada frase com um bug que uma troca 
     assert.equal(new Set(it.options.map((o) => o.toLowerCase())).size, 3, `${tag}: opções repetidas`);
   }
   for (const cat of Object.keys(pack.categories)) {
-    assert.ok(pack.items.filter((it) => it.cat === cat).length >= 35, `tema ${cat} pequeno`);
+    assert.ok(pack.items.filter((it) => it.cat === cat).length >= 150, `tema ${cat} pequeno`);
   }
 });

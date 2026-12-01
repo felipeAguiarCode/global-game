@@ -323,950 +323,6 @@
       "cat": "office"
     },
     {
-      "en": "code",
-      "pt": "código",
-      "cat": "code"
-    },
-    {
-      "en": "function",
-      "pt": "função",
-      "cat": "code"
-    },
-    {
-      "en": "variable",
-      "pt": "variável",
-      "cat": "code"
-    },
-    {
-      "en": "loop",
-      "pt": "laço",
-      "acceptPt": [
-        "loop",
-        "repetição"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "array",
-      "pt": "vetor",
-      "acceptPt": [
-        "lista",
-        "array"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "string",
-      "pt": "texto",
-      "acceptPt": [
-        "string",
-        "cadeia de caracteres"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "number",
-      "pt": "número",
-      "cat": "code"
-    },
-    {
-      "en": "object",
-      "pt": "objeto",
-      "cat": "code"
-    },
-    {
-      "en": "class",
-      "pt": "classe",
-      "cat": "code"
-    },
-    {
-      "en": "method",
-      "pt": "método",
-      "cat": "code"
-    },
-    {
-      "en": "library",
-      "pt": "biblioteca",
-      "cat": "code"
-    },
-    {
-      "en": "database",
-      "pt": "banco de dados",
-      "cat": "code"
-    },
-    {
-      "en": "table",
-      "pt": "tabela",
-      "cat": "code"
-    },
-    {
-      "en": "query",
-      "pt": "consulta",
-      "cat": "code"
-    },
-    {
-      "en": "server",
-      "pt": "servidor",
-      "cat": "code"
-    },
-    {
-      "en": "client",
-      "pt": "cliente",
-      "cat": "code"
-    },
-    {
-      "en": "request",
-      "pt": "requisição",
-      "acceptPt": [
-        "pedido",
-        "solicitação"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "response",
-      "pt": "resposta",
-      "cat": "code"
-    },
-    {
-      "en": "error",
-      "pt": "erro",
-      "cat": "code"
-    },
-    {
-      "en": "warning",
-      "pt": "aviso",
-      "acceptPt": [
-        "alerta"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "crash",
-      "pt": "falha",
-      "acceptPt": [
-        "travamento",
-        "pane"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "fix",
-      "pt": "corrigir",
-      "acceptPt": [
-        "consertar",
-        "correção"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "test",
-      "pt": "teste",
-      "acceptPt": [
-        "testar"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "build",
-      "pt": "compilação",
-      "acceptPt": [
-        "build",
-        "construir"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "version",
-      "pt": "versão",
-      "cat": "code"
-    },
-    {
-      "en": "update",
-      "pt": "atualização",
-      "acceptPt": [
-        "atualizar"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "install",
-      "pt": "instalar",
-      "cat": "code"
-    },
-    {
-      "en": "download",
-      "pt": "baixar",
-      "acceptPt": [
-        "download"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "upload",
-      "pt": "enviar",
-      "acceptPt": [
-        "upload",
-        "subir"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "setup",
-      "pt": "configuração",
-      "acceptPt": [
-        "instalação"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "settings",
-      "pt": "configurações",
-      "acceptPt": [
-        "ajustes"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "feature",
-      "pt": "funcionalidade",
-      "acceptPt": [
-        "recurso",
-        "feature"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "user",
-      "pt": "usuário",
-      "acceptPt": [
-        "usuária"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "log in",
-      "pt": "entrar",
-      "acceptPt": [
-        "fazer login",
-        "logar"
-      ],
-      "acceptEn": [
-        "login",
-        "sign in"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "log out",
-      "pt": "sair",
-      "acceptPt": [
-        "deslogar",
-        "fazer logout"
-      ],
-      "acceptEn": [
-        "logout",
-        "sign out"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "sign up",
-      "pt": "cadastrar",
-      "acceptPt": [
-        "se cadastrar",
-        "inscrever-se",
-        "cadastro"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "button",
-      "pt": "botão",
-      "cat": "code"
-    },
-    {
-      "en": "window",
-      "pt": "janela",
-      "cat": "code"
-    },
-    {
-      "en": "tab",
-      "pt": "aba",
-      "cat": "code"
-    },
-    {
-      "en": "keyboard",
-      "pt": "teclado",
-      "cat": "code"
-    },
-    {
-      "en": "shortcut",
-      "pt": "atalho",
-      "cat": "code"
-    },
-    {
-      "en": "cloud",
-      "pt": "nuvem",
-      "cat": "code"
-    },
-    {
-      "en": "storage",
-      "pt": "armazenamento",
-      "cat": "code"
-    },
-    {
-      "en": "memory",
-      "pt": "memória",
-      "cat": "code"
-    },
-    {
-      "en": "performance",
-      "pt": "desempenho",
-      "acceptPt": [
-        "performance"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "security",
-      "pt": "segurança",
-      "cat": "code"
-    },
-    {
-      "en": "refactor",
-      "pt": "refatorar",
-      "acceptPt": [
-        "refatoração"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "debug",
-      "pt": "depurar",
-      "acceptPt": [
-        "debugar",
-        "depuração"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "documentation",
-      "pt": "documentação",
-      "cat": "code"
-    },
-    {
-      "en": "comment",
-      "pt": "comentário",
-      "acceptPt": [
-        "comentar"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "input",
-      "pt": "entrada",
-      "cat": "code"
-    },
-    {
-      "en": "output",
-      "pt": "saída",
-      "cat": "code"
-    },
-    {
-      "en": "review",
-      "pt": "revisão",
-      "acceptPt": [
-        "revisar"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "release",
-      "pt": "versão",
-      "acceptPt": [
-        "lançamento"
-      ],
-      "cat": "code"
-    },
-    {
-      "en": "agenda",
-      "pt": "pauta",
-      "acceptPt": [
-        "agenda"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "call",
-      "pt": "chamada",
-      "acceptPt": [
-        "ligação",
-        "call"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "meeting",
-      "pt": "reunião",
-      "cat": "meetings"
-    },
-    {
-      "en": "mute",
-      "pt": "mudo",
-      "acceptPt": [
-        "silenciar"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "camera",
-      "pt": "câmera",
-      "cat": "meetings"
-    },
-    {
-      "en": "microphone",
-      "pt": "microfone",
-      "cat": "meetings"
-    },
-    {
-      "en": "share",
-      "pt": "compartilhar",
-      "cat": "meetings"
-    },
-    {
-      "en": "presentation",
-      "pt": "apresentação",
-      "cat": "meetings"
-    },
-    {
-      "en": "question",
-      "pt": "pergunta",
-      "acceptPt": [
-        "dúvida"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "answer",
-      "pt": "resposta",
-      "acceptPt": [
-        "responder"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "idea",
-      "pt": "ideia",
-      "cat": "meetings"
-    },
-    {
-      "en": "agree",
-      "pt": "concordar",
-      "acceptPt": [
-        "concordo"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "disagree",
-      "pt": "discordar",
-      "acceptPt": [
-        "discordo"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "opinion",
-      "pt": "opinião",
-      "cat": "meetings"
-    },
-    {
-      "en": "suggestion",
-      "pt": "sugestão",
-      "cat": "meetings"
-    },
-    {
-      "en": "proposal",
-      "pt": "proposta",
-      "cat": "meetings"
-    },
-    {
-      "en": "decision",
-      "pt": "decisão",
-      "cat": "meetings"
-    },
-    {
-      "en": "summary",
-      "pt": "resumo",
-      "cat": "meetings"
-    },
-    {
-      "en": "next steps",
-      "pt": "próximos passos",
-      "cat": "meetings"
-    },
-    {
-      "en": "follow up",
-      "pt": "acompanhar",
-      "acceptPt": [
-        "dar retorno",
-        "retorno",
-        "follow-up"
-      ],
-      "acceptEn": [
-        "follow-up"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "action item",
-      "pt": "pendência",
-      "acceptPt": [
-        "item de ação",
-        "tarefa"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "notes",
-      "pt": "anotações",
-      "acceptPt": [
-        "notas"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "recording",
-      "pt": "gravação",
-      "cat": "meetings"
-    },
-    {
-      "en": "invite",
-      "pt": "convite",
-      "acceptPt": [
-        "convidar"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "reschedule",
-      "pt": "remarcar",
-      "acceptPt": [
-        "reagendar"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "cancel",
-      "pt": "cancelar",
-      "cat": "meetings"
-    },
-    {
-      "en": "postpone",
-      "pt": "adiar",
-      "cat": "meetings"
-    },
-    {
-      "en": "on time",
-      "pt": "na hora",
-      "acceptPt": [
-        "pontual",
-        "no horário"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "late",
-      "pt": "atrasado",
-      "acceptPt": [
-        "atrasada"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "sorry",
-      "pt": "desculpe",
-      "acceptPt": [
-        "desculpa",
-        "foi mal"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "please",
-      "pt": "por favor",
-      "cat": "meetings"
-    },
-    {
-      "en": "excuse me",
-      "pt": "com licença",
-      "acceptPt": [
-        "licença"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "good point",
-      "pt": "bom ponto",
-      "acceptPt": [
-        "boa observação"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "makes sense",
-      "pt": "faz sentido",
-      "cat": "meetings"
-    },
-    {
-      "en": "I see",
-      "pt": "entendi",
-      "acceptPt": [
-        "entendo",
-        "sei"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "of course",
-      "pt": "claro",
-      "acceptPt": [
-        "com certeza"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "no worries",
-      "pt": "sem problemas",
-      "acceptPt": [
-        "tranquilo",
-        "sem problema"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "go ahead",
-      "pt": "pode falar",
-      "acceptPt": [
-        "pode seguir",
-        "vai em frente"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "hold on",
-      "pt": "espera aí",
-      "acceptPt": [
-        "um momento",
-        "aguarde",
-        "espera"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "speak up",
-      "pt": "fale mais alto",
-      "acceptPt": [
-        "fala mais alto"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "repeat",
-      "pt": "repetir",
-      "cat": "meetings"
-    },
-    {
-      "en": "understand",
-      "pt": "entender",
-      "acceptPt": [
-        "entendo"
-      ],
-      "cat": "meetings"
-    },
-    {
-      "en": "explain",
-      "pt": "explicar",
-      "cat": "meetings"
-    },
-    {
-      "en": "deadline",
-      "pt": "prazo",
-      "cat": "meetings"
-    },
-    {
-      "en": "priority",
-      "pt": "prioridade",
-      "cat": "meetings"
-    },
-    {
-      "en": "job",
-      "pt": "emprego",
-      "acceptPt": [
-        "trabalho",
-        "vaga"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "career",
-      "pt": "carreira",
-      "cat": "career"
-    },
-    {
-      "en": "skill",
-      "pt": "habilidade",
-      "acceptPt": [
-        "competência"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "experience",
-      "pt": "experiência",
-      "cat": "career"
-    },
-    {
-      "en": "hire",
-      "pt": "contratar",
-      "cat": "career"
-    },
-    {
-      "en": "fire",
-      "pt": "demitir",
-      "acceptPt": [
-        "despedir",
-        "mandar embora"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "quit",
-      "pt": "pedir demissão",
-      "acceptPt": [
-        "sair",
-        "desistir"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "raise",
-      "pt": "aumento",
-      "acceptPt": [
-        "aumento de salário"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "offer",
-      "pt": "oferta",
-      "acceptPt": [
-        "proposta"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "contract",
-      "pt": "contrato",
-      "cat": "career"
-    },
-    {
-      "en": "benefits",
-      "pt": "benefícios",
-      "cat": "career"
-    },
-    {
-      "en": "growth",
-      "pt": "crescimento",
-      "cat": "career"
-    },
-    {
-      "en": "learn",
-      "pt": "aprender",
-      "cat": "career"
-    },
-    {
-      "en": "challenge",
-      "pt": "desafio",
-      "cat": "career"
-    },
-    {
-      "en": "achievement",
-      "pt": "conquista",
-      "acceptPt": [
-        "realização"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "leadership",
-      "pt": "liderança",
-      "cat": "career"
-    },
-    {
-      "en": "certificate",
-      "pt": "certificado",
-      "cat": "career"
-    },
-    {
-      "en": "course",
-      "pt": "curso",
-      "cat": "career"
-    },
-    {
-      "en": "degree",
-      "pt": "diploma",
-      "acceptPt": [
-        "graduação",
-        "formação"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "strength",
-      "pt": "ponto forte",
-      "acceptPt": [
-        "força",
-        "qualidade"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "weakness",
-      "pt": "ponto fraco",
-      "acceptPt": [
-        "fraqueza"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "teamwork",
-      "pt": "trabalho em equipe",
-      "cat": "career"
-    },
-    {
-      "en": "interview",
-      "pt": "entrevista",
-      "cat": "career"
-    },
-    {
-      "en": "resume",
-      "pt": "currículo",
-      "acceptEn": [
-        "CV",
-        "résumé"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "promotion",
-      "pt": "promoção",
-      "cat": "career"
-    },
-    {
-      "en": "hiring",
-      "pt": "contratação",
-      "acceptPt": [
-        "contratando"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "company",
-      "pt": "empresa",
-      "cat": "career"
-    },
-    {
-      "en": "customer",
-      "pt": "cliente",
-      "cat": "career"
-    },
-    {
-      "en": "product",
-      "pt": "produto",
-      "cat": "career"
-    },
-    {
-      "en": "market",
-      "pt": "mercado",
-      "cat": "career"
-    },
-    {
-      "en": "manager",
-      "pt": "gerente",
-      "acceptPt": [
-        "gestor",
-        "gestora"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "intern",
-      "pt": "estagiário",
-      "acceptPt": [
-        "estagiária"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "engineer",
-      "pt": "engenheiro",
-      "acceptPt": [
-        "engenheira"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "developer",
-      "pt": "desenvolvedor",
-      "acceptPt": [
-        "desenvolvedora",
-        "dev"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "salary range",
-      "pt": "faixa salarial",
-      "cat": "career"
-    },
-    {
-      "en": "job title",
-      "pt": "cargo",
-      "cat": "career"
-    },
-    {
-      "en": "full-time",
-      "pt": "tempo integral",
-      "acceptPt": [
-        "período integral"
-      ],
-      "acceptEn": [
-        "full time"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "part-time",
-      "pt": "meio período",
-      "acceptPt": [
-        "meio expediente"
-      ],
-      "acceptEn": [
-        "part time"
-      ],
-      "cat": "career"
-    },
-    {
-      "en": "onboarding",
-      "pt": "integração",
-      "acceptPt": [
-        "onboarding"
-      ],
-      "cat": "career"
-    },
-    {
       "en": "stapler",
       "pt": "grampeador",
       "cat": "office"
@@ -1772,6 +828,1652 @@
       "cat": "office"
     },
     {
+      "en": "eraser",
+      "pt": "borracha",
+      "acceptEn": [
+        "rubber"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "ruler",
+      "pt": "régua",
+      "cat": "office"
+    },
+    {
+      "en": "glue",
+      "pt": "cola",
+      "acceptPt": [
+        "colar"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "tape",
+      "pt": "fita adesiva",
+      "acceptPt": [
+        "durex",
+        "fita",
+        "fita durex"
+      ],
+      "acceptEn": [
+        "sticky tape",
+        "scotch tape"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "paper clip",
+      "pt": "clipe",
+      "acceptPt": [
+        "clipe de papel",
+        "clipes",
+        "clips"
+      ],
+      "acceptEn": [
+        "paperclip"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "highlighter",
+      "pt": "marca-texto",
+      "acceptPt": [
+        "marcador de texto"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "marker",
+      "pt": "marcador",
+      "acceptPt": [
+        "canetão",
+        "pincel atômico",
+        "caneta marcadora",
+        "pincel"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "calculator",
+      "pt": "calculadora",
+      "cat": "office"
+    },
+    {
+      "en": "notepad",
+      "pt": "bloco de notas",
+      "acceptPt": [
+        "bloquinho",
+        "bloco",
+        "caderninho"
+      ],
+      "acceptEn": [
+        "note pad",
+        "writing pad"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "clipboard",
+      "pt": "prancheta",
+      "acceptPt": [
+        "área de transferência"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "couch",
+      "pt": "sofá",
+      "acceptEn": [
+        "sofa"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "fan",
+      "pt": "ventilador",
+      "acceptPt": [
+        "fã"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "fridge",
+      "pt": "geladeira",
+      "acceptPt": [
+        "refrigerador"
+      ],
+      "acceptEn": [
+        "refrigerator"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "microwave",
+      "pt": "micro-ondas",
+      "acceptPt": [
+        "forno de micro-ondas"
+      ],
+      "acceptEn": [
+        "microwave oven"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "glass",
+      "pt": "copo",
+      "acceptPt": [
+        "vidro",
+        "taça"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "locker",
+      "pt": "armário",
+      "acceptPt": [
+        "escaninho",
+        "armário pessoal"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "box",
+      "pt": "caixa",
+      "acceptPt": [
+        "caixinha"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "backpack",
+      "pt": "mochila",
+      "acceptEn": [
+        "rucksack"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "umbrella",
+      "pt": "guarda-chuva",
+      "acceptPt": [
+        "sombrinha"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "headphones",
+      "pt": "fones de ouvido",
+      "acceptPt": [
+        "fone de ouvido",
+        "fone",
+        "fones",
+        "headset"
+      ],
+      "acceptEn": [
+        "headset",
+        "earphones",
+        "earbuds"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "clock",
+      "pt": "relógio",
+      "cat": "office"
+    },
+    {
+      "en": "wallet",
+      "pt": "carteira",
+      "acceptEn": [
+        "purse"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "wall",
+      "pt": "parede",
+      "acceptPt": [
+        "muro"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "hallway",
+      "pt": "corredor",
+      "acceptEn": [
+        "corridor",
+        "hall"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "entrance",
+      "pt": "entrada",
+      "acceptEn": [
+        "entry",
+        "way in"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "exit",
+      "pt": "saída",
+      "acceptEn": [
+        "way out"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "security guard",
+      "pt": "segurança",
+      "acceptPt": [
+        "vigia",
+        "vigilante",
+        "guarda"
+      ],
+      "acceptEn": [
+        "guard"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "kitchen",
+      "pt": "cozinha",
+      "acceptPt": [
+        "copa"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "street",
+      "pt": "rua",
+      "cat": "office"
+    },
+    {
+      "en": "corner",
+      "pt": "esquina",
+      "acceptPt": [
+        "canto"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "crosswalk",
+      "pt": "faixa de pedestres",
+      "acceptPt": [
+        "faixa de pedestre",
+        "faixa"
+      ],
+      "acceptEn": [
+        "zebra crossing",
+        "pedestrian crossing"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "traffic light",
+      "pt": "semáforo",
+      "acceptPt": [
+        "sinal",
+        "farol",
+        "sinaleiro",
+        "sinaleira",
+        "sinal de trânsito"
+      ],
+      "acceptEn": [
+        "traffic lights",
+        "stoplight"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "bus stop",
+      "pt": "ponto de ônibus",
+      "acceptPt": [
+        "parada de ônibus",
+        "ponto",
+        "parada"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "train station",
+      "pt": "estação de trem",
+      "acceptPt": [
+        "estação"
+      ],
+      "acceptEn": [
+        "railway station",
+        "station"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "downtown",
+      "pt": "centro",
+      "acceptPt": [
+        "centro da cidade"
+      ],
+      "acceptEn": [
+        "city center",
+        "city centre"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "neighborhood",
+      "pt": "bairro",
+      "acceptPt": [
+        "vizinhança"
+      ],
+      "acceptEn": [
+        "neighbourhood"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "coffee shop",
+      "pt": "cafeteria",
+      "acceptPt": [
+        "café"
+      ],
+      "acceptEn": [
+        "café"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "bakery",
+      "pt": "padaria",
+      "cat": "office"
+    },
+    {
+      "en": "gym",
+      "pt": "academia",
+      "cat": "office"
+    },
+    {
+      "en": "drugstore",
+      "pt": "farmácia",
+      "acceptPt": [
+        "drogaria"
+      ],
+      "acceptEn": [
+        "pharmacy",
+        "chemist"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "train",
+      "pt": "trem",
+      "acceptPt": [
+        "treinar"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "bike",
+      "pt": "bicicleta",
+      "acceptPt": [
+        "bici",
+        "magrela"
+      ],
+      "acceptEn": [
+        "bicycle"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "driver",
+      "pt": "motorista",
+      "acceptPt": [
+        "condutor",
+        "condutora"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "rush hour",
+      "pt": "horário de pico",
+      "acceptPt": [
+        "hora do rush",
+        "hora de pico",
+        "horário de rush"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "traffic jam",
+      "pt": "engarrafamento",
+      "acceptPt": [
+        "congestionamento",
+        "trânsito"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "delay",
+      "pt": "atraso",
+      "acceptPt": [
+        "atrasar",
+        "demora"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "walk",
+      "pt": "caminhar",
+      "acceptPt": [
+        "andar",
+        "ir a pé",
+        "caminhada",
+        "passear"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "drive",
+      "pt": "dirigir",
+      "acceptPt": [
+        "guiar"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "take the bus",
+      "pt": "pegar o ônibus",
+      "acceptPt": [
+        "pegar ônibus",
+        "ir de ônibus"
+      ],
+      "acceptEn": [
+        "catch the bus",
+        "get the bus"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "on foot",
+      "pt": "a pé",
+      "acceptPt": [
+        "andando",
+        "caminhando"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "arrive",
+      "pt": "chegar",
+      "cat": "office"
+    },
+    {
+      "en": "leave",
+      "pt": "sair",
+      "acceptPt": [
+        "ir embora",
+        "partir",
+        "deixar"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "wake up",
+      "pt": "acordar",
+      "cat": "office"
+    },
+    {
+      "en": "get up",
+      "pt": "levantar",
+      "acceptPt": [
+        "levantar-se",
+        "se levantar"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "have lunch",
+      "pt": "almoçar",
+      "acceptEn": [
+        "eat lunch"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "go home",
+      "pt": "ir para casa",
+      "acceptPt": [
+        "ir pra casa",
+        "voltar para casa",
+        "voltar pra casa",
+        "ir embora"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "take a shower",
+      "pt": "tomar banho",
+      "acceptPt": [
+        "tomar um banho"
+      ],
+      "acceptEn": [
+        "have a shower",
+        "shower"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "go to bed",
+      "pt": "ir dormir",
+      "acceptPt": [
+        "ir para a cama",
+        "ir pra cama",
+        "deitar",
+        "ir deitar"
+      ],
+      "acceptEn": [
+        "go to sleep"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "sleep",
+      "pt": "dormir",
+      "acceptPt": [
+        "sono"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "rest",
+      "pt": "descansar",
+      "acceptPt": [
+        "descanso"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "start",
+      "pt": "começar",
+      "acceptPt": [
+        "iniciar",
+        "começo",
+        "início"
+      ],
+      "acceptEn": [
+        "begin"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "finish",
+      "pt": "terminar",
+      "acceptPt": [
+        "acabar",
+        "concluir",
+        "finalizar"
+      ],
+      "acceptEn": [
+        "end"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "wait",
+      "pt": "esperar",
+      "acceptPt": [
+        "aguardar"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "take a break",
+      "pt": "fazer uma pausa",
+      "acceptPt": [
+        "dar uma pausa",
+        "fazer um intervalo",
+        "dar um tempo",
+        "descansar"
+      ],
+      "acceptEn": [
+        "have a break"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "book a room",
+      "pt": "reservar uma sala",
+      "acceptPt": [
+        "reservar sala",
+        "reservar a sala"
+      ],
+      "acceptEn": [
+        "reserve a room"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "staple",
+      "pt": "grampear",
+      "acceptPt": [
+        "grampo"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "fill out",
+      "pt": "preencher",
+      "acceptEn": [
+        "fill in"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "borrow",
+      "pt": "pegar emprestado",
+      "acceptPt": [
+        "pedir emprestado"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "lend",
+      "pt": "emprestar",
+      "cat": "office"
+    },
+    {
+      "en": "forget",
+      "pt": "esquecer",
+      "acceptPt": [
+        "esquecer-se",
+        "se esquecer"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "coffee",
+      "pt": "café",
+      "acceptPt": [
+        "cafezinho"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "tea",
+      "pt": "chá",
+      "cat": "office"
+    },
+    {
+      "en": "water",
+      "pt": "água",
+      "cat": "office"
+    },
+    {
+      "en": "juice",
+      "pt": "suco",
+      "cat": "office"
+    },
+    {
+      "en": "milk",
+      "pt": "leite",
+      "cat": "office"
+    },
+    {
+      "en": "sugar",
+      "pt": "açúcar",
+      "cat": "office"
+    },
+    {
+      "en": "snack",
+      "pt": "lanche",
+      "acceptPt": [
+        "lanchinho",
+        "petisco",
+        "belisco"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "cake",
+      "pt": "bolo",
+      "cat": "office"
+    },
+    {
+      "en": "bread",
+      "pt": "pão",
+      "cat": "office"
+    },
+    {
+      "en": "lunch",
+      "pt": "almoço",
+      "cat": "office"
+    },
+    {
+      "en": "dinner",
+      "pt": "jantar",
+      "acceptPt": [
+        "janta"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "dessert",
+      "pt": "sobremesa",
+      "cat": "office"
+    },
+    {
+      "en": "lunchbox",
+      "pt": "marmita",
+      "acceptPt": [
+        "lancheira",
+        "quentinha",
+        "marmitinha"
+      ],
+      "acceptEn": [
+        "lunch box",
+        "packed lunch"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "hungry",
+      "pt": "com fome",
+      "acceptPt": [
+        "faminto",
+        "faminta",
+        "fome",
+        "esfomeado",
+        "esfomeada"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "Monday",
+      "pt": "segunda-feira",
+      "acceptPt": [
+        "segunda"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "Tuesday",
+      "pt": "terça-feira",
+      "acceptPt": [
+        "terça"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "Wednesday",
+      "pt": "quarta-feira",
+      "acceptPt": [
+        "quarta"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "Thursday",
+      "pt": "quinta-feira",
+      "acceptPt": [
+        "quinta"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "Friday",
+      "pt": "sexta-feira",
+      "acceptPt": [
+        "sexta"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "Saturday",
+      "pt": "sábado",
+      "cat": "office"
+    },
+    {
+      "en": "Sunday",
+      "pt": "domingo",
+      "cat": "office"
+    },
+    {
+      "en": "January",
+      "pt": "janeiro",
+      "cat": "office"
+    },
+    {
+      "en": "February",
+      "pt": "fevereiro",
+      "cat": "office"
+    },
+    {
+      "en": "March",
+      "pt": "março",
+      "cat": "office"
+    },
+    {
+      "en": "April",
+      "pt": "abril",
+      "cat": "office"
+    },
+    {
+      "en": "May",
+      "pt": "maio",
+      "cat": "office"
+    },
+    {
+      "en": "June",
+      "pt": "junho",
+      "cat": "office"
+    },
+    {
+      "en": "July",
+      "pt": "julho",
+      "cat": "office"
+    },
+    {
+      "en": "August",
+      "pt": "agosto",
+      "cat": "office"
+    },
+    {
+      "en": "September",
+      "pt": "setembro",
+      "cat": "office"
+    },
+    {
+      "en": "October",
+      "pt": "outubro",
+      "cat": "office"
+    },
+    {
+      "en": "November",
+      "pt": "novembro",
+      "cat": "office"
+    },
+    {
+      "en": "December",
+      "pt": "dezembro",
+      "cat": "office"
+    },
+    {
+      "en": "morning",
+      "pt": "manhã",
+      "cat": "office"
+    },
+    {
+      "en": "afternoon",
+      "pt": "tarde",
+      "cat": "office"
+    },
+    {
+      "en": "night",
+      "pt": "noite",
+      "cat": "office"
+    },
+    {
+      "en": "noon",
+      "pt": "meio-dia",
+      "acceptEn": [
+        "midday"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "week",
+      "pt": "semana",
+      "cat": "office"
+    },
+    {
+      "en": "month",
+      "pt": "mês",
+      "cat": "office"
+    },
+    {
+      "en": "hour",
+      "pt": "hora",
+      "cat": "office"
+    },
+    {
+      "en": "day",
+      "pt": "dia",
+      "cat": "office"
+    },
+    {
+      "en": "early",
+      "pt": "cedo",
+      "cat": "office"
+    },
+    {
+      "en": "soon",
+      "pt": "logo",
+      "acceptPt": [
+        "em breve",
+        "daqui a pouco",
+        "já já"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "now",
+      "pt": "agora",
+      "acceptPt": [
+        "já"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "tonight",
+      "pt": "hoje à noite",
+      "acceptPt": [
+        "esta noite",
+        "hoje de noite"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "next week",
+      "pt": "semana que vem",
+      "acceptPt": [
+        "próxima semana",
+        "na semana que vem",
+        "semana seguinte"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "always",
+      "pt": "sempre",
+      "cat": "office"
+    },
+    {
+      "en": "never",
+      "pt": "nunca",
+      "acceptPt": [
+        "jamais"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "sometimes",
+      "pt": "às vezes",
+      "acceptPt": [
+        "de vez em quando",
+        "algumas vezes"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "medicine",
+      "pt": "remédio",
+      "acceptPt": [
+        "medicamento",
+        "medicina"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "fever",
+      "pt": "febre",
+      "cat": "office"
+    },
+    {
+      "en": "flu",
+      "pt": "gripe",
+      "cat": "office"
+    },
+    {
+      "en": "cough",
+      "pt": "tosse",
+      "acceptPt": [
+        "tossir"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "backache",
+      "pt": "dor nas costas",
+      "acceptPt": [
+        "dor de costas",
+        "dor lombar"
+      ],
+      "acceptEn": [
+        "back pain"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "sleepy",
+      "pt": "com sono",
+      "acceptPt": [
+        "sonolento",
+        "sonolenta",
+        "sono"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "healthy",
+      "pt": "saudável",
+      "cat": "office"
+    },
+    {
+      "en": "pain",
+      "pt": "dor",
+      "cat": "office"
+    },
+    {
+      "en": "workout",
+      "pt": "treino",
+      "acceptPt": [
+        "malhação",
+        "exercício",
+        "treinar",
+        "malhar"
+      ],
+      "acceptEn": [
+        "exercise"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "happy",
+      "pt": "feliz",
+      "acceptPt": [
+        "contente",
+        "alegre"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "sad",
+      "pt": "triste",
+      "cat": "office"
+    },
+    {
+      "en": "angry",
+      "pt": "bravo",
+      "acceptPt": [
+        "brava",
+        "irritado",
+        "irritada",
+        "zangado",
+        "zangada",
+        "com raiva"
+      ],
+      "acceptEn": [
+        "mad"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "upset",
+      "pt": "chateado",
+      "acceptPt": [
+        "chateada",
+        "aborrecido",
+        "aborrecida"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "scared",
+      "pt": "com medo",
+      "acceptPt": [
+        "assustado",
+        "assustada",
+        "amedrontado",
+        "amedrontada"
+      ],
+      "acceptEn": [
+        "afraid",
+        "frightened"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "grateful",
+      "pt": "grato",
+      "acceptPt": [
+        "grata",
+        "agradecido",
+        "agradecida"
+      ],
+      "acceptEn": [
+        "thankful"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "annoyed",
+      "pt": "irritado",
+      "acceptPt": [
+        "irritada",
+        "incomodado",
+        "incomodada",
+        "aborrecido",
+        "aborrecida"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "relieved",
+      "pt": "aliviado",
+      "acceptPt": [
+        "aliviada"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "overwhelmed",
+      "pt": "sobrecarregado",
+      "acceptPt": [
+        "sobrecarregada",
+        "atolado",
+        "atolada"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "ready",
+      "pt": "pronto",
+      "acceptPt": [
+        "pronta",
+        "preparado",
+        "preparada"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "awake",
+      "pt": "acordado",
+      "acceptPt": [
+        "acordada",
+        "desperto",
+        "desperta"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "quiet",
+      "pt": "silencioso",
+      "acceptPt": [
+        "silenciosa",
+        "quieto",
+        "quieta",
+        "tranquilo",
+        "tranquila"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "crowded",
+      "pt": "lotado",
+      "acceptPt": [
+        "lotada",
+        "cheio",
+        "cheia"
+      ],
+      "acceptEn": [
+        "packed",
+        "full"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "weather",
+      "pt": "tempo",
+      "acceptPt": [
+        "clima"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "rain",
+      "pt": "chuva",
+      "acceptPt": [
+        "chover"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "hot",
+      "pt": "quente",
+      "acceptPt": [
+        "calor",
+        "com calor"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "cold",
+      "pt": "frio",
+      "acceptPt": [
+        "fria",
+        "com frio",
+        "resfriado"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "shirt",
+      "pt": "camisa",
+      "acceptPt": [
+        "camiseta",
+        "blusa"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "shoes",
+      "pt": "sapatos",
+      "acceptPt": [
+        "sapato",
+        "calçados",
+        "calçado"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "tie",
+      "pt": "gravata",
+      "cat": "office"
+    },
+    {
+      "en": "coat",
+      "pt": "casaco",
+      "acceptPt": [
+        "jaqueta",
+        "sobretudo",
+        "paletó"
+      ],
+      "acceptEn": [
+        "jacket"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "stomachache",
+      "pt": "dor de barriga",
+      "acceptPt": [
+        "dor de estômago"
+      ],
+      "acceptEn": [
+        "stomach ache",
+        "bellyache"
+      ],
+      "cat": "office"
+    },
+    {
+      "en": "code",
+      "pt": "código",
+      "cat": "code"
+    },
+    {
+      "en": "function",
+      "pt": "função",
+      "cat": "code"
+    },
+    {
+      "en": "variable",
+      "pt": "variável",
+      "cat": "code"
+    },
+    {
+      "en": "loop",
+      "pt": "laço",
+      "acceptPt": [
+        "loop",
+        "repetição"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "array",
+      "pt": "vetor",
+      "acceptPt": [
+        "lista",
+        "array"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "string",
+      "pt": "texto",
+      "acceptPt": [
+        "string",
+        "cadeia de caracteres"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "number",
+      "pt": "número",
+      "cat": "code"
+    },
+    {
+      "en": "object",
+      "pt": "objeto",
+      "cat": "code"
+    },
+    {
+      "en": "class",
+      "pt": "classe",
+      "cat": "code"
+    },
+    {
+      "en": "method",
+      "pt": "método",
+      "cat": "code"
+    },
+    {
+      "en": "library",
+      "pt": "biblioteca",
+      "cat": "code"
+    },
+    {
+      "en": "database",
+      "pt": "banco de dados",
+      "cat": "code"
+    },
+    {
+      "en": "table",
+      "pt": "tabela",
+      "cat": "code"
+    },
+    {
+      "en": "query",
+      "pt": "consulta",
+      "cat": "code"
+    },
+    {
+      "en": "server",
+      "pt": "servidor",
+      "cat": "code"
+    },
+    {
+      "en": "client",
+      "pt": "cliente",
+      "cat": "code"
+    },
+    {
+      "en": "request",
+      "pt": "requisição",
+      "acceptPt": [
+        "pedido",
+        "solicitação"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "response",
+      "pt": "resposta",
+      "cat": "code"
+    },
+    {
+      "en": "error",
+      "pt": "erro",
+      "cat": "code"
+    },
+    {
+      "en": "warning",
+      "pt": "aviso",
+      "acceptPt": [
+        "alerta"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "crash",
+      "pt": "falha",
+      "acceptPt": [
+        "travamento",
+        "pane"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "fix",
+      "pt": "corrigir",
+      "acceptPt": [
+        "consertar",
+        "correção"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "test",
+      "pt": "teste",
+      "acceptPt": [
+        "testar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "build",
+      "pt": "compilação",
+      "acceptPt": [
+        "build",
+        "construir"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "version",
+      "pt": "versão",
+      "cat": "code"
+    },
+    {
+      "en": "update",
+      "pt": "atualização",
+      "acceptPt": [
+        "atualizar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "install",
+      "pt": "instalar",
+      "cat": "code"
+    },
+    {
+      "en": "download",
+      "pt": "baixar",
+      "acceptPt": [
+        "download"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "upload",
+      "pt": "enviar",
+      "acceptPt": [
+        "upload",
+        "subir"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "setup",
+      "pt": "configuração",
+      "acceptPt": [
+        "instalação"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "settings",
+      "pt": "configurações",
+      "acceptPt": [
+        "ajustes"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "feature",
+      "pt": "funcionalidade",
+      "acceptPt": [
+        "recurso",
+        "feature"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "user",
+      "pt": "usuário",
+      "acceptPt": [
+        "usuária"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "log in",
+      "pt": "entrar",
+      "acceptPt": [
+        "fazer login",
+        "logar"
+      ],
+      "acceptEn": [
+        "login",
+        "sign in"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "log out",
+      "pt": "sair",
+      "acceptPt": [
+        "deslogar",
+        "fazer logout"
+      ],
+      "acceptEn": [
+        "logout",
+        "sign out"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "sign up",
+      "pt": "cadastrar",
+      "acceptPt": [
+        "se cadastrar",
+        "inscrever-se",
+        "cadastro"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "button",
+      "pt": "botão",
+      "cat": "code"
+    },
+    {
+      "en": "window",
+      "pt": "janela",
+      "cat": "code"
+    },
+    {
+      "en": "tab",
+      "pt": "aba",
+      "cat": "code"
+    },
+    {
+      "en": "keyboard",
+      "pt": "teclado",
+      "cat": "code"
+    },
+    {
+      "en": "shortcut",
+      "pt": "atalho",
+      "cat": "code"
+    },
+    {
+      "en": "cloud",
+      "pt": "nuvem",
+      "cat": "code"
+    },
+    {
+      "en": "storage",
+      "pt": "armazenamento",
+      "cat": "code"
+    },
+    {
+      "en": "memory",
+      "pt": "memória",
+      "cat": "code"
+    },
+    {
+      "en": "performance",
+      "pt": "desempenho",
+      "acceptPt": [
+        "performance"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "security",
+      "pt": "segurança",
+      "cat": "code"
+    },
+    {
+      "en": "refactor",
+      "pt": "refatorar",
+      "acceptPt": [
+        "refatoração"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "debug",
+      "pt": "depurar",
+      "acceptPt": [
+        "debugar",
+        "depuração"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "documentation",
+      "pt": "documentação",
+      "cat": "code"
+    },
+    {
+      "en": "comment",
+      "pt": "comentário",
+      "acceptPt": [
+        "comentar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "input",
+      "pt": "entrada",
+      "cat": "code"
+    },
+    {
+      "en": "output",
+      "pt": "saída",
+      "cat": "code"
+    },
+    {
+      "en": "review",
+      "pt": "revisão",
+      "acceptPt": [
+        "revisar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "release",
+      "pt": "versão",
+      "acceptPt": [
+        "lançamento"
+      ],
+      "cat": "code"
+    },
+    {
       "en": "directory",
       "pt": "diretório",
       "acceptPt": [
@@ -2171,6 +2873,1472 @@
       "en": "dark mode",
       "pt": "modo escuro",
       "cat": "code"
+    },
+    {
+      "en": "true",
+      "pt": "verdadeiro",
+      "acceptPt": [
+        "verdadeira"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "false",
+      "pt": "falso",
+      "acceptPt": [
+        "falsa"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "list",
+      "pt": "lista",
+      "cat": "code"
+    },
+    {
+      "en": "statement",
+      "pt": "instrução",
+      "acceptPt": [
+        "declaração",
+        "sentença"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "syntax",
+      "pt": "sintaxe",
+      "cat": "code"
+    },
+    {
+      "en": "operator",
+      "pt": "operador",
+      "cat": "code"
+    },
+    {
+      "en": "constant",
+      "pt": "constante",
+      "cat": "code"
+    },
+    {
+      "en": "character",
+      "pt": "caractere",
+      "acceptPt": [
+        "caracter",
+        "letra"
+      ],
+      "acceptEn": [
+        "char"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "null",
+      "pt": "nulo",
+      "acceptPt": [
+        "nula"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "index",
+      "pt": "índice",
+      "cat": "code"
+    },
+    {
+      "en": "dictionary",
+      "pt": "dicionário",
+      "cat": "code"
+    },
+    {
+      "en": "argument",
+      "pt": "argumento",
+      "cat": "code"
+    },
+    {
+      "en": "tree",
+      "pt": "árvore",
+      "cat": "code"
+    },
+    {
+      "en": "node",
+      "pt": "nó",
+      "cat": "code"
+    },
+    {
+      "en": "module",
+      "pt": "módulo",
+      "cat": "code"
+    },
+    {
+      "en": "template",
+      "pt": "modelo",
+      "acceptPt": [
+        "gabarito"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "data type",
+      "pt": "tipo de dado",
+      "acceptPt": [
+        "tipo de dados"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "property",
+      "pt": "propriedade",
+      "acceptPt": [
+        "atributo"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "default value",
+      "pt": "valor padrão",
+      "acceptPt": [
+        "valor default"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "line",
+      "pt": "linha",
+      "cat": "code"
+    },
+    {
+      "en": "brackets",
+      "pt": "colchetes",
+      "acceptEn": [
+        "square brackets"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "parentheses",
+      "pt": "parênteses",
+      "acceptPt": [
+        "parêntese"
+      ],
+      "acceptEn": [
+        "parenthesis"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "curly braces",
+      "pt": "chaves",
+      "acceptEn": [
+        "braces",
+        "curly brackets"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "semicolon",
+      "pt": "ponto e vírgula",
+      "cat": "code"
+    },
+    {
+      "en": "comma",
+      "pt": "vírgula",
+      "cat": "code"
+    },
+    {
+      "en": "dot",
+      "pt": "ponto",
+      "acceptEn": [
+        "period",
+        "point",
+        "full stop"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "slash",
+      "pt": "barra",
+      "acceptEn": [
+        "forward slash"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "underscore",
+      "pt": "sublinhado",
+      "acceptPt": [
+        "traço baixo",
+        "underline"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "quotes",
+      "pt": "aspas",
+      "acceptEn": [
+        "quotation marks",
+        "quote marks"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "colon",
+      "pt": "dois-pontos",
+      "cat": "code"
+    },
+    {
+      "en": "uppercase",
+      "pt": "maiúscula",
+      "acceptPt": [
+        "letra maiúscula",
+        "maiúsculo",
+        "maiúsculas"
+      ],
+      "acceptEn": [
+        "upper case",
+        "capital letter",
+        "capital letters"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "lowercase",
+      "pt": "minúscula",
+      "acceptPt": [
+        "letra minúscula",
+        "minúsculo",
+        "minúsculas"
+      ],
+      "acceptEn": [
+        "lower case",
+        "small letter"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "sum",
+      "pt": "soma",
+      "acceptPt": [
+        "somatório"
+      ],
+      "acceptEn": [
+        "total"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "average",
+      "pt": "média",
+      "cat": "code"
+    },
+    {
+      "en": "percentage",
+      "pt": "porcentagem",
+      "acceptPt": [
+        "percentual",
+        "por cento",
+        "percentagem"
+      ],
+      "acceptEn": [
+        "percent"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "add",
+      "pt": "somar",
+      "acceptPt": [
+        "adicionar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "subtract",
+      "pt": "subtrair",
+      "acceptPt": [
+        "diminuir"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "multiply",
+      "pt": "multiplicar",
+      "cat": "code"
+    },
+    {
+      "en": "divide",
+      "pt": "dividir",
+      "cat": "code"
+    },
+    {
+      "en": "minimum",
+      "pt": "mínimo",
+      "acceptEn": [
+        "min"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "maximum",
+      "pt": "máximo",
+      "acceptEn": [
+        "max"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "round",
+      "pt": "arredondar",
+      "cat": "code"
+    },
+    {
+      "en": "random",
+      "pt": "aleatório",
+      "acceptPt": [
+        "aleatória"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "count",
+      "pt": "contar",
+      "acceptPt": [
+        "contagem"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "hosting",
+      "pt": "hospedagem",
+      "cat": "code"
+    },
+    {
+      "en": "web page",
+      "pt": "página da web",
+      "acceptPt": [
+        "página web",
+        "página"
+      ],
+      "acceptEn": [
+        "webpage"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "browser",
+      "pt": "navegador",
+      "cat": "code"
+    },
+    {
+      "en": "search engine",
+      "pt": "buscador",
+      "acceptPt": [
+        "mecanismo de busca",
+        "motor de busca"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "domain",
+      "pt": "domínio",
+      "cat": "code"
+    },
+    {
+      "en": "bookmark",
+      "pt": "favorito",
+      "acceptPt": [
+        "favoritos",
+        "marcador"
+      ],
+      "acceptEn": [
+        "favorite",
+        "favourite"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "history",
+      "pt": "histórico",
+      "acceptPt": [
+        "história"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "reload",
+      "pt": "recarregar",
+      "acceptPt": [
+        "atualizar a página"
+      ],
+      "acceptEn": [
+        "refresh"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "forgot password",
+      "pt": "esqueci a senha",
+      "acceptPt": [
+        "esqueci minha senha",
+        "esqueceu a senha",
+        "esqueceu sua senha"
+      ],
+      "acceptEn": [
+        "forgot your password",
+        "forgot my password"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "search bar",
+      "pt": "barra de pesquisa",
+      "acceptPt": [
+        "barra de busca"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "dropdown",
+      "pt": "lista suspensa",
+      "acceptPt": [
+        "menu suspenso"
+      ],
+      "acceptEn": [
+        "dropdown menu",
+        "drop-down menu"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "checkbox",
+      "pt": "caixa de seleção",
+      "acceptPt": [
+        "caixinha de seleção"
+      ],
+      "acceptEn": [
+        "check box",
+        "tick box"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "icon",
+      "pt": "ícone",
+      "cat": "code"
+    },
+    {
+      "en": "image",
+      "pt": "imagem",
+      "acceptPt": [
+        "figura"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "bold",
+      "pt": "negrito",
+      "cat": "code"
+    },
+    {
+      "en": "screen",
+      "pt": "tela",
+      "acceptEn": [
+        "display"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "toolbar",
+      "pt": "barra de ferramentas",
+      "acceptEn": [
+        "tool bar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "sidebar",
+      "pt": "barra lateral",
+      "acceptPt": [
+        "menu lateral"
+      ],
+      "acceptEn": [
+        "side bar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "footer",
+      "pt": "rodapé",
+      "cat": "code"
+    },
+    {
+      "en": "header",
+      "pt": "cabeçalho",
+      "cat": "code"
+    },
+    {
+      "en": "double-click",
+      "pt": "clique duplo",
+      "acceptPt": [
+        "clicar duas vezes",
+        "duplo clique",
+        "dar dois cliques"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "right-click",
+      "pt": "clique direito",
+      "acceptPt": [
+        "botão direito",
+        "clicar com direito"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "select",
+      "pt": "selecionar",
+      "acceptPt": [
+        "escolher"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "type",
+      "pt": "digitar",
+      "acceptPt": [
+        "tipo"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "press",
+      "pt": "apertar",
+      "acceptPt": [
+        "pressionar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "highlight",
+      "pt": "destacar",
+      "acceptPt": [
+        "realçar",
+        "grifar",
+        "marcar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "tap",
+      "pt": "tocar",
+      "acceptPt": [
+        "toque",
+        "tocar na tela"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "rename",
+      "pt": "renomear",
+      "cat": "code"
+    },
+    {
+      "en": "cut",
+      "pt": "recortar",
+      "acceptPt": [
+        "cortar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "duplicate",
+      "pt": "duplicar",
+      "acceptPt": [
+        "duplicado",
+        "duplicada"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "restore",
+      "pt": "restaurar",
+      "acceptPt": [
+        "recuperar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "edit",
+      "pt": "editar",
+      "cat": "code"
+    },
+    {
+      "en": "create",
+      "pt": "criar",
+      "cat": "code"
+    },
+    {
+      "en": "remove",
+      "pt": "remover",
+      "acceptPt": [
+        "tirar",
+        "retirar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "replace",
+      "pt": "substituir",
+      "acceptPt": [
+        "trocar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "find",
+      "pt": "encontrar",
+      "acceptPt": [
+        "achar",
+        "localizar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "sort",
+      "pt": "ordenar",
+      "acceptPt": [
+        "classificar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "filter",
+      "pt": "filtrar",
+      "acceptPt": [
+        "filtro"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "submit",
+      "pt": "enviar",
+      "acceptPt": [
+        "submeter"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "skip",
+      "pt": "pular",
+      "cat": "code"
+    },
+    {
+      "en": "retry",
+      "pt": "tentar de novo",
+      "acceptPt": [
+        "tentar novamente"
+      ],
+      "acceptEn": [
+        "try again"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "restart",
+      "pt": "reiniciar",
+      "acceptEn": [
+        "reboot"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "run",
+      "pt": "executar",
+      "acceptPt": [
+        "rodar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "compile",
+      "pt": "compilar",
+      "cat": "code"
+    },
+    {
+      "en": "deploy",
+      "pt": "implantar",
+      "acceptPt": [
+        "publicar",
+        "subir"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "uninstall",
+      "pt": "desinstalar",
+      "cat": "code"
+    },
+    {
+      "en": "launch",
+      "pt": "lançar",
+      "acceptPt": [
+        "iniciar",
+        "lançamento"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "freeze",
+      "pt": "travar",
+      "acceptPt": [
+        "congelar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "fail",
+      "pt": "falhar",
+      "cat": "code"
+    },
+    {
+      "en": "merge",
+      "pt": "mesclar",
+      "acceptPt": [
+        "juntar",
+        "unir"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "sync",
+      "pt": "sincronizar",
+      "acceptEn": [
+        "synchronize",
+        "synchronise"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "generate",
+      "pt": "gerar",
+      "cat": "code"
+    },
+    {
+      "en": "validate",
+      "pt": "validar",
+      "cat": "code"
+    },
+    {
+      "en": "convert",
+      "pt": "converter",
+      "cat": "code"
+    },
+    {
+      "en": "operating system",
+      "pt": "sistema operacional",
+      "acceptEn": [
+        "OS"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "desktop",
+      "pt": "área de trabalho",
+      "cat": "code"
+    },
+    {
+      "en": "recycle bin",
+      "pt": "lixeira",
+      "acceptEn": [
+        "trash"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "file name",
+      "pt": "nome do arquivo",
+      "acceptPt": [
+        "nome de arquivo"
+      ],
+      "acceptEn": [
+        "filename"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "extension",
+      "pt": "extensão",
+      "cat": "code"
+    },
+    {
+      "en": "hidden",
+      "pt": "oculto",
+      "acceptPt": [
+        "oculta",
+        "escondido",
+        "escondida"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "permission",
+      "pt": "permissão",
+      "acceptPt": [
+        "autorização"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "task manager",
+      "pt": "gerenciador de tarefas",
+      "cat": "code"
+    },
+    {
+      "en": "processor",
+      "pt": "processador",
+      "acceptEn": [
+        "CPU"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "graphics card",
+      "pt": "placa de vídeo",
+      "acceptEn": [
+        "video card",
+        "GPU",
+        "graphic card"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "motherboard",
+      "pt": "placa-mãe",
+      "cat": "code"
+    },
+    {
+      "en": "power button",
+      "pt": "botão de ligar",
+      "acceptPt": [
+        "botão liga/desliga",
+        "botão de energia"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "port",
+      "pt": "porta",
+      "acceptPt": [
+        "entrada"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "power supply",
+      "pt": "fonte de alimentação",
+      "acceptPt": [
+        "fonte"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "router",
+      "pt": "roteador",
+      "cat": "code"
+    },
+    {
+      "en": "latency",
+      "pt": "latência",
+      "cat": "code"
+    },
+    {
+      "en": "signal",
+      "pt": "sinal",
+      "cat": "code"
+    },
+    {
+      "en": "bandwidth",
+      "pt": "largura de banda",
+      "acceptPt": [
+        "banda"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "wireless",
+      "pt": "sem fio",
+      "cat": "code"
+    },
+    {
+      "en": "connect",
+      "pt": "conectar",
+      "acceptPt": [
+        "conectar-se",
+        "se conectar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "disconnect",
+      "pt": "desconectar",
+      "acceptPt": [
+        "desconectar-se",
+        "se desconectar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "attack",
+      "pt": "ataque",
+      "acceptPt": [
+        "atacar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "threat",
+      "pt": "ameaça",
+      "cat": "code"
+    },
+    {
+      "en": "lock",
+      "pt": "bloquear",
+      "acceptPt": [
+        "trancar",
+        "travar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "unlock",
+      "pt": "desbloquear",
+      "acceptPt": [
+        "destravar",
+        "destrancar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "encryption",
+      "pt": "criptografia",
+      "acceptPt": [
+        "encriptação"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "authentication",
+      "pt": "autenticação",
+      "cat": "code"
+    },
+    {
+      "en": "access",
+      "pt": "acesso",
+      "acceptPt": [
+        "acessar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "leak",
+      "pt": "vazamento",
+      "acceptPt": [
+        "vazar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "privacy",
+      "pt": "privacidade",
+      "cat": "code"
+    },
+    {
+      "en": "vulnerability",
+      "pt": "vulnerabilidade",
+      "acceptPt": [
+        "falha de segurança",
+        "brecha"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "data",
+      "pt": "dados",
+      "cat": "code"
+    },
+    {
+      "en": "row",
+      "pt": "linha",
+      "cat": "code"
+    },
+    {
+      "en": "primary key",
+      "pt": "chave primária",
+      "cat": "code"
+    },
+    {
+      "en": "foreign key",
+      "pt": "chave estrangeira",
+      "cat": "code"
+    },
+    {
+      "en": "cell",
+      "pt": "célula",
+      "acceptPt": [
+        "celular"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "sample",
+      "pt": "amostra",
+      "cat": "code"
+    },
+    {
+      "en": "empty",
+      "pt": "vazio",
+      "acceptPt": [
+        "vazia"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "full",
+      "pt": "cheio",
+      "acceptPt": [
+        "cheia",
+        "completo",
+        "completa",
+        "lotado",
+        "lotada"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "broken",
+      "pt": "quebrado",
+      "acceptPt": [
+        "quebrada",
+        "com defeito"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "valid",
+      "pt": "válido",
+      "acceptPt": [
+        "válida"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "invalid",
+      "pt": "inválido",
+      "acceptPt": [
+        "inválida"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "public",
+      "pt": "público",
+      "acceptPt": [
+        "pública"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "private",
+      "pt": "privado",
+      "acceptPt": [
+        "privada",
+        "particular"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "fast",
+      "pt": "rápido",
+      "acceptPt": [
+        "rápida",
+        "veloz"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "slow",
+      "pt": "lento",
+      "acceptPt": [
+        "lenta",
+        "devagar"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "safe",
+      "pt": "seguro",
+      "acceptPt": [
+        "segura"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "typo",
+      "pt": "erro de digitação",
+      "acceptPt": [
+        "erro de grafia"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "timeout",
+      "pt": "tempo esgotado",
+      "acceptPt": [
+        "tempo limite",
+        "tempo excedido"
+      ],
+      "acceptEn": [
+        "time out"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "edge case",
+      "pt": "caso extremo",
+      "acceptPt": [
+        "caso limite",
+        "caso de borda"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "enabled",
+      "pt": "ativado",
+      "acceptPt": [
+        "ativada",
+        "habilitado",
+        "habilitada"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "expected",
+      "pt": "esperado",
+      "acceptPt": [
+        "esperada"
+      ],
+      "cat": "code"
+    },
+    {
+      "en": "agenda",
+      "pt": "pauta",
+      "acceptPt": [
+        "agenda"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "call",
+      "pt": "chamada",
+      "acceptPt": [
+        "ligação",
+        "call"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "meeting",
+      "pt": "reunião",
+      "cat": "meetings"
+    },
+    {
+      "en": "mute",
+      "pt": "mudo",
+      "acceptPt": [
+        "silenciar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "camera",
+      "pt": "câmera",
+      "cat": "meetings"
+    },
+    {
+      "en": "microphone",
+      "pt": "microfone",
+      "cat": "meetings"
+    },
+    {
+      "en": "share",
+      "pt": "compartilhar",
+      "cat": "meetings"
+    },
+    {
+      "en": "presentation",
+      "pt": "apresentação",
+      "cat": "meetings"
+    },
+    {
+      "en": "question",
+      "pt": "pergunta",
+      "acceptPt": [
+        "dúvida"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "answer",
+      "pt": "resposta",
+      "acceptPt": [
+        "responder"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "idea",
+      "pt": "ideia",
+      "cat": "meetings"
+    },
+    {
+      "en": "agree",
+      "pt": "concordar",
+      "acceptPt": [
+        "concordo"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "disagree",
+      "pt": "discordar",
+      "acceptPt": [
+        "discordo"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "opinion",
+      "pt": "opinião",
+      "cat": "meetings"
+    },
+    {
+      "en": "suggestion",
+      "pt": "sugestão",
+      "cat": "meetings"
+    },
+    {
+      "en": "proposal",
+      "pt": "proposta",
+      "cat": "meetings"
+    },
+    {
+      "en": "decision",
+      "pt": "decisão",
+      "cat": "meetings"
+    },
+    {
+      "en": "summary",
+      "pt": "resumo",
+      "cat": "meetings"
+    },
+    {
+      "en": "next steps",
+      "pt": "próximos passos",
+      "cat": "meetings"
+    },
+    {
+      "en": "follow up",
+      "pt": "acompanhar",
+      "acceptPt": [
+        "dar retorno",
+        "retorno",
+        "follow-up"
+      ],
+      "acceptEn": [
+        "follow-up"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "action item",
+      "pt": "pendência",
+      "acceptPt": [
+        "item de ação",
+        "tarefa"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "notes",
+      "pt": "anotações",
+      "acceptPt": [
+        "notas"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "recording",
+      "pt": "gravação",
+      "cat": "meetings"
+    },
+    {
+      "en": "invite",
+      "pt": "convite",
+      "acceptPt": [
+        "convidar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "reschedule",
+      "pt": "remarcar",
+      "acceptPt": [
+        "reagendar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "cancel",
+      "pt": "cancelar",
+      "cat": "meetings"
+    },
+    {
+      "en": "postpone",
+      "pt": "adiar",
+      "cat": "meetings"
+    },
+    {
+      "en": "on time",
+      "pt": "na hora",
+      "acceptPt": [
+        "pontual",
+        "no horário"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "late",
+      "pt": "atrasado",
+      "acceptPt": [
+        "atrasada"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "sorry",
+      "pt": "desculpe",
+      "acceptPt": [
+        "desculpa",
+        "foi mal"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "please",
+      "pt": "por favor",
+      "cat": "meetings"
+    },
+    {
+      "en": "excuse me",
+      "pt": "com licença",
+      "acceptPt": [
+        "licença"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "good point",
+      "pt": "bom ponto",
+      "acceptPt": [
+        "boa observação"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "makes sense",
+      "pt": "faz sentido",
+      "cat": "meetings"
+    },
+    {
+      "en": "I see",
+      "pt": "entendi",
+      "acceptPt": [
+        "entendo",
+        "sei"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "of course",
+      "pt": "claro",
+      "acceptPt": [
+        "com certeza"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "no worries",
+      "pt": "sem problemas",
+      "acceptPt": [
+        "tranquilo",
+        "sem problema"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "go ahead",
+      "pt": "pode falar",
+      "acceptPt": [
+        "pode seguir",
+        "vai em frente"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "hold on",
+      "pt": "espera aí",
+      "acceptPt": [
+        "um momento",
+        "aguarde",
+        "espera"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "speak up",
+      "pt": "fale mais alto",
+      "acceptPt": [
+        "fala mais alto"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "repeat",
+      "pt": "repetir",
+      "cat": "meetings"
+    },
+    {
+      "en": "understand",
+      "pt": "entender",
+      "acceptPt": [
+        "entendo"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "explain",
+      "pt": "explicar",
+      "cat": "meetings"
+    },
+    {
+      "en": "deadline",
+      "pt": "prazo",
+      "cat": "meetings"
+    },
+    {
+      "en": "priority",
+      "pt": "prioridade",
+      "cat": "meetings"
     },
     {
       "en": "sounds good",
@@ -2844,6 +5012,1897 @@
       "cat": "meetings"
     },
     {
+      "en": "mention",
+      "pt": "mencionar",
+      "acceptPt": [
+        "citar",
+        "comentar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "remind",
+      "pt": "lembrar",
+      "acceptPt": [
+        "relembrar",
+        "fazer lembrar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "describe",
+      "pt": "descrever",
+      "cat": "meetings"
+    },
+    {
+      "en": "suggest",
+      "pt": "sugerir",
+      "acceptPt": [
+        "propor"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "convince",
+      "pt": "convencer",
+      "cat": "meetings"
+    },
+    {
+      "en": "tell",
+      "pt": "contar",
+      "acceptPt": [
+        "dizer",
+        "falar",
+        "avisar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "talk",
+      "pt": "conversar",
+      "acceptPt": [
+        "falar",
+        "bater papo"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "speak",
+      "pt": "falar",
+      "acceptPt": [
+        "conversar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "recommend",
+      "pt": "recomendar",
+      "acceptPt": [
+        "indicar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "present",
+      "pt": "apresentar",
+      "cat": "meetings"
+    },
+    {
+      "en": "show",
+      "pt": "mostrar",
+      "acceptPt": [
+        "exibir"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "point out",
+      "pt": "apontar",
+      "acceptPt": [
+        "destacar",
+        "ressaltar",
+        "observar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "summarize",
+      "pt": "resumir",
+      "acceptPt": [
+        "fazer um resumo"
+      ],
+      "acceptEn": [
+        "summarise",
+        "sum up"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "argue",
+      "pt": "argumentar",
+      "acceptPt": [
+        "discutir",
+        "brigar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "complain",
+      "pt": "reclamar",
+      "acceptPt": [
+        "se queixar",
+        "queixar-se"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "warn",
+      "pt": "avisar",
+      "acceptPt": [
+        "alertar",
+        "advertir"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "promise",
+      "pt": "prometer",
+      "cat": "meetings"
+    },
+    {
+      "en": "apologize",
+      "pt": "pedir desculpas",
+      "acceptPt": [
+        "se desculpar",
+        "desculpar-se"
+      ],
+      "acceptEn": [
+        "apologise"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "join",
+      "pt": "entrar",
+      "acceptPt": [
+        "participar",
+        "juntar-se",
+        "se juntar",
+        "entrar na call"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "guess",
+      "pt": "adivinhar",
+      "acceptPt": [
+        "chutar",
+        "supor"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "prepare",
+      "pt": "preparar",
+      "acceptPt": [
+        "se preparar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "check",
+      "pt": "verificar",
+      "acceptPt": [
+        "conferir",
+        "checar",
+        "olhar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "focus",
+      "pt": "focar",
+      "acceptPt": [
+        "se concentrar",
+        "concentrar",
+        "focar em"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "prioritize",
+      "pt": "priorizar",
+      "acceptEn": [
+        "prioritise"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "estimate",
+      "pt": "estimar",
+      "acceptPt": [
+        "estimativa",
+        "calcular"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "recap",
+      "pt": "recapitular",
+      "acceptPt": [
+        "resumo",
+        "recapitulação"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "reach out",
+      "pt": "entrar em contato",
+      "acceptPt": [
+        "contatar",
+        "procurar",
+        "falar com"
+      ],
+      "acceptEn": [
+        "contact",
+        "get in touch"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "get back to",
+      "pt": "retornar",
+      "acceptPt": [
+        "dar retorno",
+        "responder"
+      ],
+      "acceptEn": [
+        "get back"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "figure out",
+      "pt": "entender",
+      "acceptPt": [
+        "descobrir",
+        "resolver",
+        "sacar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "find out",
+      "pt": "descobrir",
+      "acceptPt": [
+        "saber",
+        "ficar sabendo",
+        "averiguar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "bring up",
+      "pt": "puxar o assunto",
+      "acceptPt": [
+        "mencionar",
+        "tocar no assunto",
+        "trazer à tona"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "look into",
+      "pt": "investigar",
+      "acceptPt": [
+        "analisar",
+        "verificar",
+        "dar uma olhada"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "take notes",
+      "pt": "anotar",
+      "acceptPt": [
+        "fazer anotações",
+        "tomar notas",
+        "tomar nota"
+      ],
+      "acceptEn": [
+        "take note"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "can't hear you",
+      "pt": "não te ouço",
+      "acceptPt": [
+        "não estou te ouvindo",
+        "não consigo te ouvir",
+        "não tô te ouvindo",
+        "não ouço"
+      ],
+      "acceptEn": [
+        "I can't hear you"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "one moment",
+      "pt": "um momento",
+      "acceptPt": [
+        "só um momento",
+        "um instante",
+        "um minuto",
+        "um segundo"
+      ],
+      "acceptEn": [
+        "just a moment",
+        "one second",
+        "just a second",
+        "one sec"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "my bad",
+      "pt": "foi mal",
+      "acceptPt": [
+        "erro meu",
+        "culpa minha",
+        "falha minha"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "you're on mute",
+      "pt": "está no mudo",
+      "acceptPt": [
+        "você está no mudo",
+        "tá no mudo",
+        "você tá no mudo"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "share your screen",
+      "pt": "compartilhe sua tela",
+      "acceptPt": [
+        "compartilhar a tela",
+        "compartilha a tela",
+        "compartilhar sua tela",
+        "compartilhe a tela"
+      ],
+      "acceptEn": [
+        "share screen",
+        "share the screen"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "you're frozen",
+      "pt": "você travou",
+      "acceptPt": [
+        "você congelou",
+        "a imagem travou",
+        "tá travado",
+        "travou"
+      ],
+      "acceptEn": [
+        "you froze"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "bad connection",
+      "pt": "conexão ruim",
+      "acceptPt": [
+        "internet ruim",
+        "sinal ruim",
+        "conexão fraca"
+      ],
+      "acceptEn": [
+        "poor connection",
+        "weak connection"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "can you repeat",
+      "pt": "pode repetir",
+      "acceptPt": [
+        "você pode repetir",
+        "repete",
+        "repete por favor"
+      ],
+      "acceptEn": [
+        "could you repeat",
+        "can you repeat that",
+        "repeat please"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "slow down",
+      "pt": "mais devagar",
+      "acceptPt": [
+        "fala mais devagar",
+        "devagar",
+        "vai mais devagar"
+      ],
+      "acceptEn": [
+        "slower please",
+        "speak slowly",
+        "speak slower"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "I'm back",
+      "pt": "voltei",
+      "acceptPt": [
+        "estou de volta",
+        "tô de volta",
+        "já voltei"
+      ],
+      "acceptEn": [
+        "back"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "let's start",
+      "pt": "vamos começar",
+      "acceptPt": [
+        "vamos iniciar",
+        "bora começar"
+      ],
+      "acceptEn": [
+        "let's begin",
+        "shall we start"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "let's continue",
+      "pt": "vamos continuar",
+      "acceptPt": [
+        "vamos seguir",
+        "bora continuar",
+        "vamos em frente"
+      ],
+      "acceptEn": [
+        "let's move on",
+        "let's keep going"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "that's all",
+      "pt": "é isso",
+      "acceptPt": [
+        "é tudo",
+        "isso é tudo",
+        "só isso",
+        "era isso"
+      ],
+      "acceptEn": [
+        "that's it"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "that's right",
+      "pt": "isso mesmo",
+      "acceptPt": [
+        "está certo",
+        "é isso",
+        "certo",
+        "tá certo"
+      ],
+      "acceptEn": [
+        "right",
+        "correct"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "no way",
+      "pt": "de jeito nenhum",
+      "acceptPt": [
+        "nem pensar",
+        "sem chance",
+        "não acredito"
+      ],
+      "acceptEn": [
+        "not a chance"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "totally agree",
+      "pt": "concordo totalmente",
+      "acceptPt": [
+        "concordo plenamente",
+        "concordo muito",
+        "concordo completamente"
+      ],
+      "acceptEn": [
+        "I totally agree",
+        "completely agree",
+        "absolutely agree",
+        "I completely agree"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "I'm not convinced",
+      "pt": "não estou convencido",
+      "acceptPt": [
+        "não estou convencida",
+        "não tô convencido",
+        "não tô convencida",
+        "não me convenceu"
+      ],
+      "acceptEn": [
+        "not convinced"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "you're right",
+      "pt": "você tem razão",
+      "acceptPt": [
+        "tem razão",
+        "você está certo",
+        "você está certa",
+        "está certo"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "not really",
+      "pt": "na verdade não",
+      "acceptPt": [
+        "não muito",
+        "nem tanto",
+        "não exatamente"
+      ],
+      "acceptEn": [
+        "not exactly",
+        "not much"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "it depends",
+      "pt": "depende",
+      "acceptPt": [
+        "isso depende",
+        "vai depender"
+      ],
+      "acceptEn": [
+        "that depends",
+        "depends"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "good question",
+      "pt": "boa pergunta",
+      "acceptPt": [
+        "ótima pergunta"
+      ],
+      "acceptEn": [
+        "great question",
+        "nice question"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "your thoughts",
+      "pt": "sua opinião",
+      "acceptPt": [
+        "o que você acha",
+        "o que acha",
+        "suas ideias"
+      ],
+      "acceptEn": [
+        "any thoughts",
+        "what do you think"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "any updates",
+      "pt": "alguma novidade",
+      "acceptPt": [
+        "alguma atualização",
+        "novidades",
+        "tem novidade"
+      ],
+      "acceptEn": [
+        "any news",
+        "any update"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "any comments",
+      "pt": "algum comentário",
+      "acceptPt": [
+        "comentários",
+        "alguma observação"
+      ],
+      "acceptEn": [
+        "any comment",
+        "any feedback"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "let me think",
+      "pt": "deixa eu pensar",
+      "acceptPt": [
+        "vou pensar",
+        "me deixa pensar",
+        "deixe-me pensar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "let me explain",
+      "pt": "deixa eu explicar",
+      "acceptPt": [
+        "vou explicar",
+        "me deixa explicar",
+        "deixe-me explicar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "running late",
+      "pt": "estou atrasado",
+      "acceptPt": [
+        "estou atrasada",
+        "tô atrasado",
+        "tô atrasada",
+        "vou atrasar",
+        "vou me atrasar"
+      ],
+      "acceptEn": [
+        "I'm running late",
+        "I'm late"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "on my way",
+      "pt": "a caminho",
+      "acceptPt": [
+        "estou a caminho",
+        "tô indo",
+        "tô chegando",
+        "indo"
+      ],
+      "acceptEn": [
+        "I'm on my way",
+        "coming"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "see you tomorrow",
+      "pt": "até amanhã",
+      "acceptPt": [
+        "te vejo amanhã",
+        "nos vemos amanhã"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "talk soon",
+      "pt": "falamos em breve",
+      "acceptPt": [
+        "a gente se fala",
+        "nos falamos",
+        "até logo",
+        "falamos depois"
+      ],
+      "acceptEn": [
+        "talk to you soon",
+        "speak soon",
+        "talk later"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "good morning",
+      "pt": "bom dia",
+      "cat": "meetings"
+    },
+    {
+      "en": "good afternoon",
+      "pt": "boa tarde",
+      "cat": "meetings"
+    },
+    {
+      "en": "good evening",
+      "pt": "boa noite",
+      "acceptEn": [
+        "good night"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "hello everyone",
+      "pt": "olá a todos",
+      "acceptPt": [
+        "oi pessoal",
+        "oi gente",
+        "olá pessoal",
+        "oi a todos",
+        "bom dia a todos"
+      ],
+      "acceptEn": [
+        "hi everyone",
+        "hi all",
+        "hello all",
+        "hey everyone",
+        "hi everybody"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "thank you",
+      "pt": "obrigado",
+      "acceptPt": [
+        "obrigada",
+        "valeu",
+        "muito obrigado",
+        "muito obrigada"
+      ],
+      "acceptEn": [
+        "thanks",
+        "thank you very much",
+        "thanks a lot"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "thanks everyone",
+      "pt": "obrigado a todos",
+      "acceptPt": [
+        "obrigada a todos",
+        "valeu pessoal",
+        "obrigado pessoal",
+        "obrigada pessoal",
+        "valeu galera"
+      ],
+      "acceptEn": [
+        "thank you all",
+        "thanks all",
+        "thank you everyone"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "nice meeting you",
+      "pt": "prazer em conhecer",
+      "acceptPt": [
+        "foi um prazer",
+        "prazer em te conhecer",
+        "prazer",
+        "prazer em conhecê-lo",
+        "prazer em conhecê-la"
+      ],
+      "acceptEn": [
+        "nice to meet you",
+        "pleased to meet you"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "welcome",
+      "pt": "bem-vindo",
+      "acceptPt": [
+        "bem-vinda",
+        "bem-vindos",
+        "sejam bem-vindos",
+        "seja bem-vindo"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "glad to hear",
+      "pt": "que bom",
+      "acceptPt": [
+        "fico feliz em saber",
+        "que bom saber",
+        "que ótimo"
+      ],
+      "acceptEn": [
+        "glad to hear that",
+        "good to hear",
+        "happy to hear"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "sorry to interrupt",
+      "pt": "desculpe interromper",
+      "acceptPt": [
+        "desculpa interromper",
+        "desculpe a interrupção",
+        "perdão pela interrupção",
+        "desculpa atrapalhar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "sorry I'm late",
+      "pt": "desculpe o atraso",
+      "acceptPt": [
+        "desculpa o atraso",
+        "foi mal o atraso",
+        "perdão pelo atraso",
+        "desculpe a demora"
+      ],
+      "acceptEn": [
+        "sorry for being late",
+        "sorry for the delay"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "no idea",
+      "pt": "não faço ideia",
+      "acceptPt": [
+        "sei lá",
+        "não tenho ideia",
+        "nem ideia",
+        "não sei"
+      ],
+      "acceptEn": [
+        "I have no idea",
+        "no clue"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "never mind",
+      "pt": "deixa pra lá",
+      "acceptPt": [
+        "deixa para lá",
+        "esquece",
+        "não importa",
+        "esquece isso"
+      ],
+      "acceptEn": [
+        "forget it",
+        "nevermind"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "that's true",
+      "pt": "é verdade",
+      "acceptPt": [
+        "verdade",
+        "isso é verdade",
+        "é mesmo"
+      ],
+      "acceptEn": [
+        "true",
+        "so true"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "I hope so",
+      "pt": "espero que sim",
+      "acceptPt": [
+        "tomara",
+        "assim espero",
+        "tomara que sim"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "why not",
+      "pt": "por que não",
+      "acceptPt": [
+        "porque não",
+        "pq não"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "what time",
+      "pt": "que horas",
+      "acceptPt": [
+        "a que horas",
+        "que hora"
+      ],
+      "acceptEn": [
+        "at what time"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "how long",
+      "pt": "quanto tempo",
+      "acceptPt": [
+        "por quanto tempo",
+        "quanto tempo leva",
+        "quanto tempo dura"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "how about",
+      "pt": "que tal",
+      "acceptPt": [
+        "e se",
+        "o que acha de"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "how come",
+      "pt": "como assim",
+      "acceptPt": [
+        "por quê",
+        "como pode"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "what happened",
+      "pt": "o que aconteceu",
+      "acceptPt": [
+        "o que houve",
+        "que houve",
+        "que aconteceu"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "are you there",
+      "pt": "você está aí",
+      "acceptPt": [
+        "tá aí",
+        "está aí",
+        "você tá aí",
+        "alguém aí"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "all good",
+      "pt": "tudo certo",
+      "acceptPt": [
+        "tudo bem",
+        "está tudo bem",
+        "tá tudo bem",
+        "tudo tranquilo"
+      ],
+      "acceptEn": [
+        "all fine",
+        "everything's fine"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "first",
+      "pt": "primeiro",
+      "acceptPt": [
+        "primeiramente",
+        "em primeiro lugar"
+      ],
+      "acceptEn": [
+        "firstly",
+        "first of all"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "then",
+      "pt": "depois",
+      "acceptPt": [
+        "então",
+        "em seguida"
+      ],
+      "acceptEn": [
+        "after that",
+        "next"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "finally",
+      "pt": "finalmente",
+      "acceptPt": [
+        "por fim",
+        "enfim"
+      ],
+      "acceptEn": [
+        "at last",
+        "lastly"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "because",
+      "pt": "porque",
+      "acceptPt": [
+        "pois"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "so",
+      "pt": "então",
+      "acceptPt": [
+        "por isso",
+        "aí"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "almost",
+      "pt": "quase",
+      "acceptEn": [
+        "nearly"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "already",
+      "pt": "já",
+      "cat": "meetings"
+    },
+    {
+      "en": "still",
+      "pt": "ainda",
+      "cat": "meetings"
+    },
+    {
+      "en": "again",
+      "pt": "de novo",
+      "acceptPt": [
+        "novamente",
+        "outra vez"
+      ],
+      "acceptEn": [
+        "once again",
+        "once more"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "later",
+      "pt": "mais tarde",
+      "acceptPt": [
+        "depois",
+        "mais pra frente"
+      ],
+      "acceptEn": [
+        "afterwards"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "right now",
+      "pt": "agora mesmo",
+      "acceptPt": [
+        "neste momento",
+        "nesse momento",
+        "já"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "instead",
+      "pt": "em vez disso",
+      "acceptPt": [
+        "ao invés disso",
+        "no lugar",
+        "em vez"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "although",
+      "pt": "embora",
+      "acceptPt": [
+        "apesar de",
+        "mesmo que",
+        "ainda que"
+      ],
+      "acceptEn": [
+        "though",
+        "even though"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "so far",
+      "pt": "até agora",
+      "acceptPt": [
+        "até aqui",
+        "até o momento",
+        "por enquanto"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "at least",
+      "pt": "pelo menos",
+      "acceptPt": [
+        "no mínimo",
+        "ao menos"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "at the moment",
+      "pt": "no momento",
+      "acceptPt": [
+        "neste momento",
+        "nesse momento",
+        "agora"
+      ],
+      "acceptEn": [
+        "currently"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "in short",
+      "pt": "resumindo",
+      "acceptPt": [
+        "em resumo",
+        "em suma",
+        "resumidamente",
+        "em poucas palavras"
+      ],
+      "acceptEn": [
+        "in summary",
+        "to sum up",
+        "in a nutshell"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "for now",
+      "pt": "por enquanto",
+      "acceptPt": [
+        "por ora",
+        "por agora"
+      ],
+      "acceptEn": [
+        "for the moment"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "almost done",
+      "pt": "quase pronto",
+      "acceptPt": [
+        "quase pronta",
+        "quase terminando",
+        "quase lá",
+        "quase acabando"
+      ],
+      "acceptEn": [
+        "nearly done",
+        "almost finished",
+        "almost there"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "topic",
+      "pt": "assunto",
+      "acceptPt": [
+        "tema",
+        "tópico"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "issue",
+      "pt": "questão",
+      "acceptPt": [
+        "problema",
+        "assunto",
+        "ponto"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "purpose",
+      "pt": "propósito",
+      "acceptPt": [
+        "objetivo",
+        "finalidade"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "result",
+      "pt": "resultado",
+      "cat": "meetings"
+    },
+    {
+      "en": "detail",
+      "pt": "detalhe",
+      "cat": "meetings"
+    },
+    {
+      "en": "example",
+      "pt": "exemplo",
+      "cat": "meetings"
+    },
+    {
+      "en": "option",
+      "pt": "opção",
+      "acceptPt": [
+        "alternativa"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "risk",
+      "pt": "risco",
+      "cat": "meetings"
+    },
+    {
+      "en": "advantage",
+      "pt": "vantagem",
+      "acceptEn": [
+        "benefit",
+        "pro"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "disadvantage",
+      "pt": "desvantagem",
+      "acceptEn": [
+        "downside",
+        "con",
+        "drawback"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "pros and cons",
+      "pt": "prós e contras",
+      "acceptPt": [
+        "vantagens e desvantagens"
+      ],
+      "acceptEn": [
+        "advantages and disadvantages"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "misunderstanding",
+      "pt": "mal-entendido",
+      "acceptPt": [
+        "confusão",
+        "equívoco"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "consensus",
+      "pt": "consenso",
+      "cat": "meetings"
+    },
+    {
+      "en": "compromise",
+      "pt": "meio-termo",
+      "acceptPt": [
+        "acordo",
+        "concessão"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "discussion",
+      "pt": "discussão",
+      "acceptPt": [
+        "debate",
+        "conversa"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "meaning",
+      "pt": "significado",
+      "acceptPt": [
+        "sentido"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "everyone",
+      "pt": "todos",
+      "acceptPt": [
+        "todo mundo",
+        "pessoal",
+        "galera",
+        "todas"
+      ],
+      "acceptEn": [
+        "everybody",
+        "all"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "minute",
+      "pt": "minuto",
+      "cat": "meetings"
+    },
+    {
+      "en": "this afternoon",
+      "pt": "hoje à tarde",
+      "acceptPt": [
+        "esta tarde",
+        "essa tarde",
+        "hoje de tarde"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "this week",
+      "pt": "esta semana",
+      "acceptPt": [
+        "essa semana",
+        "nesta semana",
+        "nessa semana"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "last week",
+      "pt": "semana passada",
+      "acceptPt": [
+        "na semana passada"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "every day",
+      "pt": "todo dia",
+      "acceptPt": [
+        "todos os dias",
+        "diariamente"
+      ],
+      "acceptEn": [
+        "daily",
+        "everyday"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "surprised",
+      "pt": "surpreso",
+      "acceptPt": [
+        "surpresa"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "glad",
+      "pt": "contente",
+      "acceptPt": [
+        "feliz",
+        "alegre",
+        "satisfeito",
+        "satisfeita"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "confused",
+      "pt": "confuso",
+      "acceptPt": [
+        "confusa"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "disappointed",
+      "pt": "decepcionado",
+      "acceptPt": [
+        "decepcionada",
+        "desapontado",
+        "desapontada"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "impressed",
+      "pt": "impressionado",
+      "acceptPt": [
+        "impressionada"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "sure",
+      "pt": "claro",
+      "acceptPt": [
+        "com certeza",
+        "certo",
+        "certeza",
+        "seguro",
+        "segura"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "afraid",
+      "pt": "com medo",
+      "acceptPt": [
+        "assustado",
+        "assustada",
+        "receoso",
+        "receosa"
+      ],
+      "acceptEn": [
+        "scared"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "great",
+      "pt": "ótimo",
+      "acceptPt": [
+        "ótima",
+        "excelente"
+      ],
+      "acceptEn": [
+        "excellent"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "terrible",
+      "pt": "terrível",
+      "acceptPt": [
+        "horrível",
+        "péssimo",
+        "péssima"
+      ],
+      "acceptEn": [
+        "awful",
+        "horrible"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "go on",
+      "pt": "continue",
+      "acceptPt": [
+        "pode continuar",
+        "continua",
+        "prossiga",
+        "pode seguir"
+      ],
+      "acceptEn": [
+        "carry on",
+        "keep going"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "brainstorm",
+      "pt": "chuva de ideias",
+      "acceptPt": [
+        "tempestade de ideias"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "due date",
+      "pt": "data de entrega",
+      "acceptPt": [
+        "prazo",
+        "vencimento",
+        "data limite"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "attend",
+      "pt": "comparecer",
+      "acceptPt": [
+        "participar",
+        "ir",
+        "estar presente"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "free",
+      "pt": "livre",
+      "acceptPt": [
+        "disponível",
+        "desocupado",
+        "desocupada",
+        "de graça",
+        "grátis"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "tomorrow morning",
+      "pt": "amanhã de manhã",
+      "acceptPt": [
+        "amanhã cedo",
+        "amanhã pela manhã"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "last month",
+      "pt": "mês passado",
+      "acceptPt": [
+        "no mês passado"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "next month",
+      "pt": "mês que vem",
+      "acceptPt": [
+        "próximo mês",
+        "no mês que vem",
+        "no próximo mês"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "welcome back",
+      "pt": "bem-vindo de volta",
+      "acceptPt": [
+        "bem-vinda de volta",
+        "que bom que voltou"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "take care",
+      "pt": "se cuida",
+      "acceptPt": [
+        "cuide-se",
+        "se cuide",
+        "fica bem",
+        "fique bem"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "bye",
+      "pt": "tchau",
+      "acceptPt": [
+        "adeus",
+        "até mais"
+      ],
+      "acceptEn": [
+        "goodbye",
+        "bye-bye"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "hi",
+      "pt": "oi",
+      "acceptPt": [
+        "olá",
+        "e aí"
+      ],
+      "acceptEn": [
+        "hello",
+        "hey"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "approve",
+      "pt": "aprovar",
+      "acceptPt": [
+        "autorizar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "calm down",
+      "pt": "calma",
+      "acceptPt": [
+        "se acalme",
+        "acalme-se",
+        "fica calmo",
+        "fique calmo",
+        "se acalmar",
+        "acalmar"
+      ],
+      "cat": "meetings"
+    },
+    {
+      "en": "job",
+      "pt": "emprego",
+      "acceptPt": [
+        "trabalho",
+        "vaga"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "career",
+      "pt": "carreira",
+      "cat": "career"
+    },
+    {
+      "en": "skill",
+      "pt": "habilidade",
+      "acceptPt": [
+        "competência"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "experience",
+      "pt": "experiência",
+      "cat": "career"
+    },
+    {
+      "en": "hire",
+      "pt": "contratar",
+      "cat": "career"
+    },
+    {
+      "en": "fire",
+      "pt": "demitir",
+      "acceptPt": [
+        "despedir",
+        "mandar embora"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "quit",
+      "pt": "pedir demissão",
+      "acceptPt": [
+        "sair",
+        "desistir"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "raise",
+      "pt": "aumento",
+      "acceptPt": [
+        "aumento de salário"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "offer",
+      "pt": "oferta",
+      "acceptPt": [
+        "proposta"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "contract",
+      "pt": "contrato",
+      "cat": "career"
+    },
+    {
+      "en": "benefits",
+      "pt": "benefícios",
+      "cat": "career"
+    },
+    {
+      "en": "growth",
+      "pt": "crescimento",
+      "cat": "career"
+    },
+    {
+      "en": "learn",
+      "pt": "aprender",
+      "cat": "career"
+    },
+    {
+      "en": "challenge",
+      "pt": "desafio",
+      "cat": "career"
+    },
+    {
+      "en": "achievement",
+      "pt": "conquista",
+      "acceptPt": [
+        "realização"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "leadership",
+      "pt": "liderança",
+      "cat": "career"
+    },
+    {
+      "en": "certificate",
+      "pt": "certificado",
+      "cat": "career"
+    },
+    {
+      "en": "course",
+      "pt": "curso",
+      "cat": "career"
+    },
+    {
+      "en": "degree",
+      "pt": "diploma",
+      "acceptPt": [
+        "graduação",
+        "formação"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "strength",
+      "pt": "ponto forte",
+      "acceptPt": [
+        "força",
+        "qualidade"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "weakness",
+      "pt": "ponto fraco",
+      "acceptPt": [
+        "fraqueza"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "teamwork",
+      "pt": "trabalho em equipe",
+      "cat": "career"
+    },
+    {
+      "en": "interview",
+      "pt": "entrevista",
+      "cat": "career"
+    },
+    {
+      "en": "resume",
+      "pt": "currículo",
+      "acceptEn": [
+        "CV",
+        "résumé"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "promotion",
+      "pt": "promoção",
+      "cat": "career"
+    },
+    {
+      "en": "hiring",
+      "pt": "contratação",
+      "acceptPt": [
+        "contratando"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "company",
+      "pt": "empresa",
+      "cat": "career"
+    },
+    {
+      "en": "customer",
+      "pt": "cliente",
+      "cat": "career"
+    },
+    {
+      "en": "product",
+      "pt": "produto",
+      "cat": "career"
+    },
+    {
+      "en": "market",
+      "pt": "mercado",
+      "cat": "career"
+    },
+    {
+      "en": "manager",
+      "pt": "gerente",
+      "acceptPt": [
+        "gestor",
+        "gestora"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "intern",
+      "pt": "estagiário",
+      "acceptPt": [
+        "estagiária"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "engineer",
+      "pt": "engenheiro",
+      "acceptPt": [
+        "engenheira"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "developer",
+      "pt": "desenvolvedor",
+      "acceptPt": [
+        "desenvolvedora",
+        "dev"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "salary range",
+      "pt": "faixa salarial",
+      "cat": "career"
+    },
+    {
+      "en": "job title",
+      "pt": "cargo",
+      "cat": "career"
+    },
+    {
+      "en": "full-time",
+      "pt": "tempo integral",
+      "acceptPt": [
+        "período integral"
+      ],
+      "acceptEn": [
+        "full time"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "part-time",
+      "pt": "meio período",
+      "acceptPt": [
+        "meio expediente"
+      ],
+      "acceptEn": [
+        "part time"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "onboarding",
+      "pt": "integração",
+      "acceptPt": [
+        "onboarding"
+      ],
+      "cat": "career"
+    },
+    {
       "en": "employee",
       "pt": "funcionário",
       "acceptPt": [
@@ -3497,6 +7556,1557 @@
     {
       "en": "self-taught",
       "pt": "autodidata",
+      "cat": "career"
+    },
+    {
+      "en": "lawyer",
+      "pt": "advogado",
+      "acceptPt": [
+        "advogada"
+      ],
+      "acceptEn": [
+        "attorney"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "nurse",
+      "pt": "enfermeiro",
+      "acceptPt": [
+        "enfermeira"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "doctor",
+      "pt": "médico",
+      "acceptPt": [
+        "médica",
+        "doutor",
+        "doutora"
+      ],
+      "acceptEn": [
+        "physician"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "accountant",
+      "pt": "contador",
+      "acceptPt": [
+        "contadora"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "architect",
+      "pt": "arquiteto",
+      "acceptPt": [
+        "arquiteta"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "scientist",
+      "pt": "cientista",
+      "cat": "career"
+    },
+    {
+      "en": "writer",
+      "pt": "escritor",
+      "acceptPt": [
+        "escritora",
+        "autor",
+        "autora"
+      ],
+      "acceptEn": [
+        "author"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "translator",
+      "pt": "tradutor",
+      "acceptPt": [
+        "tradutora"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "cook",
+      "pt": "cozinheiro",
+      "acceptPt": [
+        "cozinheira",
+        "cozinhar"
+      ],
+      "acceptEn": [
+        "chef"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "firefighter",
+      "pt": "bombeiro",
+      "acceptPt": [
+        "bombeira"
+      ],
+      "acceptEn": [
+        "fireman"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "police officer",
+      "pt": "policial",
+      "acceptPt": [
+        "polícia",
+        "policial militar"
+      ],
+      "acceptEn": [
+        "cop",
+        "policeman",
+        "policewoman"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "farmer",
+      "pt": "agricultor",
+      "acceptPt": [
+        "agricultora",
+        "fazendeiro",
+        "fazendeira",
+        "produtor rural"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "pharmacist",
+      "pt": "farmacêutico",
+      "acceptPt": [
+        "farmacêutica"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "waiter",
+      "pt": "garçom",
+      "acceptPt": [
+        "garçonete"
+      ],
+      "acceptEn": [
+        "waitress",
+        "server"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "cashier",
+      "pt": "caixa",
+      "acceptPt": [
+        "operador de caixa",
+        "operadora de caixa"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "cleaner",
+      "pt": "faxineiro",
+      "acceptPt": [
+        "faxineira",
+        "auxiliar de limpeza",
+        "diarista"
+      ],
+      "acceptEn": [
+        "janitor",
+        "housekeeper"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "plumber",
+      "pt": "encanador",
+      "acceptPt": [
+        "encanadora",
+        "bombeiro hidráulico"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "product manager",
+      "pt": "gerente de produto",
+      "acceptPt": [
+        "gerente de produtos"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "project manager",
+      "pt": "gerente de projeto",
+      "acceptPt": [
+        "gerente de projetos",
+        "gestor de projetos",
+        "gestora de projetos"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "business analyst",
+      "pt": "analista de negócios",
+      "acceptPt": [
+        "analista de negócio"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "apprentice",
+      "pt": "aprendiz",
+      "cat": "career"
+    },
+    {
+      "en": "hiring manager",
+      "pt": "gestor da vaga",
+      "acceptPt": [
+        "gestora da vaga",
+        "gestor contratante",
+        "gestora contratante"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "entrepreneur",
+      "pt": "empreendedor",
+      "acceptPt": [
+        "empreendedora"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "volunteer",
+      "pt": "voluntário",
+      "acceptPt": [
+        "voluntária",
+        "voluntariar-se",
+        "ser voluntário"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "shareholder",
+      "pt": "acionista",
+      "acceptPt": [
+        "sócio",
+        "sócia"
+      ],
+      "acceptEn": [
+        "stockholder"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "candidate",
+      "pt": "candidato",
+      "acceptPt": [
+        "candidata"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "shortlist",
+      "pt": "lista final",
+      "acceptPt": [
+        "pré-seleção",
+        "lista de finalistas",
+        "finalistas",
+        "lista curta"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "salary expectation",
+      "pt": "pretensão salarial",
+      "acceptPt": [
+        "expectativa salarial",
+        "expectativa de salário"
+      ],
+      "acceptEn": [
+        "salary expectations",
+        "expected salary"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "job description",
+      "pt": "descrição da vaga",
+      "acceptPt": [
+        "descrição do cargo",
+        "descrição de vaga"
+      ],
+      "acceptEn": [
+        "JD"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "job fair",
+      "pt": "feira de empregos",
+      "acceptPt": [
+        "feira de carreiras",
+        "feira de emprego",
+        "feira de recrutamento"
+      ],
+      "acceptEn": [
+        "career fair"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "hiring process",
+      "pt": "processo seletivo",
+      "acceptPt": [
+        "processo de contratação",
+        "seleção"
+      ],
+      "acceptEn": [
+        "recruitment process",
+        "selection process"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "technical test",
+      "pt": "teste técnico",
+      "acceptPt": [
+        "prova técnica",
+        "desafio técnico",
+        "avaliação técnica"
+      ],
+      "acceptEn": [
+        "technical assessment",
+        "coding test",
+        "coding challenge"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "start date",
+      "pt": "data de início",
+      "cat": "career"
+    },
+    {
+      "en": "reject",
+      "pt": "rejeitar",
+      "acceptPt": [
+        "recusar",
+        "reprovar"
+      ],
+      "acceptEn": [
+        "turn down"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "dress code",
+      "pt": "código de vestimenta",
+      "acceptPt": [
+        "regra de vestimenta",
+        "código de vestuário"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "job search",
+      "pt": "busca de emprego",
+      "acceptPt": [
+        "procura de emprego",
+        "busca por emprego",
+        "procurar emprego"
+      ],
+      "acceptEn": [
+        "job hunting",
+        "job hunt"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "referral",
+      "pt": "indicação",
+      "acceptPt": [
+        "recomendação"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "recommendation letter",
+      "pt": "carta de recomendação",
+      "acceptPt": [
+        "carta de referência"
+      ],
+      "acceptEn": [
+        "reference letter",
+        "letter of recommendation"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "get a job",
+      "pt": "conseguir emprego",
+      "acceptPt": [
+        "conseguir um emprego",
+        "arrumar emprego",
+        "arranjar emprego",
+        "arrumar um emprego"
+      ],
+      "acceptEn": [
+        "find a job",
+        "land a job"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "paid leave",
+      "pt": "licença remunerada",
+      "acceptPt": [
+        "folga remunerada",
+        "afastamento remunerado"
+      ],
+      "acceptEn": [
+        "paid time off",
+        "PTO"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "maternity leave",
+      "pt": "licença-maternidade",
+      "cat": "career"
+    },
+    {
+      "en": "wage",
+      "pt": "salário",
+      "acceptPt": [
+        "remuneração",
+        "pagamento",
+        "ordenado"
+      ],
+      "acceptEn": [
+        "pay",
+        "salary"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "hourly rate",
+      "pt": "valor por hora",
+      "acceptPt": [
+        "valor da hora",
+        "preço por hora",
+        "valor hora",
+        "taxa horária"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "perk",
+      "pt": "vantagem",
+      "acceptPt": [
+        "regalia",
+        "benefício",
+        "mordomia"
+      ],
+      "acceptEn": [
+        "benefit"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "resignation",
+      "pt": "pedido de demissão",
+      "acceptPt": [
+        "demissão",
+        "carta de demissão"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "resign",
+      "pt": "pedir demissão",
+      "acceptPt": [
+        "demitir-se",
+        "se demitir",
+        "renunciar"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "retire",
+      "pt": "aposentar-se",
+      "acceptPt": [
+        "se aposentar",
+        "aposentar"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "union",
+      "pt": "sindicato",
+      "acceptPt": [
+        "união"
+      ],
+      "acceptEn": [
+        "labor union",
+        "trade union",
+        "labour union"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "strike",
+      "pt": "greve",
+      "acceptPt": [
+        "paralisação"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "labor law",
+      "pt": "lei trabalhista",
+      "acceptPt": [
+        "leis trabalhistas",
+        "direito trabalhista",
+        "legislação trabalhista"
+      ],
+      "acceptEn": [
+        "labour law",
+        "employment law"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "work permit",
+      "pt": "autorização de trabalho",
+      "acceptPt": [
+        "permissão de trabalho",
+        "visto de trabalho"
+      ],
+      "acceptEn": [
+        "work authorization",
+        "work authorisation"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "flexible hours",
+      "pt": "horário flexível",
+      "acceptPt": [
+        "jornada flexível",
+        "horários flexíveis"
+      ],
+      "acceptEn": [
+        "flexible schedule",
+        "flextime",
+        "flexitime"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "job security",
+      "pt": "estabilidade",
+      "acceptPt": [
+        "estabilidade no emprego",
+        "segurança no emprego"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "net salary",
+      "pt": "salário líquido",
+      "acceptEn": [
+        "net pay",
+        "take-home pay"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "gross salary",
+      "pt": "salário bruto",
+      "acceptEn": [
+        "gross pay"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "payday",
+      "pt": "dia do pagamento",
+      "acceptPt": [
+        "dia de pagamento"
+      ],
+      "acceptEn": [
+        "pay day"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "bachelor's degree",
+      "pt": "bacharelado",
+      "acceptPt": [
+        "graduação",
+        "diploma de graduação",
+        "bacharel"
+      ],
+      "acceptEn": [
+        "bachelor's",
+        "bachelor degree"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "master's degree",
+      "pt": "mestrado",
+      "acceptEn": [
+        "master's",
+        "master degree"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "PhD",
+      "pt": "doutorado",
+      "acceptEn": [
+        "doctorate",
+        "Ph.D."
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "homework",
+      "pt": "lição de casa",
+      "acceptPt": [
+        "dever de casa",
+        "tarefa de casa",
+        "tarefa"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "grade",
+      "pt": "nota",
+      "acceptPt": [
+        "conceito",
+        "série"
+      ],
+      "acceptEn": [
+        "mark",
+        "score"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "classmate",
+      "pt": "colega de classe",
+      "acceptPt": [
+        "colega de turma",
+        "colega de sala",
+        "colega de escola",
+        "colega de faculdade"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "graduation",
+      "pt": "formatura",
+      "acceptPt": [
+        "colação de grau",
+        "graduação"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "tuition",
+      "pt": "mensalidade",
+      "acceptPt": [
+        "taxa escolar",
+        "valor do curso"
+      ],
+      "acceptEn": [
+        "tuition fee",
+        "tuition fees",
+        "school fees"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "enroll",
+      "pt": "matricular-se",
+      "acceptPt": [
+        "se matricular",
+        "matricular",
+        "inscrever-se",
+        "se inscrever"
+      ],
+      "acceptEn": [
+        "enrol",
+        "register"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "textbook",
+      "pt": "livro didático",
+      "acceptPt": [
+        "apostila",
+        "livro de estudo",
+        "livro-texto"
+      ],
+      "acceptEn": [
+        "coursebook"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "research",
+      "pt": "pesquisa",
+      "acceptPt": [
+        "pesquisar",
+        "estudo"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "teach",
+      "pt": "ensinar",
+      "acceptPt": [
+        "dar aula",
+        "lecionar"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "graduate",
+      "pt": "formar-se",
+      "acceptPt": [
+        "se formar",
+        "graduar-se",
+        "se graduar",
+        "formado",
+        "formada",
+        "recém-formado",
+        "recém-formada"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "native speaker",
+      "pt": "falante nativo",
+      "acceptPt": [
+        "falante nativa",
+        "nativo",
+        "nativa"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "accent",
+      "pt": "sotaque",
+      "cat": "career"
+    },
+    {
+      "en": "pronunciation",
+      "pt": "pronúncia",
+      "cat": "career"
+    },
+    {
+      "en": "lecture",
+      "pt": "palestra",
+      "acceptPt": [
+        "aula",
+        "aula expositiva"
+      ],
+      "acceptEn": [
+        "talk"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "honest",
+      "pt": "honesto",
+      "acceptPt": [
+        "honesta",
+        "sincero",
+        "sincera"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "punctual",
+      "pt": "pontual",
+      "acceptEn": [
+        "on time"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "friendly",
+      "pt": "simpático",
+      "acceptPt": [
+        "simpática",
+        "amigável",
+        "amistoso",
+        "amistosa",
+        "gentil"
+      ],
+      "acceptEn": [
+        "nice"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "polite",
+      "pt": "educado",
+      "acceptPt": [
+        "educada",
+        "gentil",
+        "cortês",
+        "bem-educado",
+        "bem-educada"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "shy",
+      "pt": "tímido",
+      "acceptPt": [
+        "tímida",
+        "envergonhado",
+        "envergonhada"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "smart",
+      "pt": "inteligente",
+      "acceptPt": [
+        "esperto",
+        "esperta"
+      ],
+      "acceptEn": [
+        "clever",
+        "intelligent",
+        "bright"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "lazy",
+      "pt": "preguiçoso",
+      "acceptPt": [
+        "preguiçosa"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "rude",
+      "pt": "grosseiro",
+      "acceptPt": [
+        "grosseira",
+        "grosso",
+        "grossa",
+        "mal-educado",
+        "mal-educada"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "calm",
+      "pt": "calmo",
+      "acceptPt": [
+        "calma",
+        "tranquilo",
+        "tranquila",
+        "sereno",
+        "serena"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "humble",
+      "pt": "humilde",
+      "cat": "career"
+    },
+    {
+      "en": "ambitious",
+      "pt": "ambicioso",
+      "acceptPt": [
+        "ambiciosa"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "helpful",
+      "pt": "prestativo",
+      "acceptPt": [
+        "prestativa",
+        "solícito",
+        "solícita",
+        "útil"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "outgoing",
+      "pt": "extrovertido",
+      "acceptPt": [
+        "extrovertida",
+        "comunicativo",
+        "comunicativa",
+        "sociável"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "confident",
+      "pt": "confiante",
+      "acceptPt": [
+        "seguro",
+        "segura",
+        "autoconfiante"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "careful",
+      "pt": "cuidadoso",
+      "acceptPt": [
+        "cuidadosa",
+        "atento",
+        "atenta"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "detail-oriented",
+      "pt": "detalhista",
+      "acceptPt": [
+        "atento aos detalhes",
+        "atenta aos detalhes"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "open-minded",
+      "pt": "mente aberta",
+      "acceptPt": [
+        "cabeça aberta",
+        "de mente aberta",
+        "aberto",
+        "aberta"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "talented",
+      "pt": "talentoso",
+      "acceptPt": [
+        "talentosa"
+      ],
+      "acceptEn": [
+        "gifted"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "problem solving",
+      "pt": "resolução de problemas",
+      "acceptPt": [
+        "resolver problemas",
+        "solução de problemas"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "soft skills",
+      "pt": "habilidades comportamentais",
+      "acceptPt": [
+        "competências comportamentais",
+        "habilidades interpessoais"
+      ],
+      "acceptEn": [
+        "people skills",
+        "interpersonal skills"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "hard skills",
+      "pt": "habilidades técnicas",
+      "acceptPt": [
+        "competências técnicas",
+        "conhecimentos técnicos"
+      ],
+      "acceptEn": [
+        "technical skills"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "time management",
+      "pt": "gestão do tempo",
+      "acceptPt": [
+        "gestão de tempo",
+        "gerenciamento de tempo",
+        "gerenciamento do tempo",
+        "administração do tempo"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "critical thinking",
+      "pt": "pensamento crítico",
+      "acceptPt": [
+        "senso crítico"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "savings",
+      "pt": "poupança",
+      "acceptPt": [
+        "economias",
+        "reserva",
+        "reserva financeira"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "save money",
+      "pt": "economizar",
+      "acceptPt": [
+        "poupar",
+        "guardar dinheiro",
+        "economizar dinheiro",
+        "poupar dinheiro"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "spend",
+      "pt": "gastar",
+      "acceptPt": [
+        "gastar dinheiro"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "earn",
+      "pt": "ganhar",
+      "acceptPt": [
+        "ganhar dinheiro",
+        "faturar"
+      ],
+      "acceptEn": [
+        "make money"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "loan",
+      "pt": "empréstimo",
+      "acceptPt": [
+        "financiamento"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "debt",
+      "pt": "dívida",
+      "acceptPt": [
+        "dívidas"
+      ],
+      "acceptEn": [
+        "debts"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "expense report",
+      "pt": "relatório de despesas",
+      "acceptPt": [
+        "relatório de gastos",
+        "prestação de contas",
+        "relatório de reembolso"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "bank account",
+      "pt": "conta bancária",
+      "acceptPt": [
+        "conta no banco",
+        "conta corrente"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "credit card",
+      "pt": "cartão de crédito",
+      "cat": "career"
+    },
+    {
+      "en": "fee",
+      "pt": "taxa",
+      "acceptPt": [
+        "tarifa",
+        "honorário",
+        "honorários"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "loss",
+      "pt": "prejuízo",
+      "acceptPt": [
+        "perda",
+        "perdas",
+        "prejuízos"
+      ],
+      "acceptEn": [
+        "losses"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "investment",
+      "pt": "investimento",
+      "acceptPt": [
+        "aplicação"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "invest",
+      "pt": "investir",
+      "acceptPt": [
+        "aplicar"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "interest rate",
+      "pt": "taxa de juros",
+      "acceptPt": [
+        "juros",
+        "taxa de juro"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "branch office",
+      "pt": "filial",
+      "acceptPt": [
+        "sucursal",
+        "escritório regional",
+        "unidade"
+      ],
+      "acceptEn": [
+        "branch"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "board",
+      "pt": "conselho",
+      "acceptPt": [
+        "diretoria",
+        "conselho de administração",
+        "conselho diretor"
+      ],
+      "acceptEn": [
+        "board of directors"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "partnership",
+      "pt": "parceria",
+      "acceptPt": [
+        "sociedade"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "merger",
+      "pt": "fusão",
+      "cat": "career"
+    },
+    {
+      "en": "brand",
+      "pt": "marca",
+      "cat": "career"
+    },
+    {
+      "en": "small business",
+      "pt": "pequena empresa",
+      "acceptPt": [
+        "pequeno negócio",
+        "pequenas empresas",
+        "pequenos negócios",
+        "microempresa"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "close a deal",
+      "pt": "fechar negócio",
+      "acceptPt": [
+        "fechar um negócio",
+        "fechar acordo",
+        "fechar um acordo",
+        "fechar contrato"
+      ],
+      "acceptEn": [
+        "close the deal",
+        "seal a deal"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "company culture",
+      "pt": "cultura da empresa",
+      "acceptPt": [
+        "cultura organizacional",
+        "cultura corporativa"
+      ],
+      "acceptEn": [
+        "corporate culture",
+        "work culture"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "sales target",
+      "pt": "meta de vendas",
+      "acceptPt": [
+        "metas de vendas",
+        "objetivo de vendas"
+      ],
+      "acceptEn": [
+        "sales goal",
+        "sales quota"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "quarter",
+      "pt": "trimestre",
+      "cat": "career"
+    },
+    {
+      "en": "annual report",
+      "pt": "relatório anual",
+      "cat": "career"
+    },
+    {
+      "en": "healthcare",
+      "pt": "saúde",
+      "acceptPt": [
+        "área da saúde",
+        "setor de saúde",
+        "assistência médica"
+      ],
+      "acceptEn": [
+        "health care",
+        "health"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "retail",
+      "pt": "varejo",
+      "acceptPt": [
+        "comércio varejista",
+        "setor varejista"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "banking",
+      "pt": "setor bancário",
+      "acceptPt": [
+        "bancos",
+        "área bancária",
+        "mercado bancário"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "construction",
+      "pt": "construção",
+      "acceptPt": [
+        "construção civil"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "real estate",
+      "pt": "imóveis",
+      "acceptPt": [
+        "setor imobiliário",
+        "mercado imobiliário",
+        "imobiliária"
+      ],
+      "acceptEn": [
+        "property"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "law firm",
+      "pt": "escritório de advocacia",
+      "acceptPt": [
+        "escritório jurídico"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "insurance",
+      "pt": "seguro",
+      "acceptPt": [
+        "seguros",
+        "seguradora"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "public sector",
+      "pt": "setor público",
+      "acceptPt": [
+        "serviço público"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "private sector",
+      "pt": "setor privado",
+      "acceptPt": [
+        "iniciativa privada"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "nonprofit",
+      "pt": "ONG",
+      "acceptPt": [
+        "sem fins lucrativos",
+        "organização sem fins lucrativos"
+      ],
+      "acceptEn": [
+        "non-profit",
+        "NGO",
+        "charity"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "job market",
+      "pt": "mercado de trabalho",
+      "acceptEn": [
+        "labor market",
+        "labour market"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "improve",
+      "pt": "melhorar",
+      "acceptPt": [
+        "aprimorar",
+        "aperfeiçoar",
+        "evoluir"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "grow",
+      "pt": "crescer",
+      "acceptPt": [
+        "evoluir",
+        "aumentar"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "lead",
+      "pt": "liderar",
+      "acceptPt": [
+        "conduzir",
+        "comandar",
+        "guiar"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "manage",
+      "pt": "gerenciar",
+      "acceptPt": [
+        "gerir",
+        "administrar",
+        "coordenar"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "achieve",
+      "pt": "alcançar",
+      "acceptPt": [
+        "conquistar",
+        "atingir",
+        "realizar",
+        "conseguir"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "succeed",
+      "pt": "ter sucesso",
+      "acceptPt": [
+        "conseguir",
+        "vencer",
+        "prosperar",
+        "dar certo"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "employ",
+      "pt": "empregar",
+      "acceptPt": [
+        "contratar"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "change jobs",
+      "pt": "mudar de emprego",
+      "acceptPt": [
+        "trocar de emprego",
+        "mudar de trabalho",
+        "trocar de trabalho"
+      ],
+      "acceptEn": [
+        "switch jobs"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "set goals",
+      "pt": "definir metas",
+      "acceptPt": [
+        "estabelecer metas",
+        "traçar metas",
+        "definir objetivos",
+        "criar metas"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "relocate",
+      "pt": "mudar de cidade",
+      "acceptPt": [
+        "se mudar",
+        "mudar-se",
+        "realocar",
+        "se realocar",
+        "mudar de país"
+      ],
+      "acceptEn": [
+        "move"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "career path",
+      "pt": "plano de carreira",
+      "acceptPt": [
+        "trajetória profissional",
+        "caminho profissional",
+        "trilha de carreira",
+        "trajetória"
+      ],
+      "acceptEn": [
+        "career plan"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "role model",
+      "pt": "exemplo a seguir",
+      "acceptPt": [
+        "exemplo",
+        "referência",
+        "inspiração",
+        "modelo"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "side project",
+      "pt": "projeto paralelo",
+      "acceptPt": [
+        "projeto pessoal"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "side job",
+      "pt": "bico",
+      "acceptPt": [
+        "trabalho extra",
+        "renda extra",
+        "freela",
+        "trabalho paralelo"
+      ],
+      "acceptEn": [
+        "side hustle",
+        "gig"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "work-life balance",
+      "pt": "equilíbrio vida-trabalho",
+      "acceptPt": [
+        "equilíbrio pessoal e profissional"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "career change",
+      "pt": "mudança de carreira",
+      "acceptPt": [
+        "transição de carreira",
+        "troca de carreira"
+      ],
+      "acceptEn": [
+        "career switch"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "dream job",
+      "pt": "emprego dos sonhos",
+      "acceptPt": [
+        "trabalho dos sonhos"
+      ],
+      "cat": "career"
+    },
+    {
+      "en": "job offer",
+      "pt": "proposta de emprego",
+      "acceptPt": [
+        "oferta de emprego",
+        "proposta de trabalho",
+        "oferta de trabalho"
+      ],
       "cat": "career"
     }
   ]

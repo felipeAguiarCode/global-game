@@ -4,6 +4,7 @@
 // tradução, maior o multiplicador. Passou do fim da vermelha = perdeu a palavra.
 
 import { checkAnswer, normalize } from './normalize.js';
+import { shuffle } from './rng.js';
 
 export const RUSH_LEVELS = {
   easy: { label: 'Fácil', desc: 'Palavras lentas e zona verde grande.', fall: 11000, spawn: 3000, max: 2, zones: [0.45, 0.3, 0.25], words: 18, speedup: 0.99 },
@@ -77,4 +78,55 @@ export function targetsFor(words, typed) {
   return new Set(
     words.filter((w) => w.answers.some((a) => normalize(a, { accents: false }).startsWith(prefix))).map((w) => w.id),
   );
+}
+
+// Com acento: março (March) e marco (milestone) não são a mesma tradução.
+const answerKey = (s) => normalize(s, { numbers: false });
+
+/** Chave de uma palavra do Word Rush na memória do que já caiu. */
+export const rushKey = (w) => `rush:${normalize(w.en, { numbers: false })}`;
+
+/**
+ * Junta as traduções equivalentes do vocabulário: se "resposta" é tradução de
+ * reply, answer e response, quem vê "resposta" pode digitar qualquer uma delas
+ * (e o mesmo no sentido inglês → português).
+ */
+export function withSynonyms(words) {
+  const enByPt = new Map();
+  const ptByEn = new Map();
+  const add = (map, key, values) => {
+    const set = map.get(key) ?? new Set();
+    for (const v of values) set.add(v);
+    map.set(key, set);
+  };
+  for (const w of words) {
+    const ens = [w.en, ...(w.acceptEn ?? [])];
+    const pts = [w.pt, ...(w.acceptPt ?? [])];
+    for (const pt of pts) add(enByPt, answerKey(pt), ens);
+    for (const en of ens) add(ptByEn, answerKey(en), pts);
+  }
+  const extra = (own, found) => {
+    const have = new Set(own.map(answerKey));
+    return [...(found ?? [])].filter((v) => {
+      const k = answerKey(v);
+      return have.has(k) ? false : (have.add(k), true);
+    });
+  };
+  return words.map((w) => {
+    const acceptEn = [...(w.acceptEn ?? []), ...extra([w.en, ...(w.acceptEn ?? [])], enByPt.get(answerKey(w.pt)))];
+    const acceptPt = [...(w.acceptPt ?? []), ...extra([w.pt, ...(w.acceptPt ?? [])], ptByEn.get(answerKey(w.en)))];
+    return { ...w, ...(acceptEn.length && { acceptEn }), ...(acceptPt.length && { acceptPt }) };
+  });
+}
+
+/**
+ * Sorteia `n` palavras puxando primeiro as que não caíram nas últimas partidas
+ * (`recent` = chaves vistas, com repetição). Se o pool for menor que `n`, repete.
+ */
+export function buildRushDeck(pool, n, { recent = [], rng = Math.random } = {}) {
+  const seen = new Map();
+  for (const k of recent) seen.set(k, (seen.get(k) ?? 0) + 1);
+  const deck = shuffle(pool, rng).sort((a, b) => (seen.get(rushKey(a)) ?? 0) - (seen.get(rushKey(b)) ?? 0));
+  while (pool.length && deck.length < n) deck.push(...shuffle(pool, rng));
+  return deck.slice(0, n);
 }

@@ -4,6 +4,7 @@ import { CONFIG } from './config.js';
 import { flattenCourse, prioritizedMistakes } from './core/progress.js';
 import { prepareLesson, mergeLessons, generateExercises } from './core/generator.js';
 import { shuffle } from './core/rng.js';
+import { withSynonyms } from './core/rush.js';
 
 let course = null;
 let flat = [];
@@ -149,7 +150,8 @@ export async function loadBugPack() {
 /**
  * Vocabulário do Word Rush.
  * theme 'all' = pacote inteiro + palavras das lições concluídas (e das duas primeiras);
- * outro tema = só as palavras daquele tema do pacote. Sem termos iguais nos dois idiomas.
+ * outro tema = só as palavras daquele tema do pacote. Sem termos iguais nos dois idiomas,
+ * e cada palavra aceita as traduções das outras que significam o mesmo.
  */
 export async function buildRushPool(state, theme = 'all') {
   const pack = await loadRushPack();
@@ -160,10 +162,10 @@ export async function buildRushPool(state, theme = 'all') {
     words = [...words, ...mergeLessons(await loadLessons(ids)).words];
   }
   const seen = new Set();
-  return words.filter((w) => {
+  return withSynonyms(words.filter((w) => {
     const k = w.en.toLowerCase();
     if (seen.has(k) || k === w.pt.toLowerCase() || w.en.split(' ').length > 3 || w.pt.split(' ').length > 3) return false;
     seen.add(k);
     return true;
-  });
+  }));
 }

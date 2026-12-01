@@ -3,12 +3,11 @@
 
 import { getState } from '../store.js';
 import { buildRushPool, loadRushPack } from '../content.js';
-import { shuffle } from '../core/rng.js';
 import {
   RUSH_LEVELS, RUSH_ZONES, RUSH_LIVES, RUSH_LANES, RUSH_MIN_FALL,
-  zoneAt, pointsFor, rushXp, pickLane, matchWord, targetsFor,
+  zoneAt, pointsFor, rushXp, pickLane, matchWord, targetsFor, buildRushDeck, rushKey,
 } from '../core/rush.js';
-import { completeSession, recordRushScore, rushBest } from '../game.js';
+import { completeSession, recordRushScore, rushBest, recentKeys, rememberSeen } from '../game.js';
 import { h, raw, formatTime } from '../ui/dom.js';
 import { icons } from '../ui/icons.js';
 import { dede, preloadPoses } from '../ui/dede.js';
@@ -19,6 +18,7 @@ import { navigate } from '../router.js';
 import { maybePromo } from '../ui/promo.js';
 
 const PREFS_KEY = 'ga:rush';
+const SEEN_ID = 'rush';
 
 function readPrefs() {
   try {
@@ -113,9 +113,8 @@ export function renderRush(root) {
 
   function play(pool, level, opts) {
     const toEn = opts.dir === 'pt-en';
-    const deck = [];
-    while (deck.length < level.words) deck.push(...shuffle(pool));
-    deck.length = level.words;
+    const deck = buildRushDeck(pool, level.words, { recent: recentKeys(SEEN_ID) });
+    rememberSeen(SEEN_ID, deck.map((w) => ({ keys: [rushKey(w)] })));
 
     const G = {
       words: [], nextId: 1, spawned: 0, score: 0, combo: 0, maxCombo: 0,
